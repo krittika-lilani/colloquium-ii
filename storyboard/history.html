@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<!--
+  history.html — "History of the Hyacinth migration"
+  ======================================
+  The historical layer of the storyboard. Opens from the top petal on index.html.
+
+  EMBEDDED MODE: index.html loads this page in a hidden layer
+  (history.html#embed). When the top petal is clicked, the flower page sends
+  the screen position of every square in its petal; the squares start
+  exactly there and fly onto the map, while the map fades in underneath.
+  "back to the flower" flies them back and hands control to the flower page.
+  Opened on its own (no #embed), the page works as before.
+
+  STEP 5 (this version):
+    - Smooth base map in Fuller's Dymaxion projection (Fuller's own layout,
+      his exact equations, translated from R.W. Gray's graypr.c).
+    - Native range in TWO versions on purpose, because the sources disagree:
+      a strong "core" and Kew's faint, much wider range.
+    - REGION SQUARES: one big transparent square per region where the plant
+      arrived. Colour = who BROUGHT it, only when a source names them.
+      A dashed outline = no source names who brought it.
+    - On opening, the records (one small square each) fly out of the petal
+      and melt into their region square. Going back to the flower reverses it.
+    - Hover a region for a summary; click it to open its short story, images
+      and the sources behind it.
+    - A timeline (in the legend) shows when each record is dated.
+    - "fold into solid" (in today's-records mode): the map of today's records
+      folds like origami, in place, into Fuller's 20-sided solid.
+
+  HOW THE FILE IS ORGANISED
+    1. Settings ............ colours, sizes, the data, the legend
+    2. Pictures ............ land + native range, coloured once
+    3. Fitting ............. scale the map to the window, the "camera"
+    4. Petal + animation .. where each record starts, how it travels
+    5. Drawing ............. map, native range, region squares, flying records
+    6. Hover + click ....... summary label, side panel
+    6a. Timeline ........... one tick per dated record
+    6b. Fold into solid .... today's map folds, in place, into the icosahedron
+    6c. GBIF layer ......... today's records on the flat map, a year slider, clickable cells
+    7. Zoom and drag ....... scroll to zoom at the cursor, drag to move
+    8. Start ............... resize + first draw
+
+  DATA FILES (in data/)
+    fuller_land.png, fuller_native_core.png, fuller_native_kew.png  (make_fuller_image.py)
+    fuller_outline.js  → window.FULLER_OUTLINE   (make_fuller.py)
+    history_records.js → window.HISTORY_RECORDS, HISTORY_REGIONS, HISTORY_SOURCES (make_history_records.py)
+    fuller_fold.js     → window.FULLER_FOLD, each flat piece + its 3D corners (make_fuller_fold.py)
+    gbif_fuller.js     → window.GBIF_FULLER, today's GBIF cells in their true shape on Fuller's map
+    land1_fuller.js    → window.LAND1_FULLER, the 1° land cells, same way (both: make_cells_fuller.py)
+    globe_cells.js     → window.GLOBE_DATA, the GBIF totals (same file as index.html)
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where it was carried</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  /* Same colours as index.html, so the two pages feel like one piece */
+  :root {
+    --bg: #091710;                         /* dark forest green */
+    --ink: #ece6f6;                        /* soft white-lavender text */
+    --ink-dim: rgba(236, 230, 246, 0.55);
+    --line: rgba(236, 230, 246, 0.18);
+    color-scheme: dark;                    /* dark page: keeps the history layer see-through (no white flash) */
+  }
+  html, body { margin: 0; height: 100%; background: var(--bg); overflow: hidden; color: var(--ink);
+               font-family: 'IBM Plex Mono', monospace; }
+  canvas { display: block; width: 100vw; height: 100vh; cursor: grab; touch-action: none; }
+  canvas.dragging { cursor: grabbing; }
+  canvas.over-region { cursor: pointer; }
+
+  /* Title + legend, top left */
+  .caption { position: fixed; left: 20px; top: 18px; max-width: 330px; pointer-events: none; max-height: calc(100vh - 110px); overflow-y: auto;
+              background: rgba(9, 23, 16, .72); padding: 10px 12px; border-radius: 6px; }   /* soft backing so the map can pass under it */
+  .caption h1 { font-size: 13px; font-weight: 500; letter-spacing: .08em; margin: 0 0 8px; }
+  .caption p  { font-size: 11px; line-height: 1.6; color: var(--ink-dim); margin: 0; }
+  .legend { margin-top: 16px; display: flex; flex-direction: column; gap: 7px; font-size: 11px; color: var(--ink-dim); }
+  .legend .row { display: flex; align-items: center; gap: 10px; }
+  .legend .head { margin-top: 8px; color: var(--ink); letter-spacing: .06em; }
+  .swatch { width: 11px; height: 11px; flex: none; box-sizing: border-box; }
+  .legend .src { font-size: 10px; line-height: 1.5; opacity: .8; }
+
+  /* Hover label */
+  .tip { position: fixed; pointer-events: none; display: none; max-width: 320px; font-size: 11px; line-height: 1.5;
+         background: rgba(9, 23, 16, .92); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; }
+  .tip b { font-weight: 500; }
+  .tip .dim { color: var(--ink-dim); }
+
+  /* Side panel (opens when a region is clicked) */
+  .panel { position: fixed; top: 0; right: 0; bottom: 0; width: min(420px, 92vw); overflow-y: auto;
+           background: rgba(7, 18, 12, .9); border-left: 1px solid var(--line); backdrop-filter: blur(10px);
+           padding: 28px 26px 40px; box-sizing: border-box; font-size: 12px; line-height: 1.6;
+           transform: translateX(100%); transition: transform .45s ease; z-index: 10; }
+  .panel.open { transform: translateX(0); }
+  .panel h2 { font-size: 14px; font-weight: 500; letter-spacing: .04em; margin: 0 0 6px; }
+  .panel .brought { display: flex; gap: 10px; align-items: flex-start; color: var(--ink-dim); margin-bottom: 14px; }
+  .panel .summary { margin: 0 0 18px; }
+  .panel figure { margin: 0 0 16px; }
+  .panel img { width: 100%; display: block; border-radius: 3px; filter: grayscale(.2); }
+  .panel figcaption { font-size: 10px; color: var(--ink-dim); margin-top: 5px; }
+  .panel .step { border-top: 1px solid var(--line); padding: 12px 0; }
+  .panel .step .when { font-weight: 500; }
+  .panel .step .tag { font-size: 9px; letter-spacing: .08em; border: 1px solid var(--line); border-radius: 999px;
+                      padding: 1px 7px; margin-left: 8px; color: var(--ink-dim); }
+  .panel .step .by { font-size: 10px; color: var(--ink-dim); margin-top: 4px; }
+  .panel .step figure { margin: 10px 0 0; }
+  .panel .srclist div { font-size: 10px; color: var(--ink-dim); margin: 4px 0; }
+  .panel .srclist b { color: var(--ink); font-weight: 500; }
+  .panel details { margin-top: 14px; font-size: 10px; color: var(--ink-dim); }
+  .panel details summary { cursor: pointer; letter-spacing: .06em; }
+  .panel details div { margin: 4px 0; }
+  .panel .label { font-size: 10px; letter-spacing: .08em; color: var(--ink-dim); margin: 18px 0 4px; }
+  .panel .close { position: absolute; top: 18px; right: 18px; }
+
+  /* Bottom bar */
+  .controls { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%);
+              display: flex; align-items: center; gap: 12px; font-size: 11px; color: var(--ink-dim); }
+  button, .back { font-family: inherit; font-size: 11px; letter-spacing: .08em; color: var(--ink); text-decoration: none;
+              background: rgba(9, 23, 16, .6); border: 1px solid var(--line); border-radius: 999px;
+              padding: 8px 14px; cursor: pointer; white-space: nowrap; }
+  button:hover, .back:hover { border-color: rgba(236, 230, 246, .45); }
+  .back { position: fixed; left: 32px; bottom: 28px; }
+
+  /* Timeline (in the legend) */
+  .timeline { margin-top: 6px; }
+  .timeline canvas { width: 290px; height: 46px; cursor: default; }
+  .stats { font-size: 10px; color: var(--ink-dim); margin-top: 2px; }
+
+  /* Globe caption (shown when folded) */
+  .globecap { position: fixed; left: 32px; top: 28px; max-width: 330px; font-size: 11px; line-height: 1.6;
+              color: var(--ink-dim); opacity: 0; transition: opacity .6s ease; pointer-events: none; }
+  .globecap h1 { font-size: 13px; font-weight: 500; letter-spacing: .08em; margin: 0 0 8px; color: var(--ink); }
+  .globecap .bar { width: 140px; height: 8px; background: linear-gradient(90deg, #7a62b8, #a98fe0, #d6c6f5, #fbf6ff); }
+  .globecap .scale { display: flex; align-items: center; gap: 8px; margin: 10px 0; }
+  .globecap .src { font-size: 10px; opacity: .8; }
+  .caption { transition: opacity .6s ease; }
+  /* Embedded in the flower page: transparent until the map fades in */
+  html.embed, html.embed body { background: transparent; }
+
+  /* GBIF layer controls (in the legend) */
+  .gbifbox { display: none; margin-top: 4px; pointer-events: auto; }
+  .gbifbox.on { display: flex; }
+  .caption.today .hist { display: none; }                   /* today's mode: only the GBIF legend */
+  .gbifbox .bar { width: 120px; height: 8px; background: linear-gradient(90deg, #7a62b8, #a98fe0, #d6c6f5, #fbf6ff); }
+  .gbifbox .scale { display: flex; align-items: center; gap: 8px; }
+  .gbifbox input[type=range] { width: 230px; accent-color: #a98fe0; }
+  .gbifbox .yearrow { display: flex; align-items: center; gap: 10px; }
+  .gbifbox .year { font-size: 16px; color: var(--ink); letter-spacing: .04em; min-width: 52px; }
+  .gbifbox button { padding: 4px 10px; }
+  #gbifBtn.on { border-color: #a98fe0; color: #fbf6ff; }
+
+  /* Projection note, top right */
+  .note { position: fixed; right: 32px; top: 28px; font-size: 10px; line-height: 1.6;
+          color: var(--ink-dim); text-align: right; max-width: 300px; pointer-events: none; }
+</style>
+</head>
+<body>
+
+<canvas id="map"></canvas>
+
+<div class="caption">
+  <h1 id="capTitle">Where it was carried</h1>
+  <p id="capText">Water hyacinth, from its native range to the places it arrived.</p>
+  <div class="legend hist" id="legend">
+    <div class="row head">native range (the sources disagree)</div>
+    <div class="row"><span class="swatch" style="background:#dccdf3"></span>core: Amazonia and the north</div>
+    <div class="row"><span class="swatch" style="background:#dccdf3; opacity:.42"></span>Kew's wider range</div>
+    <div class="row head">brought by (as named in a source)</div>
+    <!-- the colour rows are filled in by the script (section 1) -->
+  </div>
+  <div class="legend hist">
+    <div class="row head">when the records are dated</div>
+    <div class="timeline"><canvas id="timeline" width="580" height="92"></canvas></div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="legend gbifbox" id="gbifBox">
+    <div class="yearrow"><span class="year" id="gbifYear">1950</span>
+      <input type="range" id="gbifSlider" min="1837" max="2026" value="1950" aria-label="year">
+      <button id="playBtn">play</button></div>
+    <div class="stats" id="gbifCount"></div>
+    <div class="row head">records per square</div>
+    <div class="scale"><span>1</span><div class="bar"></div><span id="gbifMax"></span></div>
+  </div>
+</div>
+
+<div class="globecap" id="globecap">
+  <h1>Where water hyacinth is recorded today</h1>
+  <div id="globeCount"></div>
+  <div class="scale"><span>1</span><div class="bar"></div><span id="globeMax"></span><span>records</span></div>
+  <div>On Fuller's folded map. Each square is a 1° × 1° cell of GBIF records; the outlined squares are the history regions.</div>
+  <div class="src">Source: GBIF.org (4 November 2026) GBIF Occurrence Download, doi.org/10.15468/dl.2dqgdv · CC BY-NC 4.0</div>
+</div>
+
+<div class="tip" id="tip"></div>
+
+<aside class="panel" id="panel">
+  <button class="close" id="closeBtn">close</button>
+  <div id="panelBody"></div>
+</aside>
+
+<div class="controls">
+  <span id="hint">scroll · drag · click a square</span>
+  <button id="resetBtn">reset view</button>
+  <button id="gbifBtn">today's records</button>
+  <button id="foldBtn" hidden>fold into solid</button>
+</div>
+
+<a class="back" href="index.html">← back to the flower</a>
+
+<div class="note">
+  Dymaxion map, R. Buckminster Fuller (1954)<br>
+  equations: R.W. Gray (1995)
+</div>
+
+<script src="data/fuller_outline.js"></script>
+<script src="data/history_records.js"></script>
+<script src="data/fuller_fold.js"></script>
+<script src="data/globe_cells.js"></script>
+<script src="data/gbif_fuller.js"></script>
+<script src="data/land1_fuller.js"></script>
+
+<script>
+// Embedded in index.html? (see the note at the top)
+const EMBED = location.hash === '#embed';
+if (EMBED) document.documentElement.classList.add('embed');
+
+/* =====================================================================
+   1. SETTINGS
+   ===================================================================== */
+const OUTLINE = window.FULLER_OUTLINE;    // triangle edges, in map units
+const RECORDS = window.HISTORY_RECORDS;   // arrival records (one per source statement)
+const REGIONS = window.HISTORY_REGIONS;   // one square per region
+const MAP_W = 5.5;                        // Fuller's map is 5.5 triangle edges wide...
+const MAP_H = 3 * Math.sqrt(3) / 2;       // ...and 3 triangle-heights tall (≈ 2.6)
+const MARGIN = 90;                        // empty space around the map, in screen pixels
+const MAX_ZOOM = 8;
+
+const COLOR = {
+  land:     'rgba(185,199,189,0.42)',     // muted land
+  native:   '#dccdf3',                    // the flower's lavender
+  triangle: 'rgba(236,230,246,0.10)'
+};
+// Who brought it (only as named by a source). "unknown" = no source names anyone.
+const BROUGHT = {
+  British:  { color: '#e0876a', label: 'British' },                     // terracotta
+  French:   { color: '#8fa7d6', label: 'French' },                      // dusty blue
+  Belgian:  { color: '#9cc49a', label: 'Belgian (possible)' },          // sage
+  American: { color: '#e3c169', label: 'American private individuals' },// ochre
+  unknown:  { color: '#b9b2c2', label: 'not named in any source yet' }  // grey, dashed
+};
+
+// Fill the legend with the groups that appear
+const legend = document.getElementById('legend');
+for (const [key, b] of Object.entries(BROUGHT)) {
+  const n = REGIONS.filter(g => g.brought === key).length;
+  if (!n) continue;
+  const sw = key === 'unknown'
+    ? `border:1.5px dashed ${b.color}`
+    : `background:${b.color}55; border:1.5px solid ${b.color}`;
+  legend.insertAdjacentHTML('beforeend',
+    `<div class="row"><span class="swatch" style="${sw}"></span>${b.label} (${n} region${n > 1 ? 's' : ''})</div>`);
+}
+
+
+/* =====================================================================
+   2. PICTURES (land + native range)
+   ---------------------------------------------------------------------
+   Each picture is white shapes on a transparent background. We colour it
+   once: draw the picture, then paint the colour "source-in" (= only where
+   the picture already has something).
+   ===================================================================== */
+function tintedPicture(src, color) {
+  const pic = { canvas: document.createElement('canvas'), ready: false };
+  const img = new Image();
+  img.onload = () => {
+    pic.canvas.width = img.width; pic.canvas.height = img.height;
+    const t = pic.canvas.getContext('2d');
+    t.drawImage(img, 0, 0);
+    t.globalCompositeOperation = 'source-in';
+    t.fillStyle = color;
+    t.fillRect(0, 0, img.width, img.height);
+    pic.ready = true;
+    requestDraw();
+  };
+  img.src = src;
+  return pic;
+}
+const LAND_PIC = tintedPicture('data/fuller_land.png', COLOR.land);
+const KEW_PIC  = tintedPicture('data/fuller_native_kew.png', COLOR.native);
+const CORE_PIC = tintedPicture('data/fuller_native_core.png', COLOR.native);
+
+
+/* =====================================================================
+   3. FITTING THE MAP + THE CAMERA
+   ===================================================================== */
+const canvas = document.getElementById('map');
+const ctx = canvas.getContext('2d');
+let scale = 1, offX = 0, offY = 0;                 // map units → screen, at zoom 1
+const view = { z: 1, panX: 0, panY: 0 };           // the camera: zoom + drag
+
+function fitToWindow() {
+  const dpr = window.devicePixelRatio || 1;
+  canvas.width = innerWidth * dpr;
+  canvas.height = innerHeight * dpr;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  // leave room for the legend on the left (on wide screens), then centre the map in what is left
+  const LEFT = innerWidth > 900 ? 370 : MARGIN;
+  scale = Math.min((innerWidth - LEFT - MARGIN) / MAP_W, (innerHeight - 2 * MARGIN) / MAP_H);
+  offX = LEFT + (innerWidth - LEFT - MARGIN - MAP_W * scale) / 2;
+  offY = (innerHeight - MAP_H * scale) / 2;
+  buildPetalSlots();
+}
+const toScreen = (x, y) => [offX + x * scale * view.z + view.panX, offY + y * scale * view.z + view.panY];
+
+
+/* =====================================================================
+   4. PETAL + ANIMATION
+   ---------------------------------------------------------------------
+   Each RECORD starts in a slot inside the petal shape and flies to the
+   centre of its REGION, shrinking as it goes and melting into the region
+   square, which fades in as its records arrive. Oldest records leave first.
+   ===================================================================== */
+
+// The same petal outline as index.html (tepalPath, top petal: L = 196, w = 56):
+// a broad, rounded, slightly wavy tepal built from a width profile
+function tepalHalfWidth(u, w, side) {
+  const body = Math.pow(Math.sin(Math.PI * u), 0.55) * (0.35 + 0.65 * Math.sqrt(u)) / 0.83;
+  const wave = 1 + 0.035 * Math.sin(u * Math.PI * 7 + (side > 0 ? 0 : 1.7)) * Math.min(1, u * 2.5);
+  return w * 1.12 * body * wave;
+}
+function tepalPath(c, L, w) {
+  const N = 40;
+  c.beginPath();
+  c.moveTo(0, 0);
+  for (let i = 1; i <= N; i++) c.lineTo(tepalHalfWidth(i / N, w, 1), -L * i / N);
+  for (let i = N - 1; i >= 1; i--) c.lineTo(-tepalHalfWidth(i / N, w, -1), -L * i / N);
+  c.closePath();
+}
+
+// A grid of positions inside the petal, about 5 per record. Records are spread
+// evenly over them (base → tip); the rest are lavender (the native range), the
+// same as the top petal on the flower page. They fade as the petal opens.
+let petalSlots = [], petalEmpty = [], petalSize = 12;
+let givenSlots = false;                            // embedded: the flower page gave us the slots
+function buildPetalSlots() {
+  if (givenSlots) return;
+  const hc = document.createElement('canvas').getContext('2d');
+  const L = 196, w = 56;
+  const k = (innerHeight * 0.5) / L;               // the petal is half the window tall
+  tepalPath(hc, L, w);
+  for (let g = 40; g >= 6; g -= 1) {               // g = grid spacing in petal units
+    const pts = [];
+    for (let y = -L * 1.02; y < 0; y += g)
+      for (let x = -w * 1.2; x < w * 1.2; x += g)
+        if (hc.isPointInPath(x + g / 2, y + g / 2)) pts.push([x + g / 2, y + g / 2]);
+    if (pts.length >= RECORDS.length * 5) {
+      pts.sort((a, b) => b[1] - a[1] || a[0] - b[0]);
+      const toScr = ([x, y]) => [innerWidth / 2 + x * k, innerHeight / 2 + L * k / 2 + y * k];
+      const used = RECORDS.map((_, i) => Math.floor((i + 0.5) * pts.length / RECORDS.length));
+      petalSlots = used.map(j => toScr(pts[j]));
+      petalEmpty = pts.filter((_, j) => !used.includes(j)).map(toScr);
+      petalSize = g * k * 0.82;
+      return;
+    }
+  }
+}
+
+const regionById = Object.fromEntries(REGIONS.map(g => [g.id, g]));
+const BROUGHT_OF = r => BROUGHT[regionById[r.region].brought];
+
+const UNFOLD_MS = 1300;          // how long each record takes to fly
+const STAGGER_MS = 1400;         // spread of start times, oldest first
+let animStart = EMBED ? Infinity : performance.now() + 700, folding = false;   // embedded: wait for the flower
+function progressOf(i, now) {
+  const delay = (i / RECORDS.length) * STAGGER_MS;
+  let p = Math.min(1, Math.max(0, (now - animStart - delay) / UNFOLD_MS));
+  if (folding) p = 1 - p;                       // going back to the flower runs it backwards
+  return p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;   // ease in-out
+}
+const animating = now => animStart !== Infinity && now < animStart + STAGGER_MS + UNFOLD_MS + 50;
+
+
+/* =====================================================================
+   5. DRAWING
+   ===================================================================== */
+let dragging = false, hovered = null, selected = null;
+
+function drawPicture(pic, alpha) {
+  if (!pic.ready) return;
+  const [x0, y0] = toScreen(0, 0), [x1, y1] = toScreen(MAP_W, MAP_H);
+  ctx.globalAlpha = alpha;
+  ctx.drawImage(pic.canvas, x0, y0, x1 - x0, y1 - y0);
+  ctx.globalAlpha = 1;
+}
+
+// A region square, in screen pixels (it grows with the zoom: it marks an area)
+function regionBox(g) {
+  const [cx, cy] = toScreen(g.x, g.y);
+  const s = Math.max(14, g.size * scale * view.z);
+  return [cx - s / 2, cy - s / 2, s];
+}
+
+function draw(now = performance.now()) {
+  if (fold.P > 0 || fold.target > 0) return;                    // folded: section 6b draws instead
+  ctx.clearRect(0, 0, innerWidth, innerHeight);
+  const ps = RECORDS.map((_, i) => progressOf(i, now));
+  const opened = ps.reduce((a, b) => a + b, 0) / ps.length;   // 0 = all in petal, 1 = all out
+  const mapAlpha = EMBED ? opened : 0.25 + 0.75 * opened;
+
+  // embedded: the page background itself fades in under the flying squares,
+  // and the labels and buttons fade in with it
+  if (EMBED) {
+    ctx.globalAlpha = opened;
+    ctx.fillStyle = '#091710';
+    ctx.fillRect(0, 0, innerWidth, innerHeight);
+    ctx.globalAlpha = 1;
+    for (const el of document.querySelectorAll('.caption, .controls, .back, .note'))
+      el.style.opacity = opened;
+  }
+
+  // a) Fuller's triangles
+  ctx.globalAlpha = mapAlpha;
+  ctx.strokeStyle = COLOR.triangle;
+  ctx.lineWidth = 1;
+  for (const line of OUTLINE) {
+    ctx.beginPath();
+    line.forEach(([x, y], i) => { const [sx, sy] = toScreen(x, y); i ? ctx.lineTo(sx, sy) : ctx.moveTo(sx, sy); });
+    ctx.stroke();
+  }
+
+  // b) land and the two native ranges (glow skipped while dragging: it is slow)
+  if (gbif.on) {
+    drawLandPixels(mapAlpha);                                  // today's mode: land in 1° pixels, like the globe
+  } else {
+    if (!dragging) { ctx.save(); ctx.filter = 'blur(10px)'; drawPicture(LAND_PIC, 0.6 * mapAlpha); ctx.restore(); }
+    drawPicture(LAND_PIC, mapAlpha);
+    drawPicture(KEW_PIC, 0.42 * mapAlpha);
+    if (!dragging) { ctx.save(); ctx.filter = 'blur(8px)'; drawPicture(CORE_PIC, 0.7 * mapAlpha); ctx.restore(); }
+    drawPicture(CORE_PIC, 0.85 * mapAlpha);
+  }
+
+  // b2) the GBIF layer (section 6c): today's records, up to the slider's year
+  if (gbif.on) drawGbifCells(mapAlpha);
+
+  // c) region squares: each fades in as its own records arrive
+  for (const g of REGIONS) {
+    const arrived = g.records.reduce((a, i) => a + ps[i], 0) / g.records.length;
+    if (arrived <= 0.01) continue;
+    const [x, y, s] = regionBox(g);
+    const b = BROUGHT[g.brought];
+    const on = hovered === g || selected === g;
+    ctx.save();
+    ctx.globalAlpha = arrived;
+    if (g.brought === 'unknown') {
+      ctx.setLineDash([4, 4]);                                  // dashed = no one named
+      ctx.strokeStyle = b.color; ctx.lineWidth = on ? 2 : 1.2;
+      ctx.fillStyle = on ? 'rgba(185,178,194,0.18)' : 'rgba(185,178,194,0.06)';
+      ctx.fillRect(x, y, s, s);
+      ctx.strokeRect(x, y, s, s);
+    } else {
+      ctx.shadowColor = b.color; ctx.shadowBlur = on ? 26 : 14;  // soft glow
+      ctx.fillStyle = b.color + (gbif.on ? (on ? '33' : '00') : (on ? '88' : '4d'));   // transparent fill; just an outline when the GBIF layer is on
+      ctx.fillRect(x, y, s, s);
+      ctx.shadowBlur = 0;
+      ctx.strokeStyle = b.color; ctx.lineWidth = on ? 2 : 1.4;
+      ctx.strokeRect(x, y, s, s);
+    }
+    // small label above the square
+    ctx.setLineDash([]);
+    ctx.globalAlpha = arrived * (on ? 1 : 0.7);
+    ctx.fillStyle = '#ece6f6';
+    ctx.font = '10px "IBM Plex Mono", monospace';
+    ctx.textAlign = 'center';
+    ctx.fillText(g.name.split(' (')[0].split(':')[0], x + s / 2, y - 6);
+    ctx.restore();
+  }
+
+  // d) the rest of the petal: native-range lavender (as on the flower page), fading as it opens
+  if (opened < 1) {
+    ctx.globalAlpha = 0.85 * (1 - opened);
+    ctx.fillStyle = COLOR.native;
+    for (const [x, y] of petalEmpty) ctx.fillRect(x - petalSize / 2, y - petalSize / 2, petalSize, petalSize);
+    ctx.globalAlpha = 1;
+  }
+
+  // e) the records in flight: from their petal slot to their region centre,
+  //    shrinking to nothing as they land
+  RECORDS.forEach((r, i) => {
+    const p = ps[i];
+    if (p >= 0.999) return;                                     // landed: now part of the region
+    const g = regionById[r.region];
+    const [mx, my] = toScreen(g.x, g.y);
+    const [px, py] = petalSlots[i] || [mx, my];
+    const x = px + (mx - px) * p, y = py + (my - py) * p;
+    const s = petalSize * (1 - p) + 3 * p;
+    const b = BROUGHT_OF(r);
+    ctx.save();
+    ctx.globalAlpha = 1 - 0.6 * p;
+    ctx.shadowColor = b.color; ctx.shadowBlur = 10;
+    ctx.fillStyle = b.color;
+    ctx.fillRect(x - s / 2, y - s / 2, s, s);
+    ctx.restore();
+  });
+
+  if (animating(now)) requestAnimationFrame(t => draw(t));
+}
+let drawQueued = false;
+function requestDraw() {
+  if (drawQueued) return;
+  drawQueued = true;
+  requestAnimationFrame(t => { drawQueued = false; draw(t); });
+}
+
+
+/* =====================================================================
+   6. HOVER + CLICK
+   ===================================================================== */
+const tip = document.getElementById('tip');
+function regionAt(px, py) {
+  if (fold.P > 0) return null;                                  // no regions while folded
+  // smallest square under the cursor wins (so overlapping ones stay clickable)
+  return REGIONS.map(g => [g, regionBox(g)])
+    .filter(([, [x, y, s]]) => px >= x && px <= x + s && py >= y && py <= y + s)
+    .sort((a, b) => a[1][2] - b[1][2])[0]?.[0] || null;
+}
+canvas.addEventListener('mousemove', e => {
+  if (dragging) return;
+  const cell = gbif.on && fold.P === 0 ? gbifCellAt(e.clientX, e.clientY) : null;
+  if (cell !== gbif.hover) { gbif.hover = cell; requestDraw(); }
+  if (cell) {
+    canvas.classList.add('over-region');
+    tip.innerHTML = `<b>${cell.records.toLocaleString()} record${cell.records > 1 ? 's' : ''}</b> · ${cellName(cell)}<br>` +
+                    `<span class="dim">first ${cell.first ?? '?'} · last ${cell.last ?? '?'} · click for more</span>`;
+    tip.style.display = 'block';
+    tip.style.left = Math.min(e.clientX + 14, innerWidth - 340) + 'px';
+    tip.style.top = (e.clientY + 14) + 'px';
+    if (hovered) { hovered = null; requestDraw(); drawTimeline(); }
+    return;
+  }
+  const g = regionAt(e.clientX, e.clientY);
+  if (g !== hovered) { hovered = g; requestDraw(); drawTimeline(); }
+  canvas.classList.toggle('over-region', !!g);
+  if (g) {
+    tip.innerHTML = `<b>${g.name}</b><br>brought by: ${g.broughtText}<br>` +
+                    `<span class="dim">${g.records.length} record${g.records.length > 1 ? 's' : ''} · click to open</span>`;
+    tip.style.display = 'block';
+    tip.style.left = Math.min(e.clientX + 14, innerWidth - 340) + 'px';
+    tip.style.top = (e.clientY + 14) + 'px';
+  } else tip.style.display = 'none';
+});
+canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; hovered = null; requestDraw(); });
+
+// The side panel: the region's short story, its images, and where it comes from
+const panel = document.getElementById('panel'), panelBody = document.getElementById('panelBody');
+const SOURCES = window.HISTORY_SOURCES;
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function openRegion(g) {
+  selected = g;
+  const b = BROUGHT[g.brought];
+  const sw = g.brought === 'unknown' ? `border:1.5px dashed ${b.color}` : `background:${b.color}55; border:1.5px solid ${b.color}`;
+  let html = `<h2>${esc(g.name)}</h2>
+    <div class="brought"><span class="swatch" style="${sw}; margin-top:3px"></span><span>brought by: ${esc(g.broughtText)}</span></div>`;
+  const used = new Set();
+  for (const st of g.story) {
+    st.sources.forEach(x => used.add(x));
+    html += `<div class="step">
+      <div><span class="when">${esc(st.when)}</span>${st.legend ? '<span class="tag">claim / legend</span>' : ''}</div>
+      <div>${esc(st.text)}</div>
+      <div class="by">${st.sources.map(esc).join(' · ')}</div>
+      ${st.images.map(im => `<figure><img src="${im.src}" alt="" loading="lazy"><figcaption>${esc(im.caption)}</figcaption></figure>`).join('')}
+    </div>`;
+  }
+  html += `<div class="label">WHERE THIS COMES FROM</div><div class="srclist">` +
+    [...used].map(x => `<div><b>${esc(x)}</b>: ${esc(SOURCES[x])}</div>`).join('') + `</div>`;
+  html += `<details><summary>${g.records.length} record${g.records.length > 1 ? 's' : ''} behind this story</summary>` +
+    g.records.map(i => { const r = RECORDS[i]; return `<div>${esc(r.year)} · ${esc(r.place)} · ${esc(r.source)}</div>`; }).join('') +
+    `</details>`;
+  panelBody.innerHTML = html;
+  panel.classList.add('open');
+  panel.scrollTop = 0;
+  requestDraw(); drawTimeline();
+}
+function closePanel() { panel.classList.remove('open'); selected = null; requestDraw(); drawTimeline(); }
+document.getElementById('closeBtn').addEventListener('click', closePanel);
+
+// A click (not a drag) on a region opens it
+let downAt = null;
+canvas.addEventListener('pointerup', e => {
+  if (downAt && Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) < 5) {
+    const cell = gbif.on && fold.P === 0 ? gbifCellAt(e.clientX, e.clientY) : null;
+    if (cell) { openCell(cell); return; }
+    const g = regionAt(e.clientX, e.clientY);
+    g ? openRegion(g) : closePanel();
+  }
+});
+
+
+/* =====================================================================
+   6a. TIMELINE (in the legend)
+   ---------------------------------------------------------------------
+   One tick per dated record, from the earliest to the latest, coloured by
+   who brought it to that region. Hovering a region on the map lights up
+   its ticks.
+   ===================================================================== */
+const tl = document.getElementById('timeline'), tctx = tl.getContext('2d');
+const DATED = RECORDS.filter(r => r.sortYear);
+const Y0 = Math.floor(Math.min(...DATED.map(r => r.sortYear)) / 10) * 10;      // e.g. 1780
+const Y1 = Math.ceil(Math.max(...DATED.map(r => r.sortYear)) / 10) * 10;       // e.g. 1990
+function drawTimeline() {
+  const W = tl.width, H = tl.height, pad = 14;
+  const xOf = y => pad + (y - Y0) / (Y1 - Y0) * (W - 2 * pad);
+  tctx.clearRect(0, 0, W, H);
+  tctx.strokeStyle = 'rgba(236,230,246,0.25)'; tctx.lineWidth = 2;
+  tctx.beginPath(); tctx.moveTo(pad, 46); tctx.lineTo(W - pad, 46); tctx.stroke();
+  tctx.fillStyle = 'rgba(236,230,246,0.55)'; tctx.font = '20px "IBM Plex Mono", monospace'; tctx.textAlign = 'center';
+  for (let y = Math.ceil(Y0 / 50) * 50; y <= Y1; y += 50) {
+    tctx.fillRect(xOf(y) - 1, 46, 2, 8);
+    tctx.fillText(y, xOf(y), 80);
+  }
+  for (const r of DATED) {
+    const g = regionById[r.region], b = BROUGHT[g.brought];
+    const lit = hovered === g || selected === g;
+    tctx.globalAlpha = (hovered || selected) ? (lit ? 1 : 0.25) : 0.85;
+    tctx.fillStyle = b.color;
+    tctx.fillRect(xOf(r.sortYear) - 2, lit ? 6 : 14, 4, lit ? 36 : 28);
+  }
+  tctx.globalAlpha = 1;
+}
+document.getElementById('stats').textContent =
+  `${DATED.length} dated arrival records, ${Y0}s–${Y1}. Built from ${window.HISTORY_STATS.records} records in ${window.HISTORY_STATS.sources} sources.`;
+drawTimeline();
+
+
+/* =====================================================================
+   6b. FOLD INTO SOLID (from today's records)
+   ---------------------------------------------------------------------
+   Only in "today's records" mode. Like origami: the flat map stays where it
+   is, and every one of Fuller's 22 pieces turns about the edge it shares
+   with its neighbour (its "hinge"), all at the same time, by 41.8°, until
+   the map closes into Fuller's 20-sided solid (icosahedron). Nothing else
+   moves. Once closed, you can drag to turn it. The history squares are not
+   on it: the flat map is where history and today are compared.
+   The map (land + record cells) is painted once into a hidden picture, the
+   "texture", which every piece carries as it folds.
+   ===================================================================== */
+const FOLD = window.FULLER_FOLD;
+const FOLD_ANGLE = window.FULLER_FOLD_ANGLE;          // 41.81°, in radians
+const GLOBE = window.GLOBE_DATA;
+const fold = { P: 0, target: 0, last: 0, q: [1, 0, 0, 0], zoom: 1, panX: 0, panY: 0 };  // q: how the solid is turned (a 'quaternion')   // zoom/pan: your scroll on the solid
+const FOLD_MS = 2600;
+const GLOBE_STOPS = ['#7a62b8', '#a98fe0', '#d6c6f5', '#fbf6ff'];
+const REC_MAX = Math.max(...GLOBE.cells.map(c => c[2]));
+
+// --- small 3D helpers -------------------------------------------------
+const sub3 = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+const add3 = (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+const mul3 = (a, k) => [a[0] * k, a[1] * k, a[2] * k];
+const dot3 = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const cross3 = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+const norm3 = a => mul3(a, 1 / Math.hypot(...a));
+const ease = p => p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+const clamp01 = x => Math.min(1, Math.max(0, x));
+
+// A "frame" = three perpendicular directions made from a triangle [a, b, c]
+function frameOf([a, b, c]) {
+  const e1 = norm3(sub3(b, a)), n = norm3(cross3(sub3(b, a), sub3(c, a)));
+  return [e1, cross3(n, e1), n];
+}
+const applyFrames = (S, T, v) => {                    // turn v the way frame S turns into frame T
+  const k = [dot3(S[0], v), dot3(S[1], v), dot3(S[2], v)];
+  return add3(add3(mul3(T[0], k[0]), mul3(T[1], k[1])), mul3(T[2], k[2]));
+};
+// Turn point p about the line through a and b by angle t
+function turnAbout(a, b, t, p) {
+  const k = norm3(sub3(b, a)), v = sub3(p, a);
+  const r = add3(add3(mul3(v, Math.cos(t)), mul3(cross3(k, v), Math.sin(t))), mul3(k, dot3(k, v) * (1 - Math.cos(t))));
+  return add3(a, r);
+}
+function rampHex(stops, t) {
+  t = clamp01(t);
+  const f = t * (stops.length - 1), i = Math.min(stops.length - 2, Math.floor(f)), k = f - i;
+  const h = s => [1, 3, 5].map(j => parseInt(s.slice(j, j + 2), 16));
+  const a = h(stops[i]), b = h(stops[i + 1]);
+  return `rgb(${a.map((v, j) => Math.round(v + (b[j] - v) * k)).join(',')})`;
+}
+
+// --- the texture: today's map painted once, big ------------------------
+const TEXW = 4096, TEXS = TEXW / MAP_W;              // texture pixels per map unit
+const tex = document.createElement('canvas');
+function quadPath(c, q, k, shrink) {                 // a cell's 4 corners, pulled in a little for a gap
+  const mx = (q[0] + q[2] + q[4] + q[6]) / 4, my = (q[1] + q[3] + q[5] + q[7]) / 4;
+  c.beginPath();
+  for (let i = 0; i < 4; i++) {
+    const x = (mx + (q[2 * i] - mx) * shrink) * k, y = (my + (q[2 * i + 1] - my) * shrink) * k;
+    i ? c.lineTo(x, y) : c.moveTo(x, y);
+  }
+  c.closePath();
+}
+function buildTexture() {
+  tex.width = TEXW; tex.height = Math.ceil(MAP_H * TEXS);
+  const t = tex.getContext('2d');
+  t.fillStyle = '#0f2219'; t.fillRect(0, 0, tex.width, tex.height);      // ocean
+  t.fillStyle = '#34443c';
+  for (const q of LAND1) { quadPath(t, q, TEXS, 0.86); t.fill(); }       // land, in 1° cells
+  GCELLS.forEach((c, i) => {                                             // records, up to the slider's year
+    if (!gbifVisible(i)) return;
+    t.fillStyle = rampHex(GLOBE_STOPS, Math.log(c.records) / Math.log(REC_MAX));
+    quadPath(t, c.q, TEXS, 0.86); t.fill();
+  });
+}
+
+// --- the hinge tree: parents before children ----------------------------
+const ROOT = FOLD.findIndex(pc => pc.parent === null);
+const ORDER = [ROOT];
+for (let i = 0; i < ORDER.length; i++)
+  FOLD.forEach((pc, j) => { if (pc.parent === ORDER[i]) ORDER.push(j); });
+FOLD.forEach(pc => { pc.flat3 = pc.flat.map(([x, y]) => [x, y, 0]); });
+
+// Where every piece's 3 corners are at fold progress t, in map units
+// (the flat map lies in z = 0; z grows toward you). Each child turns about
+// its hinge, carried along by its parent. All hinges turn together.
+function foldNet(t) {
+  const pos = [];
+  pos[ROOT] = FOLD[ROOT].flat3;
+  const k = ease(t);
+  for (const j of ORDER.slice(1)) {
+    const pc = FOLD[j], par = FOLD[pc.parent];
+    const Sf = frameOf(par.flat3), Sw = frameOf(pos[pc.parent]);
+    const child = pc.flat3.map(v => add3(pos[pc.parent][0], applyFrames(Sf, Sw, sub3(v, par.flat3[0]))));
+    const [h1, h2] = pc.hinge;
+    pos[j] = child.map(v => turnAbout(child[h1], child[h2], pc.sign * FOLD_ANGLE * k, v));
+  }
+  return pos;
+}
+// The closed solid's middle (it stays put; dragging turns the solid about it)
+const SOLID_MID = (() => {
+  let c = [0, 0, 0], n = 0;
+  foldNet(1).forEach(tri => tri.forEach(v => { c = add3(c, v); n++; }));
+  return mul3(c, 1 / n);
+})();
+// The closed solid is much smaller than the flat map (about 1.9 edges across,
+// the map is 5.5). So the camera follows the fold: at every moment it measures
+// how wide the folding map is and scales it so that, on screen, it goes
+// smoothly from the size you had it to a solid as tall as the map area,
+// moving to the middle of the map area as it goes.
+function netMiddle(net) {                            // the middle of all the corners
+  let c = [0, 0, 0], n = 0;
+  net.forEach(tri => tri.forEach(v => { c = add3(c, v); n++; }));
+  return mul3(c, 1 / n);
+}
+const netRadius = (net, mid) => Math.max(...net.flat().map(v => Math.hypot(v[0] - mid[0], v[1] - mid[1])));
+const FLAT_MID = netMiddle(foldNet(0)), FLAT_R = netRadius(foldNet(0), FLAT_MID);
+const SOLID_R = netRadius(foldNet(1), SOLID_MID);
+function foldCamera(net) {
+  const k = ease(fold.P);
+  const mid = netMiddle(net), R = netRadius(net, mid);
+  // start: exactly the flat map as you see it now (your zoom), so nothing jumps
+  const [c0x, c0y] = toScreen(mid[0], mid[1]);
+  const D0 = FLAT_R * scale * view.z;                         // its size on screen, in pixels
+  // end: the solid fills the height of the map area, in its middle
+  const D1 = 0.46 * (innerHeight - 2 * MARGIN);
+  const c1x = offX + MAP_W * scale / 2, c1y = innerHeight / 2;
+  return {
+    mid,
+    s: (D0 + (D1 - D0) * k) / R * fold.zoom,                  // pixels per map unit right now
+    cx: c0x + (c1x - c0x) * k + fold.panX,
+    cy: c0y + (c1y - c0y) * k + fold.panY,
+  };
+}
+// --- turning the solid like a globe --------------------------------------
+// A "quaternion" [w, x, y, z] is a compact way to store any turn in 3D.
+// Every drag adds a small turn about the screen's own axes, so the surface
+// under your finger always follows your hand, whichever way the solid faces.
+const qMul = (a, b) => [
+  a[0] * b[0] - a[1] * b[1] - a[2] * b[2] - a[3] * b[3],
+  a[0] * b[1] + a[1] * b[0] + a[2] * b[3] - a[3] * b[2],
+  a[0] * b[2] - a[1] * b[3] + a[2] * b[0] + a[3] * b[1],
+  a[0] * b[3] + a[1] * b[2] - a[2] * b[1] + a[3] * b[0]];
+const qAxis = (ax, t) => [Math.cos(t / 2), ...mul3(ax, Math.sin(t / 2))];      // turn by t about axis ax
+const qNorm = q => { const n = Math.hypot(...q); return q.map(v => v / n); };
+function qTurn(q, v) {                                 // turn the point v by q
+  const r = qMul(qMul(q, [0, ...v]), [q[0], -q[1], -q[2], -q[3]]);
+  return [r[1], r[2], r[3]];
+}
+// Drag by (dx, dy) screen pixels. Screen y points down, depth z points at you.
+function dragTurn(dx, dy) {
+  const k = 1 / (SOLID_R * foldCamera(foldNet(1)).s);  // so the front follows your finger 1:1, at any zoom
+  const side = qAxis([0, 1, 0], dx * k);               // left/right: about the screen's vertical
+  const upDown = qAxis([1, 0, 0], -dy * k);            // up/down: about the screen's horizontal
+  fold.q = qNorm(qMul(upDown, qMul(side, fold.q)));
+}
+
+// Map units → screen [x, y, depth]. Turning only once it is closed.
+function toScreen3(v, cam) {
+  let p = qTurn(fold.q, sub3(v, SOLID_MID));
+  p = sub3(add3(p, SOLID_MID), cam.mid);
+  return [cam.cx + p[0] * cam.s, cam.cy + p[1] * cam.s, p[2] * cam.s];
+}
+
+// Draw one piece: stretch the texture so its 3 corners land on the 3 screen points
+function texPiece(pc, P, shade) {
+  const [A, B, C] = pc.flat.map(([x, y]) => [x * TEXS, y * TEXS]);
+  const [a, b, c] = P;
+  const den = (B[0] - A[0]) * (C[1] - A[1]) - (C[0] - A[0]) * (B[1] - A[1]);
+  const m11 = ((b[0] - a[0]) * (C[1] - A[1]) - (c[0] - a[0]) * (B[1] - A[1])) / den;
+  const m12 = ((c[0] - a[0]) * (B[0] - A[0]) - (b[0] - a[0]) * (C[0] - A[0])) / den;
+  const m21 = ((b[1] - a[1]) * (C[1] - A[1]) - (c[1] - a[1]) * (B[1] - A[1])) / den;
+  const m22 = ((c[1] - a[1]) * (B[0] - A[0]) - (b[1] - a[1]) * (C[0] - A[0])) / den;
+  if (!isFinite(m11 + m12 + m21 + m22)) return;
+  const dx = a[0] - m11 * A[0] - m12 * A[1], dy = a[1] - m21 * A[0] - m22 * A[1];
+  const dpr = window.devicePixelRatio || 1;
+  ctx.save();
+  ctx.setTransform(dpr * m11, dpr * m21, dpr * m12, dpr * m22, dpr * dx, dpr * dy);
+  ctx.beginPath();
+  pc.outline.forEach(([x, y], i) => i ? ctx.lineTo(x * TEXS, y * TEXS) : ctx.moveTo(x * TEXS, y * TEXS));
+  ctx.closePath();
+  ctx.clip();
+  ctx.drawImage(tex, 0, 0);
+  if (shade > 0) { ctx.fillStyle = `rgba(4,10,7,${shade})`; ctx.fill(); }
+  ctx.strokeStyle = 'rgba(236,230,246,0.15)'; ctx.lineWidth = 1 / Math.max(0.05, Math.hypot(m11, m21)); ctx.stroke();
+  ctx.restore();
+}
+
+function drawFold(now) {
+  const dt = Math.min(50, Math.max(0, now - (fold.last || now))); fold.last = now;
+  const dir = Math.sign(fold.target - fold.P);
+  const turned = 1 - Math.abs(fold.q[0]) > 1e-5 ||
+                 Math.abs(fold.zoom - 1) > 0.002 || Math.abs(fold.panX) + Math.abs(fold.panY) > 0.5;
+  if (dir < 0 && turned) {                             // before unfolding: undo your turning and zooming
+    const I = fold.q[0] < 0 ? [-1, 0, 0, 0] : [1, 0, 0, 0];               // (the shorter way back)
+    fold.q = qNorm(fold.q.map((v, i) => I[i] + (v - I[i]) * 0.82));
+    fold.zoom = 1 + (fold.zoom - 1) * 0.82; fold.panX *= 0.82; fold.panY *= 0.82;
+  } else if (dir) {
+    fold.P = dir > 0 ? Math.min(1, fold.P + dt / FOLD_MS) : Math.max(0, fold.P - dt / FOLD_MS);
+    if (dir < 0) { fold.q = [1, 0, 0, 0]; fold.zoom = 1; fold.panX = 0; fold.panY = 0; }
+  }
+
+  ctx.clearRect(0, 0, innerWidth, innerHeight);
+  ctx.fillStyle = '#091710';                          // opaque, so the flower page stays hidden
+  ctx.fillRect(0, 0, innerWidth, innerHeight);
+
+  const net = foldNet(fold.P), cam = foldCamera(net);
+  const items = FOLD.map((pc, j) => {
+    const P = net[j].map(v => toScreen3(v, cam));
+    const area = (P[1][0] - P[0][0]) * (P[2][1] - P[0][1]) - (P[2][0] - P[0][0]) * (P[1][1] - P[0][1]);
+    const fl = pc.flat, flatArea = (fl[1][0] - fl[0][0]) * (fl[2][1] - fl[0][1]) - (fl[2][0] - fl[0][0]) * (fl[1][1] - fl[0][1]);
+    const n = norm3(cross3(sub3(P[1], P[0]), sub3(P[2], P[0])));
+    return { pc, P, depth: (P[0][2] + P[1][2] + P[2][2]) / 3, front: Math.sign(area) === Math.sign(flatArea), facing: Math.abs(n[2]) };
+  }).sort((a, b) => a.depth - b.depth);                // far pieces first
+  for (const it of items) {
+    if (fold.P > 0.98 && !it.front) continue;           // the back of the closed solid
+    texPiece(it.pc, it.P, fold.P * 0.55 * (1 - it.facing));   // pieces turned away are a little darker
+  }
+
+  if (fold.P === 0 && fold.target === 0) { draw(now); return; }     // back to the flat map
+  requestAnimationFrame(t => drawFold(t));
+}
+
+const foldBtn = document.getElementById('foldBtn'), hint = document.getElementById('hint');
+foldBtn.addEventListener('click', () => {
+  if (fold.target === 0) {
+    closePanel();                                        // (your zoom is kept: it folds from where you are)
+    buildTexture();
+    fold.target = 1; fold.last = performance.now();
+    foldBtn.textContent = 'unfold';
+    hint.textContent = 'drag to turn · scroll to zoom';
+  } else {
+    fold.target = 0; fold.last = performance.now();
+    foldBtn.textContent = 'fold into solid';
+    hint.textContent = 'scroll · drag · click a square';
+  }
+  requestAnimationFrame(t => drawFold(t));
+});
+
+/* =====================================================================
+   6c. GBIF LAYER (flat map)
+   ---------------------------------------------------------------------
+   Today's GBIF records, one square per 1° x 1° cell, placed on Fuller's map
+   with the same equations (data/make_gbif_fuller.py). The slider shows only
+   the cells whose FIRST record is in or before that year. "play" runs it
+   forward to 2026. Hover a cell for its numbers; click it for the details.
+   ===================================================================== */
+const GCELLS = GLOBE.cells.map((c, i) => {
+  const q = GBIF_FULLER[i].slice(0, 8);                  // the cell's 4 corners on Fuller's map
+  return { lon: c[0], lat: c[1], records: c[2], first: c[3], last: c[4], inat: c[5], spec: c[6], country: c[7],
+           q, x: (q[0] + q[2] + q[4] + q[6]) / 4, y: (q[1] + q[3] + q[5] + q[7]) / 4 };
+});
+const gbif = { on: false, year: 1950, hover: null, playing: null };
+const gbifVisible = i => !gbif.on || (GCELLS[i].first ?? 2026) <= gbif.year;
+const cellName = c => `${Math.abs(c.lat + 0.5).toFixed(1)}°${c.lat + 0.5 >= 0 ? 'N' : 'S'} ${Math.abs(c.lon + 0.5).toFixed(1)}°${c.lon + 0.5 >= 0 ? 'E' : 'W'} · ${c.country || '?'}`;
+document.getElementById('gbifMax').textContent = REC_MAX.toLocaleString();
+
+// A cell's 4 corners on screen (true shape on Fuller's map), pulled in a little for a gap
+function screenQuad(q, shrink = 0.86) {
+  const mx = (q[0] + q[2] + q[4] + q[6]) / 4, my = (q[1] + q[3] + q[5] + q[7]) / 4;
+  return [0, 1, 2, 3].map(i => toScreen(mx + (q[2 * i] - mx) * shrink, my + (q[2 * i + 1] - my) * shrink));
+}
+function fillQuad(pts) {
+  ctx.beginPath();
+  pts.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
+  ctx.closePath(); ctx.fill();
+}
+function drawGbifCells(alpha) {
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  GCELLS.forEach((c, i) => {
+    if (!gbifVisible(i)) return;
+    const [x, y] = toScreen(c.x, c.y);
+    if (x < -40 || y < -40 || x > innerWidth + 40 || y > innerHeight + 40) return;
+    ctx.fillStyle = gbif.hover === c ? '#ffffff' : rampHex(GLOBE_STOPS, Math.log(c.records) / Math.log(REC_MAX));
+    fillQuad(screenQuad(c.q));
+  });
+  ctx.restore();
+}
+function gbifCellAt(px, py) {
+  return GCELLS.find((c, i) => gbifVisible(i) && insidePoly(screenQuad(c.q, 1), px, py)) || null;
+}
+function insidePoly(poly, x, y) {
+  let inside = false;
+  for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+    const [xi, yi] = poly[i], [xj, yj] = poly[j];
+    if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+function openCell(c) {
+  selected = null;
+  const phone = c.records ? Math.round(100 * c.inat / c.records) : 0;
+  panelBody.innerHTML = `<h2>${c.records.toLocaleString()} record${c.records > 1 ? 's' : ''} here</h2>
+    <div class="brought"><span>${esc(cellName(c))}</span></div>
+    <div class="step"><div>First recorded <b>${c.first ?? '?'}</b>, most recently <b>${c.last ?? '?'}</b>.</div></div>
+    <div class="step"><div>${phone}% phone photos (iNaturalist), ${c.spec} museum specimen${c.spec === 1 ? '' : 's'}.</div></div>
+    <div class="label">WHERE THIS COMES FROM</div>
+    <div class="srclist"><div><b>GBIF</b>, the Global Biodiversity Information Facility: records from museums,
+      surveys and apps, downloaded 4 Nov 2026 (doi.org/10.15468/dl.2dqgdv).</div></div>`;
+  panel.classList.add('open');
+  panel.scrollTop = 0;
+  requestDraw();
+}
+
+// Land in 1° pixels on Fuller's map (today's mode), same unit as the record squares
+const LAND1 = window.LAND1_FULLER;
+function drawLandPixels(alpha) {
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  ctx.fillStyle = '#34443c';
+  for (const q of LAND1) {
+    const [x, y] = toScreen(q[0], q[1]);
+    if (x < -40 || y < -40 || x > innerWidth + 40 || y > innerHeight + 40) continue;
+    fillQuad(screenQuad(q));
+  }
+  ctx.restore();
+}
+
+const gbifBtn = document.getElementById('gbifBtn'), gbifBox = document.getElementById('gbifBox');
+const slider = document.getElementById('gbifSlider'), yearEl = document.getElementById('gbifYear');
+function setYear(y) {
+  gbif.year = y; slider.value = y; yearEl.textContent = y;
+  const n = GCELLS.filter((c, i) => gbifVisible(i)).length;
+  document.getElementById('gbifCount').textContent = `${n.toLocaleString()} squares by ${y}`;
+  requestDraw();
+}
+gbifBtn.addEventListener('click', () => {
+  gbif.on = !gbif.on;
+  gbifBtn.classList.toggle('on', gbif.on);
+  gbifBox.classList.toggle('on', gbif.on);
+  document.querySelector('.caption').classList.toggle('today', gbif.on);    // swap the legend
+  document.getElementById('capTitle').textContent = gbif.on ? 'Where it is recorded today' : 'Where it was carried';
+  document.getElementById('capText').textContent = gbif.on
+    ? 'Each square is 1° of land where someone has recorded water hyacinth, shown from the year of its first record.'
+    : 'Water hyacinth, from its native range to the places it arrived.';
+  gbifBtn.textContent = gbif.on ? 'back to history' : "today's records";
+  if (!gbif.on && fold.P > 0) { fold.P = 0; fold.target = 0; foldBtn.textContent = 'fold into solid'; }
+  foldBtn.hidden = !gbif.on;                             // the fold belongs to today's map
+  closePanel();
+  setYear(gbif.year);
+});
+slider.addEventListener('input', () => setYear(+slider.value));
+document.getElementById('playBtn').addEventListener('click', () => {
+  if (gbif.playing) { clearInterval(gbif.playing); gbif.playing = null; document.getElementById('playBtn').textContent = 'play'; return; }
+  if (gbif.year >= 2026) setYear(1950);
+  document.getElementById('playBtn').textContent = 'pause';
+  gbif.playing = setInterval(() => {
+    if (gbif.year >= 2026) { clearInterval(gbif.playing); gbif.playing = null; document.getElementById('playBtn').textContent = 'play'; return; }
+    setYear(gbif.year + 1);
+  }, 90);
+});
+
+/* =====================================================================
+   7. ZOOM AND DRAG
+   ===================================================================== */
+canvas.addEventListener('wheel', e => {
+  e.preventDefault();
+  if (fold.P > 0) {                                             // on the solid: zoom it, toward the cursor
+    if (fold.P < 1) return;                                     // (not while it is still folding)
+    const cam = foldCamera(foldNet(1));
+    const z = Math.min(8, Math.max(0.5, fold.zoom * Math.exp(-e.deltaY * 0.0015)));
+    const r = z / fold.zoom;
+    fold.panX += (e.clientX - cam.cx) * (1 - r);                // keep the point under the cursor still
+    fold.panY += (e.clientY - cam.cy) * (1 - r);
+    fold.zoom = z;
+    return;                                                     // (the fold loop redraws every frame)
+  }
+  const newZ = Math.min(MAX_ZOOM, Math.max(1, view.z * Math.exp(-e.deltaY * 0.0015)));
+  const mx = (e.clientX - offX - view.panX) / (scale * view.z);   // map point under the cursor
+  const my = (e.clientY - offY - view.panY) / (scale * view.z);
+  view.z = newZ;
+  view.panX = e.clientX - offX - mx * scale * view.z;             // keep it under the cursor
+  view.panY = e.clientY - offY - my * scale * view.z;
+  requestDraw();
+}, { passive: false });
+
+let last = null;
+canvas.addEventListener('pointerdown', e => {
+  dragging = true; last = [e.clientX, e.clientY]; downAt = [e.clientX, e.clientY];
+  canvas.classList.add('dragging'); canvas.setPointerCapture(e.pointerId);
+  tip.style.display = 'none';
+});
+canvas.addEventListener('pointermove', e => {
+  if (!dragging) return;
+  if (fold.P >= 1) {                                            // on the closed solid: drag turns it
+    dragTurn(e.clientX - last[0], e.clientY - last[1]);
+    last = [e.clientX, e.clientY];
+    return;
+  }
+  view.panX += e.clientX - last[0]; view.panY += e.clientY - last[1];
+  last = [e.clientX, e.clientY];
+  requestDraw();
+});
+const endDrag = () => { dragging = false; canvas.classList.remove('dragging'); requestDraw(); };
+canvas.addEventListener('pointerup', endDrag);
+canvas.addEventListener('pointercancel', endDrag);
+
+document.getElementById('resetBtn').addEventListener('click', () => {
+  view.z = 1; view.panX = 0; view.panY = 0;
+  fold.zoom = 1; fold.panX = 0; fold.panY = 0;                  // (on the solid: back to its full size)
+  requestDraw();
+});
+
+// "back to the flower": fold the records back into the petal, then open the flower page
+// (embedded: fly them back into the flower's petal, then tell the flower page)
+document.querySelector('.back').addEventListener('click', e => {
+  e.preventDefault();
+  if (EMBED) {
+    closePanel();
+    fold.P = 0; fold.target = 0;                     // leave the globe, if open
+    foldBtn.textContent = 'fold into solid';
+    document.querySelector('.caption').style.opacity = 1;
+    document.getElementById('globecap').style.opacity = 0;
+    view.z = 1; view.panX = 0; view.panY = 0;
+    folding = true;
+    animStart = performance.now();
+    requestDraw();
+    setTimeout(() => parent.postMessage({ type: 'history-closed' }, '*'), STAGGER_MS + UNFOLD_MS);
+    return;
+  }
+  if (fold.P > 0) {                                  // folded: simply fade out and go
+    document.body.style.transition = 'opacity .4s ease'; document.body.style.opacity = 0;
+    setTimeout(() => { location.href = 'index.html'; }, 400);
+    return;
+  }
+  closePanel();
+  view.z = 1; view.panX = 0; view.panY = 0;
+  folding = true;
+  animStart = performance.now();
+  requestDraw();
+  setTimeout(() => {
+    document.body.style.transition = 'opacity .4s ease';
+    document.body.style.opacity = 0;
+    setTimeout(() => { location.href = 'index.html'; }, 400);
+  }, STAGGER_MS + UNFOLD_MS);
+});
+
+
+/* =====================================================================
+   8. START
+   ===================================================================== */
+window.addEventListener('resize', () => { fitToWindow(); requestDraw(); });
+
+// Embedded: the flower page says "open", with where each square sits right now
+window.addEventListener('message', e => {
+  const m = e.data;
+  if (!m || m.type !== 'history-open') return;
+  petalSlots = m.slots;          // one [x, y] per record, in the same order as RECORDS
+  petalEmpty = m.empties;        // the rest of the petal (lavender)
+  petalSize = m.size;            // the flower's pixel size on screen
+  givenSlots = true;
+  folding = false;
+  animStart = performance.now();
+  requestDraw();
+});
+fitToWindow();
+requestDraw();
+</script>
+</body>
+</html>

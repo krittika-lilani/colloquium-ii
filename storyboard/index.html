@@ -1,0 +1,1656 @@
+<!doctype html>
+<!--
+  =====================================================================
+  WATER HYACINTH STORYBOARD — first test of the flower
+  =====================================================================
+
+  HOW THIS FILE IS ORGANIZED
+  An HTML page has three layers, and all three live in this one file:
+
+    1. <style>   (CSS)        → how things LOOK: colors, fonts, positions
+    2. <body>    (HTML)       → what is ON the page: canvas, legend, buttons
+    3. <script>  (JavaScript) → what things DO: draws the flower, zooming
+
+  THE BIG IDEA OF THE SCRIPT (read this first!)
+    Step A. Draw a smooth, normal-looking flower on a hidden canvas
+            (like drawing in Illustrator with vector shapes).
+    Step B. Blur that hidden drawing slightly → this is the "soft focus".
+    Step C. Lay a grid over it. In each grid cell, check the color of the
+            blurred drawing underneath. That color becomes one square
+            "pixel". This is how the flower becomes pixelated.
+    Step D. Make blurred copies of the flower → these become the glow.
+    Step E. Every frame (~60 times per second) draw on the visible canvas:
+            background → background grid → glow → pixels → soft bloom.
+    Step F. Listen to the mouse/trackpad to zoom and move around.
+
+  Tip: anything between /* */ or after // is a COMMENT. The browser
+  ignores comments — they are notes for humans.
+  =====================================================================
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Makes the page scale properly on phones and laptops -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water Hyacinth · Storyboard</title>
+
+<!-- Loads the monospace font used for the legend and buttons -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+  /* ---------------------------------------------------------------
+     CSS VARIABLES
+     Colors are stored once here with a name (--something) so they
+     can be reused below. Change a color here → it changes everywhere.
+     --------------------------------------------------------------- */
+  :root {
+    --bg: #091710;                         /* page background (dark forest green) */
+    --ink: #ece6f6;                        /* main text color (soft white-lavender) */
+    --ink-dim: rgba(236, 230, 246, 0.55);  /* faded text, 55% opacity */
+    --line: rgba(236, 230, 246, 0.18);     /* thin button borders */
+    color-scheme: dark;                    /* dark page: keeps the history layer see-through (no white flash) */
+  }
+
+  /* The whole page: no margins, no scrollbars (we zoom instead of scroll) */
+  html, body { margin: 0; height: 100%; background: var(--bg); overflow: hidden; color: var(--ink); }
+
+  /* The canvas is the "drawing board" the flower is drawn on. It fills the screen. */
+  canvas { display: block; width: 100vw; height: 100vh; cursor: grab; touch-action: none; }
+  canvas.dragging { cursor: grabbing; }   /* closed-hand cursor while dragging */
+
+  /* LEGEND (bottom left): the "how to use" instructions */
+  .legend { position: fixed; left: 32px; bottom: 28px; display: flex; flex-direction: column; gap: 10px;
+            font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--ink-dim);
+            pointer-events: none; /* so clicks pass through to the canvas */ }
+  .legend .row { display: flex; align-items: center; gap: 10px; }
+  .legend svg { width: 22px; height: 22px; stroke: var(--ink-dim); fill: none; stroke-width: 1.2;
+                stroke-linecap: round; stroke-linejoin: round; }
+
+  /* BUTTONS (bottom right) */
+  .controls { position: fixed; right: 32px; bottom: 28px; display: flex; gap: 8px; }
+  button { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .08em; color: var(--ink);
+           background: rgba(9, 23, 16, .6); border: 1px solid var(--line); border-radius: 999px;
+           padding: 8px 14px; cursor: pointer; backdrop-filter: blur(6px); }
+  button:hover { border-color: rgba(236, 230, 246, .45); }
+
+  /* When a petal is open, the flower and the instructions fade back */
+  canvas, .legend, .controls, .zoomlvl { transition: filter .5s ease, opacity .5s ease; }
+  body.panel-open canvas { filter: blur(6px) brightness(0.45); }
+  body.panel-open .legend, body.panel-open .controls, body.panel-open .zoomlvl { opacity: 0.15; }
+  body.panel-open .globe-caption { opacity: 0; }
+
+  /* GLOBE CAPTION (top left): only visible on the globe */
+  .globe-caption { position: fixed; top: 28px; left: 32px; max-width: 340px; pointer-events: none;
+                   font-family: 'IBM Plex Mono', monospace; font-size: 11px; line-height: 1.6;
+                   color: var(--ink-dim); opacity: 0; transition: opacity .6s ease; }
+  .globe-caption.show { opacity: 1; }
+  .globe-caption h3 { font-weight: 400; font-size: 15px; color: var(--ink); margin: 0 0 6px; }
+  .globe-caption .scale { display: flex; align-items: center; gap: 8px; margin: 10px 0; }
+  .globe-caption .bar { width: 120px; height: 8px; border-radius: 2px; }
+  .globe-caption .src { font-size: 10px; margin-top: 8px; }
+
+  /* HINT (bottom center): tells the viewer what to try next */
+  .hint { position: fixed; left: 50%; bottom: 30px; transform: translateX(-50%);
+          display: flex; align-items: center; gap: 10px; pointer-events: none;
+          font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em;
+          color: var(--ink); opacity: 0; transition: opacity .8s ease; white-space: nowrap; }
+  .hint.show { opacity: 0.8; animation: breathe 3.2s ease-in-out infinite; }
+  .hint svg { width: 18px; height: 18px; stroke: var(--ink); fill: none; stroke-width: 1.3; stroke-linecap: round; }
+  @keyframes breathe { 0%, 100% { opacity: 0.8; } 50% { opacity: 0.45; } }
+  body.panel-open .hint { opacity: 0 !important; animation: none; }
+  canvas.over-petal { cursor: pointer; }   /* pointing hand when over a petal you can open */
+
+  /* TOOLTIP: the small label that follows the cursor over the data pixels */
+  .tip { position: fixed; pointer-events: none; z-index: 5; display: none;
+         font-family: 'IBM Plex Mono', monospace; font-size: 11px; line-height: 1.5; color: var(--ink);
+         background: rgba(9, 23, 16, .85); border: 1px solid var(--line); border-radius: 6px;
+         padding: 8px 10px; white-space: nowrap; backdrop-filter: blur(6px); }
+
+  /* PANEL: slides in from the right when a petal is clicked */
+  .panel { position: fixed; top: 0; right: 0; height: 100vh; width: min(560px, 94vw); box-sizing: border-box;
+           padding: 28px 32px; overflow-y: auto; z-index: 4;
+           background: rgba(7, 18, 12, .82); border-left: 1px solid var(--line); backdrop-filter: blur(10px);
+           font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--ink);
+           transform: translateX(105%); transition: transform .5s ease; }
+  .panel.open { transform: translateX(0); }   /* only the panel with class "open" slides in */
+  .panel .legend-list { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 12px; }
+  .panel .legend-list li { display: flex; align-items: center; gap: 12px; font-size: 13px; }
+  .panel .legend-list .sw { width: 16px; height: 16px; border-radius: 2px; flex: none; }
+  .panel img.slices { width: 100%; height: auto; display: block; margin-top: 18px; border-radius: 2px; }
+  .panel .kicker { font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-dim); }
+  .panel h2 { font-weight: 400; font-size: 17px; margin: 8px 0 4px; }
+  .panel .sub { color: var(--ink-dim); margin: 0 0 18px; line-height: 1.5; }
+  .panel .close { position: absolute; top: 22px; right: 24px; padding: 6px 11px; }
+  .panel .tabs { display: flex; gap: 6px; margin-bottom: 14px; }
+  .panel .tabs button.active { background: var(--ink); color: #07120c; }
+  .panel svg.map { width: 100%; height: auto; display: block; }
+  .panel svg.map rect { cursor: pointer; }
+  .panel .scale { display: flex; align-items: center; gap: 8px; margin: 12px 0 6px; color: var(--ink-dim); font-size: 10px; }
+  .panel .scale .bar { flex: 1; height: 8px; border-radius: 2px; }
+  .panel .readout { min-height: 3.2em; margin-top: 12px; line-height: 1.6; }
+  .panel .note { color: var(--ink-dim); line-height: 1.6; margin-top: 18px; }
+
+  /* ZOOM READOUT (top right) */
+  .zoomlvl { position: fixed; right: 32px; top: 32px; font-family: 'IBM Plex Mono', monospace;
+             font-size: 11px; letter-spacing: .1em; color: var(--ink-dim); pointer-events: none; }
+</style>
+</head>
+
+<body>
+<!-- The visible drawing board. JavaScript draws everything onto this. -->
+<canvas id="c"></canvas>
+
+<!-- THE HISTORY MAP, as a hidden layer over the flower (history.html in embedded mode).
+     Clicking the top petal sends it where each petal square sits; the squares then
+     fly out of the flower onto the map, in place (see openHistory, section 10). -->
+<iframe id="historyFrame" src="history.html#embed" title="history map"
+        style="position:fixed; inset:0; width:100%; height:100%; border:0; z-index:20;
+               opacity:0; pointer-events:none; background:transparent;"></iframe>
+
+<!-- THE WORDS NETWORK ("who defines it?"), as a hidden layer like the history map.
+     Clicking the text petal sends where each statement's square sits; they fly
+     out into the network (see openWords, section 10). -->
+<iframe id="wordsFrame" src="words.html#embed" title="who defines it"
+        style="position:fixed; inset:0; width:100%; height:100%; border:0; z-index:20;
+               opacity:0; pointer-events:none; background:transparent;"></iframe>
+
+<!-- Shows how far in you are zoomed. JavaScript updates the text. -->
+<div class="zoomlvl" id="zoomlvl">zoom × 1.0</div>
+
+<!-- LEGEND: small icons drawn with SVG + a line of text each.
+     (Like Stefaner's "zoom in / zoom out" cues.) -->
+<div class="legend">
+  <div class="row">
+    <!-- magnifying glass with a plus -->
+    <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5 20 20M7.5 10h5M10 7.5v5"/></svg>
+    scroll / pinch · zoom in &amp; out
+  </div>
+  <div class="row">
+    <!-- four arrows -->
+    <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M12 3l-2.5 2.5M12 3l2.5 2.5M12 21l-2.5-2.5M12 21l2.5-2.5M3 12l2.5-2.5M3 12l2.5 2.5M21 12l-2.5-2.5M21 12l-2.5 2.5"/></svg>
+    <span id="legendDrag">drag · move around</span>
+  </div>
+  <div class="row">
+    <!-- a hand pointing / clicking -->
+    <svg viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1-6 6h-.5a6 6 0 0 1-5-2.7L4.3 14a1.5 1.5 0 0 1 2.4-1.8L9 14"/></svg>
+    <span id="legendClick">click a petal · open it</span>
+  </div>
+</div>
+
+<!-- GLOBE CAPTION: what the globe shows, and where the data comes from -->
+<div class="globe-caption" id="globeCaption">
+  <h3>Where water hyacinth has been recorded</h3>
+  <div id="globeCount"></div>
+  <div class="scale"><span>1</span><div class="bar" id="globeBar"></div><span id="globeMax"></span><span>records</span></div>
+  <div>Each square is a 1° × 1° cell. Hover one to see who recorded it.</div>
+  <div class="src">Source: GBIF.org (4 November 2026) GBIF Occurrence Download, doi.org/10.15468/dl.2dqgdv · CC BY-NC 4.0</div>
+</div>
+
+<!-- HINT: a guiding line at the bottom center. JavaScript swaps the text. -->
+<div class="hint" id="hint">
+  <!-- magnifying glass with a minus = zoom out -->
+  <svg viewBox="0 0 24 24" id="hintIcon"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5 20 20M7.5 10h5"/></svg>
+  <span id="hintText">zoom out to see where water hyacinth has been recorded across the world</span>
+</div>
+
+<!-- TOOLTIP (filled in by JavaScript) -->
+<div class="tip" id="tip"></div>
+
+<!-- PANEL: the opened petal. JavaScript fills in the map. -->
+<aside class="panel" id="panel">
+  <button class="close" id="closeBtn">close ×</button>
+  <div class="kicker">petal · questioning the data</div>
+  <h2 id="panelTitle"></h2>
+  <p class="sub" id="panelSub"></p>
+  <div class="tabs">
+    <button id="tab1">01 · richness</button>
+    <button id="tab2">02 · residual</button>
+  </div>
+  <svg class="map" id="map"></svg>
+  <div class="scale"><span id="scaleLo"></span><div class="bar" id="scaleBar"></div><span id="scaleHi"></span></div>
+  <div class="readout" id="readout">Hover a cell.</div>
+  <p class="note">Source: ILORA v1.0 (GBIF occurrence records), 1° × 1° cells.</p>
+</aside>
+
+
+<!-- PANEL 3: the system petal (placeholder) -->
+<aside class="panel" id="panelSystem">
+  <button class="close" id="closeBtnSystem">close ×</button>
+  <div class="kicker">petal · the system, in slices</div>
+  <h2>Tomography of a system</h2>
+  <p class="sub">Placeholder: many variations of one Odum-style systems diagram,
+     read like the slices of a CT scan.</p>
+  <img class="slices" src="images/tomography_placeholder_vertical.png" alt="Placeholder: grid of CT scan slices">
+  <p class="note">Placeholder image: CT scans of trabecular bone. Source to be added.</p>
+</aside>
+
+<!-- THE DATA: loads window.MAP2_DATA (made by data/make_map2_cells.py) -->
+<script src="data/map2_cells.js"></script>
+<!-- THE GLOBE'S LAND: loads window.LAND_1DEG (made by data/make_world_land.py) -->
+<script src="data/world_land_1deg.js"></script>
+<!-- THE GLOBE'S HYACINTH RECORDS: loads window.GLOBE_DATA (made by data/make_globe_cells.py) -->
+<script src="data/globe_cells.js"></script>
+<!-- THE HISTORY PETAL'S RECORDS: window.HISTORY_RECORDS + HISTORY_REGIONS (made by data/make_history_records.py) -->
+<script src="data/history_records.js"></script>
+<script src="data/statements.js"></script>
+<!-- THE SYSTEM PETAL'S PATTERN: loads window.TOMO (made by data/make_tomography_tones.py) -->
+<script src="data/tomography_tones.js"></script>
+
+<!-- BUTTONS -->
+<div class="controls">
+  <button id="shapeBtn">pixels: squares</button>
+  <button id="resetBtn">reset</button>
+</div>
+
+<script>
+/* =====================================================================
+   1. SETTINGS — the numbers you are most likely to want to change
+   ===================================================================== */
+
+// The flower is drawn in its own coordinate space called "world units".
+// Think of it as an artboard that is 600 wide and 900 tall.
+const W = 600;
+const H = 900;
+
+// The hidden drawing is made at 2× resolution so it stays crisp.
+const S = 2;
+
+// CELL = distance between pixels, in world units.
+// Smaller number → more, tinier pixels. Bigger → fewer, chunkier pixels.
+const CELL = 6;
+
+// How much of each cell a full pixel fills (0.88 = 88%, leaving a thin gap).
+// The flower pixels AND the background grid both use this, so they match.
+const PIXEL_FILL = 0.88;
+
+// Where the center of the flower sits on the artboard.
+const CX = 300;
+const CY = 330;
+
+// Color palette, taken from the soft-focus water hyacinth photo.
+const COL = {
+  lav:     '#dccdf3',  // light lavender (main petal color)
+  lavDeep: '#b59ce6',  // deeper lavender (petal base)
+  vein:    '#7f61cc',  // violet veins
+  yellow:  '#f4d54a',  // the yellow "eye" on the upper petal
+  anther:  '#3f3166',  // dark tips of the stamens
+  stem:    '#bfe69a',  // light green stem (top)
+  stemDeep:'#8fcb6f'   // slightly deeper green (bottom of stem)
+};
+
+// Current pixel shape. The button switches it between 'square' and 'circle'.
+let pixelShape = 'square';
+
+
+/* =====================================================================
+   2. SMALL HELPER FUNCTIONS
+   ===================================================================== */
+
+// Creates a hidden canvas (not shown on screen) to draw on.
+function makeCanvas(w, h) {
+  const c = document.createElement('canvas');
+  c.width = w;
+  c.height = h;
+  return c;
+}
+
+// Canvas rotation uses radians, but degrees are easier to think in.
+// This converts degrees → radians.
+const rad = d => d * Math.PI / 180;
+
+// Draws the OUTLINE of one petal (technically called a "tepal"),
+// pointing straight up, with its base at (0, 0).
+//   L = length of the petal, w = half its width.
+// A water hyacinth tepal is "obovate": narrow where it joins the flower's
+// tube, widest a little past the middle, with a broad rounded tip and a
+// gently wavy edge. So instead of pen-tool curves, the outline is built
+// from a width "profile": at each step u along the petal (0 = base, 1 = tip)
+// we work out how wide it is, and step out that far to each side.
+function tepalHalfWidth(u, w, side) {
+  const body = Math.pow(Math.sin(Math.PI * u), 0.55) * (0.35 + 0.65 * Math.sqrt(u)) / 0.83;
+  const wave = 1 + 0.035 * Math.sin(u * Math.PI * 7 + (side > 0 ? 0 : 1.7)) * Math.min(1, u * 2.5);
+  return w * 1.12 * body * wave;
+}
+function tepalPath(ctx, L, w) {
+  const N = 40;
+  ctx.beginPath();
+  ctx.moveTo(0, 0);                                                    // start at the base
+  for (let i = 1; i <= N; i++) {                                       // right side, base → tip
+    const u = i / N;
+    ctx.lineTo(tepalHalfWidth(u, w, 1), -L * u);
+  }
+  for (let i = N - 1; i >= 1; i--) {                                   // left side, tip → base
+    const u = i / N;
+    ctx.lineTo(-tepalHalfWidth(u, w, -1), -L * u);
+  }
+  ctx.closePath();
+}
+
+
+/* =====================================================================
+   3. STEP A — DRAW THE SMOOTH FLOWER (on hidden canvases)
+   ===================================================================== */
+
+// The six petals. "a" = angle in degrees, measured clockwise from straight up.
+// L = length, w = half-width. The upper petal (a: 0) carries the eye.
+// The upper one is listed LAST so it is drawn on top of the others.
+// LATER: each of these six petals becomes one part of the storyboard.
+const TEPALS = [
+  { a: 180, L: 160, w: 38 },              // bottom (the narrowest, as in the real flower)
+  { a: 124, L: 170, w: 40 },              // lower right
+  { a: 236, L: 170, w: 40 },              // lower left
+  { a: 60,  L: 190, w: 44 },              // upper right
+  { a: 300, L: 190, w: 44 },              // upper left  ← holds the data map (needs ≥ 320 pixels; 44 gives 337)
+  { a: 0,   L: 196, w: 56, upper: true }  // top petal with the eye (the widest)
+];
+
+// Draws one complete petal: color fill, edge tint, veins, and (top petal only) the eye.
+function drawTepal(ctx, t) {
+  ctx.save();                // remember the current drawing settings
+  ctx.translate(CX, CY);     // move the "pen origin" to the flower center
+  ctx.rotate(rad(t.a));      // rotate so the petal points the right way
+  tepalPath(ctx, t.L, t.w);  // trace the petal outline
+
+  // Fill: pale, almost white where the petals meet the flower's throat,
+  // soft lavender through the body, and a little paler again at the tip
+  const g = ctx.createLinearGradient(0, 0, 0, -t.L);
+  g.addColorStop(0,    '#ece6f2');
+  g.addColorStop(0.18, '#cdbbef');
+  g.addColorStop(0.55, COL.lav);
+  g.addColorStop(1,    '#f1ebfc');
+  ctx.fillStyle = g;
+  ctx.globalAlpha = 0.9;     // slightly see-through, like real petals
+  ctx.fill();
+  ctx.globalAlpha = 1;
+
+  // Everything drawn next stays INSIDE the petal (like a clipping mask)
+  ctx.save();
+  ctx.clip();
+
+  // Faint lavender shadow along the inside of the edge, so the petal reads as thin and cupped
+  ctx.filter = 'blur(8px)';
+  ctx.strokeStyle = 'rgba(150,120,215,0.35)';
+  ctx.lineWidth = 12;
+  tepalPath(ctx, t.L, t.w);
+  ctx.stroke();
+  ctx.filter = 'none';
+
+  // Many fine veins, running from the base and spreading with the petal's width
+  const n = 12;
+  ctx.strokeStyle = COL.vein;
+  ctx.lineWidth = 0.7;
+  for (let i = -n; i <= n; i++) {
+    const s = i / n;                    // -1 (far left) … 0 (middle) … +1 (far right)
+    ctx.globalAlpha = (t.upper ? 0.3 : 0.22) * (1 - Math.abs(s) * 0.6);
+    ctx.beginPath();
+    ctx.moveTo(0, -t.L * 0.03);
+    ctx.quadraticCurveTo(s * tepalHalfWidth(0.45, t.w, s) * 0.9, -t.L * 0.45,
+                         s * tepalHalfWidth(0.85, t.w, s) * 0.85, -t.L * 0.9);
+    ctx.stroke();
+  }
+  ctx.globalAlpha = 1;
+
+  // Top petal only: the "eye" that gives water hyacinth its look (after a photo):
+  // dark violet veins converge on a narrow violet-blue band that runs down
+  // into the throat, and in it sits a narrow, upright golden-yellow drop.
+  // (It guides insects to the nectar.)
+  if (t.upper) {
+    // 1. Darker veins, gathering toward the eye
+    ctx.strokeStyle = '#6d4fc0';
+    ctx.lineWidth = 1;
+    for (let i = -7; i <= 7; i++) {
+      const s = i / 7;
+      ctx.globalAlpha = 0.45 * (1 - Math.abs(s) * 0.5);
+      ctx.beginPath();
+      ctx.moveTo(s * t.w * 0.08, -t.L * 0.05);
+      ctx.quadraticCurveTo(s * t.w * 0.35, -t.L * 0.35, s * t.w * 0.75, -t.L * 0.72);
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+
+    // 2. The violet-blue band: narrow at the throat, widest around the yellow, fading above it
+    ctx.save();
+    ctx.filter = 'blur(3px)';
+    const band = ctx.createLinearGradient(0, -t.L * 0.04, 0, -t.L * 0.6);
+    band.addColorStop(0,    'rgba(90,70,190,0.3)');
+    band.addColorStop(0.35, 'rgba(60,45,165,0.9)');
+    band.addColorStop(0.75, 'rgba(70,52,175,0.7)');
+    band.addColorStop(1,    'rgba(110,90,205,0)');
+    ctx.fillStyle = band;
+    ctx.beginPath();
+    ctx.moveTo(0, -t.L * 0.04);
+    ctx.bezierCurveTo(t.w * 0.18, -t.L * 0.15, t.w * 0.42, -t.L * 0.38, 0, -t.L * 0.6);
+    ctx.bezierCurveTo(-t.w * 0.42, -t.L * 0.38, -t.w * 0.18, -t.L * 0.15, 0, -t.L * 0.04);
+    ctx.fill();
+    ctx.restore();
+
+    // 3. The yellow: a narrow upright drop, round at the top, tapering downward
+    const ey = -t.L * 0.37;
+    ctx.save();
+    ctx.filter = 'blur(0.8px)';
+    ctx.fillStyle = COL.yellow;
+    ctx.beginPath();
+    ctx.moveTo(0, ey + t.w * 0.3);                                               // the bottom tip
+    ctx.bezierCurveTo(t.w * 0.16, ey + t.w * 0.1, t.w * 0.14, ey - t.w * 0.22, 0, ey - t.w * 0.26);
+    ctx.bezierCurveTo(-t.w * 0.14, ey - t.w * 0.22, -t.w * 0.16, ey + t.w * 0.1, 0, ey + t.w * 0.3);
+    ctx.fill();
+    ctx.fillStyle = '#fde98a';                                                   // a paler glint
+    ctx.beginPath(); ctx.ellipse(0, ey - t.w * 0.1, t.w * 0.05, t.w * 0.09, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+  }
+  ctx.restore();             // end of the clipping mask
+
+  // A soft lavender outline around the petal
+  ctx.strokeStyle = COL.lav;
+  ctx.globalAlpha = 0.5;
+  ctx.lineWidth = 2;
+  tepalPath(ctx, t.L, t.w);
+  ctx.stroke();
+  ctx.restore();             // go back to the settings saved at the very top
+}
+
+// Stamens (after a photo): six short, curled threads clustered right at the
+// centre of the flower, just below the middle, curving upward, pale lavender
+// with small violet tips (the anthers). The pistil (the "style") is the
+// pale one in the middle.
+function drawStamens(ctx) {
+  const specs = [
+    { a: 150, len: 22 }, { a: 165, len: 32 }, { a: 178, len: 26 },
+    { a: 192, len: 34 }, { a: 206, len: 24 }, { a: 182, len: 38, style: true }
+  ];
+  specs.forEach(s => {
+    // End point (angle + length), lifted so each thread curls upward at its tip
+    const ex = CX + Math.sin(rad(s.a)) * s.len;
+    const ey = CY - Math.cos(rad(s.a)) * s.len - s.len * 0.45;
+    // Control point: out along the angle, so the thread bows out, then curls back up
+    const cx = CX + Math.sin(rad(s.a)) * s.len * 1.1;
+    const cy = CY - Math.cos(rad(s.a)) * s.len * 1.1;
+
+    ctx.strokeStyle = s.style ? '#f6f1fb' : '#e6dbf7';
+    ctx.lineWidth = s.style ? 2 : 1.6;
+    ctx.globalAlpha = 0.95;
+    ctx.beginPath();
+    ctx.moveTo(CX, CY + 4);
+    ctx.quadraticCurveTo(cx, cy, ex, ey);
+    ctx.stroke();
+
+    ctx.fillStyle = s.style ? '#f6f1fb' : '#5a3fa0';
+    ctx.beginPath();
+    ctx.ellipse(ex, ey, s.style ? 2.2 : 2.4, s.style ? 2.2 : 3.2, 0, 0, Math.PI * 2);
+    ctx.fill();
+  });
+  ctx.globalAlpha = 1;
+}
+
+// The throat: where the petals join into a short tube, pale whitish-green
+function drawCenter(ctx) {
+  const g = ctx.createRadialGradient(CX, CY, 0, CX, CY, 22);
+  g.addColorStop(0,   'rgba(236,242,214,0.95)');
+  g.addColorStop(0.6, 'rgba(232,236,226,0.6)');
+  g.addColorStop(1,   'rgba(232,230,240,0)');
+  ctx.fillStyle = g;
+  ctx.beginPath();
+  ctx.arc(CX, CY, 22, 0, Math.PI * 2);
+  ctx.fill();
+}
+
+// The stem: one thick, gently curving light-green line down to the bottom
+// The stem's curve, as the 4 points of a bezier (start, two handles, end).
+// After the photo: thick and upright, with a gentle curve, rising from the middle
+// of the rosette of leaves that floats on the water.
+const STEM = [[CX, CY + 10], [CX + 30, CY + 170], [CX - 34, CY + 320], [CX - 10, H - 110]];   // a gentle S-curve
+
+// A shape that follows a curve and changes width along it, like a tube.
+//   pts = 4 points of a bezier curve, width(t) = half its width at t (0 → 1)
+// Used for the stem and for each leaf stalk.
+function curveAt(pts, t) {
+  const u = 1 - t, k = [u * u * u, 3 * u * u * t, 3 * u * t * t, t * t * t];
+  return [0, 1].map(i => pts.reduce((sum, p, j) => sum + p[i] * k[j], 0));
+}
+function curveDir(pts, t) {
+  const u = 1 - t, k = [-3 * u * u, 3 * u * u - 6 * u * t, 6 * u * t - 3 * t * t, 3 * t * t];
+  const d = [0, 1].map(i => pts.reduce((sum, p, j) => sum + p[i] * k[j], 0));
+  const len = Math.hypot(d[0], d[1]) || 1;
+  return [d[0] / len, d[1] / len];
+}
+function drawTube(ctx, pts, width, light, deep) {
+  const N = 48, left = [], right = [];
+  for (let i = 0; i <= N; i++) {                 // walk along the curve, step out to each side
+    const t = i / N, [x, y] = curveAt(pts, t), [dx, dy] = curveDir(pts, t), w = width(t);
+    left.push([x - dy * w, y + dx * w]);         // (-dy, dx) points sideways from the curve
+    right.push([x + dy * w, y - dx * w]);
+  }
+  const g = ctx.createLinearGradient(...pts[0], ...pts[3]);
+  g.addColorStop(0, deep);
+  g.addColorStop(1, light);
+  ctx.fillStyle = g;
+  ctx.beginPath();
+  left.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
+  for (let i = right.length - 1; i >= 0; i--) ctx.lineTo(...right[i]);
+  ctx.closePath();
+  ctx.fill();
+  // a soft highlight along one side, so it reads as round, not flat
+  ctx.save();
+  ctx.strokeStyle = '#eaf8d8';
+  ctx.globalAlpha = 0.4;
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  for (let i = 0; i <= N; i++) {
+    const t = i / N, [x, y] = curveAt(pts, t), [dx, dy] = curveDir(pts, t), w = width(t) * 0.5;
+    i ? ctx.lineTo(x - dy * w, y + dx * w) : ctx.moveTo(x - dy * w, y + dx * w);
+  }
+  ctx.stroke();
+  ctx.restore();
+}
+
+// One water hyacinth leaf, after the photo: a short stalk that swells into a
+// fat, spongy float in the middle (this is what keeps the plant on the water),
+// and a round, glossy blade.
+//   pts  = 4 points of a bezier curve: the stalk, from the base of the plant to the blade
+//   bulb = how fat the float is,  R = the blade's size,  tilt = extra turn of the blade (degrees)
+//   squash = how narrow the blade looks (below 1 = seen at an angle, as most of them are)
+function drawLeaf(ctx, pts, bulb, R, tilt, squash = 1) {
+  drawTube(ctx, pts, t => 3.5 + bulb * Math.exp(-Math.pow((t - 0.45) / 0.24, 2)), COL.stem, COL.stemDeep);
+
+  const [ex, ey] = curveAt(pts, 1), [tx, ty] = curveDir(pts, 1);
+  ctx.save();
+  ctx.translate(ex, ey);
+  ctx.rotate(Math.atan2(tx, -ty) + rad(tilt));   // "up" follows the stalk
+  ctx.scale(squash, 1);                          // seen at an angle
+  // A round blade, attached at its base
+  const blade = () => {
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.bezierCurveTo(R * 1.05, -R * 0.05, R * 1.25, -R * 1.25, 0, -R * 1.6);
+    ctx.bezierCurveTo(-R * 1.25, -R * 1.25, -R * 1.05, -R * 0.05, 0, 0);
+    ctx.closePath();
+  };
+  const g = ctx.createLinearGradient(0, 0, 0, -R * 1.6);
+  g.addColorStop(0, '#6fae55');
+  g.addColorStop(1, COL.stem);
+  ctx.fillStyle = g;
+  blade();
+  ctx.fill();
+  ctx.save();
+  blade();
+  ctx.clip();
+  // the gloss: a soft light patch toward the top
+  const gl = ctx.createRadialGradient(-R * 0.3, -R * 1.2, 0, -R * 0.3, -R * 1.2, R * 0.9);
+  gl.addColorStop(0, 'rgba(240,255,225,0.55)');
+  gl.addColorStop(1, 'rgba(240,255,225,0)');
+  ctx.fillStyle = gl;
+  ctx.fillRect(-R * 1.5, -R * 2, R * 3, R * 2.2);
+  // fine veins curving out from the base
+  ctx.strokeStyle = '#4f8f3a';
+  ctx.globalAlpha = 0.3;
+  ctx.lineWidth = 1;
+  for (let i = -4; i <= 4; i++) {
+    const v = i / 4;
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.quadraticCurveTo(v * R * 0.9, -R * 0.6, v * R * 0.7, -R * 1.6);
+    ctx.stroke();
+  }
+  ctx.restore();
+  ctx.strokeStyle = '#eaf8d8';                    // a pale rim where the edge catches the light
+  ctx.globalAlpha = 0.6;
+  ctx.lineWidth = 1.5;
+  blade();
+  ctx.stroke();
+  ctx.restore();
+}
+
+function drawStem(ctx) {
+  // The rosette of leaves at the base, drawn first so the stem rises in front of them.
+  // (Illustration only: they hold no data.)
+  const [bx, by] = STEM[3];                       // the base of the plant, where it meets the water
+  // After the photo: big, broad blades on short stalks with fat floats.
+  // Three leaves, deliberately uneven (sizes, heights, angles), like a real plant.
+  //       stalk: base → bend → bend → blade                                         float  size  tilt  squash
+  drawLeaf(ctx, [[bx + 6, by - 2], [bx + 35, by - 20], [bx + 60, by - 50], [bx + 80, by - 88]], 17, 50, 28, 0.7);  // smaller, higher, right
+  drawLeaf(ctx, [[bx - 4, by - 4], [bx - 25, by - 30], [bx - 48, by - 58], [bx - 58, by - 85]], 15, 40, -22, 0.6); // short, left
+  drawLeaf(ctx, [[bx + 4, by - 6], [bx + 20, by - 45], [bx + 38, by - 90], [bx + 46, by - 128]], 16, 46, 16, 0.65); // tall, almost upright
+
+  // The stem: thick and spongy, a little wider at the base
+  drawTube(ctx, STEM, t => 8 + 3 * t, COL.stemDeep, COL.stem);   // (STEM starts at the top: light there)
+}
+
+// Now actually draw everything onto two hidden canvases.
+// The stem and flower are kept separate so the flower can glow more than the stem.
+const stemLayer   = makeCanvas(W * S, H * S);
+const flowerLayer = makeCanvas(W * S, H * S);
+{
+  const s = stemLayer.getContext('2d');
+  s.scale(S, S);                      // draw at 2× resolution
+  drawStem(s);
+
+  const f = flowerLayer.getContext('2d');
+  f.scale(S, S);
+  TEPALS.forEach(t => drawTepal(f, t)); // all six petals
+  drawCenter(f);
+  drawStamens(f);
+}
+
+
+/* =====================================================================
+   4. STEP B — SOFT FOCUS
+   Combine stem + flower and blur them a little. This blurred copy is
+   what the pixels read their colors from, so the pixels look dreamy.
+   ===================================================================== */
+const soft = makeCanvas(W * S, H * S);
+{
+  const c = soft.getContext('2d');
+  c.filter = 'blur(3px)';
+  c.drawImage(stemLayer, 0, 0);
+  c.drawImage(flowerLayer, 0, 0);
+}
+
+
+/* =====================================================================
+   5. STEP D — GLOW
+   Heavily blurred copies of the flower, later drawn BEHIND the pixels.
+   PAD adds empty space around the edge so the glow isn't cut off.
+   ===================================================================== */
+const PAD = 160;
+
+// blur = how far the glow spreads, stemAlpha = how much the stem glows (0–1)
+function makeGlow(blur, stemAlpha) {
+  const g = makeCanvas(W + PAD * 2, H + PAD * 2);
+  const c = g.getContext('2d');
+  c.filter = `blur(${blur}px) saturate(1.25)`;
+  c.globalAlpha = stemAlpha;
+  c.drawImage(stemLayer, PAD, PAD, W, H);
+  c.globalAlpha = 1;
+  c.drawImage(flowerLayer, PAD, PAD, W, H);
+  return g;
+}
+const glowWide = makeGlow(50, 0.12);  // big, soft halo
+const glowSoft = makeGlow(12, 0.25);  // small bloom laid on top of the pixels
+
+
+/* =====================================================================
+   6. STEP C — TURN THE FLOWER INTO PIXELS
+   Walk across the blurred drawing in a grid. In each cell, read the
+   color underneath. If something is there, save a pixel.
+   ===================================================================== */
+const dots = [];  // the list of every pixel in the flower
+{
+  // getImageData gives one long list of numbers: R, G, B, A, R, G, B, A, …
+  const data = soft.getContext('2d').getImageData(0, 0, W * S, H * S).data;
+
+  for (let y = CELL / 2; y < H; y += CELL) {        // each row
+    for (let x = CELL / 2; x < W; x += CELL) {      // each column
+      // Find where this cell's color sits in the long list
+      const i = ((Math.floor(y * S)) * W * S + Math.floor(x * S)) * 4;
+      const a = data[i + 3] / 255;                   // opacity, 0 to 1
+      if (a < 0.06) continue;                        // empty cell → skip it
+
+      const r = data[i], g = data[i + 1], b = data[i + 2];
+      dots.push({
+        x, y,                                        // position
+        a,                                           // opacity
+        col: `rgb(${r},${g},${b})`,                  // color
+        r, g, b,                                     // the same color as three numbers (for blending)
+        // half the pixel size: faint areas get smaller pixels
+        size: 0.5 * PIXEL_FILL * CELL * (0.35 + 0.65 * Math.sqrt(a)),
+        ph: Math.random() * Math.PI * 2,             // random offset for the shimmer
+        // when this pixel appears during the opening bloom (center first, edges later)
+        delay: Math.hypot(x - CX, y - CY) / 520 * 2200 + Math.random() * 300
+      });
+    }
+  }
+}
+
+
+/* =====================================================================
+   6b. THE DATA PETAL  (option B: the petal re-sorts the data)
+   The upper-left petal (next to the eye) holds Map 02.
+   Each of its pixels gets ONE grid cell from the ILORA analysis, and
+   always shows that cell's Map 02 color (even from far away).
+   The cells are sorted by residual and laid from the base of the petal
+   to the tip:  base = fewer species than expected (purple)
+                tip  = more species than expected (gold)
+   ===================================================================== */
+
+// Map palettes, copied from the notebook (iloramap.ipynb, cell 12)
+const MAP1_STOPS = ['#f3efe4', '#d8d3cb', '#b8c5c3', '#9fb98f', '#88a35e',
+                    '#5f8a63', '#3f6a69', '#315c72', '#1e4268'];       // richness
+const MAP2_STOPS = ['#241733', '#955294', '#e4b8c9', '#de9f52', '#e9c456']; // residual
+
+// Turns a hex color like '#e4b8c9' into [228, 184, 201]
+function hexToRgb(h) { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; }
+
+// Picks a color from a list of stops. t goes from 0 (first color) to 1 (last color).
+function rampColor(stops, t) {
+  t = Math.min(1, Math.max(0, t));
+  const f = t * (stops.length - 1);
+  const i = Math.min(stops.length - 2, Math.floor(f));
+  const a = hexToRgb(stops[i]), b = hexToRgb(stops[i + 1]), k = f - i;
+  return [0, 1, 2].map(j => Math.round(a[j] + (b[j] - a[j]) * k));
+}
+
+const CELLS = window.MAP2_DATA ? window.MAP2_DATA.cells : [];
+
+// Same color scales as the notebook:
+//   Map 01: log scale from 1 species to the maximum (LogNorm)
+//   Map 02: centered on 0, symmetric around the largest residual (TwoSlopeNorm)
+const MAX_SPECIES = Math.max(...CELLS.map(c => c.species));
+const RES_LIMIT   = Math.max(...CELLS.map(c => Math.abs(c.residual)));
+const map1Color = c => rampColor(MAP1_STOPS, Math.log(c.species) / Math.log(MAX_SPECIES));
+const map2Color = c => rampColor(MAP2_STOPS, 0.5 + c.residual / (2 * RES_LIMIT));
+
+// Is the point (x, y) inside petal t?  We turn the point into the petal's own
+// rotated coordinates, then ask the canvas whether it falls inside the outline.
+const hitCtx = makeCanvas(1, 1).getContext('2d');
+function toPetalSpace(t, x, y) {
+  const a = -rad(t.a), dx = x - CX, dy = y - CY;
+  return { lx: dx * Math.cos(a) - dy * Math.sin(a), ly: dx * Math.sin(a) + dy * Math.cos(a) };
+}
+function insidePetal(t, x, y) {
+  const p = toPetalSpace(t, x, y);
+  tepalPath(hitCtx, t.L, t.w);
+  return hitCtx.isPointInPath(p.lx, p.ly);
+}
+
+const EYE_PETAL  = TEPALS.find(t => t.upper);   // top petal (drawn on top of the others)
+const DATA_PETAL = TEPALS.find(t => t.a === 300); // upper-left petal = this map
+
+// 1. Collect the pixels that belong to the data petal (not covered by the eye petal)
+const petalDots = dots.filter(d => insidePetal(DATA_PETAL, d.x, d.y) && !insidePetal(EYE_PETAL, d.x, d.y));
+petalDots.forEach(d => { d.petal = 'data'; d.along = -toPetalSpace(DATA_PETAL, d.x, d.y).ly; });
+
+// 2. Order the pixels from the base of the petal to its tip
+petalDots.sort((p, q) => p.along - q.along);
+
+// 3. Order the cells from most negative residual to most positive
+const sortedCells = [...CELLS].sort((p, q) => p.residual - q.residual);
+
+// 4. Hand out the cells along the petal. If the petal has more pixels than
+//    there are cells, the cells are spread evenly and the leftover pixels
+//    stay empty ("no data") when you zoom in.
+const nP = petalDots.length, nC = sortedCells.length;
+sortedCells.forEach((c, i) => {
+  const d = petalDots[Math.floor(i * nP / nC)];
+  d.cell = c;
+  [d.cr, d.cg, d.cb] = map2Color(c);
+});
+console.log(`data petal: ${nP} pixels, ${nC} cells`);
+if (nP < nC) console.warn('The data petal has fewer pixels than cells: make it bigger in TEPALS (section 3).');
+
+/* ---------------------------------------------------------------------
+   6c. THE TEXT PETAL: "who defines it?"
+   One coloured square per STATEMENT about water hyacinth (from the sheet
+   "Who Defines Water Hyacinth", via data/statements.js), spread over the
+   petal from base to tip, coloured by WHO said it. The rest of the petal
+   keeps its own shading: it fills up as more statements are collected.
+   Clicking the petal opens the network (words.html).
+   --------------------------------------------------------------------- */
+const TEXT_PETAL = TEPALS.find(t => t.a === 60);   // upper-right petal
+const STATEMENTS = window.STATEMENTS.statements;
+// The same colours as words.html (who said it): strong, and never purple, so they stand out on the petal
+const SPEAKER_COLORS = {
+  'Scientist': '#22d3ee', 'International body': '#ffffff', 'Science communicator': '#c6f432', 'Journalist': '#ffe14d',
+  'Industry': '#ff8a00', 'Fisher': '#3b82f6', 'Community / craft': '#ff4fa3',
+  'Government': '#9aa39e', 'NGO': '#9aa39e', 'Other': '#9aa39e'
+};
+const textDots = dots.filter(d => insidePetal(TEXT_PETAL, d.x, d.y) && !insidePetal(EYE_PETAL, d.x, d.y));
+textDots.forEach(d => { d.petal = 'text'; d.along = -toPetalSpace(TEXT_PETAL, d.x, d.y).ly; });
+textDots.sort((p, q) => p.along - q.along);                // base → tip
+const stmtDots = STATEMENTS.map((s, i) => {                // stmtDots[i] = the pixel holding statement i
+  const d = textDots[Math.floor((i + 0.5) * textDots.length / STATEMENTS.length)];
+  d.stmt = s;
+  d.stmtColor = SPEAKER_COLORS[s.speaker] || '#999999';
+  return d;
+});
+let wordsOpen = false;                                     // while open, the statements live in the network
+
+/* ---------------------------------------------------------------------
+   6d. THE SYSTEM PETAL (placeholder)
+   The bottom petal, touching the stem, will hold variations of the Odum
+   systems diagram. For now it is painted with the placeholder tomography
+   image itself: the image is shrunk to the petal's size (see
+   data/make_tomography_tones.py) and each grey value is tinted pink.
+   --------------------------------------------------------------------- */
+const SYSTEM_PETAL = TEPALS.find(t => t.a === 180);   // bottom petal
+// Dark → light tones. The darkest is a soft grey, not black, so the petal stays light.
+const SYSTEM_TONES = ['#4c444a', '#7a6c75', '#a38b96', '#c8adb7', '#ebe2e5'];
+const TOMO = window.TOMO || { w: 1, h: 1, v: [128] };   // the shrunk image (0–255 greys) // black → grey → dusty pink → white
+
+// The bottom petal is drawn first, so the other petals sit on top of it.
+// A point only counts as "system petal" if no other petal covers it.
+function insideSystemPetal(x, y) {
+  return insidePetal(SYSTEM_PETAL, x, y) && !TEPALS.some(t => t !== SYSTEM_PETAL && insidePetal(t, x, y));
+}
+
+const systemDots = dots.filter(d => insideSystemPetal(d.x, d.y));
+// The box around the visible part of the petal
+const sysX0 = Math.min(...systemDots.map(d => d.x)), sysX1 = Math.max(...systemDots.map(d => d.x));
+const sysY0 = Math.min(...systemDots.map(d => d.y)), sysY1 = Math.max(...systemDots.map(d => d.y));
+
+systemDots.forEach(d => {
+  d.petal = 'system';
+  // Where is this pixel inside the box? (0–1 across, 0–1 down)
+  const u = (d.x - sysX0) / Math.max(1, sysX1 - sysX0);
+  const v = (d.y - sysY0) / Math.max(1, sysY1 - sysY0);
+  // Read the grey value at the same spot in the shrunk image...
+  const ix = Math.min(TOMO.w - 1, Math.floor(u * TOMO.w));
+  const iy = Math.min(TOMO.h - 1, Math.floor(v * TOMO.h));
+  d.grey = TOMO.v[iy * TOMO.w + ix] / 255;
+});
+
+// Stretch the contrast: the darkest petal pixel becomes the darkest tone and the
+// lightest becomes the lightest, so the image's columns read clearly as bands.
+const gMin = Math.min(...systemDots.map(d => d.grey));
+const gMax = Math.max(...systemDots.map(d => d.grey));
+systemDots.forEach(d => {
+  const g = (d.grey - gMin) / Math.max(0.001, gMax - gMin);
+  const sCurve = g * g * (3 - 2 * g);               // a gentle S-curve for a bit more punch
+  d.sysColor = rampColor(SYSTEM_TONES, sCurve);     // turn it into a pink-grey tone
+});
+
+/* ---------------------------------------------------------------------
+   6e. THE HISTORY PETAL (the top petal)
+   It is the same petal that opens into history.html: lavender for the
+   native range, with one square per arrival record in the colour of who
+   brought it (same colours as history.html). The records are spread from
+   the base of the petal to its tip, oldest first, exactly like the petal
+   that unfolds on the history page.
+   --------------------------------------------------------------------- */
+const HIST_RECORDS = window.HISTORY_RECORDS || [];
+const HIST_REGIONS = Object.fromEntries((window.HISTORY_REGIONS || []).map(g => [g.id, g]));
+const BROUGHT_COLORS = { British: '#e0876a', French: '#8fa7d6', Belgian: '#9cc49a', American: '#e3c169', unknown: '#b9b2c2' };
+const histDots = dots.filter(d => insidePetal(EYE_PETAL, d.x, d.y));
+histDots.forEach(d => { d.petal = 'history'; d.along = -toPetalSpace(EYE_PETAL, d.x, d.y).ly; });
+histDots.sort((p, q) => p.along - q.along);              // base → tip
+// The petal keeps its own shading (and its yellow eye). The record squares
+// sit on it, base → tip, but skip the eye so it stays visible.
+function inEye(d) {
+  const p = toPetalSpace(EYE_PETAL, d.x, d.y);
+  const ex = p.lx / (EYE_PETAL.w * 0.6), ey = (p.ly + EYE_PETAL.L * 0.42) / (EYE_PETAL.L * 0.19);
+  return ex * ex + ey * ey < 1;
+}
+histDots.forEach(d => { d.eye = inEye(d); });           // the yellow eye: it never leaves the flower
+const slotDots = histDots.filter(d => !d.eye);
+const recordDots = [];                                  // recordDots[i] = the pixel holding record i
+HIST_RECORDS.forEach((rec, i) => {
+  const d = slotDots[Math.floor((i + 0.5) * slotDots.length / HIST_RECORDS.length)];
+  if (d) { d.histColor = BROUGHT_COLORS[HIST_REGIONS[rec.region].brought]; d.record = true; }
+  recordDots.push(d);
+});
+let historyOpen = false;                                 // while open, the petal's squares live on the map
+
+// Which petal (if any) is at this artboard point? Returns 'history', 'data', 'text', 'system' or null.
+// The top petal (with the eye) holds the history: clicking it opens history.html.
+function petalAt(x, y) {
+  if (insidePetal(EYE_PETAL, x, y)) return 'history';   // the eye petal sits on top of the others
+  if (insidePetal(DATA_PETAL, x, y)) return 'data';
+  if (insidePetal(TEXT_PETAL, x, y)) return 'text';
+  if (insideSystemPetal(x, y)) return 'system';
+  return null;
+}
+
+// Quick lookup: grid position → pixel (used when hovering and clicking)
+const dotAt = new Map(dots.map(d => [`${d.x}|${d.y}`, d]));
+function dotUnder(wx, wy) {
+  const gx = Math.floor(wx / CELL) * CELL + CELL / 2;
+  const gy = Math.floor(wy / CELL) * CELL + CELL / 2;
+  return dotAt.get(`${gx}|${gy}`);
+}
+
+
+/* =====================================================================
+   7. BACKGROUND GRID
+   A tiny tile with ONE faint pixel on it, repeated across the whole
+   screen like wallpaper. Its pixel is the same size and shape as the
+   flower's full-size pixels, so the flower looks "printed" on the grid.
+   PAT_RES draws the tile at high resolution so it stays sharp when zoomed.
+   ===================================================================== */
+const PAT_RES = 16;
+const patCanvas = makeCanvas(CELL * PAT_RES, CELL * PAT_RES);
+
+function buildBackgroundTile() {
+  const c = patCanvas.getContext('2d');
+  const tile = CELL * PAT_RES;                  // tile size in pixels
+  const half = 0.5 * PIXEL_FILL * tile;         // half the pixel size
+  c.clearRect(0, 0, tile, tile);
+  c.fillStyle = 'rgba(190,230,200,0.06)';       // very faint pale green
+  if (pixelShape === 'square') {
+    c.fillRect(tile / 2 - half, tile / 2 - half, half * 2, half * 2);
+  } else {
+    c.beginPath();
+    c.arc(tile / 2, tile / 2, half, 0, Math.PI * 2);
+    c.fill();
+  }
+}
+
+
+/* =====================================================================
+   8. THE VISIBLE CANVAS + THE "CAMERA" (view)
+   view.x / view.y = where the artboard sits on screen
+   view.z          = zoom level
+   home            = the starting view that fits the whole flower
+   ===================================================================== */
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const zoomEl = document.getElementById('zoomlvl');
+
+let dpr = 1;                      // screen sharpness (2 on Retina screens)
+let view = { x: 0, y: 0, z: 1 };
+let home = { x: 0, y: 0, z: 1 };
+let bgPattern;                    // the repeating background tile
+
+// Turns the tile into a repeating pattern. Re-run whenever the shape changes.
+function updatePattern() {
+  buildBackgroundTile();
+  bgPattern = ctx.createPattern(patCanvas, 'repeat');
+  bgPattern.setTransform(new DOMMatrix().scale(1 / PAT_RES)); // shrink the hi-res tile back to 1 cell
+}
+
+// Works out the zoom and position that fit the whole flower on screen
+function fit() {
+  const z = Math.min(innerHeight * 0.9 / H, innerWidth * 0.8 / W);
+  home = { z, x: innerWidth / 2 - (W / 2) * z, y: innerHeight / 2 - (H / 2) * z + 10 };
+}
+
+// Matches the canvas to the window size (and Retina sharpness)
+function resize() {
+  dpr = window.devicePixelRatio || 1;
+  canvas.width = innerWidth * dpr;
+  canvas.height = innerHeight * dpr;
+  fit();
+}
+
+resize();
+updatePattern();
+view = { ...home };               // start at the home view
+addEventListener('resize', resize);
+
+
+/* =====================================================================
+   8b. THE GLOBE (zoom out past the flower)
+   When you zoom out far enough, the flower shrinks into one glowing
+   point and a globe made of the same square pixels appears around it.
+   Each pixel on the globe is one 1° × 1° cell (the same cells as ILORA).
+   ===================================================================== */
+
+// Where the flower sits on Earth (the glowing point).
+// For now: Kerala, India. Change these two numbers to move it.
+const FLOWER_LON = 76.4;
+const FLOWER_LAT = 9.6;
+
+// The globe fades in between these two zoom levels (relative to the home view):
+// at zoom × 0.55 it starts to appear, at zoom × 0.2 it has fully replaced the flower.
+const GLOBE_START = 0.55;
+const GLOBE_END   = 0.2;
+
+let globeT = 0;                        // 0 = only the flower, 1 = only the globe
+let globeSpin = { lon: 0, lat: 0 };    // how far you have rotated the globe by dragging (degrees)
+let globeR = 300;                      // the globe's radius on screen (pixels), updated every frame
+let pointScreen = null;                // where the glowing point is on screen (for clicking)
+
+const LAND = window.LAND_1DEG || [];   // 180 strings of 360 '0'/'1' characters
+
+// The GBIF hyacinth records, put in the same 180 × 360 grid as the land.
+// Row = 89 − latitude, column = longitude + 180 (row 0 is the cell at 89°N).
+const GLOBE = window.GLOBE_DATA || { records: 0, cells: [] };
+const recN = new Uint16Array(180 * 360);        // number of records in each cell (0 = none)
+const recCell = new Map();                       // cell index → its full details
+for (const c of GLOBE.cells) {
+  const k = (89 - c[1]) * 360 + (c[0] + 180);
+  recN[k] = Math.min(65535, c[2]);
+  recCell.set(k, c);
+}
+const REC_MAX = Math.max(1, ...GLOBE.cells.map(c => c[2]));
+// Record colors: dusty hyacinth violet (few records) → glowing near-white (many)
+const GLOBE_STOPS = ['#7a62b8', '#a98fe0', '#d6c6f5', '#fbf6ff'];
+const recColor = n => rampColor(GLOBE_STOPS, Math.log(n) / Math.log(REC_MAX));  // log scale, like Map 01
+
+let globeView = null;      // where the globe was drawn last frame (for hovering)
+let hoverCellK = -1;       // which globe cell the cursor is over
+
+// Pre-calculate the sine and cosine of every row's latitude (saves time every frame)
+const ROW_SIN = [], ROW_COS = [];
+for (let i = 0; i < 180; i++) {
+  const la = rad(89.5 - i);            // row 0 is the cell centered on 89.5°N
+  ROW_SIN.push(Math.sin(la));
+  ROW_COS.push(Math.cos(la));
+}
+
+// Orthographic projection: how a point on a sphere looks from far away.
+// Returns the screen offset from the globe's center, and "front":
+// front > 0 means the point faces you, front ≤ 0 means it is on the far side.
+function projectLonLat(lon, lat, lon0, lat0, R) {
+  const la = rad(lat), dl = rad(lon - lon0), s0 = Math.sin(rad(lat0)), c0 = Math.cos(rad(lat0));
+  return {
+    x: R * Math.cos(la) * Math.sin(dl),
+    y: -R * (c0 * Math.sin(la) - s0 * Math.cos(la) * Math.cos(dl)),
+    front: s0 * Math.sin(la) + c0 * Math.cos(la) * Math.cos(dl)
+  };
+}
+
+// The opposite of projectLonLat: which longitude / latitude is under a screen point?
+// Returns null if the point is off the globe.
+function screenToLonLat(sx, sy) {
+  if (!globeView) return null;
+  const { cx, cy, R, lon0, lat0 } = globeView;
+  const X = (sx - cx) / R, Y = -(sy - cy) / R, rho = Math.hypot(X, Y);
+  if (rho > 1) return null;
+  if (rho < 1e-9) return { lon: lon0, lat: lat0 };
+  const c = Math.asin(rho), p0 = rad(lat0);
+  const lat = Math.asin(Math.cos(c) * Math.sin(p0) + Y * Math.sin(c) * Math.cos(p0) / rho);
+  const lon = lon0 + Math.atan2(X * Math.sin(c), rho * Math.cos(c) * Math.cos(p0) - Y * Math.sin(c) * Math.sin(p0)) * 180 / Math.PI;
+  return { lon: ((lon + 540) % 360) - 180, lat: lat * 180 / Math.PI };
+}
+
+// Draws the globe centered at (cx, cy) on screen, with radius R, faded by alpha.
+function drawGlobe(cx, cy, R, alpha, t) {
+  // The globe is turned so that the flower's spot faces you. Dragging adds a spin;
+  // the spin shrinks as you zoom back in, so the flower's spot returns to the center.
+  const lon0 = FLOWER_LON + globeSpin.lon * globeT;
+  const lat0 = Math.max(-85, Math.min(85, FLOWER_LAT + globeSpin.lat * globeT));
+  const s0 = Math.sin(rad(lat0)), c0 = Math.cos(rad(lat0));
+
+  // Soft lavender halo around the sphere
+  const halo = ctx.createRadialGradient(cx, cy, R * 0.9, cx, cy, R * 1.3);
+  halo.addColorStop(0, 'rgba(200,182,240,0.16)');
+  halo.addColorStop(1, 'rgba(200,182,240,0)');
+  ctx.globalAlpha = alpha;
+  ctx.fillStyle = halo;
+  ctx.beginPath(); ctx.arc(cx, cy, R * 1.3, 0, Math.PI * 2); ctx.fill();
+
+  // The sphere itself: a dark disc, a little lighter toward the middle
+  const body = ctx.createRadialGradient(cx - R * 0.25, cy - R * 0.3, 0, cx, cy, R);
+  body.addColorStop(0, 'rgba(22,44,32,0.9)');
+  body.addColorStop(1, 'rgba(6,14,10,0.95)');
+  ctx.fillStyle = body;
+  ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.fill();
+
+  // Cosine and sine of each column's longitude difference, for this frame
+  const colCos = new Float32Array(360), colSin = new Float32Array(360);
+  for (let j = 0; j < 360; j++) {
+    const dl = rad(-179.5 + j - lon0);
+    colCos[j] = Math.cos(dl); colSin[j] = Math.sin(dl);
+  }
+
+  const cellPx = R * Math.PI / 180;    // how big 1° is on screen at the center of the globe
+  for (let i = 0; i < 180; i++) {
+    const row = LAND[i] || '', sl = ROW_SIN[i], cl = ROW_COS[i];
+    for (let j = 0; j < 360; j++) {
+      const isLand = row.charCodeAt(j) === 49;           // 49 is the character '1'
+      const k = i * 360 + j, n = recN[k];                // hyacinth records in this cell
+      if (!isLand && !n && (i % 2 || j % 2)) continue;   // water: only every 2nd cell, very faint
+      const front = s0 * sl + c0 * cl * colCos[j];
+      if (front <= 0) continue;                          // far side of the globe: skip
+      const x = cx + R * cl * colSin[j];
+      const y = cy - R * (c0 * sl - s0 * cl * colCos[j]);
+
+      if (n) {
+        // A cell with hyacinth records: full size, colored by how many records it has
+        const half = 0.5 * PIXEL_FILL * cellPx * (0.45 + 0.55 * Math.sqrt(front));
+        const [r, g, b] = k === hoverCellK ? [255, 214, 90] : recColor(n);   // hovered cell turns yellow
+        ctx.globalAlpha = alpha * (0.45 + 0.55 * front);
+        ctx.fillStyle = `rgb(${r},${g},${b})`;
+        if (pixelShape === 'square') ctx.fillRect(x - half, y - half, half * 2, half * 2);
+        else { ctx.beginPath(); ctx.arc(x, y, half, 0, Math.PI * 2); ctx.fill(); }
+        continue;
+      }
+      // Cells near the edge are seen at an angle, so they are drawn smaller and dimmer
+      const half = 0.5 * PIXEL_FILL * cellPx * (isLand ? (0.35 + 0.65 * Math.sqrt(front)) : 0.6);
+      // Land without records stays quiet (pale grey-green) so the records stand out
+      ctx.globalAlpha = alpha * (isLand ? (0.08 + 0.3 * front) : 0.1 * front);
+      ctx.fillStyle = isLand ? '#b9c7bd' : '#bfe6c8';
+      if (pixelShape === 'square') {
+        ctx.fillRect(x - half, y - half, half * 2, half * 2);
+      } else {
+        ctx.beginPath(); ctx.arc(x, y, half, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+  }
+
+  globeView = { cx, cy, R, lon0, lat0 };   // remember this view so hovering can find cells
+
+  // The glowing point where the flower is
+  const p = projectLonLat(FLOWER_LON, FLOWER_LAT, lon0, lat0, R);
+  if (p.front > 0) {
+    const px = cx + p.x, py = cy + p.y;
+    pointScreen = { x: px, y: py };
+    const g = ctx.createRadialGradient(px, py, 0, px, py, 34);
+    g.addColorStop(0, 'rgba(255,255,255,0.95)');
+    g.addColorStop(0.18, 'rgba(220,204,248,0.85)');
+    g.addColorStop(1, 'rgba(200,182,240,0)');
+    ctx.globalAlpha = alpha;
+    ctx.fillStyle = g;
+    ctx.beginPath(); ctx.arc(px, py, 34, 0, Math.PI * 2); ctx.fill();
+    // A slowly pulsing ring, so the point reads as "something you can click"
+    ctx.strokeStyle = 'rgba(236,230,246,0.7)';
+    ctx.lineWidth = 1;
+    ctx.globalAlpha = alpha * (0.4 + 0.3 * Math.sin(t * 0.003));
+    ctx.beginPath(); ctx.arc(px, py, 12 + 4 * Math.sin(t * 0.003), 0, Math.PI * 2); ctx.stroke();
+  } else {
+    pointScreen = null;                // the point is on the far side
+  }
+}
+
+
+/* =====================================================================
+   9. STEP E — DRAW EVERYTHING, EVERY FRAME
+   requestAnimationFrame calls frame() about 60 times per second.
+   Each time, the whole picture is redrawn from scratch, back to front.
+   ===================================================================== */
+const start = performance.now();  // when the page opened
+let legendInGlobe = false;        // which legend text is showing
+const hintEl = document.getElementById('hint');
+// Fill in the globe caption's numbers and color bar once
+document.getElementById('globeCount').textContent =
+  `${GLOBE.records.toLocaleString()} GBIF records in ${GLOBE.cells.length.toLocaleString()} cells`;
+document.getElementById('globeMax').textContent = REC_MAX.toLocaleString();
+document.getElementById('globeBar').style.background = `linear-gradient(90deg, ${GLOBE_STOPS.join(',')})`;
+
+function frame(now) {
+  const t = now - start;          // milliseconds since the page opened
+
+  // Reset all drawing settings to normal
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.globalCompositeOperation = 'source-over';
+  ctx.globalAlpha = 1;
+
+  // --- 1) Background: dark forest green, slightly lighter in the middle ---
+  const bg = ctx.createRadialGradient(
+    canvas.width / 2, canvas.height * 0.42, 0,
+    canvas.width / 2, canvas.height * 0.42, Math.max(canvas.width, canvas.height) * 0.75);
+  bg.addColorStop(0, '#0f2118');
+  bg.addColorStop(1, '#050d09');
+  ctx.fillStyle = bg;
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  // --- Switch to "world" coordinates: apply the camera's zoom and position ---
+  const z = view.z;
+  ctx.setTransform(dpr * z, 0, 0, dpr * z, dpr * view.x, dpr * view.y);
+  // The part of the artboard currently visible (used to skip off-screen pixels)
+  const x0 = -view.x / z, y0 = -view.y / z;
+  const x1 = x0 + innerWidth / z, y1 = y0 + innerHeight / z;
+
+  // --- 2) Background grid (hidden when zoomed far out, where it would just be noise) ---
+  if (CELL * z > 2.5) {
+    ctx.fillStyle = bgPattern;
+    ctx.fillRect(Math.floor(x0 / CELL) * CELL, Math.floor(y0 / CELL) * CELL,
+                 x1 - x0 + CELL * 2, y1 - y0 + CELL * 2);
+  }
+
+  // --- 3) Glow behind the pixels ---
+  const bloom = Math.min(1, t / 2600);                    // fades in over 2.6 s
+  const breathe = 0.85 + 0.15 * Math.sin(t * 0.0009);     // slow pulse
+  const zr = view.z / home.z;                             // zoom relative to home
+
+  // How far we are into the globe (0 = flower only, 1 = globe only), eased for smoothness
+  const g0 = Math.min(1, Math.max(0, (GLOBE_START - zr) / (GLOBE_START - GLOBE_END)));
+  globeT = g0 * g0 * (3 - 2 * g0);
+  const flowerFade = 1 - globeT;                          // the flower fades out as the globe fades in
+  // The more you zoom in, the less haze, so the pixels stay clear
+  const glowFade = Math.max(0.15, Math.min(1, 1.5 - Math.log2(Math.max(zr, 1)) * 0.35));
+  ctx.globalCompositeOperation = 'screen';                // "screen" = light adds up, like the Photoshop blend mode
+  ctx.globalAlpha = 0.45 * breathe * bloom * glowFade * flowerFade;
+  ctx.drawImage(glowWide, -PAD, -PAD);
+
+  // --- 4) The flower pixels ---
+  ctx.globalCompositeOperation = 'source-over';           // normal blending again
+  for (const d of dots) {
+    // Skip pixels that are off screen (saves work)
+    if (d.x < x0 - CELL || d.x > x1 + CELL || d.y < y0 - CELL || d.y > y1 + CELL) continue;
+
+    // Opening bloom: each pixel fades in after its own delay
+    const appear = Math.min(1, Math.max(0, (t - d.delay) / 700));
+    if (appear <= 0) continue;
+
+    let r = d.size * (0.6 + 0.4 * appear);                // grows slightly as it appears
+    // Gentle shimmer: opacity wobbles a little, each pixel at its own rhythm
+    let alpha = d.a * appear * (0.88 + 0.12 * Math.sin(t * 0.0016 + d.ph));
+    let fill = d.col;
+
+    if (d.petal) {
+      // Hovering a petal brightens it a little, so you know it can be opened
+      if (hoverPetal === d.petal) alpha = Math.min(1, alpha * 1.25);
+
+      if (d.petal === 'history' && historyOpen && !d.eye) continue; // its squares are out on the map (the eye stays)
+      if (d.petal === 'text' && wordsOpen) continue;       // its squares are out in the network
+      if (d.petal === 'history') {
+        // History petal: the petal's own shading, plus one coloured square per record
+        if (d.record) {
+          fill = d.histColor;
+          alpha = appear;
+          r = 0.5 * PIXEL_FILL * CELL * (0.6 + 0.4 * appear);
+        }
+      } else if (d.sysColor) {
+        // System petal: tomography-like greys and pinks
+        fill = `rgb(${d.sysColor[0]},${d.sysColor[1]},${d.sysColor[2]})`;
+        alpha = appear * (hoverPetal === 'system' ? 1 : 0.92);
+        r = 0.5 * PIXEL_FILL * CELL * (0.6 + 0.4 * appear);
+      } else if (d.petal === 'text') {
+        // Text petal: the petal's own shading, plus one coloured square per statement
+        if (d.stmt) {
+          fill = d.stmtColor;
+          alpha = appear;
+          r = 0.5 * PIXEL_FILL * CELL * (0.6 + 0.4 * appear);
+          if (hoverDot === d) fill = '#ffffff';
+        }
+      } else if (d.cell) {
+        // This pixel always shows its cell's Map 02 color, at full size and fully solid
+        fill = `rgb(${d.cr},${d.cg},${d.cb})`;
+        alpha = appear;
+        r = 0.5 * PIXEL_FILL * CELL * (0.6 + 0.4 * appear);
+        if (hoverDot === d) { alpha = 1; fill = '#ffffff'; } // the one under the cursor turns white
+      } else {
+        alpha *= 0.25;                                      // the few leftover pixels stay faint ("no data")
+      }
+    }
+
+    ctx.globalAlpha = alpha * flowerFade;
+    ctx.fillStyle = fill;
+
+    if (pixelShape === 'square') {
+      ctx.fillRect(d.x - r, d.y - r, r * 2, r * 2);
+    } else {
+      ctx.beginPath();
+      ctx.arc(d.x, d.y, r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  // --- 5) Soft-focus bloom laid on top of the pixels ---
+  ctx.globalCompositeOperation = 'screen';
+  ctx.globalAlpha = 0.16 * breathe * bloom * glowFade * flowerFade;
+  ctx.drawImage(glowSoft, -PAD, -PAD);
+
+  // From here on we draw in plain screen coordinates (pixels on your screen)
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.globalCompositeOperation = 'source-over';
+
+  // --- 5b) The labels above the data and text petals ---
+  // It sits just past the petal's tip, and stays the same size on screen while you zoom.
+  if (flowerFade > 0) {
+    ctx.globalAlpha = 0.75 * bloom * flowerFade;
+    ctx.fillStyle = '#ece6f6';
+    ctx.font = '12px "IBM Plex Mono", monospace';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    // [petal, word, sideways nudge in screen pixels]
+    for (const [petal, word, nudge] of [[EYE_PETAL, 'history?', 0], [DATA_PETAL, 'data?', 0], [TEXT_PETAL, 'invasion?', 0], [SYSTEM_PETAL, 'system?', 52]]) {
+      const dist = petal.L + 16 + word.length * 3;   // longer words sit a little further out
+      const lx = (CX + Math.sin(rad(petal.a)) * dist) * z + view.x + nudge;   // "system?" moves right, off the stem
+      const ly = (CY - Math.cos(rad(petal.a)) * dist) * z + view.y;
+      ctx.fillText(word, lx, ly);
+    }
+  }
+
+  // --- 5c) The globe ---
+  // The globe is centered on the flower's center, so the flower shrinks INTO the glowing point.
+  const fx = CX * z + view.x, fy = CY * z + view.y;      // flower center on screen
+  if (globeT > 0) {
+    globeR = Math.min(innerWidth, innerHeight) * 0.36 * (0.55 + 0.45 * globeT);
+    drawGlobe(fx, fy, globeR, globeT, t);
+    // Gently slide the globe to the middle of the screen (unless you are dragging)
+    if (!drag) {
+      view.x += (innerWidth / 2 - fx) * 0.12 * globeT;
+      view.y += (innerHeight / 2 - fy) * 0.12 * globeT;
+    }
+  } else {
+    pointScreen = null;
+    globeSpin = { lon: 0, lat: 0 };   // back in the flower: forget any rotation
+  }
+
+  // Swap the legend text between "flower mode" and "globe mode"
+  const inGlobe = globeT > 0.5;
+  if (inGlobe !== legendInGlobe) {
+    legendInGlobe = inGlobe;
+    document.getElementById('legendDrag').textContent = inGlobe ? 'drag · rotate the globe' : 'drag · move around';
+    document.getElementById('legendClick').textContent = inGlobe ? 'click the glowing point · back to the flower' : 'click a petal · open it';
+    document.getElementById('hintText').textContent = inGlobe
+      ? 'click the glowing point to return to the flower'
+      : 'zoom out to see where water hyacinth has been recorded across the world';
+    document.getElementById('globeCaption').classList.toggle('show', inGlobe);
+    if (!inGlobe) { hoverCellK = -1; tip.style.display = 'none'; }
+    // Icon: magnifying glass (zoom out) in the flower, a target (click the point) on the globe
+    document.getElementById('hintIcon').innerHTML = inGlobe
+      ? '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>'
+      : '<circle cx="10" cy="10" r="6"/><path d="M14.5 14.5 20 20M7.5 10h5"/>';
+  }
+  // Show the hint once the flower has finished blooming
+  if (bloom >= 1) hintEl.classList.add('show');
+
+  // --- 6) Vignette: darkens the corners of the screen ---
+  ctx.setTransform(1, 0, 0, 1, 0, 0);                     // back to plain screen coordinates
+  ctx.globalCompositeOperation = 'source-over';
+  ctx.globalAlpha = 1;
+  const v = ctx.createRadialGradient(
+    canvas.width / 2, canvas.height / 2, Math.min(canvas.width, canvas.height) * 0.35,
+    canvas.width / 2, canvas.height / 2, Math.max(canvas.width, canvas.height) * 0.75);
+  v.addColorStop(0, 'rgba(3,8,5,0)');
+  v.addColorStop(1, 'rgba(3,8,5,0.7)');
+  ctx.fillStyle = v;
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  // Update the zoom readout in the top right
+  zoomEl.textContent = `zoom × ${(view.z / home.z).toFixed(1)}`;
+
+  requestAnimationFrame(frame);   // ask for the next frame
+}
+requestAnimationFrame(frame);     // start the loop
+
+
+/* =====================================================================
+   10. STEP F — INTERACTION (zoom, drag, reset, shape button)
+   ===================================================================== */
+
+// Zooms in or out while keeping the point under the cursor in place
+// (like zooming in Rhino or Illustrator).
+function zoomAt(px, py, factor) {
+  const minZ = home.z * 0.12, maxZ = home.z * 40;              // zoom limits (far enough out to reach the globe)
+  const nz = Math.min(maxZ, Math.max(minZ, view.z * factor));
+  const wx = (px - view.x) / view.z;                           // artboard point under the cursor
+  const wy = (py - view.y) / view.z;
+  view.z = nz;
+  view.x = px - wx * nz;                                       // shift so that point stays put
+  view.y = py - wy * nz;
+}
+
+// Mouse wheel / trackpad
+canvas.addEventListener('wheel', e => {
+  e.preventDefault();                       // stop the browser's own page zoom
+  const k = e.ctrlKey ? 0.01 : 0.0015;      // trackpad pinch reports ctrlKey and needs more strength
+  zoomAt(e.clientX, e.clientY, Math.exp(-e.deltaY * k));
+}, { passive: false });
+
+// Dragging: remember where the drag started, then move the view with the cursor
+let drag = null;
+canvas.addEventListener('pointerdown', e => {
+  drag = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y, slon: globeSpin.lon, slat: globeSpin.lat };
+  canvas.setPointerCapture(e.pointerId);
+  canvas.classList.add('dragging');
+});
+canvas.addEventListener('pointermove', e => {
+  if (!drag) return;                        // only move while the button is held down
+  const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+  if (globeT > 0.5) {
+    // Globe mode: dragging spins the globe (1 radius of drag ≈ 57°)
+    const degPerPx = 180 / Math.PI / globeR;
+    globeSpin.lon = drag.slon - dx * degPerPx;
+    globeSpin.lat = Math.max(-80, Math.min(80, drag.slat + dy * degPerPx));
+  } else {
+    // Flower mode: dragging moves the view
+    view.x = drag.vx + dx;
+    view.y = drag.vy + dy;
+  }
+});
+canvas.addEventListener('pointerup', e => {
+  // If the pointer barely moved, treat it as a CLICK rather than a drag
+  if (drag && Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 5) handleClick(e);
+  drag = null;
+  canvas.classList.remove('dragging');
+});
+
+// ---- Hovering: which petal / pixel is under the cursor? ----
+let hoverPetal = null;    // which petal the cursor is over: 'data', 'text' or null
+let hoverDot = null;      // which data pixel is under the cursor (if any)
+const tip = document.getElementById('tip');
+
+// Screen position → artboard ("world") position
+const toWorld = (sx, sy) => ({ x: (sx - view.x) / view.z, y: (sy - view.y) / view.z });
+
+canvas.addEventListener('pointermove', e => {
+  if (drag || document.body.classList.contains('panel-open')) return;
+  if (globeT > 0.2) {
+    // On the globe, only the glowing point is clickable
+    hoverPetal = null; hoverDot = null;
+    const near = pointScreen && Math.hypot(e.clientX - pointScreen.x, e.clientY - pointScreen.y) < 30;
+    canvas.classList.toggle('over-petal', !!near);
+
+    // Is the cursor over a cell with hyacinth records?
+    const ll = screenToLonLat(e.clientX, e.clientY);
+    hoverCellK = -1;
+    if (ll && !near) {
+      const k = (89 - Math.floor(ll.lat)) * 360 + (Math.floor(ll.lon) + 180);
+      const c = recCell.get(k);
+      if (c) {
+        hoverCellK = k;
+        const [lon, lat, n, first, last, inat, spec, country] = c;
+        const years = first === last ? `${first}` : `${first}–${last}`;
+        tip.innerHTML = `${Math.abs(lon)}°${lon < 0 ? 'W' : 'E'} ${Math.abs(lat)}°${lat < 0 ? 'S' : 'N'} · ${country}<br>` +
+                        `${n} record${n > 1 ? 's' : ''} · ${years}<br>` +
+                        `${Math.round(100 * inat / n)}% iNaturalist · ${spec} herbarium specimen${spec === 1 ? '' : 's'}`;
+        tip.style.display = 'block';
+        tip.style.left = (e.clientX + 14) + 'px';
+        tip.style.top = (e.clientY + 14) + 'px';
+        return;
+      }
+    }
+    tip.style.display = 'none';
+    return;
+  }
+  const w = toWorld(e.clientX, e.clientY);
+  hoverPetal = petalAt(w.x, w.y);
+  canvas.classList.toggle('over-petal', !!hoverPetal);
+
+  // Which data or word pixel is under the cursor (if any)
+  const d = dotUnder(w.x, w.y);
+  hoverDot = (d && (d.cell || d.stmt)) ? d : null;
+
+  if (hoverPetal === 'history') {
+    tip.innerHTML = 'history · open the map';
+    tip.style.display = 'block';
+    tip.style.left = (e.clientX + 14) + 'px';
+    tip.style.top = (e.clientY + 14) + 'px';
+  } else if (hoverPetal === 'system') {
+    tip.innerHTML = 'placeholder · systems diagram, in slices';
+    tip.style.display = 'block';
+    tip.style.left = (e.clientX + 14) + 'px';
+    tip.style.top = (e.clientY + 14) + 'px';
+  } else if (hoverDot) {
+    if (hoverDot.stmt) {
+      const s = hoverDot.stmt;
+      tip.innerHTML = `${s.speaker.toLowerCase()} · ${s.source.toLowerCase()}<br>“${s.quote.length > 90 ? s.quote.slice(0, 90) + '…' : s.quote}”`;
+    } else {
+      const c = hoverDot.cell;
+      tip.innerHTML = `${c.lon}°E ${c.lat}°N<br>${c.records} records · ${c.species} species<br>` +
+                      `expected ${c.expected} · residual ${c.residual > 0 ? '+' : ''}${c.residual}`;
+    }
+    tip.style.display = 'block';
+    tip.style.left = (e.clientX + 14) + 'px';
+    tip.style.top = (e.clientY + 14) + 'px';
+  } else if (hoverPetal === 'text') {
+    tip.innerHTML = 'who defines it? · open the network';
+    tip.style.display = 'block';
+    tip.style.left = (e.clientX + 14) + 'px';
+    tip.style.top = (e.clientY + 14) + 'px';
+  } else {
+    tip.style.display = 'none';
+  }
+});
+canvas.addEventListener('pointerleave', () => { tip.style.display = 'none'; hoverPetal = null; hoverDot = null; });
+
+// ---- Clicking a petal opens its panel ----
+function handleClick(e) {
+  if (globeT > 0.2) {
+    // On the globe: clicking the glowing point flies back into the flower
+    if (pointScreen && Math.hypot(e.clientX - pointScreen.x, e.clientY - pointScreen.y) < 30) goHome();
+    return;
+  }
+  const w = toWorld(e.clientX, e.clientY);
+  const petal = petalAt(w.x, w.y);
+  if (petal === 'data') openPanel();
+  if (petal === 'text') openWords();
+  if (petal === 'system') openSystemPanel();
+  if (petal === 'history') openHistory();
+}
+
+
+/* =====================================================================
+   11. THE OPENED PETAL: an interactive version of Maps 01 and 02
+   The map is drawn as SVG squares (one per 1° cell), like the notebook.
+   ===================================================================== */
+const panelEl = document.getElementById('panel');
+const mapEl = document.getElementById('map');
+const readout = document.getElementById('readout');
+let currentMap = 2;       // which map is showing (1 or 2)
+let selectedCell = null;  // the cell you clicked in the petal
+
+// Map extent, same as the notebook: longitude 67–98, latitude 6–38
+const LON0 = 67, LON1 = 98, LAT0 = 6, LAT1 = 38, PX = 14; // PX = size of one cell in the SVG
+
+const MAPS = {
+  1: { title: '01 — Recorded invasive species richness',
+       sub: 'Distinct invasive species recorded per 1° × 1° cell.',
+       color: map1Color, stops: MAP1_STOPS, lo: '1', hi: String(MAX_SPECIES) + ' species' },
+  2: { title: '02 — Richness relative to observation count',
+       sub: 'Difference between recorded richness and model expectation.',
+       color: map2Color, stops: MAP2_STOPS, lo: '−' + RES_LIMIT.toFixed(1) + ' fewer', hi: '+' + RES_LIMIT.toFixed(1) + ' more' }
+};
+
+function describe(c) {
+  return `<b>${c.lon}°E ${c.lat}°N</b><br>${c.records} records · ${c.species} species recorded · ` +
+         `${c.expected} expected<br>residual ${c.residual > 0 ? '+' : ''}${c.residual}`;
+}
+
+function drawMap() {
+  const m = MAPS[currentMap];
+  document.getElementById('panelTitle').textContent = m.title;
+  document.getElementById('panelSub').textContent = m.sub;
+  document.getElementById('tab1').classList.toggle('active', currentMap === 1);
+  document.getElementById('tab2').classList.toggle('active', currentMap === 2);
+  document.getElementById('scaleLo').textContent = m.lo;
+  document.getElementById('scaleHi').textContent = m.hi;
+  document.getElementById('scaleBar').style.background = `linear-gradient(90deg, ${m.stops.join(',')})`;
+
+  const wPx = (LON1 - LON0) * PX, hPx = (LAT1 - LAT0) * PX;
+  mapEl.setAttribute('viewBox', `0 0 ${wPx} ${hPx}`);
+  // One <rect> per cell. North is up, so latitude is flipped.
+  mapEl.innerHTML = CELLS.map((c, i) => {
+    const [r, g, b] = m.color(c);
+    const x = (c.lon - LON0) * PX, y = (LAT1 - c.lat - 1) * PX;
+    const sel = c === selectedCell;
+    return `<rect data-i="${i}" x="${x + 0.5}" y="${y + 0.5}" width="${PX - 1}" height="${PX - 1}" rx="1"
+              fill="rgb(${r},${g},${b})" stroke="${sel ? '#ffffff' : 'none'}" stroke-width="${sel ? 2 : 0}"/>`;
+  }).join('');
+  readout.innerHTML = selectedCell ? describe(selectedCell) : 'Hover a cell.';
+}
+
+// Hovering a square on the map shows its numbers
+mapEl.addEventListener('pointermove', e => {
+  const i = e.target.getAttribute && e.target.getAttribute('data-i');
+  if (i !== null && i !== undefined) readout.innerHTML = describe(CELLS[+i]);
+});
+// Clicking a square on the map highlights it (white outline) and keeps its numbers showing
+mapEl.addEventListener('click', e => {
+  const i = e.target.getAttribute && e.target.getAttribute('data-i');
+  if (i === null || i === undefined) return;
+  selectedCell = CELLS[+i];
+  drawMap();
+});
+mapEl.addEventListener('pointerleave', () => {
+  readout.innerHTML = selectedCell ? describe(selectedCell) : 'Hover a cell.';
+});
+
+function openPanel() {
+  selectedCell = null;   // nothing is highlighted until you click a cell on the map
+  currentMap = 2;
+  drawMap();
+  tip.style.display = 'none';
+  document.body.classList.add('panel-open');
+  panelEl.classList.add('open');
+}
+
+// The system petal's panel: heading, one line, and the placeholder image
+const systemPanelEl = document.getElementById('panelSystem');
+function openSystemPanel() {
+  tip.style.display = 'none';
+  document.body.classList.add('panel-open');
+  systemPanelEl.classList.add('open');
+}
+
+// Closing hides whichever panel is open
+function closePanel() {
+  document.body.classList.remove('panel-open');
+  [panelEl, systemPanelEl].forEach(el => el.classList.remove('open'));
+}
+document.getElementById('closeBtnSystem').addEventListener('click', closePanel);
+
+document.getElementById('tab1').addEventListener('click', () => { currentMap = 1; drawMap(); });
+document.getElementById('tab2').addEventListener('click', () => { currentMap = 2; drawMap(); });
+document.getElementById('closeBtn').addEventListener('click', closePanel);
+addEventListener('keydown', e => { if (e.key === 'Escape') closePanel(); });
+
+// Smoothly glide back to the home view over 0.9 s
+// Clicking the top petal: the history map (a hidden layer, see the <iframe>)
+// is told where every square of this petal sits on the screen right now.
+// The squares then fly from exactly there onto the map, which fades in
+// underneath. No new page: "back to the flower" flies them home again.
+const historyFrame = document.getElementById('historyFrame');
+function screenOf(d) { return [d.x * view.z + view.x, d.y * view.z + view.y]; }
+function openHistory() {
+  const slots = recordDots.map(d => d ? screenOf(d) : [innerWidth / 2, innerHeight / 2]);
+  const empties = histDots.filter(d => !d.record && !d.eye).map(screenOf);   // the eye stays on the flower
+  const size = PIXEL_FILL * CELL * view.z;               // a petal square's size on screen
+  historyFrame.contentWindow.postMessage({ type: 'history-open', slots, empties, size }, '*');
+  historyOpen = true;
+  historyFrame.style.opacity = 1;
+  historyFrame.style.pointerEvents = 'auto';
+}
+// Clicking the text petal: the same, for the words network (words.html)
+const wordsFrame = document.getElementById('wordsFrame');
+function openWords() {
+  tip.style.display = 'none';
+  const slots = stmtDots.map(screenOf);
+  const empties = textDots.filter(d => !d.stmt).map(screenOf);
+  const size = PIXEL_FILL * CELL * view.z;
+  wordsFrame.contentWindow.postMessage({ type: 'words-open', slots, empties, size }, '*');
+  wordsOpen = true;
+  wordsFrame.style.opacity = 1;
+  wordsFrame.style.pointerEvents = 'auto';
+}
+window.addEventListener('message', e => {
+  if (e.data && e.data.type === 'words-closed') {        // the statements are back in the petal
+    wordsOpen = false;
+    wordsFrame.style.opacity = 0;
+    wordsFrame.style.pointerEvents = 'none';
+  }
+  if (e.data && e.data.type === 'history-closed') {      // the squares are back in the petal
+    historyOpen = false;
+    historyFrame.style.opacity = 0;
+    historyFrame.style.pointerEvents = 'none';
+  }
+});
+
+function goHome() {
+  const from = { ...view }, spin = { ...globeSpin }, t0 = performance.now(), dur = 900;
+  function step(now) {
+    const k = Math.min(1, (now - t0) / dur);
+    const e = 1 - Math.pow(1 - k, 3);       // "ease out": fast at first, slow at the end
+    globeSpin.lon = spin.lon * (1 - e);     // un-spin the globe on the way back
+    globeSpin.lat = spin.lat * (1 - e);
+    view.x = from.x + (home.x - from.x) * e;
+    view.y = from.y + (home.y - from.y) * e;
+    view.z = from.z + (home.z - from.z) * e;
+    if (k < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+canvas.addEventListener('dblclick', goHome);
+document.getElementById('resetBtn').addEventListener('click', goHome);
+
+// Switch pixel shape, and rebuild the background tile to match
+const shapeBtn = document.getElementById('shapeBtn');
+shapeBtn.addEventListener('click', () => {
+  pixelShape = pixelShape === 'square' ? 'circle' : 'square';
+  shapeBtn.textContent = `pixels: ${pixelShape === 'square' ? 'squares' : 'circles'}`;
+  updatePattern();
+});
+
+// Keyboard shortcuts:  + zoom in,  - zoom out,  0 reset
+addEventListener('keydown', e => {
+  if (e.key === '+' || e.key === '=') zoomAt(innerWidth / 2, innerHeight / 2, 1.25);
+  if (e.key === '-') zoomAt(innerWidth / 2, innerHeight / 2, 0.8);
+  if (e.key === '0') goHome();
+});
+</script>
+</body>
+</html>
