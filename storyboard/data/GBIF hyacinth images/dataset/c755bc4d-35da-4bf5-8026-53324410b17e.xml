@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="c755bc4d-35da-4bf5-8026-53324410b17e"  system="http://gbif.org" scope="system"
+xml:lang="pt">
+    <dataset>
+        <alternateIdentifier>10.15468/s8xuen</alternateIdentifier>
+        <alternateIdentifier>https://ipt.jbrj.gov.br/reflora/resource?r=eac_herbarium</alternateIdentifier>
+        <alternateIdentifier>c755bc4d-35da-4bf5-8026-53324410b17e</alternateIdentifier>
+        <alternateIdentifier>http://ipt.jbrj.gov.br/reflora/resource?r=eac_herbarium</alternateIdentifier>
+        <title>EAC herbarium - Universidade Federal do Ceará - Herbário Virtual REFLORA</title>
+        <creator>
+            <individualName>
+                <givenName>Maria Iracema</givenName>
+                <surName>Loiola</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Ceará</organizationName>
+            <positionName>Curadora</positionName>
+            <address>
+                <deliveryPoint>Universidade Federal do Ceará, Departamento de Biologia, Bloco 906, Campus do Pici</deliveryPoint>
+                <city>Fortaleza</city>
+                <administrativeArea>Ceará</administrativeArea>
+                <postalCode>60440-900</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>iloiola@ufc.br</electronicMailAddress>
+            <onlineUrl>http://www.botanica.org.br/buscar_herbario_pub.php?opcoes=sigla&amp;busca=eac&amp;result_por_pagi=5&amp;Buscar.x=0&amp;Buscar.y=0&amp;Buscar=Buscar</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sarah Sued Gomes de Souza</givenName>
+                <surName>Souza</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Ceará</organizationName>
+            <positionName>Técnica de Laboratório-Herbário</positionName>
+            <address>
+                <deliveryPoint>Bloco 906, Campus do Pici, Nºs/n - Bairro: Pici</deliveryPoint>
+                <city>Fortaleza</city>
+                <administrativeArea>Ceará</administrativeArea>
+                <postalCode>60440-900</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>herbarioeac@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.botanica.org.br/buscar_herbario_pub.php?opcoes=sigla&amp;busca=eac&amp;result_por_pagi=5&amp;Buscar.x=0&amp;Buscar.y=0&amp;Buscar=Buscar</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Hugo</givenName>
+                <surName>Nascimento</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Ceará</organizationName>
+            <positionName>Técnico</positionName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Maria Iracema</givenName>
+                <surName>Loiola</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Ceará</organizationName>
+            <positionName>Curadora</positionName>
+            <address>
+                <deliveryPoint>Universidade Federal do Ceará, Departamento de Biologia, Bloco 906, Campus do Pici</deliveryPoint>
+                <city>Fortaleza</city>
+                <administrativeArea>Ceará</administrativeArea>
+                <postalCode>60440-900</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>iloiola@ufc.br</electronicMailAddress>
+            <onlineUrl>http://www.botanica.org.br/buscar_herbario_pub.php?opcoes=sigla&amp;busca=eac&amp;result_por_pagi=5&amp;Buscar.x=0&amp;Buscar.y=0&amp;Buscar=Buscar</onlineUrl>
+        </metadataProvider>
+        <pubDate>
+                2026-11-01
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            <para>The Herbarium of the Federal University of Ceará was founded on March 15, 1939, by Professor Prisco Bezerra while he was still part of the faculty at the Ceará School of Agronomy. He was responsible for the initial collection of plant specimens from various regions and ecosystems, primarily within Ceará. Dedicated to improving teaching and research conditions, Dr. Prisco later became a Full Professor in the Department of Biology in 1975, transferring the herbarium to this department in 1978. Following his retirement, the Department of Biology honored the herbarium’s founder by renaming it the Prisco Bezerra Herbarium. In 1981, the herbarium was internationally registered under the acronym EAC in the Index Herbariorum. Since 2003, the EAC Herbarium has been officially recognized as a Trusted Repository for Genetic Heritage Components by the Brazilian Ministry of the Environment. It is the largest botanical collection in the state of Ceará and serves as a reference not only for the Northeast region but also for Brazil as a whole. Its primary mission is to represent the region’s plant diversity through dried specimens collected from various locations and vegetation types, especially within Ceará. Specimens resulting from taxonomic, ecological, phytosociological, and floristic studies provide valuable data to support conservation policies and the management of threatened species and protected areas. The herbarium facilities cover a total area of 300 m², with a climate-controlled collection space of 164.84 m², housing 120 individual steel cabinets. Additional facilities include rooms designated for (1) specimen sorting and drying, (2) decontamination, (3) cataloging, mounting, and taxonomic identification, (4) digitization, and a dedicated library.  Currently, the Prisco Bezerra Herbarium holds approximately 62,900 plant specimens, including a type collection of 196 specimens. Notably, the entire collection (100%) has been digitized, with 48,185 specimens photographed and available online through REFLORA and other platforms. Since 2018, the herbarium has also maintained its own website (https://herbario.ufc.br/), which provides historical insights, study updates, and ongoing projects. This platform serves as the primary outreach channel, continuously updated to extend accessibility beyond in-person visits. With over 80 years of history, the Prisco Bezerra Herbarium (EAC) has made significant contributions to the knowledge of Brazilian flora, particularly in Ceará.
+</para><para>
+#--------------------
+</para><para>
+O herbário da Universidade Federal do Ceará foi fundado pelo Professor Prisco Bezerra em 15 de março de 1939, quando este ainda integrava o corpo docente da Escola de Agronomia do Ceará. Ele foi responsável pelas coletas iniciais de amostras vegetais oriundas de diferentes regiões e ecossistemas principalmente no território cearense. Sempre empenhado com a melhoria das condições de ensino e pesquisa, Dr. Prisco, posteriormente, passou a ocupar o cargo de Professor Titular do Departamento de Biologia em 1975, realizando a transferência do herbário para o referido departamento no ano de 1978. Após a aposentadoria do Dr. Prisco, o Departamento de Biologia decidiu homenagear o fundador do herbário, que a partir de então, passou a ser denominado Herbário Prisco Bezerra. Em 1981, esse herbário foi registrado internacional sob o acrônimo EAC no Index Herbariorum. Desde 2003, o Herbário EAC está inserido entre as Instituições Credenciadas como Fiel Depositário de Amostras de Componentes do Patrimônio Genético, junto ao Ministério do Meio Ambiente. O Herbário Prisco Bezerra (EAC) é a maior coleção botânica do estado do Ceará, sendo considerada uma referência tanto na região Nordeste como em todo o país. Tem como principal finalidade representar a diversidade da flora regional, através de amostras desidratadas de espécimes vegetais procedentes de diferentes localidades e de tipos de vegetação ocorrentes principalmente no estado do Ceará. As amostras oriundas de estudos taxonômicos, ecológicos, fitossociológicos e florísticos, entre outros, nos diferentes ecossistemas, podem fornecer importantes informações para subsidiar ações políticas para o manejo de espécies ameaçadas e conservação de áreas. As instalações do Herbário EAC compreendem uma área total de 300m2. O acervo abrange uma área de 164,84m2 adequadamente climatizada, onde constam 120 armários de aço individuais. As demais instalações físicas consistem em salas destinadas a 1) triagem de material botânico e secagem; 2) descontaminação; 3) registro, montagem e identificação taxonômica, 4) informatização e ainda, uma biblioteca. O acervo do Herbário Prisco Bezerra é composto atualmente por aproximadamente 62.900 amostras de plantas e a coleção de tipos por 196 amostras. Vale ressaltar que todo o acervo (100%) está digitalizado e 48185 amostras estão fotografadas e disponíveis on-line no REFLORA e em outras plataforma. Desde 2018 contamos com o sitio online do próprio EAC (https://herbario.ufc.br/), no qual apresentamos informações sobre a trajetória do herbário. Esse é o principal canal de divulgação dos estudos e projetos provenientes da coleção, sendo atualizado constantemente para expandir as fronteiras dessa informação para além de visitação in loco. Acreditamos que nestes mais de 80 anos de história, o Herbário Prisco (EAC) vem contribuindo fortemente para o conhecimento da flora brasileira e em especial do Ceará.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.jbrj.gov.br/reflora/archive.do?r=eac_herbarium</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>A prioridade é o território cearense, mas temos coleções de vários estados brasileiro e até de outros países, como a Argentina</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-41.616</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-37.178</eastBoundingCoordinate>
+                    <northBoundingCoordinate>-2.767</northBoundingCoordinate>
+                    <southBoundingCoordinate>-7.885</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>monthly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Maria Iracema</givenName>
+                <surName>Loiola</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Ceará</organizationName>
+            <positionName>Curadora</positionName>
+            <address>
+                <deliveryPoint>Universidade Federal do Ceará, Departamento de Biologia, Bloco 906, Campus do Pici</deliveryPoint>
+                <city>Fortaleza</city>
+                <administrativeArea>Ceará</administrativeArea>
+                <postalCode>60440-900</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>iloiola@ufc.br</electronicMailAddress>
+            <onlineUrl>http://www.botanica.org.br/buscar_herbario_pub.php?opcoes=sigla&amp;busca=eac&amp;result_por_pagi=5&amp;Buscar.x=0&amp;Buscar.y=0&amp;Buscar=Buscar</onlineUrl>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Rafaela</givenName>
+                <surName>Forzza</surName>
+            </individualName>
+            <organizationName>Jardim Botânico do Rio de Janeiro</organizationName>
+            <positionName>Reflora coordinator</positionName>
+            <address>
+                <deliveryPoint>Rua Pacheco Leão 915</deliveryPoint>
+                <city>Rio de Janeiro</city>
+                <administrativeArea>RJ</administrativeArea>
+                <postalCode>22460-030</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>+552132042082</phone>
+            <electronicMailAddress>reflora@jbrj.gov.br</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Step description</para>
+                </description>
+            </methodStep>
+            <qualityControl>
+                <description>
+                    <para>Correction of geographical coordinates and standardization of names of collectors and determinator.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:56Z</dateStamp>
+                <citation>Loiola M I, Souza S S G D S, Nascimento H (2026). EAC herbarium - Universidade Federal do Ceará - Herbário Virtual REFLORA. Version 1.308. Instituto de Pesquisas Jardim Botanico do Rio de Janeiro. Occurrence dataset https://doi.org/10.15468/s8xuen accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>http://ipt.jbrj.gov.br/reflora/logo.do?r=eac_herbarium</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

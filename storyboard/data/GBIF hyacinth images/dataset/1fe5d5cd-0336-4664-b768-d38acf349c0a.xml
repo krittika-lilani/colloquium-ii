@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="1fe5d5cd-0336-4664-b768-d38acf349c0a"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/ighftu</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/iavh/resource?r=herbario_instituto_humboldt</alternateIdentifier>
+        <alternateIdentifier>doi:10.15472/lup6es</alternateIdentifier>
+        <alternateIdentifier>doi:10.15472/j8284t</alternateIdentifier>
+        <alternateIdentifier>10.15472/j8284t</alternateIdentifier>
+        <alternateIdentifier>10.15472/j8284t</alternateIdentifier>
+        <alternateIdentifier>10.15472/lup6es</alternateIdentifier>
+        <alternateIdentifier>10.15472/lup6es</alternateIdentifier>
+        <alternateIdentifier>10.15468/xrapr6</alternateIdentifier>
+        <alternateIdentifier>http://ipt.biodiversidad.co/iavh/resource?r=herbario_instituto_humboldt</alternateIdentifier>
+        <alternateIdentifier>http://data.biodiversidad.co/iavh/resource.do?r=herbario_instituto_humboldt</alternateIdentifier>
+        <alternateIdentifier>http://ipt.sibcolombia.net/iavh/resource.do?r=herbario_instituto_humboldt</alternateIdentifier>
+        <alternateIdentifier>1fe5d5cd-0336-4664-b768-d38acf349c0a</alternateIdentifier>
+        <alternateIdentifier>14430</alternateIdentifier>
+        <title>Colección Herbario Federico Medem Bogotá - FMB</title>
+        <creator>
+            <individualName>
+                <givenName>Kevin G.</givenName>
+                <surName>Borja-Acosta</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Curador de datos colecciones biológicas</positionName>
+            <address>
+                <deliveryPoint>Claustro de San Agustín</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57 8 7320791</phone>
+            <electronicMailAddress>kborja@humboldt.org.co</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Amalia</givenName>
+                <surName>Díaz</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Líder de colecciones botánicas</positionName>
+            <address>
+                <deliveryPoint>Claustro de San Agustín</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57 8 7320791</phone>
+            <electronicMailAddress>cdiaz@humboldt.org.co</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Aura Eugenia</givenName>
+                <surName>Robles</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Auxiliar de colecciones</positionName>
+            <address>
+                <deliveryPoint>Claustro de San Agustín</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <postalCode>57</postalCode>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57 8 7320791</phone>
+            <electronicMailAddress>aerobles@humboldt.org.co</electronicMailAddress>
+            <role>PROCESSOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Alba Janeth</givenName>
+                <surName>Robles</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Auxiliar de colecciones</positionName>
+            <address>
+                <deliveryPoint>Claustro de San Agustín</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <postalCode>57</postalCode>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57 8 7320791</phone>
+            <electronicMailAddress>ajrobles@humboldt.org.co</electronicMailAddress>
+            <role>PROCESSOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Sandra</givenName>
+                <surName>Urbano</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigadora</positionName>
+            <address>
+                <deliveryPoint>Claustro de San Agustín</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57 8 7320791</phone>
+            <electronicMailAddress>surbano@humboldt.org.co</electronicMailAddress>
+            <role>PROCESSOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Daniel</givenName>
+                <surName>Nossa Silva</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Curador herbario</positionName>
+            <address>
+                <deliveryPoint>Claustro de San Agustín</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57 8 7320791</phone>
+            <electronicMailAddress>dnossa@humboldt.org.co</electronicMailAddress>
+            <role>CURATOR</role>
+        </associatedParty>
+        <pubDate>
+                2025-11-12
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>El Herbario Federico Medem Bogotá (FMB), del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt, fue creado en 1971 por el desaparecido Instituto Nacional de Recursos Naturales INDERENA y durante 24 años su sede principal fue Bogotá. En 1995 fue transferido al Instituto Humboldt y desde ese año la colección reposa en el municipio de Villa de Leyva, Boyacá. Actualmente, en el herbario FMB se encuentra cerca del 40% de la flora de Colombia, representada en especímenes de todas las regiones del país, con un especial énfasis en áreas protegidas y ecosistemas estratégicos como el bosque seco tropical y páramos. Además del enriquecimiento en términos de especímenes, el herbario, en sus 27 años como parte del Instituto Humboldt, ha alcanzado un nivel de madurez que le permite y le exige no sólo ser un repositorio del Inventario Nacional de la Biodiversidad, sino también generar información y conocimiento que aporten a la solución de necesidades y retos ambientales del país. Dicho esto, el herbario FMB busca posicionarse una colección abierta a todos los interesados en plantas y su información derivada, en temas diversos que incluyen pero no están limitados a taxonomía, dinámicas de bosques, usos, artes plásticas, educación, entre otros</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Herbario</keyword>
+            <keyword>Cycadophyta</keyword>
+            <keyword>Gnetophyta</keyword>
+            <keyword>Colombia</keyword>
+            <keyword>plantas vasculares</keyword>
+            <keyword>Pinophyta</keyword>
+            <keyword>Lycopodiophyta</keyword>
+            <keyword>Plantae</keyword>
+            <keyword>Rubiaceae.</keyword>
+            <keyword>tipos</keyword>
+            <keyword>Pteridophyta</keyword>
+            <keyword>Bosque seco tropical</keyword>
+            <keyword>Melastomataceae</keyword>
+            <keyword>Flora</keyword>
+            <keyword>Magnoliophyta</keyword>
+            <keyword>FMB</keyword>
+            <keyword>Parque Nacionales Naturales</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://ipt.biodiversidad.co/iavh/resource.do?r=herbario_instituto_humboldt</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/iavh/archive.do?r=herbario_instituto_humboldt</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Los especímenes botánicos que se encuentran depositados en el Herbario Federico Medem Bogotá (FMB), provienen de todo Colombia a nivel continental, con especial énfasis en la región Andina. La clasificación departamental y municipal sigue la clasificación del DANE a enero de 2022</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-81.753</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-67.668</eastBoundingCoordinate>
+                    <northBoundingCoordinate>13.392</northBoundingCoordinate>
+                    <southBoundingCoordinate>-5.98</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1916-04-04
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2023-07-06
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>El herbario FMB está conformado por colecciones de plantas vasculares (helechos, pinos, plantas con flores) que actualmente suman 114088 especímenes sistematizados que representan 2565 géneros y 12323 especies; las familias mejor representadas en el herbario corresponden a Rubiaceae, Melastomateceae, Asteraceae, Fabaceae y Poaceae. La clasificación para la organización de la colección de Angiospermas se basa en Cronquist (1981), Gimnospermas en Kubitzki (1990) y Pteridofitos en Tryon y Tryon (1985). La colección cuenta con 226 ejemplares tipo, que representan 113 especies, 18 subespecies, 4 variedades y 3 híbridos.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Magnoliophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Pinophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Cycadophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Gnetophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Pteridophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Lycopodiophyta</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>El propósito del herbario FMB consiste no sólo ser un repositorio del Inventario Nacional de la Biodiversidad, sino también generar información y conocimiento que aporten a la solución de necesidades y retos ambientales del país. Dicho esto, el herbario FMB busca posicionarse como una colección abierta a todos los interesados en plantas y su información derivada, en temas diversos que incluyen pero no están limitados a taxonomía, dinámicas de bosques, usos, artes plásticas, educación, entre otros.</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Amalia</givenName>
+                <surName>Díaz</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Líder de colecciones botánicas</positionName>
+            <address>
+                <deliveryPoint>Claustro de San Agustín</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57 8 7320791</phone>
+            <electronicMailAddress>cdiaz@humboldt.org.co</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>1) transcripción de la información proveniente de los especímenes testigo en Hoja de Excel (Archivo de Migración), 2) validación de información geográfica de registros, 3) verificación de número de ejemplares por registro e identificación taxonómica hasta el nivel más detallado posible, 4) ingreso de nuevos Números de Catálogo directamente en el Archivo de Migración, 5) migración de registros desde Archivo de Migración a Specify y generación de archivo Darwin Core.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>A nivel general, el herbario FMB tiene un cubrimiento de toda el área continental de Colombia. De manera más específica, los especímenes depositados tienen énfasis en la región Andina.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Los ejemplares que son ingresados al herbario FMB siguen los siguientes procedimientos: 
+1. Recolecta en campo de material fértil, bajo estándares establecidos por la colección y con información asociada en libretas o formatos de campo. 
+2. Secado: Durante 10 horas a 80 °C en horno botánico en las instalaciones del herbario.
+3. Etiquetado: Se etiquetan los ejemplares con base a las libretas o formatos de campo con los que ingresa la muestra.
+4. Montaje en cartulinas con base en los estándares establecidos en el protocolo de manejo de colecciones botánicas.
+5. Catalogación: Asignación de un número único y consecutivo para cada ejemplar de herbario.
+6. Asignación de códigos bidimensionales que contienen toda la información del especímen.
+7. Sistematización: Ingreso de información del espécimen en la plataforma Specify.
+8. Digitalización: El espécimen es fotografiado en una cámara de luz, de acuerdo a estándares internacionales.
+9. Publicación de la información: Es puesta al público en plataformas como SIB-Colombia, GBIF y Ceiba.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Los especímenes deben estar fértiles, es decir con flores y/o frutos, debidamente secos, prensados y etiquetados. La información mínima asociada a los especímenes incluye: localidad (departamento, municipio, nombre o descripción de la localidad específica, coordenadas geográficas), fecha de la colecta, nombres completos de colectores, número de colector y descripción básica de la planta y el lugar. El proceso de identificación taxonómica es realizado solamente por botánicos y taxónomos expertos en los diferentes grupos de plantas vasculares.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project >
+                <title>Herbario Federico Medem Bogotá (FMB)</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Amalia</givenName>
+                    <surName>Díaz</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>Instituto Alexander von Humboldt</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Colombia</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>Flora de Colombia</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:11Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/ighftu">Borja-Acosta K G, Díaz A (2025). Colección Herbario Federico Medem Bogotá - FMB. Version 32.4. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt. Occurrence dataset https://doi.org/10.15472/ighftu accessed via GBIF.org on 2026-12-02.</citation>
+                <physical>
+                    <objectName>Colección Herbario Federico Medem Bogotá - FMB</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>txt</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://i2d.humboldt.org.co/ceiba/resource.do?r=herbario_instituto_humboldt</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>página web</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>html</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://colecciones.humboldt.org.co/herbario/</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>https://ipt.biodiversidad.co/iavh/logo.do?r=herbario_instituto_humboldt</resourceLogoUrl>
+                <collection>
+                    <parentCollectionIdentifier>IAvH</parentCollectionIdentifier>
+                    <collectionIdentifier>FMB</collectionIdentifier>
+                    <collectionName>Herbario Federico Meden Bogotá</collectionName>
+                </collection>
+                <specimenPreservationMethod>DRIED_AND_PRESSED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

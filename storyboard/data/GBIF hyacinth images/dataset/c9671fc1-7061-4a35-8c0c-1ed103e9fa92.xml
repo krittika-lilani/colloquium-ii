@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="c9671fc1-7061-4a35-8c0c-1ed103e9fa92"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/g9zcf8</alternateIdentifier>
+        <alternateIdentifier>https://cloud.gbif.org/asia/resource?r=florapurbamedinipur</alternateIdentifier>
+        <title>Floral Diversity of the various wetlands and its associated area of Purba Medinipur, West Bengal, January 2021.</title>
+        <creator>
+            <individualName>
+                <givenName>Swapna</givenName>
+                <surName>Biswas</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Section In charge, Flora</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>biswas.swaapna@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Anupam</givenName>
+                <surName>Khan</surName>
+            </individualName>
+            <organizationName>West Bengal Forest Department</organizationName>
+            <positionName>DFO</positionName>
+            <address>
+                <administrativeArea>West Bengal</administrativeArea>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>anupamwbfs@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0005-2830-1862</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Balaram</givenName>
+                <surName>Panja</surName>
+            </individualName>
+            <organizationName>West Bengal Forest Department</organizationName>
+            <positionName>ADFO</positionName>
+            <address>
+                <administrativeArea>West Bengal</administrativeArea>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>balarampanja@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0004-1095-8869</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Samik</givenName>
+                <surName>Jana</surName>
+            </individualName>
+            <organizationName>West Bengal Forest Department</organizationName>
+            <positionName>Range Officer</positionName>
+            <address>
+                <administrativeArea>West Bengal</administrativeArea>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>samikjanaofficial@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0001-2281-9733</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Anushka</givenName>
+                <surName>Chakraborty</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research associate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Nivedita</givenName>
+                <surName>Sengupta</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Intern</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>niveditasngpta.ns@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0003-1085-7385</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Tarak</givenName>
+                <surName>Samanta</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Associate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>taraksamanta995@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-6809-0549</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Arjan</givenName>
+                <surName>Basu Roy</surName>
+            </individualName>
+            <organizationName>Nature Mate-Nature Club</organizationName>
+            <positionName>Secretary</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <phone>98743 57414</phone>
+            <electronicMailAddress>basuroyarjan@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-9872-3562</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lina</givenName>
+                <surName>Chatterjee</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Associate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>lina.linachatterjee@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-5626-5046</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Vijay</givenName>
+                <surName>Barve</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Advisor</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>vijay.barve@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-4852-2567</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Lina</givenName>
+                <surName>Chatterjee</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Associate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>lina.linachatterjee@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-5626-5046</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Nivedita</givenName>
+                <surName>Sengupta</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Intern</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>niveditasngpta.ns@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0003-1085-7385</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Vijay</givenName>
+                <surName>Barve</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Advisor</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>vijay.barve@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-4852-2567</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Nivedita</givenName>
+                <surName>Sengupta</surName>
+            </individualName>
+            <electronicMailAddress>niveditasngpta.ns@gmail.com</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2023-07-28
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            The Nature Mates Nature Club has released a dataset entitled &amp;#34;Floral Diversity of the various wetlands and its associated area of Purba Medinipur, West Bengal, January 2021.&amp;#34; 
+The Purba Medinipur district&amp;#39;s Kanai Chatta, Haripur, Shyam Rai, Jhaugerya, Nature Trail Park, Nijkashba, and Bajkul Forest Office are included in this dataset.
+Eastern coastal plains and the lower Indo-Gangetic Plain both include the Purba Medinipur district. The district&amp;#39;s topography may be broken down into two distinct regions: the nearly flat plains on the west, east, and north, and the coastal plains on the south. Alluvium, which is made up of younger and coastal alluvial, is what generated the enormous stretch of land. The district&amp;#39;s elevation is about 10 meters above mean sea level. Along its southern and south-eastern borders, the district has a 65.5 km long coastline.
+
+This dataset includes wetlands, coastal areas, and other types of habitats.
+A list of all the plants identified during a biodiversity survey carried out in January 2021 is included in the dataset.
+Species or genus-level identifications have been made for every species. There are 271 plant species total, with records of them in 80 different families and 36 different orders.
+We appreciate the opportunity to work and the support of the forest department.
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://www.naturematesindia.org/</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://cloud.gbif.org/asia/archive.do?r=florapurbamedinipur</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Kanai Chatta, Haripur, Shyam Rai, Jhaugherya, Nature Trail Park, Nijkashba, Bajkul Forest Office which lies in Purba Medinipur district.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>87.231</westBoundingCoordinate>
+                    <eastBoundingCoordinate>88.094</eastBoundingCoordinate>
+                    <northBoundingCoordinate>22.746</northBoundingCoordinate>
+                    <southBoundingCoordinate>21.514</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2021-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2021-01-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Species or genus-level identifications have been made for every species. There are 271 plant species total, with records of them in 80 different families and 36 different orders</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                    <commonName>Plant</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>To study the floral diversity around the various bird habitats of Purba medinipur</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>notPlanned</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Arjan</givenName>
+                <surName>Basu Roy</surName>
+            </individualName>
+            <organizationName>Nature Mate-Nature Club</organizationName>
+            <positionName>Secretary</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <phone>98743 57414</phone>
+            <electronicMailAddress>basuroyarjan@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-9872-3562</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Lina</givenName>
+                <surName>Chatterjee</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Associate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>lina.linachatterjee@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-5626-5046</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Direct observation,Field notes,Photography</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>This dataset covers the areas Kanai Chatta,Haripur, Shyam Rai, Jhaugerya,  Nature Trail Park, Nijkashba, Bajkul Forest Office which lies in Purba Medinipur district.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Random Sampling
+
+
+The equipment used in this study includes the binocular Olympus (10*50 DPS I) and the Nikon Coolpix P900, P600, and B600. The data that was observed was documented in the field notebook.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:57Z</dateStamp>
+                <citation>Biswas S, Khan A, Panja B, Jana S, Chakraborty A, Sengupta N, Samanta T, Basu Roy A, Chatterjee L, Barve V (2023). Floral Diversity of the various wetlands and its associated area of Purba Medinipur, West Bengal, January 2021.. Nature Mates-Nature Club. Occurrence dataset https://doi.org/10.15468/g9zcf8 accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Krishen, P. (2006). Trees of Delhi: A Field Guide. India: Dorling Kindersley (India).</citation>
+                <citation>Krishen, P. (2013). Jungle Trees of Central India: A Field Guide for Tree Spotters. India: Penguin Books.</citation>
+                <citation>https://naturematesindia.org/product/common-mangroves-of-sundarban/</citation>
+                </bibliography>
+                <resourceLogoUrl>https://cloud.gbif.org/asia/logo.do?r=florapurbamedinipur</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

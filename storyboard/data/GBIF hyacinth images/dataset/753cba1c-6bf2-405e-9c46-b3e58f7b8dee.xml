@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="753cba1c-6bf2-405e-9c46-b3e58f7b8dee"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/hznsw3</alternateIdentifier>
+        <alternateIdentifier>https://ipt.sanbi.org.za/iptsanparks/resource?r=skukuzaherbariumdata</alternateIdentifier>
+        <alternateIdentifier>753cba1c-6bf2-405e-9c46-b3e58f7b8dee</alternateIdentifier>
+        <title>SANParks Herbarium Data for the Skukuza Herbarium</title>
+        <creator>
+            <individualName>
+                <givenName>Judith</givenName>
+                <surName>Botha</surName>
+            </individualName>
+            <organizationName>Scientific Services</organizationName>
+            <positionName>Science Manager</positionName>
+            <address>
+                <deliveryPoint>Scientific Services</deliveryPoint>
+                <city>Skukuza</city>
+                <administrativeArea>Mpumalanga</administrativeArea>
+                <postalCode>1350</postalCode>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <phone>0137354309</phone>
+            <electronicMailAddress>Judith.botha@sanparks.org</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Nikisha</givenName>
+                <surName>Singh</surName>
+            </individualName>
+            <organizationName>SANParks</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>Scientific Services</deliveryPoint>
+                <city>Skukuza</city>
+                <administrativeArea>Mpumulanga</administrativeArea>
+                <postalCode>1350</postalCode>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <phone>0137354140</phone>
+            <electronicMailAddress>Nikisha.Singh@sanparks.org</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Nikisha</givenName>
+                <surName>Singh</surName>
+            </individualName>
+            <organizationName>SANParks</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>Scientific Services</deliveryPoint>
+                <city>Skukuza</city>
+                <administrativeArea>Mpumalanga</administrativeArea>
+                <postalCode>1350</postalCode>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <phone>0137354140</phone>
+            <electronicMailAddress>nikisha.singh@sanparks.org</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Judith</givenName>
+                <surName>Botha</surName>
+            </individualName>
+            <organizationName>Scientific Services</organizationName>
+            <positionName>Senior Manager</positionName>
+            <address>
+                <deliveryPoint>Scientific Services</deliveryPoint>
+                <city>Skukuza</city>
+                <administrativeArea>Mpumalanga</administrativeArea>
+                <postalCode>1350</postalCode>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <phone>0137354309</phone>
+            <electronicMailAddress>Judith.botha@sanparks.org</electronicMailAddress>
+            <role>POINT_OF_CONTACT</role>
+        </associatedParty>
+        <pubDate>
+                2025-06-08
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset is a record of the herbarium data held by South African National Parks. The herbarium voucher specimens currently reside at the Skukuza Herbarium, Scientific Services, which was established in the 1950s. The specimens are representative of the plant species that occur in the various regions in the Kruger National Park.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>herbarium</keyword>
+            <keyword>plant</keyword>
+            <keyword>specimen</keyword>
+            <keyword>SANParks</keyword>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>herbarium</keyword>
+            <keyword>plant</keyword>
+            <keyword>specimen</keyword>
+            <keyword>SANParks</keyword>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.sanbi.org.za/iptsanparks/archive.do?r=skukuzaherbariumdata</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Specimens collected in various parts of the Kruger National Park.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Nikisha</givenName>
+                <surName>Singh</surName>
+            </individualName>
+            <organizationName>SANParks</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>Scientific Services</deliveryPoint>
+                <city>Skukuza</city>
+                <administrativeArea>Mpumalanga</administrativeArea>
+                <postalCode>1350</postalCode>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <phone>0137354140</phone>
+            <electronicMailAddress>Nikisha.Singh@sanparks.org</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>N/A</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Various areas within the Kruger National Park.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Representative plant specimens collected in the field (including fruit, seeds and flowers were available). Plant specimens go through a serious of other procedures including drying, mounting and labelling, once collected. Once the final mounted specimen is complete, it is deposited in the herbarium as a voucher specimen.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Taxonomic updates are done when required.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project >
+                <title>SANParks Herbarium Data for the Skukuza Herbarium</title>
+                <abstract>
+                    <para>This dataset is a record of the herbarium data held by South African National Parks. The herbarium voucher specimens currently reside at the Skukuza Herbarium, Scientific Services, which was established in the 1950s. The specimens are representative of the plant species that occur in the various regions in the Kruger National Park. The original collection initially started off with ~4 000 specimens that were collected by Mr H. P. Schijff and now constitutes close to 16 000 specimen records.</para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:29Z</dateStamp>
+                <citation>Botha J, Singh N (2025). SANParks Herbarium Data for the Skukuza Herbarium. Version 1.4. South African National Parks. Occurrence dataset https://doi.org/10.15468/hznsw3 accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

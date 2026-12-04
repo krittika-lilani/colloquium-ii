@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="b54a3b16-b648-41ab-bd6f-d3881895daac"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/dk5gko</alternateIdentifier>
+        <alternateIdentifier>b54a3b16-b648-41ab-bd6f-d3881895daac</alternateIdentifier>
+        <alternateIdentifier>http://www.gbifchina.org:8080/gbifcas/resource.do?r=ibk_data</alternateIdentifier>
+        <title>Plant Specimen from Herbarium (IBK) in China, Guangxi Institute of Botany, Chinese Academy of Sciences</title>
+        <creator>
+            <individualName>
+                <givenName>Yan</givenName>
+                <surName>Liu</surName>
+            </individualName>
+            <organizationName>Guangxi Institute of Botany, Chinese Academy of Sciences</organizationName>
+            <positionName>Director</positionName>
+            <address>
+                <deliveryPoint>Yanshan</deliveryPoint>
+                <city>Guilin</city>
+                <administrativeArea>Guangxi</administrativeArea>
+                <postalCode>541006</postalCode>
+                <country>CHINA</country>
+            </address>
+            <phone>0773-3550090</phone>
+            <electronicMailAddress>gxibly@163.com</electronicMailAddress>
+            <onlineUrl>http://www.gxib.cn/content/?369.html</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Zheping</givenName>
+                <surName>xu</surName>
+            </individualName>
+            <organizationName>Institute of Botany, Chinese Academy of Sciences</organizationName>
+            <positionName>Engineer</positionName>
+            <address>
+                <deliveryPoint>No. 20, Nanxincun, Xiangshan, Haidian District</deliveryPoint>
+                <city>Beijing</city>
+                <administrativeArea>Beijing</administrativeArea>
+                <postalCode>100093</postalCode>
+            </address>
+            <phone>86-10-62836847</phone>
+            <electronicMailAddress>xuzp@ibcas.ac.cn</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2019-09-19
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            some Plant Specimen in  China from IBK Herbarium
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://orphans.gbif.org/e760dc6f-dd68-474d-ab41-bd3588571793/b54a3b16-b648-41ab-bd6f-d3881895daac.124.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Yan</givenName>
+                <surName>Liu</surName>
+            </individualName>
+            <organizationName>Guangxi Institute of Botany, Chinese Academy of Sciences</organizationName>
+            <positionName>Director</positionName>
+            <address>
+                <deliveryPoint>Yanshan</deliveryPoint>
+                <city>Guilin</city>
+                <administrativeArea>Guangxi</administrativeArea>
+                <postalCode>541006</postalCode>
+                <country>CHINA</country>
+            </address>
+            <phone>0773-3550090</phone>
+            <electronicMailAddress>gxibly@163.com</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:22Z</dateStamp>
+                <citation>Liu Y, xu Z (2019). Plant Specimen from Herbarium (IBK) in China, Guangxi Institute of Botany, Chinese Academy of Sciences. Chinese Academy of Sciences (CAS). Occurrence dataset https://doi.org/10.15468/dk5gko accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>http://www.gbifchina.org:8080/gbifcas/logo.do?r=ibk_data</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="202cdfcf-0eac-4696-9e48-4797c562ff41"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/83cb4a</alternateIdentifier>
+        <alternateIdentifier>https://gbif.laji.fi/archive/HR.168</alternateIdentifier>
+        <alternateIdentifier>https://https://gbif.laji.fi/archive/HR.168</alternateIdentifier>
+        <alternateIdentifier>202cdfcf-0eac-4696-9e48-4797c562ff41</alternateIdentifier>
+        <alternateIdentifier>http://tun.fi/HR.168</alternateIdentifier>
+        <title>Vascular Plant Herbarium (H): Herbarium Generale</title>
+        <creator>
+            <organizationName>Finnish Museum of Natural History</organizationName>
+        </creator>
+        <pubDate>
+                2026-11-15
+        </pubDate>
+        <language>en</language>
+        <abstract>
+            <para>Vascular plant collections of the Botanical Museum, University of Helsinki (H): General herbarium (areas outside Finland, Russian Fennoscandia and Nordic Countries)</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tun.fi/HR.168</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://gbif.laji.fi/archive/HR.168</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Worldwide except for Finland, Russian Fennoscandia, Denmark, Iceland, Norway (incl. Svalbard), Sweden</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-171.0833</westBoundingCoordinate>
+                    <eastBoundingCoordinate>160</eastBoundingCoordinate>
+                    <northBoundingCoordinate>74.0167</northBoundingCoordinate>
+                    <southBoundingCoordinate>-34.3568</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1780-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2026-08-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Animalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Chromista</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <contact>
+            <individualName>
+                <givenName>Henry</givenName>
+                <surName>Väre</surName>
+            </individualName>
+            <electronicMailAddress>henry.vare@helsinki.fi</electronicMailAddress>
+        </contact>
+        <contact>
+            <organizationName>FinBIF</organizationName>
+            <electronicMailAddress>helpdesk@laji.fi</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:03Z</dateStamp>
+                <citation>Finnish Museum of Natural History -  Botany and Mycology Unit (2026). Vascular Plant Herbarium (H): Herbarium Generale. Version 20261115. Occurrence dataset https://doi.org/10.15468/83cb4a accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>https://www.helsinki.fi/assets/drupal/media-image/LUOMUS_musta.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

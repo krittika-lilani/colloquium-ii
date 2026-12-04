@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="f11b55db-cf5d-484a-9acd-55e064e437fb"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/xzls5x</alternateIdentifier>
+        <alternateIdentifier>f11b55db-cf5d-484a-9acd-55e064e437fb</alternateIdentifier>
+        <alternateIdentifier>http://ipt.biodiversidad.co/iavh/resource?r=tejidos_zapatosa_faunaflora_2015</alternateIdentifier>
+        <title>Tejidos colectados en la ventana de biodiversidad del Complejo Cenagoso de Zapatosa, Municipio de Chimichagua, Cesar, Colombia.</title>
+        <creator>
+            <individualName>
+                <givenName>Germán</givenName>
+                <surName>Galvis</surName>
+            </individualName>
+            <organizationName>Fundación Fluvialia</organizationName>
+            <positionName>Contratista</positionName>
+            <address>
+                <deliveryPoint>Carrera 54 # 58-28 D8 apto 402</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3118828912</phone>
+            <electronicMailAddress>ggal42@yahoo.es</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>German</givenName>
+                <surName>Galvis</surName>
+            </individualName>
+            <organizationName>Fundación Fluvialia</organizationName>
+            <positionName>Contratista</positionName>
+            <address>
+                <deliveryPoint>Carrera 54 # 58-28 D8 apto 402</deliveryPoint>
+                <city>Bogotá, D.C</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3118828912</phone>
+            <electronicMailAddress>ggal42@yahoo.es</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>Infraestructura Institucional de Datos</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander Von Humboldt</organizationName>
+            <address>
+                <deliveryPoint>Calle 28A No. 15-09</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>i2d@humboldt.org.co</electronicMailAddress>
+            <onlineUrl>http://www.humboldt.org.co</onlineUrl>
+            <role>CUSTODIAN_STEWARD</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Luis Andrés</givenName>
+                <surName>Morelo</surName>
+            </individualName>
+            <organizationName>Universidad de Córdoba</organizationName>
+            <positionName>Autor</positionName>
+            <address>
+                <deliveryPoint>Carrera 6 No. 76-103</deliveryPoint>
+                <city>Montería</city>
+                <administrativeArea>Córdoba</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Juan Emiro</givenName>
+                <surName>Carvajal Cogollo</surName>
+            </individualName>
+            <organizationName>Universidad Nacional de Colombia</organizationName>
+            <positionName>Autor</positionName>
+            <address>
+                <deliveryPoint>Carrera 45 Calle 30</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Magaly</givenName>
+                <surName>Ardila</surName>
+            </individualName>
+            <organizationName>Fundación Fluvialia</organizationName>
+            <positionName>Autor</positionName>
+            <address>
+                <deliveryPoint>Carrera 1b # 26a-21</deliveryPoint>
+                <city>Santa Marta</city>
+                <administrativeArea>Magdalena</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Hugo</givenName>
+                <surName>Mantilla Meluk</surName>
+            </individualName>
+            <organizationName>Universidad del Quindío</organizationName>
+            <positionName>Autor</positionName>
+            <address>
+                <deliveryPoint>Carrera 15 Calle 12 Norte</deliveryPoint>
+                <city>Armenia</city>
+                <administrativeArea>Quindío</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <pubDate>
+                2017-02-09
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            I2D-BIO_2015_IN045. 
+
+Conjunto de datos de tejidos de flora y fauna (plantas, peces, anfibios y reptiles, aves y mamíferos) de la zona de Chimichagua Cesar, Complejo Cenagoso de Zapatosa, consta de 314 registros en total, dentro del estudio: Contexto Biótico y Socio-económico de la parte norte de la Ciénaga de Zapatosa.
+        </abstract>
+        <keywordSet>
+            <keyword>Chimichagua</keyword>
+            <keyword>tejidos animales</keyword>
+            <keyword>Zapatosa</keyword>
+            <keyword>tejidos vegetales</keyword>
+            <keywordThesaurus>N/A</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>Asociados a esta base de datos existe un registro fotográfico de las especies.</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://ipt.biodiversidad.co/iavh/resource.do?r=tejidos_zapatosa_faunaflora_2015</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">http://ipt.biodiversidad.co/iavh/archive.do?r=tejidos_zapatosa_faunaflora_2015</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El conjunto lagunar de Zapatosa, está compuesto por varias ciénagas intercomunicadas: Candelaria, Zapatosa, Saloa, Santo Domingo, Gramalito, etc., y constituye lo que en la literatura geográfica se denomina ría interna o mouth bay. Durante la última glaciación, al descender el nivel del mar hasta 120 metros, los grandes ríos, buscando un nuevo perfil de equilibrio, erosionaron sus propios sedimentos, lo mismo hicieron sus afluentes, en este caso el río cesar</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-73.95</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-73.65</eastBoundingCoordinate>
+                    <northBoundingCoordinate>9.35</northBoundingCoordinate>
+                    <southBoundingCoordinate>8.91</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2015-03-03
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2015-06-05
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Conjunto de datos de tejidos de flora y fauna (plantas, peces, anfibios y reptiles, aves y mamíferos) de la zona de Chimichagua Cesar, Complejo Cenagoso de Zapatosa, consta de 314 registros en total, dentro del estudio: Contexto Biótico y Socio-económico de la parte norte de la Ciénaga de Zapatosa</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Actinopterygii</taxonRankValue>
+                    <commonName>Peces</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Amphibia</taxonRankValue>
+                    <commonName>Anfibios</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Reptilia</taxonRankValue>
+                    <commonName>Reptiles</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Aves</taxonRankValue>
+                    <commonName>Aves</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Mammalia</taxonRankValue>
+                    <commonName>Mamíferos</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>Aunar esfuerzos técnicos y administrativos para caracterizar y describir los Objetos de Conservación de grano fino en la escala 1:25.000 que fueron priorizados a partir de la escala 1:100.000, grano grueso y otros emergentes y, definir lineamientos de manejo, así como los actores de conservación para el área de trabajo establecida en la ventana de trabajo del municipio de Ciénaga de Zapatosa - Cesar, del Proyecto “Planeación ambiental para la conservación de la biodiversidad en las áreas operativas de Ecopetrol” N° 5211478 (IAvH 12-067), suscrito entre Ecopetrol y el Instituto Humboldt.</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Germán</givenName>
+                <surName>Corzo</surName>
+            </individualName>
+            <organizationName>Instituto de Investigaciones Biológicas Alexander von Humboldt</organizationName>
+            <positionName>Supervisor</positionName>
+            <address>
+                <deliveryPoint>Calle 28 # 15-09</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Peces:
+A algunos ejemplares medidos o a especies importantes, se les tomó muestra de tejido. 
+Se elegió entre dos métodos, el primero es cortar parte de aleta pélvica derecha (al menos un 10 % de acuerdo al tamaño del ejemplar), el segundo es hacer un corte del musculo posterior dorsal (1 cm2 aproximadamente); cualquiera que sea la muestra extraída, fue preservada en alcohol absoluto (al 98 %) en viales con tapa removible de rosca y en la nevera. Los viales se marcaron con marcador permanente sharpie, en la tapa y el tubo.
+El ejemplar al que se le realizó la extracción de tejido, fue preservado en formol al 10 % y etiquetado con el mismo código de la especie (ID del individuo), de manera que se pueda relacionar claramente con ella, para posteriormente realizar la determinación taxonómica adecuada</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Anfibios:
+A todos los ejemplares capturados y sacrificados, previo a su preservación para el museo, se les tomó muestras de tejido con fines moleculares. Las muestras fueron guardadas y conservadas en el buffer  junto con el número de campo. Después de la extracción del tejido, el ejemplar fue preservado y etiquetado de manera que se pueda relacionar claramente con la muestra de tejido.
+
+Para el caso de Anfibios se tomarán muestras de hígado, pata o cola.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Reptiles:
+A todos los ejemplares capturados y sacrificados, previo a su preservación para el museo, se les tomó muestras de tejido con fines moleculares. Las muestras fueron guardadas y conservadas en el buffer  junto con el número de campo. Después de la extracción del tejido, el ejemplar fue preservado y etiquetado de manera que se pueda relacionar claramente con la muestra de tejido.
+
+Para el caso de reptiles se tomarán muestras de hígado, pata o cola.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Aves:
+A todos los ejemplares capturados y sacrificados, previo a su preservación para el museo, se les tomó muestras de tejido con fines moleculares. Las muestras fueron guardadas y conservadas en el buffer  junto con el número de campo. Después de la extracción del tejido, el ejemplar fue preservado y etiquetado de manera que se pueda relacionar claramente con la muestra de tejido.
+
+Para el caso de Aves se tomarán muestras de hígado, pata o cola.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Mamíferos:
+A todos los ejemplares capturados y sacrificados, previo a su preservación para el museo, se les tomó muestras de tejido con fines moleculares. Las muestras fueron guardadas y conservadas en el buffer  junto con el número de campo. Después de la extracción del tejido, el ejemplar fue preservado y etiquetado de manera que se pueda relacionar claramente con la muestra de tejido.
+
+Para el caso de Mamíferos se tomarán muestras de hígado, pata o cola.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El conjunto cenagoso de Zapatosa es el de mayor extensión en el Plano Inundable del Bajo Magdalena y contiene el cuerpo de agua dulce más grande del país. Es el principal cuerpo de agua de la ecoregión, presenta una extensión media de 36.000 has, con incremento hasta de 14.500 has, en época de máxima inundación, una profundidad promedio de 3 metros con fondo fangoso y algunos bancos de cascajo (presenta numerosas islas de los cuales se destacan: Barrancones, Grande, Las Negritas, Palomino y Punta Piedra). El clima de esta zona es regulado sobre todo por la existencia de estas grandes masas de agua, ya que facilita la ocurrencia de la evaporación y por ende de la formación de nubosidad, es la ecorregión que menos déficit hídrico presenta en el Departamento del Cesar y la que en las condiciones más desfavorables aún podría ofertar agua al medio natural.
+El sistema cenagoso de Zapatosa está ubicado en el norte de Colombia, en jurisdicción de los municipios de El Banco (Magdalena), Chimichagua, Tamalameque, Curumaní y Chiriguaná, los cuatro últimos pertenecientes al departamento del Cesar, ubicado entre las coordenadas 9º14”N-73º46”W y 9º21” N 73º49”W, cubriendo los municipios de Chimichagua y Tamalameque en el departamento de Cesar y el Banco, jurisdicción del departamento del Magdalena. El régimen de las lluvias de la zona es bimodal tetraestacional, la precipitación media anual oscila entre 1000-2600 mm, los periodos de lluvias (invierno) comprenden los meses de abril a junio y agosto a noviembre, con un máximo en el mes de octubre (160-300 mm) y un promedio de temperatura de 28 ºC y evapotranspiración potencial de 162.3 mm; mientras que los periodos secos (verano) se presentan entre diciembre a marzo y julio a principios de agosto, con un mínimo en el mes de enero (9-21 mm) y un promedio de temperatura de 26 º C y evapotranspiración potencial de 135.7 mm</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Peces:
+A algunos ejemplares medidos o a especies importantes, se les tomó muestra de tejido. 
+Se elegió entre dos métodos, el primero es cortar parte de aleta pélvica derecha (al menos un 10 % de acuerdo al tamaño del ejemplar), el segundo es hacer un corte del musculo posterior dorsal (1 cm2 aproximadamente); cualquiera que sea la muestra extraída, fue preservada en alcohol absoluto (al 98 %) en viales con tapa removible de rosca y en la nevera. Los viales se marcaron con marcador permanente sharpie, en la tapa y el tubo.
+El ejemplar al que se le realizó la extracción de tejido, fue preservado en formol al 10 % y etiquetado con el mismo código de la especie (ID del individuo), de manera que se pueda relacionar claramente con ella, para posteriormente realizar la determinación taxonómica adecuada 
+
+Anfibios, reptiles, aves y mamíferos:
+A todos los ejemplares capturados y sacrificados, previo a su preservación para el museo, se les tomó muestras de tejido con fines moleculares. Las muestras fueron guardadas y conservadas en el buffer  junto con el número de campo. Después de la extracción del tejido, el ejemplar fue preservado y etiquetado de manera que se pueda relacionar claramente con la muestra de tejido.
+
+Para el caso detodos los grupos (Anfibios, reptiles, aves y mamíferos) se tomarán muestras de hígado, pata o cola.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>Planeación ambiental para la conservación de la biodiversidad en las áreas operativas de Ecopetrol</title>
+                <personnel>
+                    <individualName>
+                    <givenName>German</givenName>
+                    <surName>Galvis</surName>
+                    </individualName>
+                    <role>METADATA_AUTHOR</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>Convenio 13-13-014-347CE entre el Instituto Alexander von Humboldt y Fundación Fluvialia</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>El complejo cenagoso de Zapatosa ocupa un área de 40.000 ha y alberga un volumen de por lo menos 1.000 millones de m³ de agua. La región colinda con otras zonas ecológicas como la Serranía del Perijá, el valle del río Cesar y el valle del río Magdalena.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>Aunar esfuerzos técnicos, administrativos y financieros para aportar a la construcción de conocimiento nacional y regional en biodiversidad mediante el desarrollo del proyecto ”Planeación ambiental para la conservación de la biodiversidad en las áreas operativas de Ecopetrol”. Esta fase complementaria abarcará las demás áreas de influencia de Ecopetrol en las regiones biogeográficas Orinoquía, Norandina, Caribe, Andes occidentales, Pacífica y Amazonía</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:22:07Z</dateStamp>
+                <citation identifier="http://doi.org/10.15472/xzls5x">Galvis G, Galvis G (2017). Tejidos colectados en la ventana de biodiversidad del Complejo Cenagoso de Zapatosa, Municipio de Chimichagua, Cesar, Colombia.. Version 1.1. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt. Occurrence dataset https://doi.org/10.15472/xzls5x accessed via GBIF.org on 2026-12-02.</citation>
+                <physical>
+                    <objectName>Tejidos colectados en la ventana de biodiversidad del Complejo Cenagoso de Zapatosa, Municipio de Chimichagua, Cesar, Colombia.</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>txt</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://i2d.humboldt.org.co/ceiba/resource.do?r=tejidos_zapatosa_faunaflora_2015</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>https://s3.amazonaws.com/sib-resources/images/logos-socios/ipt/Logo-humboldt.jpg</resourceLogoUrl>
+                <collection>
+                    <parentCollectionIdentifier>N/A</parentCollectionIdentifier>
+                    <collectionIdentifier>IAvH-CT</collectionIdentifier>
+                    <collectionName>Colección de tejidos Instituto Alexander von Humboldt</collectionName>
+                </collection>
+                <specimenPreservationMethod>OTHER</specimenPreservationMethod>
+                <jgtiCuratorialUnit>
+                    <jgtiUnitType>Tejido</jgtiUnitType>
+                    <jgtiUnitRange>
+                        <beginRange>310</beginRange>
+                        <endRange>314</endRange>
+                    </jgtiUnitRange>
+                </jgtiCuratorialUnit>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

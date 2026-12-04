@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="3942a8dc-9f01-420d-a829-01675dc01c73"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/44r5e4</alternateIdentifier>
+        <title>500,000 plant Specimens from PE Herbarium in China from 1950 to 1999</title>
+        <creator>
+            <individualName>
+                <givenName>Hongzhi</givenName>
+                <surName>Kong</surName>
+            </individualName>
+            <organizationName>Herbarium (PE),Institute of Botany, Chinese Academy of Sciences</organizationName>
+            <positionName>curator</positionName>
+            <address>
+                <country>CHINA</country>
+            </address>
+            <onlineUrl>http://pe.ibcas.ac.cn</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Ling</givenName>
+                <surName>Yang</surName>
+            </individualName>
+            <organizationName>Institute of Botany, Chinese Academy of Sciences</organizationName>
+            <positionName>Engineer</positionName>
+            <address>
+                <deliveryPoint>No. 20, Nanxincun, Xiangshan, Haidian District</deliveryPoint>
+                <administrativeArea>Beijing</administrativeArea>
+                <postalCode>100093</postalCode>
+                <country>CHINA</country>
+            </address>
+            <phone>010-62836847</phone>
+            <electronicMailAddress>yangling@ibcas.ac.cn</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Ling</givenName>
+                <surName>Yang</surName>
+            </individualName>
+            <organizationName>Institute of Botany, Chinese Academy of Sciences</organizationName>
+            <positionName>Engineer</positionName>
+            <address>
+                <deliveryPoint>No. 20, Nanxincun, Xiangshan, Haidian District</deliveryPoint>
+                <administrativeArea>Beijing</administrativeArea>
+                <postalCode>100093</postalCode>
+                <country>CHINA</country>
+            </address>
+            <phone>010-62836847</phone>
+            <electronicMailAddress>yangling@ibcas.ac.cn</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2019-09-20
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            500,000 plant Specimens from PE Herbarium in China from 1950 to 1999
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://pe.ibcas.ac.cn</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://orphans.gbif.org/e760dc6f-dd68-474d-ab41-bd3588571793/3942a8dc-9f01-420d-a829-01675dc01c73.3.zip</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>500,000 plant Specimens from PE Herbarium in China from 1950 to 1999</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>73.5</westBoundingCoordinate>
+                    <eastBoundingCoordinate>135</eastBoundingCoordinate>
+                    <northBoundingCoordinate>53.5</northBoundingCoordinate>
+                    <southBoundingCoordinate>4</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1950-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                1999-12-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankValue></taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <contact>
+            <individualName>
+                <givenName>Hongzhi</givenName>
+                <surName>Kong</surName>
+            </individualName>
+            <organizationName>Herbarium (PE),Institute of Botany, Chinese Academy of Sciences</organizationName>
+            <positionName>curator</positionName>
+            <address>
+                <country>CHINA</country>
+            </address>
+            <onlineUrl>http://pe.ibcas.ac.cn</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:08Z</dateStamp>
+                <citation>Kong H, Yang L (2019). 500,000 plant Specimens from PE Herbarium in China from 1950 to 1999. Chinese Academy of Sciences (CAS). Occurrence dataset https://doi.org/10.15468/44r5e4 accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

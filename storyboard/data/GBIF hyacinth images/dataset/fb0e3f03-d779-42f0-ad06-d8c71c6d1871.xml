@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="fb0e3f03-d779-42f0-ad06-d8c71c6d1871"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/4mjy6u</alternateIdentifier>
+        <alternateIdentifier>fb0e3f03-d779-42f0-ad06-d8c71c6d1871</alternateIdentifier>
+        <alternateIdentifier>https://cloud.gbif.org/asia/resource?r=plant-santragachi</alternateIdentifier>
+        <title>Documentation of Plant Diversity of Santragachi Jheel(significant for migratory ducks), Howrah, West Bengal, India</title>
+        <creator>
+            <individualName>
+                <givenName>Swapna</givenName>
+                <surName>Biswas</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Section in Charge, Flora</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>biswas.swaapna@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Arjan</givenName>
+                <surName>Basu Roy</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Secretary</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>basuroyarjan@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-9872-3562</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Tarak</givenName>
+                <surName>Samanta</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Affiliate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>taraksamanta995@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-6809-0549</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lina</givenName>
+                <surName>Chatterjee</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Affiliate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>lina.linachatterjee@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-5626-5046</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Nivedita</givenName>
+                <surName>Sengupta</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Intern</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>niveditasngpta.ns@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0003-1085-7385</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Vijay</givenName>
+                <surName>Barve</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Advisor</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>vijay.barve@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-4852-2567</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Lina</givenName>
+                <surName>Chatterjee</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Affiliate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>lina.linachatterjee@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-5626-5046</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Tarak</givenName>
+                <surName>Samanta</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Affiliate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>taraksamanta995@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-6809-0549</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Vijay</givenName>
+                <surName>Barve</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Advisor</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>vijay.barve@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-4852-2567</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Nivedita</givenName>
+                <surName>Sengupta</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Intern</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>niveditasngpta.ns@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0003-1085-7385</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Tarak</givenName>
+                <surName>Samanta</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Affiliate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <phone>09609972435</phone>
+            <electronicMailAddress>taraksamanta995@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-6809-0549</userId>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2024-03-23
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            The present dataset is documentation of the plant diversity of Santragachi Jheel (significant for migratory ducks) in  Howrah district, West Bengal, India published by Nature Mates-Nature Club. West Bengal comprises many large and small water bodies which are bestowed with diverse aquatic flora and fauna. Santragachi Jheel is one such water body covering an area of about 12.75 hectares which has gained popularity as a visiting place for many migratory birds from trans-Himalayan, and some local migrants during winter. The length of the jheel is about 915 m. and width 305 m, depth varies from 4 to 7 ft. This Jheel is surrounded on all sides by human habitation including railway quarters, shops, railway yard, industrial units, domestic and commercial cattle shed. The main aquatic vegetation of the lake is the Water Hyacinth(Eichhornia crassipes).
+As a result of the unscheduled and excessive removal of Water Hyacinth in 2018, the bird population dropped as low as 800. In response to this inconvenience, a lake restoration effort was crowdfunded in 2019 by volunteers and the Kolkata-based NGO Nature Mates-Nature Club. Even though only half of the lake was restored due to the delayed response, the count increased threefold in the lake. With the help of the West Bengal Biodiversity Board, Nature Mates-Nature Club successfully finished the restoration process in 2020. As a result, this year in Santragachi, almost 5100 birds from 16 genera, including four species of Trans-Himalayan Migrators, were seen.
+This dataset specifically includes all the Plant species recorded in a span of one year (2021-2022) in and around Santragachi Jheel. All the species were identified up to the species or genus level. A total of 89 species of plants were recorded belonging to 41 families and 22 orders.
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>diversity</keyword>
+            <keyword>plants</keyword>
+            <keyword>Santragachi Jheel</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://naturematesindia.org</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://cloud.gbif.org/asia/archive.do?r=plant-santragachi</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>West Bengal comprises many large and small water bodies which are bestowed with diverse aquatic flora and fauna. Santragachi jheel is one such water body covering an area of about 12.75 hectares which has gained its popularity as a visiting place for many migratory birds from trans himalayan, and some local migrants during winter. The length of the jheel  is about 915 m. and width 305 m, depth varies from 4 to 7 ft. This Jheel is surrounded on all sides by human habitation including railway quarters, shops, railway yard, industrial units, domestic and commercial cattle shed.The main aquatic vegetation of the lake is the Water Hyacinth(Eichhornia crassipes).</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>88.282</westBoundingCoordinate>
+                    <eastBoundingCoordinate>88.286</eastBoundingCoordinate>
+                    <northBoundingCoordinate>22.583</northBoundingCoordinate>
+                    <southBoundingCoordinate>22.581</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2021-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2022-12-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>This dataset specifically includes all the Plant species recorded in a span of one year (2021-2022) in and around Santragachi Jheel. All the species were identified up to the species or genus level. A total of 89 species of plants were recorded belonging to 41 families and 22 orders.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                    <commonName>Plants</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>notPlanned</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Arjan</givenName>
+                <surName>Basu Roy</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Secretary</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>basuroyarjan@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-9872-3562</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Direct observation, Field notes, Photography.
+Equipment used are Mobile Camera and Digital Camera (Nikon Coolpix P900, P600, B600). The samples were observed during removal of water hyacinth from the jheel. Observed data were recorded in the field notebook.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Santragachi Jheel</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Direct Observation</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:06Z</dateStamp>
+                <citation>Biswas S, Basu Roy A, Samanta T, Chatterjee L, Sengupta N, Barve V (2024). Documentation of Plant Diversity of Santragachi Jheel(significant for migratory ducks), Howrah, West Bengal, India. Version 1.2. Nature Mates-Nature Club. Occurrence dataset https://doi.org/10.15468/4mjy6u accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Krishen, P. (2006). Trees of Delhi: A Field Guide. India: Dorling Kindersley (India).</citation>
+                <citation>Krishen, P. (2013). Jungle Trees of Central India: A Field Guide for Tree Spotters. India: Penguin Books.</citation>
+                <citation>Dwari, S., Mondal, A. (2022). Banglar Jalaja Udbhid, A book of Aquatic Plants of West Bengal. Citadel, 136pp.</citation>
+                </bibliography>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

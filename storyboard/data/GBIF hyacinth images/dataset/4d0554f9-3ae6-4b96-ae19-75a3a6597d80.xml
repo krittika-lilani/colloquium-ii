@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="4d0554f9-3ae6-4b96-ae19-75a3a6597d80"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/mbyf3p</alternateIdentifier>
+        <alternateIdentifier>4d0554f9-3ae6-4b96-ae19-75a3a6597d80</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=herbario-tulv</alternateIdentifier>
+        <title>Herbario TULV - Jardín Botánico &quot;Juan María Céspedes&quot;</title>
+        <creator>
+            <individualName>
+                <givenName>Alejandro</givenName>
+                <surName>Castaño Naranjo</surName>
+            </individualName>
+            <organizationName>INCIVA</organizationName>
+            <positionName>Técnico operativo</positionName>
+            <address>
+                <deliveryPoint>Avenida Roosvelt N. 24-80</deliveryPoint>
+                <city>Cali</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>5146848</phone>
+            <electronicMailAddress>tecnicojardin@inciva.gov.co</electronicMailAddress>
+            <onlineUrl>http://www.inciva.org</onlineUrl>
+            <userId directory="http://scholar.google.com/citations?user=">2p7PzcEAAAAJ</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Isabela</givenName>
+                <surName>Tobar Echavarria</surName>
+            </individualName>
+            <organizationName>INCIVA</organizationName>
+            <positionName>Bióloga - Contratista</positionName>
+            <address>
+                <deliveryPoint>Carrera 3 N. 2-20</deliveryPoint>
+                <city>Ginebra</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <userId directory="https://www.linkedin.com/profile/view?id=">isabela-tobar-echavarria-9b0a01208/</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Alejandro</givenName>
+                <surName>Castaño Naranjo</surName>
+            </individualName>
+            <organizationName>INCIVA</organizationName>
+            <positionName>Técnico Operativo</positionName>
+            <address>
+                <deliveryPoint>Corregimiento de Mateguadua</deliveryPoint>
+                <city>Tuluá</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>tecnicojardin@inciva.gov.co</electronicMailAddress>
+            <onlineUrl>http://www.inciva,gov,co</onlineUrl>
+            <userId directory="http://scholar.google.com/citations?user=">2p7PzcEAAAAJ&amp;hl=es</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Isabela</givenName>
+                <surName>Tobar Echavarria</surName>
+            </individualName>
+            <organizationName>INCIVA</organizationName>
+            <positionName>Bióloga - Contratista</positionName>
+            <address>
+                <deliveryPoint>Carrera 3 N. 2-20</deliveryPoint>
+                <city>Ginebra</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>tobar.echavarria@gmail.com</electronicMailAddress>
+            <userId directory="https://www.linkedin.com/profile/view?id=">isabela-tobar-echavarria-9b0a01208/</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Emily Vanessa</givenName>
+                <surName>Vélez Ávila</surName>
+            </individualName>
+            <organizationName>INCIVA</organizationName>
+            <positionName>Director</positionName>
+            <address>
+                <deliveryPoint>Avenida Roosevelt No. 24-80</deliveryPoint>
+                <city>Cali</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>57-2-5146848</phone>
+            <electronicMailAddress>direccion@inciva.gov.co</electronicMailAddress>
+            <onlineUrl>https://www.inciva.gov.co</onlineUrl>
+            <role>OWNER</role>
+        </associatedParty>
+        <pubDate>
+                2023-11-22
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>El Herbario TULV inició actividades en el año 1977. Hace parte del Jardín Botánico del Valle Juan María Céspedes, centro del Instituto para la Investigación y Preservación del Patrimonio Cultural y Natural del Valle del Cauca - INCIVA. Se encuentra localizado en el municipio de Tuluá. El herbario está compuesto por una colección general y cuatro colecciones especiales: colección de Tipos nomenclaturales, colección seca (Xiloteca), colección líquida (Antoteca y Carpoteca) y micoteca (Hongos y Hongos Liquenizados). El principal objetivo del herbario es el estudio de la flora típica de la región. Sin embargo, dado el alto alcance científico durante su periodo de constitución y en los años siguientes, el Herbario TULV, se convirtió en un centro de investigación nacional de estudios botánicos, lo que permitió consolidar y realizar alianzas con otras entidades académicas del país e incluso extranjeras. Dentro de estos proyectos se destacan: Parcelas Permanentes de Investigación en Morasurco (Nariño), Parque Nacional Natural Tatamá (Risaralda), Serranía de Los Paraguas (Chocó) y en la Cuenca Hidrográfica de los Ríos Escalerete y San Cipriano (Valle del Cauca); además, de otros estudios de investigación como Bambusoideas de Colombia, Palmas de Colombia, Heliconias del Valle del Cauca y Contribución a la Conservación del Bosque Seco Tropical del Valle del Cauca.</para>
+<para>Este conjunto de datos está compuesto por 19.545 registros, pertenecientes a los reinos Plantae (19.037) y Fungi (508). Cuenta con un 56% clasificado a nivel de especie, 33.2% a género, 6.9% a familia y 3.9% clasificado en otras categorías taxonómicas.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Jardín Botánico del Valle Juan María Céspedes</keyword>
+            <keyword>Herbario; INCIVA; Bosque Seco Tropical; Tuluá; Valle del Cauca; Specimen; Colección</keyword>
+            <keywordThesaurus>N/A</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://doi.org/10.15472/mqym36</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=herbario-tulv</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El Herbario TULV contiene registros de 28 departamentos de Colombia (Amazonas, Antioquia, Bogotá, D.C., Bolívar, Boyacá, Caldas, Caquetá, Casanare, Cauca, Cesar, Chocó, Córdoba, Cundinamarca, Guaviare, Huila, Magdalena, Meta, Nariño, Norte de Santander, Putumayo, Quindío, Risaralda, Santander, Sucre, Tolima, Valle del Cauca, Vaupés y Vichada). El 69.6% del conjunto de datos corresponden a localidades del Valle del Cauca, con una representatividad compuesta por 39 de los 42 municipios del departamento, resultado de las distintas investigaciones desarrolladas por el INCIVA en la región. Igualmente, se cuenta con material vegetal de otros 27 países (Antigua y Barbuda, Argentina, Bolivia, Brasil, Costa Rica, Cuba, Dominica, Ecuador, Estados Unidos, Etiopía, Granada, Guyana, Honduras, Malasia, México, Nicaragua, Panamá, Paraguay, Perú, Puerto Rico, República Dominicana, San Cristóbal y Nieves, San Vicente y las Granadinas, Santa Lucía, Surinam, Trinidad y Tobago y Venezuela) producto de intercambios y donaciones.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-132.188</westBoundingCoordinate>
+                    <eastBoundingCoordinate>120.938</eastBoundingCoordinate>
+                    <northBoundingCoordinate>69.411</northBoundingCoordinate>
+                    <southBoundingCoordinate>-53.749</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1906-08-12
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2021-04-16
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Los 19.545 registros pertenecen a los reinos Plantae (plantas no vasculares y vasculares) y Fungi (hongos y hongos liquenizados). 
+
+En el reino Plantae, los registros se encuentran distribuidos en 82 órdenes, 262 familias, 1466 géneros y 3106 especies. Del total, un 57.9% está identificado a nivel de especie, un 30.9% a nivel de género, un 7% a familia y el 4.2% restante, a otras categorías taxonómicas. Las familias más representativas en cuanto a número de registros son Poaceae, Rubiaceae y Fabaceae.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Anthocerotopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bryopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cycadopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Haplomitriopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Jungermanniopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Lycopodiopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Pinopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Polypodiopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Rosidae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>En el reino Fungi los registros se encuentran distribuidos en 20 órdenes, 45 familias, 101 géneros y 147 especies. Del total, un 74.2% está identificado a nivel de especie, un 25.2% a nivel de género y el 0.6% restante, a nivel de forma. Las familias más representativas en cuanto a número de registros son Arthoniaceae, Ramalinaceae y Graphidaceae.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Agaricomycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Arthoniomycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Dothideomycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Eurotiomycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Lecanoromycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Pezizomycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Sordariomycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Tremellomycetes</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>Actualización y sistematización de los registros biológicos asociados a la colección del Herbario TULV.</para></purpose>
+        <maintenance>
+            <description>
+                <para>Se incluye una actualización de los últimos cinco años de actividades.</para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Alejandro</givenName>
+                <surName>Castaño Naranjo</surName>
+            </individualName>
+            <organizationName>INCIVA</organizationName>
+            <positionName>Técnico operativo</positionName>
+            <address>
+                <deliveryPoint>Corregimiento de mateguadua</deliveryPoint>
+                <city>Tuluá</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>5146848</phone>
+            <electronicMailAddress>tecnicojardin@inciva.gov.co</electronicMailAddress>
+            <onlineUrl>http://www.inciva.org</onlineUrl>
+            <userId directory="http://scholar.google.com/citations?user=">2p7PzcEAAAAJ&amp;hl=es</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Isabela</givenName>
+                <surName>Tobar Echavarria</surName>
+            </individualName>
+            <organizationName>INCIVA</organizationName>
+            <positionName>Bióloga - Contratista</positionName>
+            <address>
+                <deliveryPoint>Carrera 3 No 2-20</deliveryPoint>
+                <city>Ginebra</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>tobar.echavarria@gmail.com</electronicMailAddress>
+            <userId directory="https://www.linkedin.com/profile/view?id=">isabela-tobar-echavarria-9b0a01208/</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>La metodología para la recolección de los especímenes está sujeta al investigador y al grupo biológico especifico. Sin embargo, un gran volumen de los ejemplares depositados en la colección del Herbario TULV han sido colectados siguiendo metodologías como: Transectos Gentry (Gentry,1982), Establecimiento de parcelas permanentes en bosques de Colombia volumen I. (Vallejo – Joyas et al.,2005), Compilación de los inventarios rap de vegetación en Colombia (Mendoza – Cifuentes, 2008), entre otras. Posteriormente, los ejemplares son llevados al herbario, donde se realiza el proceso de prensado y secado (75°C), determinación, montaje de especímenes en cartón cartulina libre de ácido (40x30 cm), generación de etiquetas, códigos de barras, digitalización, ingreso a base de datos y, finalmente, depósito en armarios y almacenamiento de duplicados en bodega.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El Herbario TULV contiene registros de 28 departamentos de Colombia (Amazonas, Antioquia, Bogotá, D.C., Bolívar, Boyacá, Caldas, Caquetá, Casanare, Cauca, Cesar, Chocó, Córdoba, Cundinamarca, Guaviare, Huila, Magdalena, Meta, Nariño, Norte de Santander, Putumayo, Quindío, Risaralda, Santander, Sucre, Tolima, Valle del Cauca, Vaupés y Vichada). El 69.6% del conjunto de datos corresponden a localidades del Valle del Cuaca, con una representatividad compuesta por 39 de los 42 municipios del departamento, resultado de las distintas investigaciones desarrolladas por el INCIVA en la región. Igualmente, se cuenta con material vegetal de otros 27 países (Antigua y Barbuda, Argentina, Bolivia, Brasil, Costa Rica, Cuba, Dominica, Ecuador, Estados Unidos, Etiopía, Granada, Guyana, Honduras, Malasia, México, Nicaragua, Panamá, Paraguay, Perú, Puerto Rico, República Dominicana, San Cristóbal y Nieves, San Vicente y las Granadinas, Santa Lucía, Surinam, Trinidad y Tobago y Venezuela) producto de intercambios y donaciones.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Los ejemplares representados en el conjunto de datos corresponden a colectas realizadas en diversas localidades de Colombia, con especial énfasis en el Valle del Cauca y en la zona de vida de Bosque Seco Tropical. Estos eventos de muestreo, son el resultado de proyectos científicos que incluyen medición de parcelas permanentes de monitoreo, rasgos funcionales, inventarios florísticos, censos del arbolado urbano, recorridos ad libitum, entre otros.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Para el control de calidad de los ejemplares que ingresan al Herbario TULV, se realizan las siguientes actividades: 1. Consulta de permiso de colecta; 2. Revisión de la condición del ejemplar (preferiblemente muestras fértiles); 3. Todas las muestras deben incluir datos de campo (descripción de la especie, colector, número de colecta, determinador, localidad, coordenadas geográficas, altitud, entre otros); 4. Sistematización de la información biológica a la base de datos propia del Herbario y a base con el estándar Darwin Core; 5. Validación taxonómica, incluye el apoyo de especialistas según el grupo botánico, así como el uso de bases de datos para la revisión de nomenclatura (Tropicos, TNRS y GBIF); 6. Validación geográfica, se utiliza el protocolo de georreferenciación de Escobar et al., 2016; 7. Digitalización de especímenes, 7.1. Curado y pre-digitalización, 7.2. Captura de imagen, 7.3. Procesamiento de las imágenes y 7.4. Captura electrónica de los datos.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project id="TULV">
+                <title>Herbario TULV</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Alejandro</givenName>
+                    <surName>Castaño Naranjo</surName>
+                    </individualName>
+            <userId directory="http://scholar.google.com/citations?user=">es&amp;user=2p7PzcEAAAAJ</userId>
+                    <role>AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Isabela</givenName>
+                    <surName>Tobar Echavarria</surName>
+                    </individualName>
+            <userId directory="https://www.linkedin.com/profile/view?id=">isabela-tobar-echavarria-9b0a01208/</userId>
+                    <role>AUTHOR</role>
+                </personnel>
+                <abstract>
+                    <para>-Proyecto 1: Este conjunto de datos contiene los registros biológicos y medidas de rasgos funcionales asociados a las imágenes digitales de alta resolución de los ejemplares del herbario virtual bosques secos de Colombia. Este ecosistema se caracteriza por presentar una fuerte estacionalidad de lluvias y un período de tres a ocho meses de sequía. Se encuentra en las zonas bajas de la costa Caribe, los valles interandinos de los ríos Cauca y Magdalena, la región del Chicamocha en Santander y Norte de Santander, el cañón del río Patía en los departamentos de Cauca y Nariño, y los Llanos. Se presentan 2020 registros de bosque seco del herbario TULV, los cuales fueron seleccionados con base al sitio de colecta; sólo los registros que provenían de localidades donde hay bosque seco fueron incluidos. Éstos fueron ubicados en la colección, codificados, sistematizados y digitalizados con el fin de publicar las imágenes en el recurso virtual &quot;Herbario virtual Bosques Secos de Colombia&quot; en Flickr. Cada registro tiene una dirección electrónica que permite acceder a la imagen del ejemplar en alta resolución.
+-Proyecto 2: Este conjunto de datos contiene la información de la flora superior presente en 10 parcelas permanentes de 0.1 Ha, manejadas por INCIVA. Cada parcela fue ubicada en un remanente de Bosque Seco Tropical en el departamento del Valle del Cauca (Colombia), en un rango altitudinal entre los 926-1300 msnm. Los remanentes o localidades donde fueron ubicadas las parcelas están distribuidas en 8 municipios del Valle del Cauca. Estas parcelas han sido evaluadas en los años 2015, 2019 y 2020. En total se registraron 4.148 observaciones de flora superior, pertenecientes a 93 géneros y 117 especies, con un 98% identificado a nivel de especie y 2% a género.
+-Proyecto 3: Parcela permanente de monitoreo en Cerro Morasaurco – Nariño 
+-Proyecto 4: Actualización del mapa de Bosque Seco Tropical (BST) en el territorio nacional a escala 1:100.000, con el objetivo de construir la cartografía detallada sobre el área cubierta por el bosque seco en Colombia, que contribuya a ampliar el nivel de conocimiento sobre la ocupación espacial de este ecosistema en el país. 
+-Proyecto 5: Identificación de especies presentes en la Reserva Río Escalerete con el fin de producir una lista anotada, y el análisis de los datos de las especies presentes en las parcelas permanentes. 
+-Proyecto 6: Aspectos sobre la distribución y la ecología de los bambúes de Colombia (Poaceae: Bambusoideae), Este estudio es un análisis de la distribución geográfica y altitudinal de los bambúes nativos de Colombia, discutiendo separadamente las dos supertribus de la subfamilia Bambusoideae: Olyrodae (bambúes herbáceos) y Bambusodae (bambúes leñosos).
+-Proyecto 7: Platanillos (Heliconia: Heliconiaceae) del departamento del Valle del Cauca. Publicación científica que contiene manual práctico para la identificación de las especies de Heliconias presentes en el departamento. Incluye descripción breve del hábito (forma de vida), altura de tallo (pseudotallo), inflorescencia (forma, espatas, raquis, sépalos, ovario, pedicelo), época de floración, hábitat, distribución geográfica, elevación, observaciones y fotografías. 
+-Proyecto 8: Identificación y manejo de la flora presente en los espacios públicos de Cali.</para>
+                </abstract>
+                <funding>
+                    <para>-Proyecto 1: Fundación JRS Biodiversity. Convenio de cooperación 13-12-117-060CE entre el Instituto Humboldt y el INCIVA.
+-Proyecto 2: Sistema General de Regalías (SGR).
+-Proyecto 3: INCIVA y grupo ISA.
+-Proyecto 4: Instituto Humboldt, Ministerio de Ambiente y Desarrollo Sostenible e INCIVA.
+-Proyecto 5: INCIVA, Missouri Botanical Garden y National Geography Society.
+-Proyecto 6: INCIVA.
+-Proyecto 7: INCIVA.
+-Proyecto 8: INCIVA y EMSIRVA.</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>-Proyecto 1: Este conjunto de datos contiene registros biológicos y medidas de rasgos funcionales asociados a imágenes digitales de alta resolución de material de herbario de plantas de bosque seco tropical de Colombia.
+-Proyecto 2: Las 10 parcelas están ubicados en el departamento del Valle del Cauca, con presencia en los municipios de: Andalucía, Bugalagrande, Guadalajara de Buga, La Unión, Riofrío, Yotoco, Tuluá y Zarzal.
+-Proyecto 3: Se realizó el establecimiento de una parcela permanente de monitoreo en el municipio de Pasto
+-Proyecto 4: El área de estudio se enmarca en los diferentes nodos del ecosistema de BST.
+-Proyecto 5: La Reserva Río Escalerete se encuentra en la costa del Pacífico de Colombia, cerca de la ciudad de Buenaventura en el departamento del Valle del Cauca, corregimiento San Cipriano. La reserva comprende cerca de 10.0000 hectáreas de bosque tropical lluvioso maduro. Igualmente, esta área protege la cuenca del Río Escalerete, un afluente del Río Dagua, se encuentra cerca de 30°50&apos;N y 76°52&apos;W, a 50-800 m de elevación y recibe 7000-8000 mm de precipitación anual y pertenece a la región biogeográfica del Chocó. 
+-Proyecto 6: Nacional.
+-Proyecto 7: Municipios del Valle del Cauca.
+-Proyecto 8: Casco urbano de Cali.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>-Proyecto 1: El proyecto “Cerrando la brecha entre parcelas permanentes y la conservación de plantas en Colombia”, financiado por la fundación JRS biodiversity (http://jrsbiodiversity.org/grant/instituto-de-investigacion-de-recursos-biologicos-alexander-von-humboldt/), tiene como objetivo digitalizar el material de herbario de bosque seco de cinco herbarios del país: Universidad ICESI, Universidad de Córdoba, jardín botánico de Tuluá, Universidad del Tolima, y herbario FMB del Instituto de investigación Alexander von Humboldt (IAvH). Este material hace parte de las colecciones de herbarios pero también ha sido recolectado en campo a través del establecimiento de parcelas permanentes de bosque seco en las diferentes regiones del país. El propósito de este proyecto es poner a disposición de toda la comunidad en general la información sobre la especies vegetales y sus rasgos funcionales de bosque seco para promover la investigación y conservación de este ecosistema en Colombia. En esta sección se encuentran los datos digitalizados del Herbario TULV Jardín Botánico &quot;Juan María Céspedes&quot; del Instituto para la Investigación y Preservación del Patrimonio Cultural y Natural del Valle del Cauca (INCIVA).
+-Proyecto 2: En cada uno de los remanentes de Bosque Seco Tropical mencionados en el apartado área de estudio, se instalo 1 parcela permanente de 0.1 Ha donde se muestrearon todos los individuos de plantas de flora superior con un DAP de 2,5 cm en adelante. Se tomaron datos de Nombre científico, CAP, DAP, Altura, Estado fenológico, Estado Fitosanitario y descripciones generales.
+-Proyecto 3: Muestreo en parcela permanente.
+-Proyecto 4: Construcción de base con puntos geográficos y toma de datos en campo.
+-Proyecto 5: Se realizaron colectas generales y censos de varios transectos de 0.1 hectáreas.
+-Proyecto 6: Recopilación de información y salidas de campo.
+-Proyecto 7: Recopilación de información y salidas de campo.
+-Proyecto 8: Toma de variables, identificación y colecta de material vegetal.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:15Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/mbyf3p">Castaño Naranjo A, Tobar Echavarria I (2023). Herbario TULV - Jardín Botánico &quot;Juan María Céspedes&quot;. Version 2.1. Instituto para la Investigación y la Preservación del Patrimonio Cultural y Natural del Valle del Cauca - INCIVA. Occurrence dataset https://doi.org/10.15472/mbyf3p accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Escobar D, Jojoa LM, Díaz SR, Rudas E, Albarracín RD, Ramírez C, Gómez JY, López CR, Saavedra J, Ortiz R, (2016). Georreferenciación de localidades: Una guía de referencia para colecciones biológicas. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt – Instituto de Ciencias Naturales, Universidad Nacional de Colombia. Bogotá D.C., Colombia. 144p.</citation>
+                <citation>Gentry, A. H. (1982). Patterns of neotropical plant species diversity. Evolutionary Biology: Volume 15, 1-84</citation>
+                <citation>Mendoza-Cifuentes, H. (2008). Compilación de los inventarios rap de vegetación en Colombia.</citation>
+                <citation>Vallejo-Joyas M.I., Londoño-Vega A.C. López Camacho R., Galeano G., Álvarez-Dávila E. y Devia-Álvarez W. 2005. Establecimiento de parcelas permanentes en bosques de Colombia. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt. Bogotá D. C., Colombia. 310 p. (Serie: Métodos para estudios ecológicos a largo plazo; No. 1</citation>
+                </bibliography>
+                <physical>
+                    <objectName>Herbario virtual Bosques Secos de Colombia</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Página web</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://www.flickr.com/groups/2287605@N22/</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>https://raw.githubusercontent.com/SIB-Colombia/logos/main/socio-SiB-inciva.png</resourceLogoUrl>
+                <collection>
+                    <parentCollectionIdentifier>TULV</parentCollectionIdentifier>
+                    <collectionIdentifier>https://scientific-collections.gbif.org/collection/1cd0f65f-b996-42d0-af56-53237e2f9b33</collectionIdentifier>
+                    <collectionName>Herbario TULV - Jardín Botánico &quot;Juan María Céspedes&quot;</collectionName>
+                </collection>
+                <collection>
+                    <parentCollectionIdentifier>TULV</parentCollectionIdentifier>
+                    <collectionIdentifier>Registro Nacional de Colecciones Biológicas: 72</collectionIdentifier>
+                    <collectionName>Herbario TULV - Jardín Botánico &quot;Juan María Céspedes&quot;</collectionName>
+                </collection>
+                <specimenPreservationMethod>DRIED_AND_PRESSED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

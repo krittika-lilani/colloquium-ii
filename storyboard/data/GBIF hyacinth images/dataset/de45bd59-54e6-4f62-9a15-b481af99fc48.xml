@@ -1,0 +1,991 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="de45bd59-54e6-4f62-9a15-b481af99fc48"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/t4bht1</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/iavh/resource?r=herbariovirtual_fmb</alternateIdentifier>
+        <alternateIdentifier>10.15468/03m1fv</alternateIdentifier>
+        <alternateIdentifier>http://ipt.biodiversidad.co/iavh/resource?r=herbariovirtual_fmb</alternateIdentifier>
+        <alternateIdentifier>http://ipt.sibcolombia.net/iavh/resource.do?r=herbariovirtual_fmb</alternateIdentifier>
+        <alternateIdentifier>de45bd59-54e6-4f62-9a15-b481af99fc48</alternateIdentifier>
+        <title>Herbario virtual bosques secos de Colombia - sección herbario FMB (IAvH)</title>
+        <creator>
+            <individualName>
+                <givenName>Roy</givenName>
+                <surName>González Martínez</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigador</positionName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolivar 16-20alle 28A # 15-09</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(57) 1 320 2767 ext. 1135</phone>
+            <electronicMailAddress>rgonzalez@humboldt.org.co</electronicMailAddress>
+            <onlineUrl>http://www.humboldt.org.co/iavh/index.php</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Adriana Marcela</givenName>
+                <surName>Quintana Vargas</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigadora</positionName>
+            <address>
+                <deliveryPoint>Calle 28A # 15-09</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(57) 1 320 2767 ext. 1135</phone>
+            <electronicMailAddress>adrintana@hotmail.com</electronicMailAddress>
+            <onlineUrl>http://www.humboldt.org.co/iavh/index.php</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Liseth Paola</givenName>
+                <surName>Piñeros Urrego</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigador</positionName>
+            <address>
+                <deliveryPoint>Carrera 8 No 15- 08 Claustro San Agustín</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(8) 7320791</phone>
+            <electronicMailAddress>lppu023@hotmail.com</electronicMailAddress>
+            <role>PROCESSOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Roy</givenName>
+                <surName>González</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigador</positionName>
+            <address>
+                <deliveryPoint>Calle 28A No. 15-09</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(1) 320 2767</phone>
+            <electronicMailAddress>rgonzalez@humboldt.org.co</electronicMailAddress>
+            <role>PRINCIPAL_INVESTIGATOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Aura Eugenia</givenName>
+                <surName>Robles Pardo</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Auxiliar Herbario</positionName>
+            <address>
+                <deliveryPoint>Carrera 8 No 15- 08 Claustro San Agustín</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(8) 7320791</phone>
+            <electronicMailAddress>aerobles@humboldt.org.co</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Alba Janeth</givenName>
+                <surName>Robles Pardo</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Auxiliar Herbario</positionName>
+            <address>
+                <deliveryPoint>Carrera 8 No 15- 08 Claustro San Agustín</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(8) 7320791</phone>
+            <electronicMailAddress>ajrobles@humboldt.org.co</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <surName>Infraestructura Institucional de Datos</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Infraestructura Institucional de Datos</positionName>
+            <address>
+                <deliveryPoint>Calle 28A No. 15-09</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(1) 320 2767</phone>
+            <role>CUSTODIAN_STEWARD</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Claudia</givenName>
+                <surName>Medina</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Directora de colecciones</positionName>
+            <address>
+                <deliveryPoint>Carrera 8 No. 15-08  Claustro de San Agustín</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(57) 8  7320 791 ext. 9102</phone>
+            <electronicMailAddress>camedina@humboldt.org.co</electronicMailAddress>
+            <onlineUrl>http://www.humboldt.org.co/iavh/index.php</onlineUrl>
+            <role>POINT_OF_CONTACT</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Hernando</givenName>
+                <surName>García</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigador Titular</positionName>
+            <address>
+                <deliveryPoint>Calle 28A No. 15-09</deliveryPoint>
+                <city>Bogotá</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(57) 8  7320 791 ext. 1136</phone>
+            <electronicMailAddress>hgarcia@humboldt.org.co</electronicMailAddress>
+            <onlineUrl>http://www.humboldt.org.co/iavh/index.php</onlineUrl>
+            <role>PRINCIPAL_INVESTIGATOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Camila</givenName>
+                <surName>Pizano</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigadora Adjunta</positionName>
+            <address>
+                <deliveryPoint>(57) 8  7320 791 ext. 1136</deliveryPoint>
+                <city>Bogotá</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(57) 8  7320 791 ext. 1136</phone>
+            <electronicMailAddress>mpizano@humboldt.org.co</electronicMailAddress>
+            <onlineUrl>http://www.humboldt.org.co/iavh/index.php</onlineUrl>
+            <role>PRINCIPAL_INVESTIGATOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Humberto</givenName>
+                <surName>Mendoza</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigador</positionName>
+            <address>
+                <deliveryPoint>Carrera 8 No. 15-08  Claustro de San Agustín</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(57) 8  7320 791 ext. 9102</phone>
+            <electronicMailAddress>hmendoza@humboldt.org.co</electronicMailAddress>
+            <onlineUrl>http://www.humboldt.org.co/iavh/index.php</onlineUrl>
+            <role>CURATOR</role>
+        </associatedParty>
+        <pubDate>
+                2021-10-27
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            Este conjunto de datos contiene los registros biológicos y medidas de rasgos funcionales asociados a las imágenes digitales de alta resolución de los ejemplares de Herbario virtual bosques secos de Colombia. Este ecosistema se caracteriza por presentar una fuerte estacionalidad de lluvias y un periodo de tres a ocho meses de sequía. Se encuentra en las zonas bajas de la costa Caribe, los valles interandinos de los ríos Cauca y Magdalena, la región del Chicamocha en Santander y Norte de Santander, el cañon del río Patía en los departamentos de Cauca y Nariño, y los Llanos. 
+Se presentan 5067 registros de bosque seco del herbario Federico Medém Bogotá, los cuales fueron seleccionados con base al sitio de colecta; sólo los registros que provenían de localidades donde hay bosque seco fueron incluidos. Éstos fueron ubicados en la colección, codificados, sistematizados y digitalizados con el fin de publicar las imágenes en el recurso virtual &amp;#34;Herbario virtual Bosques Secos de Colombia&amp;#34; en Flickr. Cada registro tiene una dirección electrónica que permite acceder a la imagen del ejemplar en alta resolución.
+        </abstract>
+        <keywordSet>
+            <keyword>ejemplar de herbario</keyword>
+            <keyword>Plantae</keyword>
+            <keyword>bosque seco tropical</keyword>
+            <keyword>colección botánica</keyword>
+            <keyword>herbario virtual</keyword>
+            <keywordThesaurus>N/A</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>Los ejemplares digitalizados a los cuales hace referencia este recurso están en linea en:
+https://www.flickr.com/photos/98115610@N03/
+Adicional a esto, el Herbario virtual FMB hace parte del grupo &quot;Herbario Virtual Bosque Seco de Colombia&quot;, el cual se puede consultar en el siguiente enlace:
+https://www.flickr.com/groups/herbario_virtual_bosques_secos_de_colombia/</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://ipt.biodiversidad.co/iavh/resource.do?r=herbariovirtual_fmb</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/iavh/archive.do?r=herbariovirtual_fmb</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El conjunto de datos contiene información de los ejemplares botánicos de bosque seco tropical de Colombia, con énfasis es localidades del Caribe Colombiano, los valles geográficos de los ríos Magdalena, el valle del cañón del río Patía. Abarca los departamentos de Atlántico, Bolívar, Caldas, Cauca, Cundinamarca, Huila, La Guajira, Magdalena, Sucre, Tolima y San Andrés y Providencia.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-79.17</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-66.2</eastBoundingCoordinate>
+                    <northBoundingCoordinate>15.4</northBoundingCoordinate>
+                    <southBoundingCoordinate>-4.6</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1940-07-05
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2014-03-07
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Por medio de la búsqueda de especímenes pertenecientes a Bosque Seco Tropical de Colombia, depositados en el herbario FMB, del Instituto de Investigación de Recursos Biológicos &quot;Alexander von Humboldt&quot;, se consolidaron 5067 registros de ejemplares botánicos correspondientes a 148 Familias, 779 géneros y 1843 especies. Se utilizó el código APG III como sistema de clasificación de las especies y las actualizaciones nomenclaturales se realizaron con base en los datos proporcionados en los recursos The Plant List (http://www.theplantlist.org/), Tropicos (http://www.theplantlist.org/) y IPNI (http://www.ipni.org/)</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Acanthaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Achatocarpaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Actinidiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Aizoaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Alismataceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Amaranthaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Amaryllidaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Anacardiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Annonaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Apocynaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Araceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Araliaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Arecaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Aristolochiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Asparagaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Aspleniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Asteraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Bataceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Begoniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Bignoniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Bixaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Blechnaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Bombacaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Boraginaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Bromeliaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Brunelliaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Burseraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Buxaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cactaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Caesalpiniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cannaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Capparaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Caricaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cecropiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Celastraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Ceratophyllaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Chenopodiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Chrysobalanaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Combretaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Commelinaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Connaraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Convolvulaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Costaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cucurbitaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cunoniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cyatheaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cyclanthaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cyperaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Davalliaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Dilleniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Dryopteridaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Ebenaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Elaeocarpaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Erythroxylaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Euphorbiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Fabaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Flacourtiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Gesneriaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Haemodoraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Heliconiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Hernandiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Hippocrateaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Hydrophyllaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Hymenophyllaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Krameriaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lacistemataceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lamiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lauraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lecythidaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lentibulariaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Loasaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Loganiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Superfamily</taxonRankName>
+                    <taxonRankValue>Lomariopsidaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Loranthaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Malpighiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Malvaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Marantaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Marsileaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Melastomataceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Meliaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Menispermaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Mimosaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Molluginaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Moraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Myrsinaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Myrtaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Nelumbonaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Nyctaginaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Ochnaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Onagraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Orchidaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Passifloraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Phytolaccaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Piperaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Plumbaginaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Poaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Polygonaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Polypodiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Pontederiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Pteridaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Rhamnaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Rhizophoraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Rubiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Rutaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Sapindaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Sapotaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Scrophulariaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Simaroubaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Solanaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Sphenocleaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Staphyleaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Sterculiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Tectariaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Thelypteridaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Theophrastaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Thymelaeaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Tiliaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Ulmaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Urticaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Verbenaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Violaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Vitaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Vochysiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Woodsiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Zingiberaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Zygophyllaceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>El proyecto “Cerrando la brecha entre parcelas permanentes y la conservación de plantas en Colombia”, financiado por la fundación JRS biodiversity (http://www.jrsbdf.org/v3/home.asp), tiene como objetivo digitalizar el material de herbario de bosque seco. El propósito de este proyecto es poner a disposición de todos la información sobre las especies vegetales de bosque seco y sus rasgos funcionales para promover la investigación y conservación de este ecosistema en Colombia.</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Humberto</givenName>
+                <surName>Mendoza</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigador</positionName>
+            <address>
+                <deliveryPoint>Carrera 8 No. 15-08  Claustro de San Agustín</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(57) 8  7320 791 ext. 9102</phone>
+            <electronicMailAddress>hmendoza@humboldt.org.co</electronicMailAddress>
+            <onlineUrl>http://www.humboldt.org.co/iavh/index.php</onlineUrl>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>La digitalización de especímenes se refiere a la captura fotográfica y el registro de información de especímenes o colecciones. Típicamente los especímenes incluyen etiquetas y notas de campo que contienen información sobre el evento de colecta (Ejemplo: Nombre del colector, fechas, Localidad, etc.) determinaciones taxonómicas y números de catálogo o identificadores. La digitalización de la información de las etiquetas incluye captura del texto como caracteres, y almacenamiento de esta información en bases de datos, igualmente la digitalización también incluye la captura de imágenes digitales.
+
+El proceso de digitalización incluye las siguientes tareas: 
+
+1.Curado y pre-digitalización
+2.Captura de imágenes (fotografía de especímenes y etiquetas)
+3.Procesamiento de las imágenes
+4.Captura electrónica de los datos
+
+1.CURADO Y PRE-DIGITALIZACIÓN
+
+Constituye el primer paso en la digitalización de especímenes y brinda la oportunidad de realizar las siguientes actividades:
+
+-Inspeccionar y restaurar los especímenes dañados y evaluar la salud de la colección.
+-Tratar las pestes.
+-Descubrir especímenes perdidos pertenecientes a otras instituciones o tipos no conocidos en la colección.
+-Actualizar las determinaciones taxonómicas.
+-Reorganizar los contenidos de los gabinetes o compactadores.
+-Seleccionar los ejemplares para la digitalización.
+-Adjuntar un identificador único (Código de barras) a cada espécimen.
+
+2.CAPTURA DE IMÁGENES (fotografía de especímenes y etiquetas)
+
+La captura de imágenes consiste en fotografiar los ejemplares codificados previamente y descargar las imágenes en el computador destinado para la edición y marcaje. Durante el proceso de fotografía de una familia se debe llevar un registro detallado de las diferentes actividades realizadas. A continuación se explican los pasos y se dan las instrucciones necesarias para el proceso de Captura de imagen.
+La captura de imágenes generalmente requiere:
+
+-Pre-configuración e iniciación de los equipos.
+-Organización de los especímenes que serán fotografiados.
+-Toma de la imagen.
+-Descarga y almacenamiento de la imagen.
+-Captura del código de barras.
+-Mover el espécimen a una nueva estación o incluirlo nuevamente en la colección.
+
+3.PROCESAMIENTO DE LAS IMÁGENES
+
+El procesamiento de las imágenes incluye todas las tareas o grupo de tareas desarrolladas sobre una imagen, seis tareas son las más comunes:
+
+1.Control de calidad.
+2.Procesamiento de la imagen.
+3.Conversión de archivos.
+4.Copia de Seguridad.
+
+Durante el procesamiento de la imagen se debe llevar un registro detallado de las diferentes actividades realizadas. Para este proceso se parte de la fotografía descargada en rutas preestablecidas.
+
+4.CAPTURA ELECTRÓNICA DE LOS DATOS
+
+La captura electrónica de datos involucra la extracción de datos de las etiquetas y la digitalización de estos datos en una base de datos electrónica. Según este protocolo la captura de datos debe ser después de la captura de la imagen. En las colecciones donde una gran cantidad especímenes son fotografiados, los datos son tomados directamente de las imágenes, reduciendo las posibilidades de daño en los múltiples viajes de los especímenes. 
+
+Existen muchas formas de capturar la información de las etiquetas de herbario, pero la más común es mediante la digitalización directa en una plantilla estándar, como las ofrecidas por el formato DarwinCore. En nuestro proyecto “Cerrando la brecha entre parcelas permanentes y la conservación de plantas en Colombia” trabajaremos con las plantillas DwC para la documentación de registros biológicos. Esta plantilla se encuentra adjunta a este documento. El estándar Darwin Core (Versión 2011-10-26) está conformado por 175 elementos, de los cuáles solo cinco son obligatorios (ID del Registro biológico, Base del registro, Código de la institución, Código de la colección, Número de catálogo). Nosotros trabajaremos con 92 elementos comunes y 36 elementos de extensión que incluirán información sobre las imágenes y los rasgos funcionales tomados de los especímenes de herbario.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Ejemplares de bosque seco del herbario Federico Medem Bogotá (FMB) del Instituto de Investigación en Recursos Biológicos Alexander von Humboldt, ubicado en el Municipio de Villa de Leyva (Boyacá)</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Los datos contenidos en este recurso pertenecen a ejemplares de bosque seco tropical del Herbario FMB que fueron digitalizados y publicados en el recurso electrónico &quot;Herbario virtual FMB&quot; y compartidos en el &quot;Herbario virtual Bosques Secos de Colombia&quot;, a través de FlickR. Los exicados fueron seleccionados por la localidad en la que fueron colectados (la cual debe pertenecer a bosque seco tropical). Estos ejemplares se seleccionaron en la base de datos del herbario, posteriormente se ubicaron en la colección y fueron extraídos de la misma para transportarlos al laboratorio de fotografía del herbario FMB.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>En cada una de las actividades desarrolladas durante la digitalización de especímenes de herbario se realiza control de calidad.
+
+El control de calidad usualmente se efectúa mediante la selección y el examen de las imágenes en intervalos regulares, las imágenes seleccionas son evaluadas en el enfoque, la exposición correcta, manchas, desajustes entre los nombres de los archivos, valor del código de barras o numero de identificación y otros signos evidentes de error al inspeccionar. Este control se realiza de la siguiente manera:
+
+1. Se realiza el curado y actualización nomenclatural de los ejemplares seleccionados para la digitalización mediante el uso de bases de datos virtuales como The Plant List, trópicos, El catalogo de la vida, IPNI, entre otros
+2. El control de calidad de las imágenes se realiza en un solo espacio y un solo computador con dos monitores, preferiblemente calibrados, para asegurar una visualización óptima. Este control debe llevarse a cabo aproximadamente cada 20 imágenes.
+3. Los archivos de imagen son visualizados utilizando el software de edición de imágenes de la cámara (Digital Photo Professional).
+4. Las imágenes se magnifican a 100% para verificar que contengan todos los elementos necesarios (reglilla, tarjeta de color, etiqueta completa), la calidad requerida, confirmar el enfoque, la exposición correcta, manchas o rayas, desajustes entre los nombres de los archivos y valor del código de barras del espécimen.
+
+Ajuste de vocabularios controlados en:
+Elementos de registros: basisOfRecord, type y collectionID  de acuerdo a la naturaleza de los datos;
+Elementos geográficos: county, municipality, decimalLatitude y decimalLongitude;</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project >
+                <title>Cerrando la brecha entre parcelas permanentes y la conservación de plantas en Colombia</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Roy</givenName>
+                    <surName>González</surName>
+                    </individualName>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>Fundación JRS Biodiversity - Convenio 12-117</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Este conjunto de datos contiene registros biológicos y medidas de rasgos funcionales asociados a imágenes digitales de alta resolución de material de herbario de plantas de bosque seco tropical de Colombia.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>El proyecto “Cerrando la brecha entre parcelas permanentes y la conservación de plantas en Colombia”, financiado por la fundación JRS biodiversity (http://jrsbiodiversity.org/grant/instituto-de-investigacion-de-recursos-biologicos-alexander-von-humboldt/), tiene como objetivo digitalizar el material de herbario de bosque seco de cinco herbarios del país: Universidad ICESI, Universidad de Córdoba, jardín botánico de Tulua, Universidad del Tolima y herbario FMB del Instituto de investigación Alexander von Humboldt (IAvH). Este material hace partes de las colecciones de herbarios pero también ha sido recolectado en campo a través del establecimiento de parcelas permanentes de bosque seco en las diferentes regiones del país. El propósito de este proyecto es poner a disposición de toda la comunidad en general la información sobre la especies vegetales y sus rasgos funcionales de bosque seco para promover la investigación y conservación de este ecosistema en Colombia. En esta sección se encuentran los datos digitalizados del herbario FMB del Instituto de Investigación de recursos Biológicos &quot;Alexander von Humboldt&quot;.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:31Z</dateStamp>
+                <citation identifier="http://doi.org/10.15472/t4bht1">González Martínez R, Quintana Vargas A M (2021). Herbario virtual bosques secos de Colombia - sección herbario FMB (IAvH). Version 9.4. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt. Occurrence dataset https://doi.org/10.15472/t4bht1 accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Smith, N.,Mori, S.,Henderson, A., Stevenson, D. &amp; Heald, S. (2004).Flowering Plants of the Neotropics. Princeton University. New Jersey. 594 p.</citation>
+                <citation>Forero, E. (2009). Estudios en Leguminosas Colombianas II. Instituto de Ciencias Naturales, Universidad Nacional de Colombia. Bogotá. 419 p.</citation>
+                <citation>Mendoza, H., Ramírez, B.(2006). Guía Ilustrada de Géneros de Melastomataceae y Memecylaceae de Colombia. Instituto de Investigación en Recursos Biológicos Alexander von Humboldt. Bogotá. 288 p.</citation>
+                <citation>Universidad Nacional de Bogotá (2004). Biovirtual, 527000 registros. En línea, http://www.biovirtual.unal.edu.co/ICN/?controlador=Forms&amp;accion=quickFormScientific&amp;group=1&amp;searchType=scientific. Continuamente actualizado.</citation>
+                <citation>Missouri Botanical Garden. Trópicos, 49163 registros. En Línea, http://www.tropicos.org/Home.aspx, publicado el 13/01/2014</citation>
+                <citation>Gentry, A. H. (1993). A Field Guide to the Families and Genera of Woody Plants of Northwest South America (Colombia, Ecuador, Perú). Washington: Conservation International</citation>
+                <citation identifier="http://www.theplantlist.org/1.1/cite/">The Plant List (2013). Version 1.1. Published on the Internet; http://www.theplantlist.org/</citation>
+                <citation>Instituto de Investigación en Recursos Biológicos Alexander von Humboldt (2013). Protocolo para la Digitalización de Especímenes de Herbario, Versión 1.0. Bogotá. 19 p.</citation>
+                </bibliography>
+                <physical>
+                    <objectName>Herbario Virtual FMB</objectName>
+                    <characterEncoding>5087</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>.jpg</formatName>
+                            <formatVersion>url</formatVersion>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://www.flickr.com/photos/98115610@N03/</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>Herbario virtual Bosques Secos de Colombia</objectName>
+                    <characterEncoding>11637</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>.jpg</formatName>
+                            <formatVersion>url</formatVersion>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://www.flickr.com/groups/herbario_virtual_bosques_secos_de_colombia/</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>Herbario virtual bosques secos de Colombia - sección herbario FMB (IAvH)</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>txt</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://i2d.humboldt.org.co/ceiba/resource.do?r=herbariovirtual_fmb</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>https://statics.sibcolombia.net/sib-resources/images/logos-socios/500px/iavh.jpg</resourceLogoUrl>
+                <collection>
+                    
+                    <collectionIdentifier>FMB</collectionIdentifier>
+                    <collectionName>Herbario Federico Meden Bogotá del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</collectionName>
+                </collection>
+                <specimenPreservationMethod>DRIED_AND_PRESSED</specimenPreservationMethod>
+                <jgtiCuratorialUnit>
+                    <jgtiUnitType>Exicados</jgtiUnitType>
+                    <jgtiUnitRange>
+                        <beginRange>660</beginRange>
+                        <endRange>680</endRange>
+                    </jgtiUnitRange>
+                </jgtiCuratorialUnit>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

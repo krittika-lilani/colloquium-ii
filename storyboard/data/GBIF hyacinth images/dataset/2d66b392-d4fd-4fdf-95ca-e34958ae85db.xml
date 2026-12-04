@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="2d66b392-d4fd-4fdf-95ca-e34958ae85db"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/srzpgy</alternateIdentifier>
+        <alternateIdentifier>2d66b392-d4fd-4fdf-95ca-e34958ae85db</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=promigas_compensacion_mamonal-paiva</alternateIdentifier>
+        <title>Monitoreos en áreas de compensación por pérdida de biodiversidad relacionadas al Gasoducto Mamonal-Paiva</title>
+        <creator>
+            <individualName>
+                <givenName>Mario</givenName>
+                <surName>Bermudez Diaz</surName>
+            </individualName>
+            <organizationName>Promigas S.A. E.S.P</organizationName>
+            <positionName>Profesional gestión ambiental-forestal</positionName>
+            <address>
+                <deliveryPoint>Calle 66 No. 67-123</deliveryPoint>
+                <city>Barranquilla</city>
+                <administrativeArea>Atlántico</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3713444</phone>
+            <electronicMailAddress>Mario.Bermudez@promigas.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Juan Felipe</givenName>
+                <surName>Romero</surName>
+            </individualName>
+            <organizationName>Fundación Herencia Ambiental Caribe</organizationName>
+            <positionName>Coordinador biológico</positionName>
+            <address>
+                <deliveryPoint>Calle #102 3 50</deliveryPoint>
+                <city>Santa Marta</city>
+                <administrativeArea>Magdalena</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+5754368303</phone>
+            <electronicMailAddress>Felipe.romero@herenciaambiental.org</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Mario</givenName>
+                <surName>Bermudez Diaz</surName>
+            </individualName>
+            <organizationName>Promigas S.A. E.S.P</organizationName>
+            <positionName>Profesional gestión ambiental-forestal</positionName>
+            <address>
+                <deliveryPoint>Calle 66 No. 67-123</deliveryPoint>
+                <city>Barranquilla</city>
+                <administrativeArea>Atlántico</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3713444</phone>
+            <electronicMailAddress>Mario.Bermudez@promigas.com</electronicMailAddress>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Juan Felipe</givenName>
+                <surName>Romero</surName>
+            </individualName>
+            <organizationName>Fundación Herencia Ambiental Caribe</organizationName>
+            <positionName>Coordinador biológico</positionName>
+            <address>
+                <deliveryPoint>Calle #102 3 50</deliveryPoint>
+                <city>Santa Marta</city>
+                <administrativeArea>Magdalena</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+5754368303</phone>
+            <electronicMailAddress>Felipe.romero@herenciaambiental.org</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>Fundación Herencia Ambiental Caribe</surName>
+            </individualName>
+            <organizationName>Fundación Herencia Ambiental Caribe</organizationName>
+            <positionName>Fundación</positionName>
+            <address>
+                <deliveryPoint>Calle #102 3 50</deliveryPoint>
+                <city>Santa Marta</city>
+                <administrativeArea>Magdalena</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(57)3173643400</phone>
+            <onlineUrl>https://herenciaambiental.org/</onlineUrl>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <surName>K2 Ingeniería</surName>
+            </individualName>
+            <organizationName>K2 Ingeniería</organizationName>
+            <positionName>Servicios de Consultoría y Asesoría Ambiental</positionName>
+            <address>
+                <deliveryPoint>Carrera 36 No. 36 - 26/28</deliveryPoint>
+                <city>Bucaramanga</city>
+                <administrativeArea>Santander</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>607 6352870</phone>
+            <electronicMailAddress>contacto@k2ingenieria.com</electronicMailAddress>
+            <onlineUrl>https://www.k2ingenieria.com/</onlineUrl>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <pubDate>
+                2022-08-10
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>Como parte de las actividades de compensación ambiental asociadas al Gasoducto Mamonal - Paiva, la empresa Promigas realiza un Plan de Compensación por Pérdida de Biodiversidad en un área priorizada para la conectividad ecológica entre el SFF de los Colorados con los bosques del Cerro Maco hábitat del bosque seco tropical entre los municipios de San Juan Nepomuceno y San Jacinto del departamento de Bolívar.</para>
+<para>Este recurso presenta los datos del monitoreo para Fauna (2.329) y Flora (45.843) correspondientes a los monitoreos del año 2021. El 90.6% esta clasificado a nivel de especie, comprendiendo 353 especies.
+Adicionalmente, cuenta con 181 registros distribuidos en los reinos Chromista (113), Protozoa (51) y Bacteria (17), pertenecientes a un monitoreo hidrobiológico realizado en los meses de febrero, marzo y abril del año 2022.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Compensación</keyword>
+            <keyword>Fauna</keyword>
+            <keyword>Flora</keyword>
+            <keyword>Hidrobiológicos</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Sector empresarial</keyword>
+            <keyword>Alianza SiB Colombia ANDI</keyword>
+            <keywordThesaurus>SiB Colombia</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>Este conjunto de datos fue publicado con el apoyo del proyecto CESP “OpenPSD – Engage and promote the private sector in open biodiversity data publication (ID CESP2019-004)”, y la alianza con la Asociación Nacional de Empresarios de Colombia (ANDI) a través de su iniciativa “Biodiversidad y Desarrollo” (Datos abiertos sobre biodiversidad desde el sector empresarial). Agradecemos la colaboración y el incentivo para compartir datos desde el sector empresarial. 
+This dataset was published with support of the CESP project “OpenPSD – Engage and promote the private sector in open biodiversity data publication (ID CESP2019-004)”, and the alliance with the National Business Association of Colombia (ANDI) through its initiative &quot;Biodiversity and Development&quot; (Biodiversity open data from the private sector). We are grateful with the colaboration and incentive to share data from the private sector.</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=promigas_compensacion_mamonal-paiva</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El área de compensación está ubicada en el municipio de San Juan Nepomuceno en el departamento de Bolívar. Adicionalmente, se abarca áreas correspondientes a los municipios de San Jacinto, Santa Rosa, Turbaco y Cartagena de Indias.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-75.467</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-75.154</eastBoundingCoordinate>
+                    <northBoundingCoordinate>10.35</northBoundingCoordinate>
+                    <southBoundingCoordinate>9.933</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2021-02-09
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2021-04-28
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2022-01-03
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2022-01-05
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Este recurso contiene un total de 48.353 registros biológicos, pertenecientes a los reinos Plantae (45.843), Animalia (2.329), Chromista (113), Protozoa (51) y Bacteria (17), con un 90.1% clasificado a nivel de especie, un 5.7% a nivel de género y el 4.20% restante, a categorías taxonómicas superiores. 
+El reino Plantae está distribuido en 7 clases, 26 órdenes, 45 familias, 93 géneros y 81 especies.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Zygnematophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Trebouxiophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chlorophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Polypodiopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ulvophyceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>El reino Animalia está distribuido en 12 clases, 38 órdenes, 103 familias, 228 géneros y 245 especies.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Aves</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Amphibia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Mammalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Reptilia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Eurotatoria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Actinopterygii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Maxillopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Hexanauplia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Branchiopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bivalvia</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>El reino Chromista está distribuido en 9 órdenes, 13 familias y 16 géneros.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Nitzschia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Pinnularia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Synedra</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Gomphonema</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Navicula</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Surirella</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Gyrosigma</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Fragilaria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Eunotia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Cymbella</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Melosira</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Desmogonium</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Rhopalodia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Amphora</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Diatoma</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Stauroneis</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>El reino Protozoa está distribuido en 3 órdenes, 6 familias y 8 géneros.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Difflugia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Phacus</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Trachelomonas</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Arcella</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Euglena</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Euglypha</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Lepocinclis</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Centropyxis</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>El reino Bacteria está distribuido en 6 familias y 6 géneros.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Oscillatoria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Spirulina</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Anabaena</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Microcystis</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Lyngbya</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Merismopedia</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Mario</givenName>
+                <surName>Bermudez Diaz</surName>
+            </individualName>
+            <organizationName>Promigas S.A. E.S.P</organizationName>
+            <positionName>Profesional gestión ambiental-forestal</positionName>
+            <address>
+                <deliveryPoint>Calle 66 No. 67-123</deliveryPoint>
+                <city>Barranquilla</city>
+                <administrativeArea>Atlántico</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3713444</phone>
+            <electronicMailAddress>Mario.Bermudez@promigas.com</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Juan Felipe</givenName>
+                <surName>Romero</surName>
+            </individualName>
+            <organizationName>Fundación Herencia Ambiental Caribe</organizationName>
+            <positionName>Coordinador biológico</positionName>
+            <address>
+                <deliveryPoint>Calle #102 3 50</deliveryPoint>
+                <city>Santa Marta</city>
+                <administrativeArea>Magdalena</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+5754368303</phone>
+            <electronicMailAddress>Felipe.romero@herenciaambiental.org</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Flora y vegetación:
+La metodología para la caracterización de la vegetación se hizo mediante la utilización de transectos tipo Gentry de 100 x 10 m, los cuales suelen abarcar la posible variabilidad a lo largo de toda el área de los sitios de muestreo. Para cada uno de los sitios de muestreo se realizaron tres transectos por época climática. Cada transecto será dividido en 10 subparcelas de 10 x 10 m para un total de 1000 m2 por transecto. En las subparcelas se mide y toma registro de todos los fustales cuyo diámetro a la altura del pecho supere los 10 cm y se registra la cantidad de latizales (entre 5 cm y 10 cm de DAP); por su parte, en tres subparcelas de 5 X 5, anidadas en las de 10 x 10, se toma el registro de la cantidad de individuos por especie en las categorías U2 (Plantones superiores con alturas entre 150 – 300 cm), y E (Establecidos que son individuos con alturas superiores a 300 cm e inferiores a 5 cm de diámetro normal). Para el registro de la regeneración natural con alturas inferiores a 150 cm, se establecen en subparcelas de 2 X 2 m las cuales se instalan de forma anidada al interior de las subparcelas de 5 x 5 m.
+Se establecieron 23 parcelas de vegetación en total, marcadas geográficamente y en donde se registraron todos los individuos en los transectos, tomándoles las siguientes mediciones: diámetro a la altura del pecho (DAP), altura total, altura fustal y copa. Los datos de DAP se midieron con cinta diamétrica y las alturas, ancho y largo de la copa fueron estimados.
+La determinación taxonómica de las especies se realizó mediante la comparación de fotografías y revisión de listas y catálogos de flora regional, claves taxonómicas, colecciones de virtuales y bibliografía específica para las distintas familias botánicas en Colombia. La verificación y actualización de los nombres científicos fue realizada en TROPICOS (https://www.tropicos.org/home), The Plant List (http://www.theplantlist.org/) y GBIF (https://www.gbif.org/). El material vegetal recolectado de las especies que no fueron identificadas, fue transportado, procesado y depositado en el herbario HUC de la Universidad de Córdoba, Montería.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Fauna-Herpetofauna:
+Para el caso de los herpetos, el método de muestreo planteado para la realización de los censos es el de recorridos libres con limitación de tiempo de una hora, método que garantiza poder buscar en los diferentes microhábitats que presenten características prometedoras para la supervivencia de anfibios y reptiles. Esta metodología implica la revisión de todos los sitios como hojarasca, bajo los troncos o piedras, ramas, hoyos y arbustos. Estos recorridos son realizados entre las 8:00 y las 12:00 y entre las 18:00 y 22:00. Se registra el número total de individuos encontrados por cada especie en cada recorrido.
+Durante los recorridos libres se utilizaron los siguientes materiales: linterna de 200 lúmenes o más de potencia (se recomienda no utilizar linternas recárgales o con baterías incorporadas), gancho herpetológico &gt;1 metro de longitud, GPS, cámara fotográfica.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Fauna-Avifauna:
+El desarrollo de esta actividad para el componente aves se realiza a partir de dos metodologías: recorridos de observación e implementación de redes de niebla para la captura de individuos, técnicas propuestas.
+Transectos de observación
+Consiste en la realización de recorridos para la búsqueda intensiva propuesta por Ralph et al (1996), la que fundamenta su accionar en realizar transectos sobre los senderos o trochas que pasan de forma estratégica por los diferentes sitios definidos para el área de estudio. Esta metodología permite obtener un inventario más eficiente debido a que se cubre una mayor área dentro de las coberturas de interés; además, permite obtener los registros de las actividades ecológicas y comportamentales durante los censos. Los muestreos se realizaron para cada sitio de muestreo entre las 05:30 a las 10:30 horas y en la tarde desde las 15:00- 18:00 horas, con el fin de abarcar los picos más altos de actividad y establecer los recorridos para la observación de las especies.
+La identificación de especies se realizó tanto visual como auditivamente, siguiendo lo propuesto por Ralph et al (1996) y Bibby et al (1998). Para el registro visual de especies se utilizaron binoculares 10 X 50, además de una cámara para el registro fotográfico. Posteriormente se corroboran las especies con material bibliográfico especializado. Los recorridos nocturnos se realizan para obtener información de las especies con hábitos nocturnos como los búhos, bien parados y gallinas ciegas.
+Redes de niebla
+La mayor efectividad en los muestreos de aves se consigue con la combinación de varios métodos (Stiles &amp; Bohórquez, 2000), por tal razón también se realizarán capturas con redes de niebla. Esta metodología incrementa el registro especies de aves con hábitos crípticos que se ocultan dentro de las coberturas vegetales densas y además facilita su determinación taxonómica. La instalación de redes de niebla se efectúa en las diferentes coberturas vegetales presentes en el área destinada para el monitoreo. Para ello se instalan ocho redes de niebla (cada una de 12m) por cada cobertura.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Fauna-Mastozoofauna:
+De acuerdo con el hábito y el tamaño corporal, los mamíferos requieren diferentes métodos, que deben ser objeto de análisis independientes.
+Transectos y cámaras trampa
+Inicialmente, lo que aporta mayores datos es el establecimiento de transectos de observación para rastros e indicios, así como para el reconocimiento de hábitats, madrigueras, oferta de alimento y diferentes aspectos del ecosistema que permiten evaluar las variables a considerar. En estos transectos se buscará tener evidencia de la mayor cantidad de mamíferos y lo que en la actualidad es más eficiente, es el uso de cámaras trampa automáticas, que aporta información de calidad sobre mamíferos medianos y grandes, porque involucra patrones de actividad (la hora de la fotografía). El uso de cámaras trampa permite además la participación de la comunidad, lo cual es una poderosa herramienta de trabajo con los usuarios directos de los recursos naturales. Se ha aceptado ampliamente que los ejercicios de monitoreo que incorporan a la comunidad permiten el aprendizaje social, la transferencia y el compartir del conocimiento, direccionando las acciones en vías más eficientes, además de obtener mejores datos gracias al conocimiento local (Villaseñor et al., 2019).
+Las cámaras trampa pueden ser instaladas por promotores locales en compañía de los biólogos. Estos dispositivos se deberán atar a un árbol, a menos de 40 cm del suelo. Se deben configurar para que tomen tres fotos por evento (cada vez que sea activada) con un tiempo de espera de 1 minuto entre activaciones, para evitar datos redundantes.
+
+Redes de niebla
+Para la captura de especies de murciélagos se emplean las mismas redes de niebla utilizadas para las aves. Las capturas de mamíferos en redes se registran en el formato de campo de mamíferos. Posteriormente son determinados mediante el uso de claves de identificación taxonómica, como la de Timm et al (1999) para murciélagos de Costa Rica. Se toma un registro fotográfico de cada especie y posteriormente todos los individuos capturados son liberados en los mismos sitios de captura.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El área de compensación se encuentra en un área priorizada para la conectividad ecológica entre el SFF de Los Colorados y los Bosques del Cerro Maco en los municipios de San Juan Nepomuceno y San Jacinto en el departamento de Bolívar. Comprende un área aproximada de 2.000 hectáreas y hace parte del Bosque seco tropical.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Se realizó el estudio para los grupos de Fauna (Aves, mamíferos, anfibios y reptiles) y un muestreo para el componente de vegetación y flora. Para el muestreo de aves se realizaron recorridos libres de observación e instalación de Redes de niebla. Para el muestreo de herpetos se realizaron recorridos libres sin restricción de longitud, pero con limitación de tiempo. Para la evaluación de mastofuana se realzaron recorridos libres, redes de niebla y cámaras de foto-trampeo. Finalmente, el muestro de flora se realizó con transectos de 10 x 100m ubicados en las mismas coberturas que los muestreos de fauna.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>Primer monitoreo en áreas de compensación por pérdida de biodiversidad relacionadas al Gasoducto Mamonal Paiva</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Mario</givenName>
+                    <surName>Bermudez Diaz</surName>
+                    </individualName>
+                    <role>CUSTODIAN_STEWARD</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>Recursos propios de Promigas.</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Corresponde a bosques secos ubicados en los Montes de María, dentro de los límites municipales de los municipios de San Juan Nepomuceno y San Jacinto en el área de influencia del Santuario de Flora y Fauna de Los Colorados.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>Los muestreos se distribuyeron por tipo de cobertura y bioma asociado, en los que se caracterizó flora (vegetación arbórea) y fauna terrestre (mamíferos, reptiles, anfibios y aves). El objetivo fue el de realizar generar la línea base que indica el inicio de la gestión para la conservación (preservación y restauración) de bosques como medida de compensación de Promigas. La hipótesis alterna consiste en aumento en la composición de especies raras y/o sensibles a la fragmentación.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:37Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/srzpgy">Bermudez Diaz M, Romero J F (2022). Monitoreos en áreas de compensación por pérdida de biodiversidad relacionadas al Gasoducto Mamonal-Paiva. Version 1.1. Promigas S.A E.S.P. Occurrence dataset https://doi.org/10.15472/srzpgy accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>https://statics.sibcolombia.net/sib-resources/images/logos-socios/500px/promigas.jpg</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

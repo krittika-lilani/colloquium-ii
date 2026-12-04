@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="907f9a33-e480-476e-a9f3-0b1f2831abe4"  system="http://gbif.org" scope="system"
+xml:lang="pt">
+    <dataset>
+        <alternateIdentifier>10.15468/v2mg6c</alternateIdentifier>
+        <alternateIdentifier>https://ipt.jbrj.gov.br/jabot/resource?r=hacam</alternateIdentifier>
+        <alternateIdentifier>907f9a33-e480-476e-a9f3-0b1f2831abe4</alternateIdentifier>
+        <title>HACAM - Herbário da Universidade Estadual da Paraíba. Jabot - Banco de Dados da Flora Brasileira</title>
+        <creator>
+            <individualName>
+                <givenName>José Iranildo Miranda</givenName>
+                <surName>Melo</surName>
+            </individualName>
+            <organizationName>Manuel de Arruda Câmara - ACAM</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <city>Campina Grande</city>
+                <administrativeArea>PB</administrativeArea>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>herbario.acam@gmail.com</electronicMailAddress>
+            <onlineUrl>http://acam.jbrj.gov.br</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>José Iranildo Miranda</givenName>
+                <surName>Melo</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>José Iranildo Miranda</givenName>
+                <surName>Melo</surName>
+            </individualName>
+            <organizationName>Manuel de Arruda Câmara - ACAM</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <city>Campina Grande</city>
+                <administrativeArea>PB</administrativeArea>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>herbario.acam@gmail.com</electronicMailAddress>
+            <onlineUrl>http://acam.jbrj.gov.br</onlineUrl>
+        </metadataProvider>
+        <pubDate>
+                2026-11-05
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            <para>HACAM - Herbário da Universidade Estadual da Paraíba. Jabot - Banco de Dados da Flora Brasileira</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.jbrj.gov.br/jabot/archive.do?r=hacam</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Estado da Paraíba</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-81.451</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-35.758</eastBoundingCoordinate>
+                    <northBoundingCoordinate>-4.654</northBoundingCoordinate>
+                    <southBoundingCoordinate>-12.639</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1900-01-25
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2105-06-09
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>N/A</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>MALPIGHIACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>URTICACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>ROSACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>CARICACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>ASTERACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>TURNERACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>SCROPHULARIACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>CONVOLVULACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>FABACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>PHYTOLACACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>BROMELIACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>SOLANACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>RUBIACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>MALVACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>BORAGINACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>ORCHIDACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>MORACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>LAMIACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>VERBENACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>PASSIFLORACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>CYPERACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>ADOXACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>EUPHORBIACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>SAPOTACEAE</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>AMARANTHACEAE</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>monthly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>José Iranildo Miranda</givenName>
+                <surName>Melo</surName>
+            </individualName>
+            <organizationName>Manuel de Arruda Câmara - ACAM</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <city>Campina Grande</city>
+                <administrativeArea>PB</administrativeArea>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>herbario.acam@gmail.com</electronicMailAddress>
+            <onlineUrl>http://acam.jbrj.gov.br</onlineUrl>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Marcio Gleisson Medeiros</givenName>
+                <surName>Gonçalves</surName>
+            </individualName>
+            <organizationName>Manuel de Arruda Câmara - ACAM</organizationName>
+            <positionName>Gerenciador de bases de dados</positionName>
+            <address>
+                <deliveryPoint>Rua Pacheco Leão 915</deliveryPoint>
+                <city>Rio de Janeiro</city>
+                <administrativeArea>RJ</administrativeArea>
+                <postalCode>22460-030</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>suporte@jbrj.gov.br</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:11Z</dateStamp>
+                <citation>Melo J I M (2026). HACAM - Herbário da Universidade Estadual da Paraíba. Jabot - Banco de Dados da Flora Brasileira. Version 1.91. Universidade Estadual da Paraíba. Occurrence dataset https://doi.org/10.15468/v2mg6c accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>https://ipt.jbrj.gov.br/jabot/logo.do?r=hacam</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

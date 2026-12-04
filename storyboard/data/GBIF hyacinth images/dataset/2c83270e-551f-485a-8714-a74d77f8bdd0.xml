@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="2c83270e-551f-485a-8714-a74d77f8bdd0"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/uwaolr</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sinchi/resource?r=sinchi_expedicion_bio_guaviare_plantas</alternateIdentifier>
+        <shortName>Expedicion bio guaviare plantas</shortName>
+        <title>Plantas del sistema lagunar y fluvial del bajo río Guayabero y alto río Guaviare - Expedición BIO</title>
+        <creator>
+            <individualName>
+                <givenName>Nicolas</givenName>
+                <surName>Castaño Arboleda</surName>
+            </individualName>
+            <organizationName>Instituto Amazónico de Investigaciones Científicas - SINCHI</organizationName>
+            <positionName>Coordinador del Programa de Ecosistemas y Recursos Naturales</positionName>
+            <address>
+                <deliveryPoint>Cll 20 # 5-44</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57(601)4442060</phone>
+            <electronicMailAddress>ncastano@sinchi.org.co</electronicMailAddress>
+            <onlineUrl>https://sinchi.org.co/</onlineUrl>
+            <userId directory="http://scholar.google.com/citations?user=">chDy4OEAAAAJ&amp;hl=en&amp;oi=ao</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Nicolas</givenName>
+                <surName>Castaño Arboleda</surName>
+            </individualName>
+            <organizationName>Instituto Amazónico de Investigaciones Científicas - SINCHI</organizationName>
+            <positionName>Coordinador del Programa de Ecosistemas y Recursos Naturales</positionName>
+            <address>
+                <deliveryPoint>Cll 20 # 5-44</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57(601)4442060</phone>
+            <electronicMailAddress>ncastano@sinchi.org.co</electronicMailAddress>
+            <onlineUrl>https://sinchi.org.co/</onlineUrl>
+            <userId directory="http://scholar.google.com/citations?user=">chDy4OEAAAAJ&amp;hl=en&amp;oi=ao</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Jorge Mario</givenName>
+                <surName>Vélez Puerta</surName>
+            </individualName>
+            <organizationName>Instituto Amazónico de Investigaciones Científicas - SINCHI</organizationName>
+            <positionName>Investigador principal</positionName>
+            <address>
+                <deliveryPoint>Cll 20 # 5-44</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57(601)4442060</phone>
+            <electronicMailAddress>jvelez@sinchi.org.co</electronicMailAddress>
+            <onlineUrl>https://sinchi.org.co/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Wilson Darío</givenName>
+                <surName>Rodríguez Duque</surName>
+            </individualName>
+            <organizationName>Instituto Amazónico de Investigaciones Científicas - SINCHI</organizationName>
+            <positionName>Investigador Asociado línea de flora</positionName>
+            <address>
+                <deliveryPoint>Cll 20 # 5-44</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57(601)4442060</phone>
+            <electronicMailAddress>wrodriguez@sinchi.org.co</electronicMailAddress>
+            <onlineUrl>https://sinchi.org.co/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Andrés</givenName>
+                <surName>Barona Colmenares</surName>
+            </individualName>
+            <organizationName>Instituto Amazónico de Investigaciones Científicas - SINCHI</organizationName>
+            <positionName>Investigador Asociado línea de flora</positionName>
+            <address>
+                <deliveryPoint>Avenida Vásquez Cobo entre calles 15 y 16</deliveryPoint>
+                <city>Leticia</city>
+                <administrativeArea>Amazonas</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57(601)4442060</phone>
+            <electronicMailAddress>abarona@sinchi.org.co</electronicMailAddress>
+            <onlineUrl>https://sinchi.org.co/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Misael</givenName>
+                <surName>Rodríguez Castañeda</surName>
+            </individualName>
+            <organizationName>Instituto Amazónico de Investigaciones Científicas - SINCHI</organizationName>
+            <positionName>Investigador línea de flora</positionName>
+            <address>
+                <deliveryPoint>Avenida Vásquez Cobo entre calles 15 y 16</deliveryPoint>
+                <city>Leticia</city>
+                <administrativeArea>Amazonas</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57(601)4442060</phone>
+            <electronicMailAddress>jvelez@sinchi.org.co</electronicMailAddress>
+            <onlineUrl>https://sinchi.org.co/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <pubDate>
+                2025-12-12
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            Colombia Bio es un Programa estratégico de interés nacional cuyo alcance corresponde al de “Conocer, valorar, conservar y aprovechar sosteniblemente la biodiversidad, para contribuir al desarrollo de la bioeconomía a partir de la ciencia, la tecnología y la innovación”. Bajo este marco de acción, una de sus líneas de trabajo se enfoca en el conocimiento de la biodiversidad, en donde se incluye el desarrollo de expediciones científicas orientadas a caracterizar la fauna y flora de los ecosistemas tanto terrestres como marinos a nivel nacional. Dicho enfoque ha permitido a la fecha, ejecutar 49 expediciones en los últimos años, las cuales han sido lideradas por diferentes actores del sector académico que incluyen tanto Universidades como Centros de Investigación e Institutos que hacen parte del Sistema Nacional Ambiental SINA. Esta gran iniciativa responde a una serie de compromisos de política pública que se consolidan en el CONPES 3934 de Crecimiento Verde, en donde MINCIENCIAS debe fomentar el desarrollo de 120 expediciones científicas para caracteriza la biodiversidad en Colombia a 2030. Adicionalmente, los esfuerzos realizados desde el Ministerio para continuar avanzando en el cumplimiento esta meta, se alinean técnicamente con el Plan Nacional de Desarrollo 2022-2026. Bajo este contexto, MINCIENCIAS, realizó el pasado 29 de junio de 2023 la apertura del mecanismo 1049-2023 titulado “Invitación a presentar propuestas para apoyar el desarrollo de expediciones científicas BIO, paz y territorio” cuyo objetivo correspondió a: Apoyar el desarrollo de expediciones científicas a través de proyectos de I&amp;#43;D&amp;#43;i que contribuyan a la búsqueda de nuevos usos potenciales de la biodiversidad por medio del aprovechamiento sostenible, intensivo en conocimiento e innovación, así como a la actualización y/o generación de conocimiento en biodiversidad. Este mecanismo de financiación definió 3 enfoques, correspondientes a: 1) Aprovechamiento sostenible de la biodiversidad, intensivo en conocimiento e innovación, 2) Conocimiento y valoración de la biodiversidad, 3) Espacios de co-creación e investigación participativa para caracterizar la diversidad biocultural. Adicionalmente, estuvo dirigido a la generación de Alianzas entre actores del sistema nacional de ciencia, tecnología e innovación y un aliado obligatorio de grupos poblacionales priorizados de las regiones Pacífico y Orinoquía. La primera expedición elegible y financiable en el marco de esta invitación y la cual obtuvo un puntaje de 86.5, se titula “Expedición BIO al sistema lagunar y fluvial del bajo río Guayabero y alto río Guaviare - Naturaleza, Paz y Territorio”, cuyo lugar de ejecución es San José del Guaviare. La entidad proponente es el Instituto Amazónico de Investigaciones Científicas - SINCHI. Esta expedición plantea como objetivos: caracterizar la diversidad biológica del sistema lagunar y fluvial bajo río Guayabero y alto río Guaviare al sur de la Orinoquía colombiana y aportar nuevo conocimiento de ecosistemas con significativos vacíos de información; disponer información de diversidad y calidad ambiental del área de forma amplia y versátil para distintos públicos, de manera directa para las comunidades participantes, en beneficios de su gobernanza y beneficios de los medios de vida; proporcionar un valor agregado al conocimiento de la biodiversidad con la identificación de especies con potencial en el aprovechamiento sostenible de iniciativas de ecoturismo; incrementar el conocimiento de los investigadores locales sobre la biodiversidad del territorio a través de procesos colaborativos que potencien la conservación en áreas con dinámicas de transformación y contribuir al ordenamiento territorial en torno al gua a partir de la evaluación de la calidad ambiental con énfasis en los sistemas lagunares y fluviales. Este recurso de datos corresponde a los datos de plantas recolectados durante la Expedición “Expedición BIO al sistema lagunar y fluvial del bajo río Guayabero y alto río Guaviare - Naturaleza, Paz y Territorio” junto con registros de herbario COAH y consta de 2.963 registros biológicos entre el año 1939 hasta el año 2025 en los municipios de Puerto Concordia y Mapiripán del departamento del Meta y el municipio de San José del Guaviare del departamento de Guaviare. La cobertura taxonómica comprende 6 clases, 44 ordenes, 131 familias, 553 géneros y 1075 especies. El 83% está determinado a nivel de especie y el17% restante a nivel de género o familia..
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Meta</keyword>
+            <keyword>Colombia</keyword>
+            <keyword>Diversidad</keyword>
+            <keyword>Expedición científica; Colombia Bio</keyword>
+            <keyword>Flora</keyword>
+            <keyword>Plantas</keyword>
+            <keyword>Orinoquía</keyword>
+            <keyword>Sostenible</keyword>
+            <keyword>Aprovechamiento</keyword>
+            <keyword>Turismo</keyword>
+            <keyword>Guaviare</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sinchi/archive.do?r=sinchi_expedicion_bio_guaviare_plantas</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Municipios de Mapiripán y Puerto Concordia del departamento del Meta y el municipio de San José del Guaviare del departamento de Guaviare.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-72.888358</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-72.0901</eastBoundingCoordinate>
+                    <northBoundingCoordinate>2.898056</northBoundingCoordinate>
+                    <southBoundingCoordinate>2.523611</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1939-09-12
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2025-09-10
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Este conjunto de datos comprende 2963 registros biológicos de plantas y cubre 6 clases, 44 ordenes, 131 familias, 553 géneros y 1075 especies. El 83% está determinado a nivel de especie y el17% restante a nivel de género o familia.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Polypodiopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gnetopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Pinopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Lycopodiopsida</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose>Caracterizar la diversidad de plantas del sistema lagunar y fluvial del bajo río Guayabero y alto río Guaviare al sur de la Orinoquía colombiana (departamentos de Guaviare y Meta) a través de procesos de investigación colaborativo para incentivar un potencial aprovechamiento sostenible enfocado en iniciativas de turismo de naturaleza en la región.</purpose>
+        <acknowledgements>Extendemos agradecimientos a Minciencias por la financiación del proyecto con recursos del  Patrimonio Autónomo Fondo Nacional de Financiamiento para la Ciencia, la Tecnología y la Innovación, Francisco José de Caldas; igualmente a las instituciones aliadas IDEAM, PNN y Fondo Mixto para la Promoción de la Cultura y las Artes del Departamento del Guaviare y a las comunidades y organizaciones Asojuntas Charras Boquerón, Asociación de Productores de Panela y Miel del Guaviare Asopromipane, La Herradura Ecolodge, Junta de Acción Comunal Damas del Nare, Resguardo Indígena La María,  Junta de Acción Comunal Vereda El Raudal, vereda Cámbulos, Vereda Caño Evaristo, vereda Puerto Arturo, vereda Guarnizo, por su apoyo, participación y motivación.</acknowledgements>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unknown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Mariela</givenName>
+                <surName>Osorno Muñoz</surName>
+            </individualName>
+            <organizationName>Instituto Amazónico de Investigaciones Científicas - SINCHI</organizationName>
+            <positionName>Investigador principal</positionName>
+            <address>
+                <deliveryPoint>Cll 20 # 5-44</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57(601)4442060</phone>
+            <electronicMailAddress>mosorno@sinchi.org.co</electronicMailAddress>
+            <onlineUrl>https://sinchi.org.co/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-9333-068X</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>COLECTA Y PROCESAMIENTO DE EJEMPLARES BOTANICOS La colección de las muestras botánicas se realiza en campo. Las cuales se prensan y numeran y a su vez en el cuaderno de campo se realiza la descripción de cada ejemplar con el número de colección, las muestras son alcoholizadas y enviadas como embalaje al Herbario Amazónico Colombiano COAH en Bogotá. Una vez en Bogotá, el material se coloca en el horno especializado para su deshidratación, a 80°C durante 12 horas, las muestras se separan con láminas de aluminio y cartón. Paralelamente, los datos de campo del cuaderno se digitan en un formato de fichas técnicas, éstas fichas una vez impresas se ingresan en cada una de las muestras botánicas ya secas. Con este paso se realiza una corroboración de ejemplares disecados frente al cuaderno de campo y sus datos.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>IDENTIFICACIÓN DEL MATERIAL Y SELECCIÓN PARA MONTAJE Las colecciones botánicas secas se determinan taxonómicamente mediante comparación con la colección general del Herbario y con la ayuda de claves taxonómicas especializadas. Posteriormente se selecciona el material que va a ser montado, el cual se almacena en el taller de montaje.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>MONTAJE, SELLADO Y NUMERACIÓN DE EJEMPLARES BOTÁNICOS Los ejemplares botánicos identificados taxonómicamente que están en buen estado y tienen alguna estructura fértil (flor o fruto) son montados en cartulina (cosidos y pegados), a cada ejemplar montado se le asigna un número de herbario consecutivo. Se almacenan en el taller para ser enviados a digitación.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>INGRESO A LA BASE DE DATOS La información de cada ejemplar montado (ficha técnica y número de herbario único) se verifica e ingresa a la base datos conforme a &quot;Serie de estándares para la gestión de información sobre biodiversidad en Colombia&quot; (Suárez 2007). Se ingresa al congelador y son refrigerados por 24 horas, luego se almacena el sarcófago para clasificarlo e incorporado a la colección.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>INGRESO A LA COLECCIÓN Una vez la información del ejemplar ha ingresado a la base de datos, cada ejemplar es incluido en la colección física del Herbario en la carpeta de acuerdo con el taxón correspondiente.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>FOTOGRAFÍAS DE LA ESPECIE Se selecciona un ejemplar representativo de la especie del cual se toma una fotografía digital, la cual se edita con las características definidas (600 x 800 pixeles) y posteriormente se copia al servidor en la carpeta correspondiente.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>PUBLICACIÓN DE EJEMPLARES EN EL HERBARIO VIRTUAL La información que ingresa a la base de datos se actualiza en el servidor web (Herbario Virtual) y se verifica, de acuerdo con el manual de usuario de la aplicación Herbario Virtual, cada seis meses se actualiza la información en el IPT Sinchi.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>La “Expedición BIO al sistema lagunar y fluvial del bajo río Guayabero y alto río Guaviare -Naturaleza, Paz y Territorio”, se llevó a cabo en el sur de la Orinoquia colombiana, en la cuenca del río Guayabero y la cuenca alta del río Guaviare en jurisdicción del municipio de San José del Guaviare, departamento de Guaviare y parte del municipio de Mapiripán y Puerto Concordia del departamento del Meta. 
+
+El área, hace parte del Distrito de Manejo Integrado Ariari-Guayabero, permitiendo desarrollar allí actividades encaminadas a garantizar el bienestar económico, social y cultural de sus habitantes mediante la utilización sostenible de los recursos y se caracteriza porque su ecosistema estratégico principal son los humedales. El sector más oriental (Sabanas de la Fuga) hace parte del núcleo de desarrollo forestal Charras-Boquerón.
+
+Adicionalmente la zona de estudio se localiza dentro de uno de los territorios cobijados por los Programas de Desarrollo con Enfoque Territorial – PDET denominado Macarena-Guaviare, buscando contribuir a la necesidad de conservar ecosistemas para la producción sostenible y mantener la biodiversidad, en especial la asociada a la zona de inundación del alto Guaviare. Los sitios de muestreo incluyeron el raudal de Angosturas en el río Guayabero (Raudal del Guayabero), laguna La Herradura, laguna María Grande, laguna Guarnizo, Sabanas de la Fuga, Damas del Nare, Puerto Arturo y la vereda los Cámbulos.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Durante la Expedición BIO al sistema lagunar y fluvial del bajo río Guayabero y alto río Guaviare, se recolectaron ejemplares en diferentes tipos de ecosistemas incluyendo bosques de tierra firme, bosques inundables, bosques secundarios en recuperación, bosques intervenidos y vegetación de rebalse, en localidades de los departamentos de Guaviare y Meta. Las muestras se recolectaron manualmente y se registraron datos básicos de localidad, coordenadas y sustrato. Estas muestras se prepararon y se examinaron utilizando claves taxonómicas para la identificación de los ejemplares al nivel taxonómico posible.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>Expedición BIO al sistema lagunar y fluvial del bajo río Guayabero y alto río Guaviare - Naturaleza, Paz y Territorio</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Mariela</givenName>
+                    <surName>Osorno Muñoz</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-9333-068X</userId>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para>Esta expedición plantea como objetivos: caracterizar la diversidad biológica del sistema lagunar y fluvial bajo río Guayabero y alto río Guaviare al sur de la Orinoquía colombiana y aportar nuevo conocimiento de ecosistemas con significativos vacíos de información; disponer información de diversidad y calidad ambiental del área de forma amplia y versátil para distintos públicos, de manera directa para las comunidades participantes, en beneficios de su gobernanza y beneficios de los medios de vida; proporcionar un valor agregado al conocimiento de la biodiversidad con la identificación de especies con potencial en el aprovechamiento sostenible de iniciativas de ecoturismo; incrementar el conocimiento de los investigadores locales sobre la biodiversidad del territorio a través de procesos colaborativos que potencien la conservación en áreas con dinámicas de transformación y contribuir al ordenamiento territorial en torno al gua a partir de la evaluación de la calidad ambiental con énfasis en los sistemas lagunares y fluviales.</para>
+                </abstract>
+                <funding>
+                    <para>Cofinanciador Ministerio de Ciencia, Tecnología e Innovación (Minciencias) a través del Fondo Francisco José de Caldas.</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>La propuesta se desarrollará en el sistema lagunar y fluvial bajo río Guayabero y alto río Guaviare al sur de la Orinoquía colombiana.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>Objetivo General: Caracterizar la diversidad biológica del sistema lagunar y fluvial del bajo río Guayabero y alto río Guaviare al sur de la Orinoquía colombiana (departamentos de Guaviare y Meta) a través de procesos de investigación colaborativo para incentivar un potencial aprovechamiento sostenible enfocado en iniciativas de turismo de naturaleza en la región.
+Objetivos Específicos:
+1. Caracterizar la diversidad biológica del sistema lagunar y fluvial bajo río Guayabero y alto río Guaviare al sur de la Orinoquía colombiana y aportar nuevo conocimiento de ecosistemas con significativos vacíos de información.
+2. Disponer información de diversidad y calidad ambiental del área de forma amplia y versátil para distintos públicos, de manera directa para las comunidades participantes, en beneficios de su gobernanza y beneficios de los medios de vida.
+3. Proporcionar un valor agregado al conocimiento de la biodiversidad con la identificación de especies con potencial en el aprovechamiento sostenible de iniciativas de ecoturismo.
+4. Incrementar el conocimiento de los investigadores locales sobre la biodiversidad del territorio a través de procesos colaborativos que potencien la conservación en áreas con dinámicas de transformación.
+5. Contribuir al ordenamiento territorial en torno al gua a partir de la evaluación de la calidad ambiental con énfasis en los sistemas lagunares y fluviales</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:12Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/uwaolr">Castaño Arboleda N (2025). Plantas del sistema lagunar y fluvial del bajo río Guayabero y alto río Guaviare - Expedición BIO. Instituto Amazónico de Investigaciones Científicas - SINCHI. Occurrence dataset https://doi.org/10.15472/uwaolr accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation identifier="https://dwc.tdwg.org/terms/">Darwin Core Maintenance Group. 2021. Darwin Core Quick Reference Guide. Biodiversity Information Standards (TDWG). https://dwc.tdwg.org/terms/</citation>
+                <citation identifier="https://doi.org/10.1111/boj.12385">The Angiosperm Phylogeny Group, M. W. Chase, M. J. M. Christenhusz, M. F. Fay, J. W. Byng, W. S. Judd, D. E. Soltis, D. J. Mabberley, A. N. Sennikov, P. S. Soltis, P. F. Stevens, An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG IV, Botanical Journal of the Linnean Society, Volume 181, Issue 1, May 2016, Pages 1–20. https://doi.org/10.1111/boj.12385</citation>
+                </bibliography>
+                <resourceLogoUrl>https://statics.sibcolombia.net/sib-resources/images/logos-socios/500px/sinchi.jpg</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

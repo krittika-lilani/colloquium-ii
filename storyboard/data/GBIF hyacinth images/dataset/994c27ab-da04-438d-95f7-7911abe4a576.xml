@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="994c27ab-da04-438d-95f7-7911abe4a576"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/i7s4nv</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=ecopetrol_eia-dionicio_hidrobiologicos</alternateIdentifier>
+        <title>Caracterización de los grupos hidrobiológicos asociados al Estudio de Impacto Ambiental área de explotación Dionicio</title>
+        <creator>
+            <individualName>
+                <surName>Ecopetrol S.A.</surName>
+            </individualName>
+            <organizationName>Ecopetrol S.A. - Gerencia de Gestión Ambiental y Relacionamiento</organizationName>
+            <positionName>Departamento de Cumplimiento Legal y Relacionamiento</positionName>
+            <address>
+                <deliveryPoint>Cr. 13 No. 36 - 24</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>gerenciaambientalecopetrol@ecopetrol.com.co</electronicMailAddress>
+            <onlineUrl>https://www.ecopetrol.com.co/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>MCS Consultoría y Monitoreo Ambiental</surName>
+            </individualName>
+            <organizationName>MCS Consultoría y Monitoreo Ambiental</organizationName>
+            <positionName>Consultora ambiental</positionName>
+            <address>
+                <deliveryPoint>Cra. 21 #195-50</deliveryPoint>
+                <city>Bogotá D.C.</city>
+                <administrativeArea>Bogotá D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>mcsconsultoria@mcsconsultoria.com</electronicMailAddress>
+            <onlineUrl>https://www.mcsconsultoria.com/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>Ecopetrol S.A.</surName>
+            </individualName>
+            <organizationName>Ecopetrol S.A. - Gerencia de Gestión Ambiental y Relacionamiento</organizationName>
+            <positionName>Departamento de cumplimiento legal y relacionamiento</positionName>
+            <address>
+                <deliveryPoint>Cr. 13 No. 36 - 24</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>gerenciaambientalecopetrol@ecopetrol.com.co</electronicMailAddress>
+            <onlineUrl>https://www.ecopetrol.com.co/</onlineUrl>
+        </metadataProvider>
+        <pubDate>
+                2024-08-30
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>El área de explotación Dionicio, se encuentra ubicado en el municipio de Hato de Corozal departamento de Casanare en jurisdicción de la Corporación Autónoma de la Orinoquia (Corporinoquia) y de acuerdo con el mapa de tierras de la Agencia Nacional de Hidrocarburos – ANH, cuenta con una extensión de 4837,79.El área de explotación Dionicio tiene un área representada por un polígono con 20 vértices.</para>
+<para>Este recurso contiene un total de 1.536 registros biológicos, pertenecientes a los reinos Plantae (588), Animalia (549), Bacteria (13), Chromista (264) y Protozoa (122), la hidrobiota se clasificó en un 70% a nivel de género y un 30% restante a otras categorías taxonómicas.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>PERMISO_COLECTA</keyword>
+            <keyword>Sector empresarial</keyword>
+            <keyword>Alianza SiB Colombia ANDI</keyword>
+            <keywordThesaurus>SiB Colombia</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Biota acuática</keyword>
+            <keyword>Muestreos</keyword>
+            <keyword>Hidrobiológicos</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>Este conjunto de datos fue publicado con el apoyo del proyecto CESP “OpenPSD – Engage and promote the private sector in open biodiversity data publication (ID CESP2019-004)”, y la alianza con la Asociación Nacional de Empresarios de Colombia (ANDI) a través de su iniciativa “Biodiversidad y Desarrollo” (Datos abiertos sobre biodiversidad desde el sector empresarial). Agradecemos la colaboración y el incentivo para compartir datos desde el sector empresarial. This dataset was published with support of the CESP project “OpenPSD – Engage and promote the private sector in open biodiversity data publication (ID CESP2019-004)”, and the alliance with the National Business Association of Colombia (ANDI) through its initiative &quot;Biodiversity and Development&quot; (Biodiversity open data from the private sector). We are grateful with the colaboration and incentive to share data from the private sector.</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=ecopetrol_eia-dionicio_hidrobiologicos</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El área de explotación Dionicio, se encuentra ubicado en el municipio de Hato de Corozal departamento de Casanare en jurisdicción de la Corporación Autónoma de la Orinoquia (Corporinoquia) y de acuerdo con el mapa de tierras de la Agencia Nacional de Hidrocarburos – ANH, cuenta con una extensión de 4837,79.El área de explotación Dionicio tiene un área representada por un polígono con 20 vértices.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-71.939</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-71.751</eastBoundingCoordinate>
+                    <northBoundingCoordinate>6.19</northBoundingCoordinate>
+                    <southBoundingCoordinate>6.112</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2023-02-18
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2023-06-29
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Este recurso contiene un total de 1.536 registros biológicos, pertenecientes a los reinos Plantae (588), Animalia (549), Bacteria (13), Chromista (264) y Protozoa (122), la hidrobiota se clasificó en un 70% a nivel de género y un 30% restante a otras categorías taxonómicas.
+
+En cuanto al reino Animalia, los 549 registros biológicos se distribuyen en 10 clases, 23 órdenes, 66 familias, 117 géneros y 48 especies. Un 48.2% fue identificado a nivel de género, un 28.7% a nivel de especie y el 23.1% restante, identificado a categorías taxonómicas superiores.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Actinopterygii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Arachnida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bivalvia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Clitellata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Eurotatoria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Malacostraca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Maxillopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Teleostei</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>En cuanto al reino Bacteria, los 13 registros biológicos se distribuyen en 5 órdenes, 5 familias y 6 géneros. La totalidad de los registros se identificó a nivel de género.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chroococcales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Nostocales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Oscillatoriales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Spirulinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Synechococcales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>En cuanto al reino Chromista, los 264 registros biológicos se distribuyen en 4 clases, 14 órdenes, 19 familias y 25 géneros. La totalidad de los registros se identificó a nivel de género.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bacillariophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Coscinodiscophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Dinophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Xanthophyceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>En cuanto al reino Plantae, los 588 registros biológicos se distribuyen en 9 clases, 44 órdenes, 102 familias, 195 géneros y 35 especies. Del total, se identificó un 72.6% a nivel de género, un 15.4% a nivel de familia y un 12% a nivel de especie.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bryopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chlorophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Conjugatophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Lycopodiopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Polypodiopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Sphagnopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ulvophyceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>En cuanto al reino Protozoa, los 122 registros biológicos se distribuyen en 3 órdenes, 7 familias, 11 géneros y 4 especies. Del total, se identificó un 86.8% a nivel de género y un 13.2% a nivel de especie.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Euglenophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Filosia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Lobosa</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <surName>Gerencia de Gestión Ambiental y Relacionamiento</surName>
+            </individualName>
+            <organizationName>Ecopetrol S.A.</organizationName>
+            <positionName>Departamento de cumplimiento legal y relacionamiento</positionName>
+            <address>
+                <deliveryPoint>Cr. 13 No. 36 - 24</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>gerenciaambientalecopetrol@ecopetrol.com.co</electronicMailAddress>
+            <onlineUrl>https://www.ecopetrol.com.co/</onlineUrl>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Se realizaron muestreos de fitoplancton, zooplancton, perifiton, macroinvertebrados acuáticos, vegetación acuática (Macrófitas) y peces, en las corrientes de interés determinadas para la caracterización del componente hídrico según las propuestas para el uso y aprovechamiento del recurso en el desarrollo de las actividades de exploración, como se mencionó anteriormente. El monitoreo del componente hidrobiológico estuvo a cargo del laboratorio ambiental MCS Consultoria ambiental, el cual cuenta con acreditación IDEAM.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>PERIFITON: se identificaron elementos del sustrato que sirven de puntos de fijación y establecimiento, como piedras, hojarasca, troncos y detritos. Sobre estos, se realizó un raspado suave y superficial utilizando un cuadrante de 9 cm2 y un cepillo, se realizo 11 veces por cada estación. Se limpió suavemente el área del cuadrante y se almacenó la muestra en frascos de 500 mL. El esfuerzo de muestreo empleado fue igual a diez (10) sub muestras por estación de muestreo, que corresponden a 90 cm2 (0,9m2) de área muestreada; las sub muestras formaron una sola muestra compuesta que contiene la variabilidad de ambientes en cada estación. Preservación y transporte de muestras: Las muestras fueron preservadas en solución de Lugol y almacenadas en frascos de 500 mL. Posteriormente las muestras fueron debidamente etiquetadas. El material colectado y preservado fue transportado en neveras contenedoras plásticas.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>FITOPLANCTON Y ZOOPLANCTON: La colecta de la muestra de los organismos planctónicos se realizó empleando redes cónicas de plancton con apertura de ojo de malla de 23 μm para fitoplancton y 54 μm para zooplancton. El agua filtrada en las mallas fue tomada directamente del cuerpo de agua mediante un recipiente aforado con lo cual se evaluó un volumen de agua conocido filtrado. Preservación y transporte de muestras: El material colectado en el cono se almacenó en frascos de 500 mL. Las muestras de fitoplancton fueron preservadas en solución de Lugol, las muestras de zooplancton fueron preservadas en solución de Formol al 10%. Cada muestra fue etiquetada con información correspondiente a datos de lugar y fecha de colecta (dd/mm/aaaa), estación de muestreo (georreferenciación), colector y método de colecta. El material colectado y preservado fue transportado en neveras plásticas de 50L de capacidad selladas.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>MACROINVERTEBRADOS ACUÁTICOS: Para la captura de macroinvertebrados acuáticos en sistemas loticos someros (profundidad ≤30cm), se empleó una red Surber y una Red tipo D, de 30cm x 30cm (900cm2 de área). Se situó el dispositivo en el sustrato del cuerpo de agua, paralelo al flujo de la corriente, con la red dirigida aguas abajo (contracorriente) removiendo suavemente todo el material que se encuentre dentro del marco para desprender los organismos que estén fijos a él (APHA, 2005). La muestra colectada se transfirió lentamente in situ, por una serie de tamices especialmente diseñados, evitando dañar o perder especímenes. Los tamices implementados con aberturas de malla de 1 y 5 cm retuvieron los materiales más grandes tales como hojas, palos conchas y grava, permitiendo el paso de los organismos y materiales más pequeños a un tamiz US Standard No. 30 que presenta una abertura de malla entre 0,595 y 0,600 mm (APHA, 2005). Preservación y transporte de muestras: Las muestras tamizadas se preservaron en etanol al 70% y fueron almacenadas en frascos plásticos de 500 mL. Cada muestra contó con etiquetas de campo que describen los datos de lugar y fecha de colecta (dd/mm/aaaa), estación de muestreo (georreferenciación), colector y método de colecta. El material colectado y preservado fue transportado en contenedores plásticos.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>MACRÓFITAS ACUÁTICAS: Para identificar la composición, frecuencia, cobertura y densidad de la vegetación acuática, se emplearon 10 cuadrantes por punto, en un transecto de 50m perpendicular a la orilla del sistema cuando posible, las plantas fueron colectadas en su pico de crecimiento, es decir cuando las flores y/o frutos estaban presentes, colectando toda la planta (tallos, rizomas, hojas, raíces, flores y frutos). Preservación y transporte de muestras: El material colectado, fue prensado en campo o envuelto en capas de papel y sumergido en alcohol al 70%. Se usó una nevera plástica con hielo triturado para el almacenamiento en campo y transporte (APHA, 2005).</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El Área de Explotación Dionicio se ubica en una sola zona de vida correspondiente a el bosque húmedo tropical (bh-T), incluyendo la totalidad del área de perforación exploratoria.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>El muestreo de las comunidades hidrobiológicas se llevó a cabo en los mismos puntos en los que se ejecutó el análisis fisicoquímico. En cada uno de los sitios de monitoreo se tomaron muestras de Perifiton, Zooplancton, Fitoplancton, Macro invertebrados, Fauna Íctica y Macrófitas acuáticas.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>Estudio de Impacto Ambiental área de Explotación Dionicio</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Sandra Lidia</givenName>
+                    <surName>Zambrano Fajardo</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Angélica María</givenName>
+                    <surName>García Velazco</surName>
+                    </individualName>
+                    <role>CUSTODIAN_STEWARD</role>
+                </personnel>
+                <abstract>
+                    <para>El proyecto identifica las áreas que ofrezcan viabilidad ambiental para el desarrollo y ejecución de las actividades para la etapa de producción en el Área de Explotación Dionicio, por parte de Ecopetrol S.A, ubicado en jurisdicción del municipio de Hato Corozal, departamento de Casanare. A partir de la realización y presentación del Estudio de Impacto Ambiental ante la Autoridad Nacional de Licencias Ambientales – ANLA y posterior obtención de la Licencia Ambiental Global para el desarrollo del proyecto.
+
+La información fue recolectada, procesada y analizada por profesionales; teniendo en cuenta la información más reciente y actualizada del área del proyecto. El análisis de la información tuvo como propósito desarrollar:
+ 
+1. Elaboración de la línea base: caracterizar los medios abióticos, biótico y socioeconómico, de acuerdo con las metodologías específicas para cada una de las disciplinas, tal como se presenta en ítems posterior.
+2. Determinación de zonificación ambiental y de manejo: identificar los criterios físicos, bióticos y socioeconómicos a partir de las caracterizaciones de los medios que definen las áreas de acuerdo con el nivel de sensibilidad e importancia ambiental del proyecto.
+3. Determinación de demanda, uso, aprovechamiento y/o afectación de los recursos naturales: realizar la descripción y estimación de las necesidades de uso y aprovechamiento de recursos, para la obtención de las autorizaciones requeridas en las estrategias de desarrollo del proyecto, según la zonificación ambiental.
+4. Evaluación de impactos: evaluar los impactos para las actividades existentes en el área de influencia del proyecto y las actividades objeto del presente proyecto, aplicando la metodología de importancia de impactos de Conesa Fernández – Vitora (2010).
+5. Elaboración de PMA y PSM: establecer las medidas de manejo ambiental con el propósito de prevenir, mitigar, corregir y/o compensar los impactos ambientales evaluados. Luego, desarrollar el plan de monitoreo y seguimiento con base en las medidas definidas en el PMA, de manera que se asegure su cumplimiento y sostenibilidad del proyecto.
+6. Elaboración del plan de gestión del riesgo: con base en los análisis de riesgos, tanto endógenos como exógenos identificados para el proyecto.
+7. Elaboración del plan de abandono y restauración de las áreas intervenidas por el proyecto.
+8. Elaboración del plan de inversión del 1%: de conformidad con la normatividad vigente, por el uso del recurso hídrico tomado de fuente natural (superficial y/o subterráneo).
+9. Elaboración de la propuesta del plan de compensación por afectación del medio bióticos, según la normatividad ambiental vigente.</para>
+                </abstract>
+                <funding>
+                    <para>Ecopetrol S.A.</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>El área de explotación Dionicio, se encuentra ubicado en el municipio de Hato de Corozal departamento de Casanare en jurisdicción de la Corporación Autónoma de la Orinoquia (Corporinoquia) y de acuerdo con el mapa de tierras de la Agencia Nacional de Hidrocarburos – ANH, cuenta con una extensión de 4837,79.El área de explotación Dionicio tiene un área representada por un polígono con 20 vértices</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:18Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/i7s4nv">Ecopetrol S.A., MCS Consultoría y Monitoreo Ambiental (2024). Caracterización de los grupos hidrobiológicos asociados al Estudio de Impacto Ambiental área de explotación Dionicio. Ecopetrol S.A.. Occurrence dataset https://doi.org/10.15472/i7s4nv accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>APHA, (2005), Standard Methods for the Examination of Water and Wastewater Part 1000 Standard Methods for the Examination of Water and Wastewater.</citation>
+                </bibliography>
+                <resourceLogoUrl>https://raw.githubusercontent.com/SIB-Colombia/logos/main/socio-SiB-ecopetrol.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

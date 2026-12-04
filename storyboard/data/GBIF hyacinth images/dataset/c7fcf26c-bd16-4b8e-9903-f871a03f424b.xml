@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="c7fcf26c-bd16-4b8e-9903-f871a03f424b"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/ljfjwq</alternateIdentifier>
+        <alternateIdentifier>https://collections.ala.org.au/public/show/dr9662</alternateIdentifier>
+        <alternateIdentifier>c7fcf26c-bd16-4b8e-9903-f871a03f424b</alternateIdentifier>
+        <alternateIdentifier>548275da-345d-380e-988e-a4625a7a8c06</alternateIdentifier>
+        <title>Brisbane City Council</title>
+        <creator>
+            <organizationName>Brisbane City Council</organizationName>
+        </creator>
+        <metadataProvider>
+            <organizationName>Brisbane City Council</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Atlas of Living Australia</organizationName>
+            <address>
+                <deliveryPoint>CSIRO Ecosystems Services</deliveryPoint>
+                <city>Canberra</city>
+                <administrativeArea>ACT</administrativeArea>
+                <postalCode>2601</postalCode>
+                <country>AUSTRALIA</country>
+            </address>
+            <electronicMailAddress>info@ala.org.au</electronicMailAddress>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2019-09-26
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            The Brisbane City Council?s Natural Environment Water and Sustainability branch holds current and historic flora and fauna records for the Brisbane LGA and intend to update periodically every year.
+        </abstract>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://www.brisbane.qld.gov.au/</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://dwca-exports.ala.org.au/dr9662.zip</url>
+            </online>
+        </distribution>
+        <purpose><para/></purpose>
+        <contact>
+            <individualName>
+                <givenName>Janine</givenName>
+                <surName>Gunton</surName>
+            </individualName>
+            <positionName>Program Officer Biodiversity and Conservation Planning</positionName>
+            <electronicMailAddress>Janine.Gunton@brisbane.qld.gov.au</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:02Z</dateStamp>
+                <citation>Atlas of Living Australia (2019). Brisbane City Council. Occurrence dataset https://doi.org/10.15468/ljfjwq accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

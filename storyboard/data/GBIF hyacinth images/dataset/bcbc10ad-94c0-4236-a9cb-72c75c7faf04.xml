@@ -1,0 +1,657 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="bcbc10ad-94c0-4236-a9cb-72c75c7faf04"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/shnern</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=geopark_golondrina_hidrobiologicos</alternateIdentifier>
+        <title>Recurso Hidrobiológico del proyecto: Estudio de Impacto Ambiental - EIA para el Área de Desarrollo - AD Golondrina 2023</title>
+        <creator>
+            <individualName>
+                <surName>GeoPark Colombia S.A.S.</surName>
+            </individualName>
+            <organizationName>GeoPark Colombia S.A.S.</organizationName>
+            <positionName>Organización</positionName>
+            <address>
+                <deliveryPoint>Calle 94 N° 11 - 30</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(+57601)7432337</phone>
+            <electronicMailAddress>co.info@geo-park.com</electronicMailAddress>
+            <onlineUrl>http://www.geo-park.com</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>MCS Consultoría y Monitoreo Ambiental S.A.S.</surName>
+            </individualName>
+            <organizationName>MCS Consultoría y Monitoreo Ambiental S.A.S.</organizationName>
+            <positionName>Organización</positionName>
+            <address>
+                <deliveryPoint>Carrera 17 N° 66-72</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6797855</phone>
+            <electronicMailAddress>mcsconsultoria@mcsconsultoria.com</electronicMailAddress>
+            <onlineUrl>https://www.mcsconsultoria.com/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>MCS Consultoría y Monitoreo Ambiental S.A.S.</surName>
+            </individualName>
+            <organizationName>MCS Consultoría y Monitoreo Ambiental S.A.S.</organizationName>
+            <positionName>Organización</positionName>
+            <address>
+                <deliveryPoint>Carrera 17 N° 66-72</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6797855</phone>
+            <electronicMailAddress>mcsconsultoria@mcsconsultoria.com</electronicMailAddress>
+            <onlineUrl>https://www.mcsconsultoria.com/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>GeoPark Colombia S.A.S.</surName>
+            </individualName>
+            <organizationName>GeoPark Colombia S.A.S.</organizationName>
+            <positionName>Organización</positionName>
+            <address>
+                <deliveryPoint>Calle 94 N° 11 - 30</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(+57601)7432337</phone>
+            <electronicMailAddress>co.info@geo-park.com</electronicMailAddress>
+            <onlineUrl>http://www.geo-park.com</onlineUrl>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <surName>MCS Consultoría y Monitoreo Ambiental S.A.S.</surName>
+            </individualName>
+            <organizationName>MCS Consultoría y Monitoreo Ambiental S.A.S.</organizationName>
+            <positionName>Organización</positionName>
+            <address>
+                <deliveryPoint>Carrera 17 N° 66-72</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6797855</phone>
+            <electronicMailAddress>mcsconsultoria@mcsconsultoria.com</electronicMailAddress>
+            <onlineUrl>https://www.mcsconsultoria.com/</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Dairo</givenName>
+                <surName>Escobar</surName>
+            </individualName>
+            <organizationName>ANDI - CNAB</organizationName>
+            <positionName>Profesional ANDI - CNAB</positionName>
+            <address>
+                <deliveryPoint>Calle 73 # 8 – 13 Piso 7 Torre A</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>dairoescobar@gmail.com</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0001-8327-8670</userId>
+            <role>EDITOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Johanna</givenName>
+                <surName>Velásquez Niño</surName>
+            </individualName>
+            <organizationName>ANDI - CNAB</organizationName>
+            <positionName>Consultora</positionName>
+            <address>
+                <deliveryPoint>Calle 73 # 8 – 13 Piso 7 Torre A</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>jvelasqueznino@gmail.com</electronicMailAddress>
+            <role>EDITOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <surName>GeoPark Colombia S.A.S.</surName>
+            </individualName>
+            <organizationName>GeoPark Colombia S.A.S.</organizationName>
+            <positionName>Organización</positionName>
+            <address>
+                <deliveryPoint>Calle 94 N° 11 - 30</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(+57601)7432337</phone>
+            <electronicMailAddress>co.info@geo-park.com</electronicMailAddress>
+            <onlineUrl>https://www.geo-park.com/es/</onlineUrl>
+            <role>OWNER</role>
+        </associatedParty>
+        <pubDate>
+                2024-12-24
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>El Estudio de Impacto Ambiental (EIA), denominado &amp;#34;ESTUDIO DE IMPACTO AMBIENTAL – EIA PARA EL ÁREA DE DESARROLLO – AD GOLONDRINA&amp;#34;, tiene como objetivo obtener la Licencia Ambiental Global, que permita entre otros aspectos lo siguiente: la conformación del AD Golondrina con una extensión total de 144678,67 ha, y al interior del AD poder realizar las actividades de para la explotación y comercialización de hidrocarburos mediante los métodos convencionales actividades que se desarrollaran a través de cinco grandes estrategias que se simplifican en: Desarrollo de la infraestructura petrolera, suministro energético, Explotación, inyección y optimización de procesos.</para><para>Este recurso contiene los datos biológicos recopilados en el Estudio de Impacto Ambiental (EIA) asociados a la caracterización de las comunidades hidrobiológicas del área de estudio, en sus diferentes parámetros: plancton, perifiton, bentos, macrófitas e ictiofauna. En total, el presente recurso consta de 3.877 registros biológicos (284 eventos de muestreo).</para><para>Los municipios con representación son Puerto Gaitán y Puerto López, ubicados en el departamento de Meta. El recurso se distribuye taxonómicamente en los reinos Animalia (1.387), Bacteria (32), Chromista (1.063), Plantae (1.116) y Protozoa (279).</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Samplingevent</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Fitoplancton; Zooplancton; Perifiton; Macroinvertrebados bentónicos; Macrófitas; Peces; Arroyo; Quebrada; Río; Estudio de Impacto Ambiental; EIA; Colombia; Meta</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>PERMISO_COLECTA</keyword>
+            <keywordThesaurus>SiB Colombia</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=geopark_golondrina_hidrobiologicos</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El proyecto AD Golondrina, se ubica en el departamento de Meta y los municipios: Puerto Gaitán y Puerto López.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-72.622</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-72.05</eastBoundingCoordinate>
+                    <northBoundingCoordinate>4.433</northBoundingCoordinate>
+                    <southBoundingCoordinate>3.91</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2023-03-04
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2023-06-08
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Este recurso consta de 3.877 registros que se distribuyen en 5 reinos: Animalia (1.387), Bacteria (32), Chromista (1.063), Plantae (1.116) y Protozoa (279). Cuenta con 18 filos, 28 clases, 83 órdenes, 208 familias, 395 géneros y 140 especies. Del total, un 65% se identificó a nivel de género y un 35% a nivel de otras categorías taxonómicas. 
+
+En cuanto al reino Animalia, los registros se distribuyen en 6 filos, 10 clases, 24 órdenes, 87 familias, 174 géneros y 113 especies. Del total, un 38% se identificó a nivel de género, el 34% a nivel de especie y el 28% restante a otras categorías taxonómicas.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Malacostraca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Eurotatoria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Clitellata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Copepoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Arachnida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bivalvia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ostracoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Branchiopoda</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>En cuanto al reino Bacteria, los registros se distribuyen 5 géneros. La totalidad de los registros se identificó a nivel de género.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Oscillatoria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Merismopedia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Phormidium</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Anabaena</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Chroococcus</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>En cuanto al reino Chromista, los registros se distribuyen en 32 géneros. La totalidad de los registros se identificó a nivel de género</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Surirella</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Pinnularia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Eunotia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Tabellaria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Navicula</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Trinema</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Gyrosigma</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Actinella</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Gomphonema</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Nitzschia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Melosira</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Synedra</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Cymbella</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Rhoicosphenia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Cocconeis</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Frustulia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Aulacoseira</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Stauroneis</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Neidium</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Craticula</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Synura</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Fragilaria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Encyonema</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Ulnaria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Achnanthes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Hantzschia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Amphipleura</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Ceratium</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Pleurosira</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Terpsinoe</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Vorticella</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Cymatopleura</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>En cuanto al reino Plantae, los registros se distribuyen en 10 clases, 40 órdenes, 86 familias, 174 géneros y 23 especies. El 63% se identificó a nivel de género y el 37% en otros niveles taxonómicos.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Zygnematophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Polypodiopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chlorophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Conjugatophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Malacostraca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bryopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Lycopodiopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ulvophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Florideophyceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>En cuanto al reino Protozoa, los registros se distribuyen en 3 clases, 3 órdenes, 7 familias, 10 géneros y 4 especies. Del total, un 72% se identificó a nivel de género y el 28% restante a nivel de especie.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Trachelomonas</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Centropyxis</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Euglypha</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Phacus</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Lepocinclis</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Euglena</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Difflugia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Lesquereusia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Strombomonas</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Arcella</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>Enfoque integral para desarrollar un único proyecto para la ejecución de la estrategia de desarrollo de los bloques Llanos 86 y Llanos 104 que son colindantes, razón por la cual se inicia el proceso de licenciamiento del “Área de Desarrollo Golondrina”.</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Andrés Leonardo</givenName>
+                <surName>Rodríguez Galvis</surName>
+            </individualName>
+            <organizationName>GeoPark Colombia S.A.S.</organizationName>
+            <positionName>Especialista Biótico</positionName>
+            <address>
+                <deliveryPoint>Calle 94 N° 11 - 30</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>anrodriguez@geo-park.com</electronicMailAddress>
+            <onlineUrl>http://www.geo-park.com</onlineUrl>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Con el fin de realizar la caracterización de los ecosistemas acuáticos del Área de influencia AB-B del AD Golondrina, se realizó la solicitud de uso y/o aprovechamiento (captaciones u ocupaciones de cauce), para los cuales se realizó monitoreo aguas arriba y aguas abajo del punto solicitado, buscando caracterizar la franja objeto de solicitud, y la representatividad en el Área de influencia AB-B del AD Golondrina, para lo cual también se seleccionaron cuerpos de agua lénticos, principalmente lagunas o jagüeyes reconocidas en el área como áreas estratégicas, y otros cuerpos de agua de tipo lótico, complementarios a las corrientes objeto de aprovechamiento</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Para la caracterización de los grupos de interés, se llevaron a cabo dos (2) eventos de muestreo, para época seca 143 puntos, de los cuales 68 puntos de monitoreo fueron efectivos y 75 correspondieron a puntos secos, para época de lluvias se tomaron 141 puntos, de los cuales 113 puntos de monitoreo fueron efectivos y 28 correspondieron a puntos secos, cabe mencionar, que estos puntos se ubican en los mismo sitios donde se tomaron las muestras de calidad del agua continuación.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Pre campo: Se realizó una búsqueda en fuentes bibliográficas, más adelante descritas, de las especies ícticas que se pueden encontrar potencialmente en el área de estudio, así como una descripción de los hábitats y riqueza de la región donde se encuentra el proyecto AD Golondrina. Una vez identificadas las especies potenciales para la región se realizó una clasificación de aquellas especies de interés particular, reportadas en listado CITES, Amenazadas según la resolución 1912 del 17 de septiembre del 2017, y la Unión Internacional para la Conservación de la Naturaleza</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Encuestas: Se realizaron encuestas pesqueras en cinco (5) asociaciones de pesquería con el fin de obtener información adicional del manejo que se le da al recurso pesquero en el área de influencia del proyecto; se resalta que únicamente la asociación AGROPEZ se enfoca en el cultivo de cachama, mientras que las demás asociaciones (ASOPESGA-ASOCHAVIVA-REMOLINOS-AGROPEZ GUADALUPE) si realizan capturas en los cuerpos de agua.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Área de influencia: Con el fin de realizar la caracterización de los ecosistemas acuáticos del Área de influencia AB-B del AD Golondrina, los puntos de muestreo fueron seleccionados teniendo en cuenta los siguientes criterios: 1. Si se realizará solicitud de uso y/o aprovechamiento (captaciones u ocupaciones de cauce), para los cuales se realizó monitoreo aguas arriba y aguas abajo del punto solicitado, buscando caracterizar la franja objeto de solicitud, y 2. La representatividad en el Área de influencia AB-B del AD Golondrina, para lo cual también se seleccionaron cuerpos de agua lénticos, principalmente lagunas o jagüeyes reconocidas en el área como áreas estratégicas, y otros cuerpos de agua de tipo lótico, complementarios a las corrientes objeto de aprovechamiento.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Para la caracterización de los grupos de interés, se llevaron a cabo dos (2) eventos de muestreo: (i) Durante la época seca, comprendiendo los días entre el 04 al 27 de marzo, así como los días 01, 03, 04, 05, 07 y 08 de abril de 2023, para 143 puntos, de los cuales 68 puntos de monitoreo fueron efectivos y 75 correspondieron a puntos secos. (ii) Durante la época de lluvias, realizado entre los días 13 al 31 de mayo, así como los días 01, 02, 04, 06, 07 y 08 de junio de 2023, tomando 141 puntos, de los cuales 113 puntos de monitoreo fueron efectivos y 28 correspondieron a puntos secos.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Fitoplancton: Las muestras fueron tomadas con la ayuda de una red de plancton, con diámetro de ojo de malla de 23 μm, que permite la colecta de organismos mayores a este diámetro, además de la concentración de la muestra. Se utilizó un recipiente de volumen de agua conocido (balde de 10 L) para efectuar la filtración de la muestra por la red (100 L). Esta consta de un cono o colector ubicado en la parte inferior, en el cual se concentran los organismos colectados. Posterior a la filtración, se prosiguió con el almacenamiento de las muestras en frascos ámbar, las cuales fueron fijadas utilizando solución de alcohol al 70,0% en proporción 1:1 por volumen de muestra; adicionalmente se agregaron unas gotas de Lugol para facilitar la identificación en el laboratorio. Por último, se procedió con la marcación y almacenamiento en las neveras de icopor.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Zooplancton: La colecta de las muestras se efectuó de forma similar al fitoplancton, con la ayuda de una red de plancton de mayor micraje (55 μm), ya que el tamaño de estos organismos es superior al del fitoplancton, filtrando un total de 100 L. Una vez tomadas las muestras se procedió a depositarlas en los frascos debidamente etiquetados. Posteriormente, se agregó un agente narcótico (soda), adicionando a la muestra trazas de bórax que evita o reduce la contracción o distorsión de los organismos. Una vez narcotizados y luego de 30 minutos, se añadió la solución conservante o fijadora (Etanol 70%) para su posterior traslado al laboratorio.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Perifíton: La colecta de las muestras se efectuó raspando los sustratos naturales presentes en las estaciones monitoreadas (troncos, piedras y hojas), en un área conocida (cuadrante de perifíton de 7,82 cm2) con un cepillo. Posteriormente, el material acumulado se disolvió en un frasco de vidrio ámbar que contenía solución de alcohol al 70,0%y se le agregaron unas gotas de Lugol para facilitar su identificación en el laboratorio. Las muestras fueron marcadas, registradas en las planillas de campo y almacenadas en una nevera de icopor para su posterior traslado al laboratorio.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Comunidad Bentónica: Las muestras fueron colectadas con una red Surber de diámetro de ojo de malla de 363 μm. La red fue depositada sobre el sustrato con la abertura en dirección contraria a la corriente, para así barrer el fondo desplazando los sedimentos dentro del cono, este procedimiento se realizó 10 veces. El material colectado fue depositado en bolsas de seguridad, fijado con alcohol al 70,0%y teñido con el colorante Rosa de Bengala. Una vez colectadas las muestras, se rotularon y almacenaron en una nevera de icopor, una vez se realizó su respectivo registro, cumpliendo con los requisitos expuestos en las planillas de campo.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Ictiofauna: La toma de muestra de la comunidad íctica se realizó empleando como arte de pesca una red tipo nasa, una atarraya, un anzuelo y una red de arrastre, con un esfuerzo de muestreo de una hora, las artes de pesca fueron aplicadas teniendo en cuenta las características propias de cada cuerpo de agua, siendo así que en algunos se pudo utilizar una o varas a la vez. Los datos de los organismos capturados fueron registrados en los formatos de campo. Las especies capturadas, fueron fotografiadas en vista lateral, superior e inferior. Adicionalmente se tomaron fotografías detalladas de las aletas pélvicas, pectorales, anal, dorsal y caudal, así como de la cabeza en vista lateral, superior, inferior y frontal. Posteriormente, dichas especies fueron liberadas nuevamente al medio. Para especies pequeñas o de difícil identificación en campo, además del registro fotográfico, posteriormente se colectaron los especímenes en frascos de vidrio transparentes preservados con formol al 10%. Los ejemplares colectados y envasados fueron transportados en neveras de icopor vía terrestre hasta el laboratorio de hidrobiología de MCS Consultoría y Monitoreo Ambiental S.A.S. en la ciudad de Bogotá para su posterior identificación.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Macrófitas acuáticas: Para la caracterización de esta comunidad se realizó un transecto de 10 m paralelo a la orilla del sistema, dividiendo éste entre el área terrestre y el área acuática (zona litoral), dependiendo la longitud de los parches de macrófitas (Esteves, 1998), en cada cuerpo de agua. Por medio de un cuadrante de dimensiones conocidas (1m x 1m), se estimaron las coberturas (en porcentaje) de las diferentes plantas que quedaban ubicadas dentro del cuadrante, realizando tres réplicas en la interfase agua – tierra y tres réplicas en la fase acuática. En la cadena de custodia y el formato de campo respectivo se registró la información de cada morfoespecie como características de la planta y nombre común, relacionando, el tipo de crecimiento, hábitos y algunas características taxonómicas relevantes de los especímenes (Schmidt-Mumm, 1998), para finalmente estimar el porcentaje de cobertura. Luego de obtener las coberturas, se tomó un ejemplar de cada una de las morfoespecies existentes en la estación, para lo cual se extrajeron ejemplares que tuvieran sus estructuras reproductivas (flores y frutos), raíces y hojas completas. El material colectado se limpió previamente con abundante agua, con el fin de eliminar los excesos de materia orgánica o sedimento adherido a las raíces u hojas y se prensó en papel periódico y cartón. Cada espécimen envuelto en periódico se humedeció con alcohol al 70% (por medio de un atomizador) para su preservación y transporte al laboratorio. Se tomó el registro fotográfico de todas las especies registradas en campo, al igual que a cada uno de los cuadrantes estimados durante el monitoreo.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Etapa de Poscampo: En esta etapa se realizó el análisis de las muestras colectadas en campo mediante la determinación de la composición y abundancia de las comunidades hidrobiológicas en las estaciones de monitoreo evaluadas. La etapa de laboratorio es una de las más importantes por cuanto se obtienen los resultados de las comunidades monitoreadas.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Perifiton: El recuento e identificación de los organismos se realizó siguiendo el protocolo 10300C de APHA-AWWA-WPCF (2017). Al efecto, el frasco que contenía la muestra concentrada en campo se agitaba para homogenizar la muestra, y del centro de este se tomaba una alícuota de 1 ml, que se depositaba en una placa Sedgwick-Rafter estándar (50 mm x 20 mm x 1 mm). A continuación, con ayuda de un microscopio compuesto con aumentos entre 40X y 100X, se realizaba el recuento e identificación de los organismos; revisando un número determinado de transectos horizontales (filas). La identificación y ubicación taxonómica se realizó con base en trabajos especializados. Además, se realizó el registro fotográfico de los diferentes géneros encontrados.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Fitoplancton: El recuento e identificación de los organismos se realizó siguiendo el protocolo 10200F de APHA-AWWA-WPCF (2017). Al efecto, el frasco que contenía la muestra concentrada en campo se agitaba para homogenizar la muestra, y del centro de este se tomaba una alícuota de 1 ml, que se depositaba en una placa Sedgwick-Rafter estándar (50 mm x 20 mm x 1 mm). A continuación, con ayuda de un microscopio compuesto con aumentos entre 40X y 100X, se realizó el recuento e identificación de los organismos; revisando un número determinado de transectos horizontales (filas). La identificación y ubicación taxonómica se realizó con base en trabajos especializados. Además</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Zooplancton: El recuento e identificación de los organismos se realizó siguiendo el protocolo de APHA-AWWA-WPCF (2017). Al efecto, el frasco que contenía la muestra concentrada en campo se agitaba para homogenizar la muestra, y del centro de este se tomaba una alícuota de 1 ml, que se depositaba en una celda de conteo de plástico acrílico transparente de 1 mL, equipada con un cubreobjetos de vidrio. Para el caso de los microcrustáceos maduros más grandes, se utilizó una cámara de conteo que contenía de 5 a 10 mL. A continuación, con ayuda de un microscopio compuesto con aumentos entre 40X y 100X, se realizó el recuento e identificación de los organismos. La identificación y ubicación taxonómica del zooplancton, se realizó con base en trabajos especializados. Además, se realizó el registro fotográfico de los diferentes géneros encontrados.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Macroinvertebrados bentónicos: Las muestras colectadas se separaron sobre una serie de tamices con ojo de malla diferente, entre 330 μm y 1,18 mm; todo el material retenido en cada tamiz se revisó sobre bandejas esmaltadas blancas o cajas de Petri. Al efecto, se empleó un microscopio de luz (aumentos de 10X y 40X) y/o estereoscopio según la necesidad. Para la identificación de esta comunidad se utilizó bibliografía especializada. Además, se realizó el registro fotográfico de los diferentes géneros encontrados.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Ictiofauna: La identificación de los organismos se efectuará hasta el nivel más bajo posible. Para este fin, se utilizará equipo óptico (micro y estereoscopio en aumentos entre 10 y 40X), según los requerimientos del espécimen, teniendo en cuenta caracteres meriticos y de pigmentación. La identificación se realizará con ayuda de bibliografía especializada</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Macrófitas acuáticas: Para las macrófitas acuáticas, la identificación se basa en la observación de las estructuras vegetativas y florales de las plantas, y la revisión de fotografías para observar y detallar características no perdurables como el color; para la identificación de familias se emplearán claves taxonómicas. Cuando es necesario se diseccionan las macrófitas con la ayuda de un estereoscopio (aumentos de 0,65X a 6X), pinzas y agujas finas</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Generación reportes: A partir de los resultados obtenidos en laboratorio para cada una de las comunidades hidrobiológicas muestreadas, se describe la composición hasta el nivel taxonómico de morfoespecie, es decir, el consolidado de las especies registradas para la comunidad y la abundancia relativa o densidad de individuos por sitio de muestreo. Con este objetivo, los datos obtenidos fueron recopilados en tablas primarias considerando como unidades de densidad: individuos/cm2 para perifíton, individuos/m2 para macroinvertebrados bentónicos; individuos/mL en el caso de las comunidades planctónicas; porcentaje de cobertura para las macrófitas acuáticas; y número de individuos para la ictiofauna. Adicionalmente se realizan gráficas de riqueza y abundancia por orden o división, para cada una de las comunidades evaluadas.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El AD Golondrina, se encuentra localizada en el departamento del Meta, en los municipios de Puerto López y Puerto Gaitán, cuya área a licenciar es de 144678,67 ha, la cual se delimita por 56 vértices.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>En el marco del Estudio de Impacto Ambiental (EIA) del proyecto, se realizó la caracterización del componente biótico asociado al área de influencia del mismo, y por eso se presenta este conjunto de datos compuesto por 3.877 registros hidrobiológicos observados durante el año 2023.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>Estudio de Impacto Ambiental - EIA para el Área de Desarrollo - AD Golondrina</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Andrés Leonardo</givenName>
+                    <surName>Rodríguez Galvis</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para>El Estudio de Impacto Ambiental (EIA), denominado &quot;ESTUDIO DE IMPACTO AMBIENTAL – EIA PARA EL ÁREA DE DESARROLLO – AD GOLONDRINA&quot;, tiene como objetivo obtener la Licencia Ambiental Global, que permita entre otros aspectos lo siguiente: la conformación del AD Golondrina con una extensión total de 144678,67 ha, y al interior del AD poder realizar las actividades de para la explotación y comercialización de hidrocarburos mediante los métodos convencionales actividades que se desarrollaran a través de cinco grandes estrategias que se simplifican en: Desarrollo de la infraestructura petrolera, suministro energético, Explotación, inyección y optimización de procesos.</para>
+                </abstract>
+                <funding>
+                    <para>Geopark Colombia S.A.S.</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>El AD Golondrina, se encuentra localizada en el departamento del Meta, en los municipios de Puerto López y Puerto Gaitán, cuya área a licenciar es de 144678,67 ha, la cual se delimita por 56 vértices.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>GeoPark mediante el presente Estudio de Impacto Ambiental – EIA solicita ante la ANLA la Licencia Ambiental Global para el proyecto denominado “Área de Desarrollo – AD Golondrina”, el cual fue elaborado de acuerdo con la normatividad ambiental vigente: el Decreto 1076 del 26 de mayo de 2015 del Ministerio de Ambiente y Desarrollo Sostenible – MADS y modificado por el Decreto 1585 del 2 de diciembre de 2020, la Metodología General para la Presentación y Elaboración de estudios ambientales de 2018, acogida por la Resolución 1402 del 25 de julio de 2018 del Ministerio de Ambiente y Desarrollo Sostenible - MADS y los Términos de Referencia HI-TER-1-03, acogidos bajo la Resolución 1543 del 06 de agosto de 2010, del entonces Ministerio de Ambiente, Vivienda y Desarrollo Territorial –MAVDT hoy MADS para la elaboración del Estudio de Impacto Ambiental para los proyectos de explotación de hidrocarburos.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:43Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/shnern">GeoPark Colombia S.A.S., MCS Consultoría y Monitoreo Ambiental S.A.S. (2024). Recurso Hidrobiológico del proyecto: Estudio de Impacto Ambiental - EIA para el Área de Desarrollo - AD Golondrina 2023. GeoPark Colombia S.A.S. Sampling event dataset https://doi.org/10.15472/shnern accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>https://raw.githubusercontent.com/SIB-Colombia/logos/main/socio-SiB-geopark.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

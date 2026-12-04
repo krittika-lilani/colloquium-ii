@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="a27f4565-5040-49c3-b5c5-10a05ad98c9d"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/pravhb</alternateIdentifier>
+        <alternateIdentifier>a27f4565-5040-49c3-b5c5-10a05ad98c9d</alternateIdentifier>
+        <alternateIdentifier>https://ukraine.ipt.gbif.no/resource?r=viterflorafauna1</alternateIdentifier>
+        <title>Faunistic and floristic records in the Kharkiv and some other regions in 2022-2024 period and some earlier years</title>
+        <creator>
+            <individualName>
+                <givenName>Stanislav</givenName>
+                <surName>Viter</surName>
+            </individualName>
+            <organizationName>Ukrainian Nature Conservation Group</organizationName>
+            <positionName>naturalist</positionName>
+            <address>
+                <city>Kharkiv</city>
+                <country>UKRAINE</country>
+            </address>
+            <electronicMailAddress>viter.stanislav@gmail.com</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Stanislav</givenName>
+                <surName>Viter</surName>
+            </individualName>
+            <organizationName>Ukrainian Nature Conservation Group</organizationName>
+            <positionName>naturalist</positionName>
+            <address>
+                <city>Kharkiv</city>
+                <country>UKRAINE</country>
+            </address>
+            <electronicMailAddress>viter.stanislav@gmail.com</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                <city>Kyiv</city>
+                <postalCode>01030</postalCode>
+                <country>UKRAINE</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+            <role>CUSTODIAN_STEWARD</role>
+        </associatedParty>
+        <pubDate>
+                2024-09-22
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            Data from the registration of flora and fauna species that took place within the Kharkiv as well as from Donetsk, Zaporizhzhia, Cherkasy administrative regions of Ukraine and Autonomous Republic of Crimea are presented in this dataset. A detailed description of biotopes is given, for migratory and introduced species the relevant status is mentioned. The dataset contains information on the number and density of the local populations or the number of individuals that were observed. Information on the latest and first registrations of migratory birds, active individuals of amphibians and reptiles, as well as imago stages of insects within the Kharkiv region is provided. Where possible, information subspecies taxonomic status is given. For particular records information about certain color variations (morphs), which is relevant for the sand lizard (Lacerta agilis), some diurnal butterflies, birds (owls (Strigiformes), diurnal birds of prey (Falconiformes, Accipitriformes)) is given.
+        </abstract>
+        <keywordSet>
+            <keyword>biodiversity</keyword>
+            <keyword>registrations</keyword>
+            <keyword>plants</keyword>
+            <keyword>fauna</keyword>
+            <keyword>Ukraine</keyword>
+            <keyword>flora</keyword>
+            <keyword>animals</keyword>
+            <keyword>Occurrence</keyword>
+            <keyword>Kharkiv</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ukraine.ipt.gbif.no/archive.do?r=viterflorafauna1</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The dataset consists of records mainly from Kharkiv administrative region of Ukraine. Several records are added from Cherkasy, Donetsk, Zaporizhzhia administrative regions and Autonomous republich of Crimea made in the beginning of the 2nd decade of XXI century by the author.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>31.488</westBoundingCoordinate>
+                    <eastBoundingCoordinate>37.946</eastBoundingCoordinate>
+                    <northBoundingCoordinate>50.083</northBoundingCoordinate>
+                    <southBoundingCoordinate>45.256</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2002-05-26
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2024-02-28
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>The dataset consists of records mainly of animals (kingdom: Animalia), but some records of easily-identified plants (kingdom: Plantae) and fungi (kingdom: Fungi) are also presented., The dataset consists of records mainly of animals (kingdom: Animalia), but some records of easily-identified plants (kingdom: Plantae) and fungi (kingdom: Fungi) are also presented.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Animalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Fungi</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Chordata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Arthropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Annelida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Tracheophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Basidiomycota</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Ascomycota</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Mollusca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Pezizomycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Clitellata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Agaricomycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Arachnida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chilopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Aves</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Squamata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Mammalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Amphibia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Testudines</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Stanislav</givenName>
+                <surName>Viter</surName>
+            </individualName>
+            <organizationName>Ukrainian Nature Conservation Group</organizationName>
+            <positionName>naturalist</positionName>
+            <address>
+                <city>Kharkiv</city>
+                <country>UKRAINE</country>
+            </address>
+            <electronicMailAddress>viter.stanislav@gmail.com</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Conducting of field expeditions.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Species/subspecies identification.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Georeferencing.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Organizing of the dataset according to Darwin Core standards.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>The research was conducted in Ukraine Ukraine: Kharkiv region, central, northern, southern and southwestern and southeastern districts - within the following physiographic regions: Kharkiv highland forest-steppe region, East Poltava highland forest-steppe region, Oryl&apos;-Samara lowland steppe region and Zadonetsk - Don steppe region (Starobilsk slope-upland region). Particular records from Cherkasy, Donetsk, Zaporizhzhia regions and Autonomous Republic of Crimea.
+Time of main research conducted is 2022-2024. Particular records from earlier years are also included.
+Biotopes, habitats and landscapes studied, include: upland oak forests, forest-steppe and steppe forests, grass and herbaceous steppes, dry and floodplain meadows, floodplain swamps (reed, cattail, sedge, alder swamp groves) and forests (oak, willow-poplar forests, stands of Acer negundo), thickets, swamps and lakes 3 — 4 terraces of the river valley, settlements, fields and fallows.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>When conducting the research the author mainly used the method of route counts of birds, amphibians, reptiles, etc with subsequent visual identification. Insects were observed in places of concentration: trees with flowing sap, flowering plants, areas of sandy soil, puddles (waterholes). All animals and plants were identified to the level of species (in rare cases - to the level of subspecies). Georeferencing was made using the smarthphone GPS-navigators.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>The author is fully responsible for the quality of data provided whitin the dataset.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:29Z</dateStamp>
+                <citation>Viter S (2024). Faunistic and floristic records in the Kharkiv and some other regions in 2022-2024 period and some earlier years. Version 1.3. Ukrainian Nature Conservation Group (NGO). Occurrence dataset https://doi.org/10.15468/pravhb accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

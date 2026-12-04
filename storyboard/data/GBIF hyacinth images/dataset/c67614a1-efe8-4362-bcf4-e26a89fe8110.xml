@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="c67614a1-efe8-4362-bcf4-e26a89fe8110"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/ufky2k</alternateIdentifier>
+        <alternateIdentifier>c67614a1-efe8-4362-bcf4-e26a89fe8110</alternateIdentifier>
+        <alternateIdentifier>https://cloud.gbif.org/asia/resource?r=banabitanplant_2017</alternateIdentifier>
+        <title>Occurrence dataset for plant species in Banabitan Biodiversity Park(Central Park), North 24 Parganas, West Bengal, India</title>
+        <creator>
+            <individualName>
+                <givenName>Swapna</givenName>
+                <surName>Biswas</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Section In charge, Flora</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>biswas.swaapna@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sarika</givenName>
+                <surName>Baidya</surName>
+            </individualName>
+            <organizationName>Nature Mate-Nature Club</organizationName>
+            <positionName>Senior Research Fellow</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>bukun.nm@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0003-4345-8049</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Chaitali</givenName>
+                <surName>Roy</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Affiliate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Arjan</givenName>
+                <surName>Basu Roy</surName>
+            </individualName>
+            <organizationName>Nature Mate-Nature Club</organizationName>
+            <positionName>Secretary</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <phone>98743 57414</phone>
+            <electronicMailAddress>basuroyarjan@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-9872-3562</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Vijay</givenName>
+                <surName>Barve</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Advisor</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>vijay.barve@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-4852-2567</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Arjan</givenName>
+                <surName>Basu Roy</surName>
+            </individualName>
+            <organizationName>Nature Mate-Nature Club</organizationName>
+            <positionName>Secretary</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <phone>98743 57414</phone>
+            <electronicMailAddress>basuroyarjan@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-9872-3562</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Vijay</givenName>
+                <surName>Barve</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Advisor</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>vijay.barve@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-4852-2567</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Nivedita</givenName>
+                <surName>Sengupta</surName>
+            </individualName>
+            <electronicMailAddress>niveditasngpta.ns@gmail.com</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2023-07-11
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            The Occurrence dataset for plant species in Banabitan Biodiversity Park(Central Park), North 24 Parganas, West Bengal, India  is published by Nature Mates Nature Club. Banabitan is an urbanized park located in the centre of Salt Lake City, is the second largest park in Kolkata. It is maintained under the Urban Recreation Forestry Division, Directorate of Forest, Government of West Bengal. Presently it  encompasses a total area of around 65 acres , of which 46acers  are land mass and the remaining 19 acres are a water body located in the centre of the park.
+Urban ecosystems depend on land usage and other multiple factors. With the increase in urbanization parks, gardens inside the city play a very important role in maintain natural vegetation and sustaining its biodiversity. Large areas covered with trees are a good habitat for avian diversity. For this reason Banabitan (Central Park) which is surrounded by large trees and diverse species of herbs and shrubs along with a water body situated at the centre of the park which is partially covered  with Water Hyacinth (Eichhornia crassipes).
+
+This dataset enlists all the plant species in Banabitan. There are 390 plant species that were recorded belonging to  42 orders and 95 families in the span of one  year.
+
+We are thankful to the forest department for giving us the opportunity to work at Banabitan since long. The respected CF, and DFO sirs of Urban Recreation Forestry Division are specially mentioned here for their unconditional support and guidance.
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://naturematesindia.org/</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://cloud.gbif.org/asia/archive.do?r=banabitanplant_2017</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The Occurrence dataset for plant species in Banabitan Biodiversity Park(Central Park), North 24 Parganas, West Bengal, India</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>88.413</westBoundingCoordinate>
+                    <eastBoundingCoordinate>88.421</eastBoundingCoordinate>
+                    <northBoundingCoordinate>22.591</northBoundingCoordinate>
+                    <southBoundingCoordinate>22.584</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2021-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2021-12-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>This dataset enlists all the plant species in Banabitan. There are 390 plant species that were recorded belonging to  42 orders and 95 families in the span of one  year.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Arjan</givenName>
+                <surName>Basu Roy</surName>
+            </individualName>
+            <organizationName>Nature Mate-Nature Club</organizationName>
+            <positionName>Secretary</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <phone>98743 57414</phone>
+            <electronicMailAddress>basuroyarjan@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-9872-3562</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Direct observation, Field notes, Photography</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>The study was carried out in Banabitan (Central Park), North 24 Parganas, West Bengal, India</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>The data was collected by field survey from the trails in the park.
+With the help of collected sample like leaf, seeds, flower, etc and pictorial documentation, the plants of the study area were identified to their taxonomic positions.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:04Z</dateStamp>
+                <citation>Biswas S, Baidya S, Roy C, Basu Roy A, Barve V (2023). Occurrence dataset for plant species in Banabitan Biodiversity Park(Central Park), North 24 Parganas, West Bengal, India. Version 1.5. Nature Mates-Nature Club. Occurrence dataset https://doi.org/10.15468/ufky2k accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Basu Roy A, Chatterjee L, Roy C, Basu Roy R, Samanta T, Sengupta N, Barve V (2023). Avifaunal diversity study of Banabitan, Bidhanagar, 2018. Nature Mates-Nature Club. Sampling event dataset https://doi.org/10.15468/4mh59b accessed via GBIF.org on 2023-07-09.</citation>
+                <citation>&quot;SEASONAL STUDY OF AVIAN BIODIVERSITY AT BANABITAN (CENTRAL PARK), KOLKATA, INDIA&quot;, IJRAR - International Journal of Research and Analytical Reviews (IJRAR), E-ISSN 2348-1269, P- ISSN 2349-5138, Volume.9, Issue 3, Page No pp.747-756, September 2022, Available at : http://www.ijrar.org/IJRAR22C2823.pdf</citation>
+                </bibliography>
+                <resourceLogoUrl>https://cloud.gbif.org/asia/logo.do?r=banabitanplant_2017</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

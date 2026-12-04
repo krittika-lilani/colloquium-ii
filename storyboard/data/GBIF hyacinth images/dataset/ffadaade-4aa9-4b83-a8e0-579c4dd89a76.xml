@@ -1,0 +1,1063 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="ffadaade-4aa9-4b83-a8e0-579c4dd89a76"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/mkloc6</alternateIdentifier>
+        <alternateIdentifier>ffadaade-4aa9-4b83-a8e0-579c4dd89a76</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=corpbiodiversa_humedales</alternateIdentifier>
+        <title>Caracterización de fauna y flora del humedal El Pondaje de Cali, Valle del Cauca</title>
+        <creator>
+            <individualName>
+                <surName>Corporación para la Gestión Ambiental Biodiversa</surName>
+            </individualName>
+            <organizationName>Corporación para la Gestión Ambiental Biodiversa</organizationName>
+            <positionName>Conveniente ejecutor</positionName>
+            <address>
+                <deliveryPoint>Carrera 35 #3-29 piso 2</deliveryPoint>
+                <city>Cali</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>gestion@biodiversaenlinea.org</electronicMailAddress>
+            <onlineUrl>http://www.biodiversaenlinea.com/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>Corporación Autónoma Regional del Valle del Cauca</surName>
+            </individualName>
+            <organizationName>Corporación Autónoma Regional del Valle del Cauca</organizationName>
+            <address>
+                <deliveryPoint>Cra. 56 #11-36</deliveryPoint>
+                <city>Cali</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>duvan-andres.garcia@cvc.gov.co</electronicMailAddress>
+            <onlineUrl>https://www.cvc.gov.co/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Andrea del Pilar</givenName>
+                <surName>Cáceres Franco</surName>
+            </individualName>
+            <organizationName>Corporación para la Gestión Ambiental Biodiversa</organizationName>
+            <positionName>Profesional en Biología, Investigación y Gestión</positionName>
+            <address>
+                <deliveryPoint>Carrera 35#3-29 piso 2</deliveryPoint>
+                <city>Cali</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>acaceres@biodiversaenlinea.org</electronicMailAddress>
+            <onlineUrl>http://www.biodiversaenlinea.com</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Andrea</givenName>
+                <surName>Borrero Álvarez</surName>
+            </individualName>
+            <organizationName>Corporación para la Gestión Ambiental Biodiversa</organizationName>
+            <positionName>Profesional en Biología investigación y gestión</positionName>
+            <address>
+                <deliveryPoint>Carrera 35 #3-29 piso 2</deliveryPoint>
+                <city>Cali</city>
+                <administrativeArea>Carrera 35 #3-29 piso 2</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>aborrero@biodiversaenlinea.org</electronicMailAddress>
+            <onlineUrl>http://www.biodiversaenlinea.com</onlineUrl>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Alex</givenName>
+                <surName>Cortes Diago</surName>
+            </individualName>
+            <organizationName>Corporación para la Gestión Ambiental Biodiversa</organizationName>
+            <positionName>Cortes Diago Profesional en Biología Investigación y Gestión</positionName>
+            <address>
+                <deliveryPoint>Carrera 35 #3-29 piso 2</deliveryPoint>
+                <city>Cali</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>acortes@biodiversaenlinea.org</electronicMailAddress>
+            <onlineUrl>http://www.biodiversaenlinea.com</onlineUrl>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Paula Andrea</givenName>
+                <surName>Bonilla</surName>
+            </individualName>
+            <organizationName>Corporación para la Gestión Ambiental Biodiversa</organizationName>
+            <positionName>Profesional en biología</positionName>
+            <address>
+                <deliveryPoint>Carrera 35 #3-29 piso 2</deliveryPoint>
+                <city>Cali</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>paula2177@hotmail.com</electronicMailAddress>
+            <onlineUrl>http://www.biodiversaenlinea.com</onlineUrl>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Gian Carlo</givenName>
+                <surName>Sánchez</surName>
+            </individualName>
+            <organizationName>Corporación para la Gestión Ambiental Biodiversa</organizationName>
+            <positionName>Profesional Administrador Ambiental</positionName>
+            <address>
+                <deliveryPoint>Carrera 35 #3-29 piso 2</deliveryPoint>
+                <city>Cali</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>hiyuxa@hotmail.com</electronicMailAddress>
+            <onlineUrl>http://www.biodiversaenlinea.com</onlineUrl>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2025-09-22
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>Caracterización biológica de fauna (anfibios, aves, mamíferos, peces, reptiles, grupos hidrobiológicos) y flora del humedal El Pondaje del municipio de Cali, Valle del Cauca, como parte de la ejecución del convenio de asociación No. 116-2016 entre la Corporación Autónoma Regional del Valle del Cauca – CVC y la Corporación para la Gestión Ambiental Biodiversa.</para><para>En este recurso se presentan 183 registros observados entre marzo y junio del 2017. Los especímenes se encuentran agrupados en 57 ordenes y 88 familias de 13 clases.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Quebrada Gualí</keyword>
+            <keyword>Especies introducidas</keyword>
+            <keyword>El Pondaje</keyword>
+            <keyword>Humedal</keyword>
+            <keyword>Ecosistemas urbanos</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=corpbiodiversa_humedales</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El humedal El Pondaje se encuentra específicamente en la Comuna 13, en límites de los Barrios Marroquín, Villa del Lago, Pondaje, Comuneros II, Ricardo Balcázar, los Lagos y Asentamientos sin legalización tales como La Florida, Jazmincito, Sardi y Belisario Betancourt al oriente de la ciudad de Cali.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-76.484319</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-76.484319</eastBoundingCoordinate>
+                    <northBoundingCoordinate>3.436464</northBoundingCoordinate>
+                    <southBoundingCoordinate>3.436464</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2017-03-06
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2017-06-01
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Los 183 registros pertenecen a 57 ordenes, 88 familias y 159 géneros. Un 88% está identificado a nivel de especie, un 18% género y un 2% a familia.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Psittacidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Arthropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lamiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Malvaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Araliaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Fragilariaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Parulidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Suliformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Asterales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Chromista</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Nyctibiidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Culicidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Hemiptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Anseriformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Columbidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ericales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cymbellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Talinaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cryptophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Solanales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Arecaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lecythidaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Passeriformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Cyanobacteria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Pelecaniformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Typhaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Muridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Poales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Volvocales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Picidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chiroptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malpighiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Araceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cathartiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Polygonaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fragilariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Chordata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gruiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Onagraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Fringillidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Scolopacidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Alcedinidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Aves</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Apodiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Charophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Fabaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Charadriidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Lamiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Heterobranchia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Didelphidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Urticaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Sciuridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Caryophyllales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Recurvirostridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Hydrophilidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Oscillatoriaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Euglenales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chroococales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cryptomonadaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Euglenaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Mammalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Thamnophilidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Chlamydomonadaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Chlorophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Rosales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Piperales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Gomphonemataceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Poeciliidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Commelinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Jacanidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Convolvulaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Turdidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Muntingiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Euglenoidea</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sapindales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Cryptophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gentianales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Magnoliales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Amaranthaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Ardeidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Musaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Anatidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cyanophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Passifloraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cichliformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Alismataceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cichlidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Phyllostomidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Mollusca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Didelphimorphia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Diptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Troglodytidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Tyrannidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Tracheophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Naviculales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Trochilidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cuculiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lymnaeidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Meliaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Sapindaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Acanthaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Bacillariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Animalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Phalacrocoracidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cuculidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Thraupidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Naviculaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Arecales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cyperaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Vitaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Alismatales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zygnematales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Bignoniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Piperaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Chroococaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Protozoa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Solanaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Veliidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Laurales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Pontederiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Falconiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chlorophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Myrtales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Anhingidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Vespertilionidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Accipitriformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zingiberales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cyprinodontiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Coleoptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Columbiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malvales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Poaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Rubiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Noctilionidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Charadriiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Threskiornithidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cathartidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Euglenozoa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Petiveriaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lauraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Accipitridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Moraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Hirundinidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Vitales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Psittaciformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Conjugatophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Caprimulgiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fabales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Falconidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bacillariophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Rodentia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Rallidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Mimidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Icteridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cryptomonadales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Ochrophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Coraciiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Piciformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Asteraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Zygnemataceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Anacardiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Euphorbiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Bacteria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Annonaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Bacillariaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Nostocales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Peces</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Apiales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Andrea del Pilar</givenName>
+                <surName>Cáceres Franco</surName>
+            </individualName>
+            <organizationName>Corporación para la Gestión Ambiental Biodiversa</organizationName>
+            <positionName>Profesional en Biología, Investigación y Gestión</positionName>
+            <address>
+                <deliveryPoint>Carrera 35 #3-29 piso 2</deliveryPoint>
+                <city>Cali</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>acaceres@biodiversaenlinea.org</electronicMailAddress>
+            <onlineUrl>http://www.biodiversaenlinea.com</onlineUrl>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Santiago</givenName>
+                <surName>Sierra Paz</surName>
+            </individualName>
+            <organizationName>Corporación para la Gestión Ambiental Biodiversa</organizationName>
+            <positionName>Director ejecutivo</positionName>
+            <address>
+                <deliveryPoint>Carrera 35 #3-29 piso 2</deliveryPoint>
+                <city>Cali</city>
+                <administrativeArea>Valle del Cauca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>ssierra@biodiversaenlinea.org</electronicMailAddress>
+            <onlineUrl>http://www.biodiversaenlinea.com</onlineUrl>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Mamíferos: 
+Revisión de línea base:
+Se realizó un análisis exhaustivo de la línea base que involucró diferentes trabajos realizados en áreas aledañas y/o de condiciones similares correspondiente al área muestreada,  dentro de los cuales se incluyeron: Eisenberg (1989), Emmons et al., (1999), Alberico et al., (2000), Solari et al., (2013), CVC &amp; Fundación Mundo Ambiental (2006), CVC &amp; Fundación OIKOS (2010), CVC (2011), Contreras (2006a, 2006b),  CVC-Raúl Arias Consultores Ambientales Ltda. (2016), Cortes-Diago &amp; Borrrero-Alvarez (2013), Cortes-Diago &amp; Borrrero-Alvarez (2014), Departamento de Gestión Ambiental – DAGMA (2007a, 2007b), Departamento de Gestión Ambiental – DAGMA &amp; Fundación Rio Cauca (2007), Conserva Colombia &amp; Fundación Danza y Vida (2013).  
+
+Muestreos sistemáticos: 
+Dentro de la metodología aplicada se encuentran las siguientes actividades:
+
+Captura de mamíferos voladores con redes de niebla 
+Para desarrollar el muestreo de murciélagos, se instaló una estación de 6 redes de niebla para la captura de murciélagos (12 x 3m x0.3 de ojo de malla) (Aguirre, 2007; Voss &amp; Emmons, 1996) bajo  los siguientes criterios: (1) la presencia de zonas de transición (ecotonos y bordes de bosque), (2) presencia de plantas en periodo de fructificación y floración y (3) presencia de refugios potenciales. Las redes  permanecieron abiertas seis horas, durante una noche.
+Los murciélagos capturados fueron identificados hasta especie, se tomaron algunas medidas morfológicas (Longitud Total (LT), longitud de cola (LC), longitud de tibia (LTi), longitud de oreja (LO), Trago (Tr), Antebrazo (AB), Hoja nasal (HN), Envergadura (Env), Calcar (Cal) y Longitud media del cráneo (LMC), se determinó el sexo y posteriormente se fotografiaron y liberaron.
+La identificación de las especies se realizó mediante la utilización de claves y artículos científicos sobre revisiones taxonómicas de algunos géneros (Gardner 2007, Muñoz 2001, Timm et al., 1999, Tirira 2008). Adicionalmente se realizó la comparación con algunos especímenes presentes en la Colección de Vertebrados Mamíferos de la Universidad del Valle, Cali (UV).
+
+Huellas, rastros, encuentros visuales y entrevistas
+Se realizaron recorridos diurnos y nocturnos para búsqueda visual directa y rastreo de huellas y rastros como huellas, excrementos, madrigueras, entre otros (Wilson et al., 1996; Krebs et al., 2008); adicionalmente, se realizaron entrevistas con habitantes del lugar con el apoyo de guías de las diferentes especies (Cuartas et al. 2014, Jiménez et al. 2004).  Las huellas y rastros encontrados se contrastaron con diferentes guías (Navarro &amp; Muñoz  2000, Zapata et al 2015, Aranda 2000, Aranda-Sánchez 2012) para la identificación de las especies.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Perifiton: Las muestras de perifiton se obtuvieron realizando raspados del sustrato que se encuentre sumergido en el humedal, como rocas, troncos u objetos artificiales que se encuentren bajo la incidencia directa del sol. Para retirar del sustrato el material perifítico, se usó un cepillo teniendo en cuenta el área de raspado, el cual corresponde a un cuadrante de 6 cm2 que se colocó sobre diferentes materiales, con el fin de obtener un área representativa de los sustratos del cuerpo de agua.
+El material retirado de las diferentes estructuras fue lavado y resuspendido en frascos plásticos donde se adiciono como preservante unas gotas de lugol y solución transeau con el fin de facilitar la identificación de los microorganismos en el laboratorio. Finalmente las muestras fueron rotuladas y registradas en planillas de campo para su traslado al laboratorio
+
+Macroinvertebrados acuáticos: La muestra de macroinvertebrados fue compuesta por varias submuestras, siendo escogidas múltiples zonas con características diferentes teniendo en cuenta: tipo de sustrato, velocidad del agua y factores que estuvieran incidiendo en las condiciones del hábitat acuático (vertimientos, condiciones de la vegetación ribereña, obras de ingeniería entre otras). Esto permitió caracterizar los diferentes grupos, obteniendo así una muestra integral representativa del ecosistema evaluado. Para el humedal se usó un método cualitativo que consistió en el uso de una red D, que permitió la captura de organismos que se encuentran en medio de la vegetación, haciendo arrastres en las orillas, con un número estandarizado de diez arrastres en área aproximada de 10 metros. Para el caso de la quebrada Gualí, se usó  una red Surber de 25cm x 25cm de marco con la abertura en dirección contraria a la corriente, en un transecto de 10 m, barriendo el fondo demarcado por el cuadrante o marco de la red y desplazando los sedimentos dentro del cono. Una vez colectada la muestra se realizó una separación previa, que es recomendable para separar los individuos del material grueso de mayor tamaño (rocas, troncos, etc.), reduciendo así el daño sobre los ejemplares colectados. El material separado se depositó en bolsas plásticas con sellado hermético, siendo fijadas en alcohol al 70%. Las muestras así colectadas se rotularon con el número de campo correspondiente para su posterior almacenamiento y transporte al laboratorio.
+
+Comunidad planctónica: Las muestras de la comunidad planctónica (fitoplancton y zooplancton) se realizaron utilizando un balde de 10 litros y una red de malla de 26 μm para colecta de fitoplancton y una red de 55 μm de ojo de malla para obtener el zooplancton. Se tomó una muestra de 100 litros de agua para cada una de las comunidades, la cual fue filtrada por las mallas para posteriormente ser envasadas en frascos debidamente etiquetados. La muestra fue fijada en una solución transeau para su posterior identificación en laboratorio.
+
+Peces: Para estimar la composición y abundancia, se utilizó una estrategias de captura de individuos, usando como método principal la electropesca y como complementaria una atarraya de ojo de 1 cm. La obtención de estimados de peces, implicó la captura de los ejemplares en campo con un determinado arte de pesca, siendo la unidad de esfuerzo empleada el factor para obtener el valor estandarizado de las colectas, para  la electropesca se usó un equipo portátil en un tramo de 100 m durante una hora en la quebrada. En el humedal, se usó bordeando la orilla del cuerpo de agua. La atarraya fue usada solo en el humedal, donde se realizaron 15 lances.  La selección del tramo de estudio para la caracterización de la ictiofauna se realizó procurando incluir todos los hábitats donde se distribuyen las especies de peces.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Plantas:
+Revisión de línea base: Se realizó un análisis exhaustivo de la línea base para plantas que involucró diferentes trabajos realizados en áreas aledañas y/o de condiciones similares correspondiente al área muestreada, dentro de los cuales se incluyeron: Giraldo-Rodríguez A. (2013), Giraldo-Rodríguez A. (2014), DAGMA (2007a, 2007b), Muñoz et al. (2007), Conserva Colombia &amp; Fundación Danza y Vida (2013), DAGMA &amp; Fundación Rio Cauca (2007). 
+Muestreos sistemáticos: Se llevó a cabo un recorrido por la zona aledaña al humedal donde se georreferencio los puntos de observación, realizando anotaciones de las especies observadas y el tipo de cobertura en la cual fueron encontradas, a algunas especies se les realizó registro fotográfico.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Aves:
+Revisión de línea base: Se realizó un análisis exhaustivo de la línea base que involucró diferentes trabajos realizados en áreas aledañas y/o de condiciones similares correspondiente al área muestreada, dentro de los cuales se incluyeron: Hilty, S. L. &amp; W. L. Brown (1986), Meyer de Schauensee, R. (1964), Stiles, F. G. (1998), Restall et al. (2007), CVC &amp; Fundación Mundo Ambiental (2006), CVC &amp; Fundación OIKOS (2010), CVC (2011), McMullan &amp; Donegan (2014), Contreras R. (2006a, 2006b), CVC &amp; Raúl Arias Consultores Ambientales Ltda. (2016)
+Muestreos sistemáticos: Se llevó a cabo un recorrido, por un transecto lineal (Mikol, 1980) georeferenciado en el humedal, realizando anotaciones de las especies registradas y las actividades que realizaban (alimentación, forma de alimentación, tipo de congregación, actividades comportamentales reproductivas, etc.). Cada observación se asumió como un registro; al tratarse de una bandada de la misma especie se tomó como un registro con varios individuos y cuando se observó una bandada mixta, cada especie se tomó como un registro. Adicionalmente se realizó un registro fotográfico de las especies, las cuales fueron confrontadas con diferentes guías de campo, y las vocalizaciones fueron grabadas, y las que no se pudieron identificar en campo se cotejaron con bases de cantos.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El Humedal de El Pondaje y en áreas aledañas sirven de corredor. Actualmente este humedal está en un proceso de recuperación por parte de la empresa de servicios públicos EMCALI, ya que es un vasorregulador importante, al estar conectado con el sistema de humedales del río Cauca.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Para el levantamiento de la información del área de estudio en los humedales, se llevó a cabo una revisión de línea base y se realizaron muestreos sistemáticos para obtener la información primaria, usando diferentes técnicas, con el fin de registrar la mayor cantidad de individuos (Recorridos para observación directa, búsqueda de rastros y huellas, entrevistas, redes de niebla para captura de murciélagos), registro de cantos y búsqueda rastros (plumas, huellas, nidos).
+
+Se realizaron muestreos de diferentes grupos de la biota acuática: perifiton, fitoplancton, zooplancton, macroinvertebrados y peces, tratando de abarcar diferentes hábitats dentro del humedal y de la quebrada Gualí.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Se consultaron las bases de datos virtuales para mamíferos (ICN 2017), material de la colección de mamíferos de la Universidad del Valle, Universidad Javeriana y el portal de datos de la biodiversidad en Colombia SIB (http://data.sibcolombia.net).
+
+Para el caso de los peces y macroinvertebrados acuáticos, se revisó la colección de referencia del Museo de Ciencias Naturales Federico Carlos Lehmann en Cali. La validez de las especies de peces se verificó en el catálogo de peces en línea de la Academia Californiana de Ciencias
+
+Se consultaron las bases de datos electrónicas virtuales para plantas de las colecciones en línea del Instituto de Ciencias de la Universidad Nacional (http://www.biovirtual.unal.edu.co/es/colecciones/search/plants/), Consultas al Sistema de Información en Biodiversidad (SIB), la base de datos del Missouri Botanical Garden (http://www.tropicos.org), la página The Plant List (http://www.theplantlist.org) para verificar la correcta escritura de las especies al igual que la página http://www.catalogueoflife.org. Para los estados de conservación y amenazas se consultó la página de la IUCN (http://www.iucnredlist.org/).</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project >
+                <title>Humedales del municipio de Santiago de Cali, Valle del Cauca</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Andrea del Pilar</givenName>
+                    <surName>Cáceres Franco</surName>
+                    </individualName>
+                    <role>CONTENT_PROVIDER</role>
+                </personnel>
+                <abstract>
+                    <para>El humedal Pondaje se encuentra localizado al oriente de la ciudad, está asociado al gran complejo de humedales del valle del cauca al estar conectado con los acuíferos subterráneos de la zona plana del valle geográfico del río Cauca. Tiene un área de 34.8ha en donde el vaso conformado para regular las aguas lluvias de la ciudad tiene un área de 16.9ha. y los otros 17.9 ha restantes corresponden a área forestal protectora y espacios de restauración ambiental con uso sostenible permitido.</para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:10Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/mkloc6">Corporación para la Gestión Ambiental Biodiversa, Corporación Autónoma Regional del Valle del Cauca, Cáceres Franco A D P (2025). Caracterización de fauna y flora del humedal El Pondaje de Cali, Valle del Cauca. Version 1.2. Corporación para la gestión ambiental Biodiversa. Occurrence dataset https://doi.org/10.15472/mkloc6 accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Eisenber, J. F. 1989. Mammals of the Neotropics The Northern Neotropics: Panama, Colombia, Venezuela, Guyana, Suriname, French Guiana. Chicago, University Of Chicago Press.Vol 1. 449 pp</citation>
+                <citation>Emmons, L &amp; F. Feer. 1999. Mamíferos de los bosques húmedos de américa tropical, una guía de campo. 1era edición en español. Editorial fan. Santa cruz de la sierra.</citation>
+                <citation>Alberico, M., Cadena A., Hernández-Camacho J. &amp; Y. Muñoz-Saba. 2000. Mamíferos (Synapsida: Theria) de Colombia Biota Colombiana, vol. 1, núm. 1, 2000, pp. 43-75</citation>
+                <citation>Solari S., Y. Muñoz-Saba, J. Rodríguez-Mahecha, T. Defler, H. Ramírez-Chaves &amp; F. Trujillo. 2013. Riqueza, endemismo y conservación de los mamíferos de Colombia. Mastozoología Neotropical 20: 301–365.</citation>
+                <citation>Corporación Autónoma Regional del Valle del Cauca – CVC &amp; Fundación Mundo Ambiental. 2006. Plan De Manejo Ambiental Humedal Navarro, Municipio de Santiago de Cali. 148 pp.</citation>
+                <citation>Corporación Autónoma Regional del Valle del Cauca - CVC &amp; Fundación OIKOS. 2010. Plan de manejo ambiental integral de la laguna Charco Azul- Municipio de Santiago de Cali Valle del Cauca.,  Dirección Técnica Ambiental, Grupo Biodiversidad, CVC. 269 pp.</citation>
+                <citation>Corporación Autónoma Regional del Valle del Cauca – CVC. 2011. Ajuste al Plan de Manejo Ambiental de la madrevieja El Estero, corregimiento de Navarro, zona rural del municipio de Cali, Valle del cauca. Documento técnico. Dirección Técnica Ambiental, Grupo de Biodiversidad. Cali, Colombia.</citation>
+                <citation>Contreras, R. 2006a. Plan de manejo ambiental integral humedal El Estero Municipio de Santiago de Cali.75 pp.</citation>
+                <citation>Contreras, R. 2006b. Plan de manejo ambiental integral humedal Marañón Municipio de Santiago de Cali.118 pp.</citation>
+                <citation>Corporación Autónoma Regional del Valle del Cauca - CVC &amp; Raúl Arias Consultores Ambientales Ltda. 2016. Documento técnico de soporte plan de manejo de los humedales Aldovea y Las Vegas.</citation>
+                <citation>Aguirre L. F. (2007 ). Aspectos generales de los murciélagos en Bolivia. En: Aguirre L. F. (ed.) Historia Natural, distribución y conservación de los murciélagos de Bolivia. Santa Cruz, Bolivia: Centro de Ecología y Difusión Simón I. Patiño.</citation>
+                <citation>Voss, R. S. &amp; Emmons, L. H. (1996). Mammalian diversity in Neotropical lowland rainforests: a preliminary assessment. Bulletin of the American Museum of Natural History, 230, 1-115.</citation>
+                <citation>Gardner, A. L. (ed.). 2007 . Mammals of South America. Volume 1: Marsupials, Xenarthrans, Shrews, and Bats. University of Chicago Press, Chicago, Illinois, and London, United Kingdom, 669 pp.</citation>
+                <citation>Muñoz, J. 2001. Los murciélagos de Colombia. Sistemática, distribución, descripción, historia natural y ecología. Editorial Universidad de Antioquia, Medellín, 391 pp.</citation>
+                <citation>Timm, R.M., R.K. Laval &amp; B. Rodríguez-Herrera. 1999. Clave de campo para los murciélagos de Costa Rica. Brenesia. 52: 1-32.</citation>
+                <citation>Tirira , D. G. 2008. Mamíferos de los bosques húmedos del Noroccidente de Ecuador. Ediciones Murciélago Blanco y Proyecto PRIMENET. Publicación Especial sobre los Mamíferos del Ecuador 7. Quito 352.</citation>
+                <citation>Wilson, D. E. ; Cole, F. R. ; Nichols, J. D.; Rudran R., &amp; M. S. Foster. (1996). Measuring and monitoring biological diversity: Standard Methods for Mammals. Washington, D.C.: Smithsonian Institution Press.</citation>
+                <citation>Krebs, C. J.; Reid, D.; Morris, D. &amp; Gilbert, S. (2008). Small mammal population monitoring. Artic Wolves sampling protocols. 4, 1-12.</citation>
+                <citation>Cuartas-Calle C. A. &amp; D. Marín-Cardona. 2014. Guía Ilustrada Mamíferos cañón del río Porce - Antioquia. EPM E.S.P. Universidad de Antioquia, Herbario Universidad de Antioquia - Medellín, Colombia. 156 pp.</citation>
+                <citation>Jiménez M, Sánchez F, Poveda K, Cadena A. 2004. Mamíferos terrestres y voladores de Colombia, guía de campo. Bogotá. Colombia.2004. 248p.</citation>
+                <citation>Navarro, J. &amp; J. Muñoz. 2000. Manual de huellas de algunos mamíferos terrestres de Colombia. Edición de Campo. Medellín, Colombia.</citation>
+                <citation>Zapata-Ríos G., Palacios J., Araguillin E.,  Anaguano F. &amp; R. Cueva. 2015. Huellas y rastros de mamíferos del ecuador, Guía de campo. Wildlife Conservation Society Ecuador, Gordon and Betty Moore Foundation. Ecuador.</citation>
+                <citation>Aranda, M. 2000. Huellas y otros rastros de los mamíferos grandes y medianos de México. Instituto de Ecología, A.C. Xalapa, México. 212 pp.</citation>
+                <citation>Aranda-Sánchez J.M.  2012. Manual para el rastreo de mamíferos terrestres de México. Comisión Nacional para el Conocimiento y Uso de la Biodiversidad-Conabio. México D.F.</citation>
+                <citation>DAGMA y Fundación Río Cauca. (2007b). Plan de Manejo Ambiental Integral del humedal El Retiro, municipio de Santiago de Cali. Informe técnico final. Cali, Colombia.</citation>
+                <citation>DAGMA y Fundación Río Cauca. (2007c). Plan de Manejo Ambiental Integral Relicto boscoso Zanjón del Burro, municipio de Santiago de Cali. Informe técnico final. Cali, Colombia.</citation>
+                <citation>Romero, L. X. (2015). Diagnostico hidrobiológico (macrófitas y macroinvertebrados acuáticos) para el humedal urbano Panamericano en el Valle del Cauca, como insumo para la formulación de un plan de manejo. Tesis de pregrado. Programa de administración ambiental,  Facultad de ciencias básicas, Universidad Autónoma de Occidente. Cali. Colombia.</citation>
+                <citation>Roldán, G. (1988). Guía para el estudio de los macroinvertebrados acuáticos del Departamento de Antioquia. Universidad de Antioquia., Bogotá, Colombia. 216 p.</citation>
+                <citation>Domínguez, E., y Fernández, H. R. (2009). Macroinvertebrados bentónicos sudamericanos: sistemática y biología. Tucumán: Fundación Miguel Lillo. Tucumán, Argentina.</citation>
+                <citation>Prat N., Acosta, R., Villamarín, C. y Rieradevall, M. (2012). Guía para el reconocimiento de las larvas de Chironomidae (Diptera) de los ríos altoandinos de Ecuador y Perú. Clave para la determinación de los principales morfotipos larvarios. Proyectos de Investigación CERA, FUCARA y BIQURA. Universidad de Barcelona.</citation>
+                <citation>Giraldo-Rodríguez A., 2013. Evaluación de las coberturas vegetales en la cuenca media-alta del rio Lili. The Nature Conservancy (TNC), Departamento Administrativo de Gestión Medio Ambiental (DAGMA) Giraldo-Rodríguez A. (2013)</citation>
+                <citation>Giraldo-Rodríguez A. 2014. Componente Florístico. En: &quot;Implementación del modelo de compensación por servicios ambientales para la conservación de predios en cuencas hidrográficas Artículo 111 Ley Ley 99 de 1993 - Modificado artículo 106 ley 1151 de 2007&quot;. Departamento Administrativo de Gestión del Medio Ambiente DAGMA, The Nature Conservancy (TNC) &amp; Corporación para la gestión ambiental BIODIVERSA. Convenio de Asociación No. 4133.0.27.2012-2013 (2014). Cali. Giraldo-Rodríguez A. (2014)</citation>
+                <citation>Departamento de Gestión Ambiental – DAGMA 2007a. Plan de Manejo Ambiental del Parque Ecológico Lineal del Rio Lilí 1. Contrato de consultoría No 557 de 2006 DAGMA – Fundación Rio Cauca DAGMA (2007a)</citation>
+                <citation>Departamento de Gestión Ambiental – DAGMA 2007b. Plan de Manejo Ambiental Integral Relicto Boscoso Zanjón del Burro. Convenio 165 de 2006 DAGMA – Fundación Agua Viva “Funagua DAGMA (2007b)</citation>
+                <citation>Conserva Colombia &amp; Fundación Danza y Vida. 2013. Conservación de los relictos de bosque seco de la cuenca media – baja del rio Meléndez para la declaratoria de un área protegida pública, zona urbana del municipio de Santiago de Cali. Proyecto Convenio de asociación no. 44 – 2013 Conserva Colombia &amp; Fundación Danza y Vida (2013)</citation>
+                <citation>Peck, Robert B. 2009. “La Vegetación de los Humedales en el Tiempo”. En: Humedales del Valle geográfico del rio Cauca: génesis, biodiversidad y conservación. Dirección Técnica Ambiental, Grupo Biodiversidad. Corporación Autónoma Regional del Valle del Cauca – CVC. Cali, Valle, Colombia. 2009 Peck, Robert B. (2009)</citation>
+                <citation>Corporación Autónoma Regional del Valle del Cauca - CVC &amp; Corporación Corpocuencas. 2015. Documento técnico de soporte para la Homologación De La Laguna De Sonso Como Area Protegida Publica Bajo Los Lineamientos Del Decreto 2372 De 2010 En El Municipio De Buga, Valle Del Cauca. CONVENIO CVC – CORPOCUENCAS No. 080 de 2013. CVC &amp; Corpocuencas. (2015)</citation>
+                <citation>Parra, Andrés &amp; Hernández, Francisco L. 2010. Identificación Y Delimitación De Humedales Lénticos En El Valle Alto Del Río Cauca mediante el procesamiento digital de imágenes de Satélite Revista EIDENAR: Ejemplar 9 / Enero - Diciembre 2010. Universidad Del Valle, Cali, Colombia. Parra, Andrés &amp; Hernández, Francisco L. (2010)</citation>
+                <citation>Mikol, S. A. (1980). Field guidelines for using transects to sample nongame bird populations. (Report FWS/OBS-80/58). USA: U.S. Fish and Wildlife Service. (Mikol, 1980)</citation>
+                <citation>Hilty S. L. &amp; W. L. Brown. 1986. A Guide to the Birds of Colombia, Princeton University Press, 836 pp. Hilty, S. L. &amp; W. L. Brown (1986)</citation>
+                <citation>Meyer de Schauensee, R. 1964. The birds of Colombia and adjacent areas of South and Central America. Livingston Publishing Company, Narberth, Pennsylvania, USA. Meyer de Schauensee, R. (1964)</citation>
+                <citation>Stiles, F. G. 1998. Las aves endémicas de Colombia. Páginas 378-385, 428-432. En: M. E. Chaves &amp; N. Arango (eds). Informe nacional sobre el estado de la diversidad. Colombia 1997. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt, PNUMA, Ministerio del Medio Ambiente, Bogotá D. C. Stiles, F. G. (1998)</citation>
+                <citation>Restall R., Rodner C. &amp; Lentito M. 2007. Birds of northern South America. An identification guide. Volume 1. Yale University Press, New Haven. Restall et al. (2007)</citation>
+                <citation>Corporación Autónoma Regional del Valle del Cauca – CVC &amp; Fundación Mundo Ambiental. 2006. Plan De Manejo Ambiental Humedal Navarro, Municipio de Santiago de Cali. 148 pp. CVC &amp; Fundación Mundo Ambiental (2006)</citation>
+                <citation>Corporación Autónoma Regional del Valle del Cauca - CVC &amp; Fundación OIKOS. 2010. Plan de manejo ambiental integral de la laguna Charco Azul- Municipio de Santiago de Cali Valle del Cauca., Dirección Técnica Ambiental, Grupo Biodiversidad, CVC. 269 pp. CVC &amp; Fundación OIKOS (2010)</citation>
+                <citation>Corporación Autónoma Regional del Valle del Cauca – CVC. 2011. Ajuste al Plan de Manejo Ambiental de la madrevieja El Estero, corregimiento de Navarro, zona rural del municipio de Cali, Valle del cauca. Documento técnico. Dirección Técnica Ambiental, Grupo de Biodiversidad. Cali, Colombia. CVC (2011)</citation>
+                <citation>McMullan, M. &amp; T.M. Donegan. 2014. Field guide to the birds of Colombia 2nd edition. Fundación ProAves, Bogotá, 370. McMullan &amp; Donegan (2014)</citation>
+                <citation>Contreras, R. 2006a. Plan de manejo ambiental integral humedal El Estero Municipio de Santiago de Cali.75 pp. Contreras R. (2006a)</citation>
+                <citation>Contreras, R. 2006a. Plan de manejo ambiental integral humedal El Estero Municipio de Santiago de Cali.75 pp. Contreras R. (2006b)</citation>
+                <citation>Corporación Autónoma Regional del Valle del Cauca - CVC &amp; Raúl Arias Consultores Ambientales Ltda. 2016. Documento técnico de soporte plan de manejo de los humedales Aldovea y Las Vegas. CVC &amp; Raúl Arias Consultores Ambientales Ltda. (2016)</citation>
+                </bibliography>
+                <resourceLogoUrl>https://gitlab.com/sib-colombia/logos/-/raw/main/socio-SiB-biodiversa.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

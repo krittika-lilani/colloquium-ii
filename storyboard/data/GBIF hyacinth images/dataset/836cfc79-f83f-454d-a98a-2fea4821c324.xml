@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="836cfc79-f83f-454d-a98a-2fea4821c324"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/ctvmns</alternateIdentifier>
+        <alternateIdentifier>836cfc79-f83f-454d-a98a-2fea4821c324</alternateIdentifier>
+        <alternateIdentifier>https://collections.ala.org.au/public/show/dr27665</alternateIdentifier>
+        <alternateIdentifier>abfc4ef5-5d93-374e-8d59-b234a9ecbd2f</alternateIdentifier>
+        <title>NSW Biosecurity Information System - Weeds</title>
+        <creator>
+            <organizationName>NSW Biosecurity Information System - Weeds</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>weeds@dpi.nsw.gov.au</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <organizationName>NSW Biosecurity Information System - Weeds</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>weeds@dpi.nsw.gov.au</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Atlas of Living Australia</organizationName>
+            <address>
+                <deliveryPoint>CSIRO Ecosystems Services</deliveryPoint>
+                <city>Canberra</city>
+                <administrativeArea>ACT</administrativeArea>
+                <postalCode>2601</postalCode>
+                <country>AUSTRALIA</country>
+            </address>
+            <electronicMailAddress>info@ala.org.au</electronicMailAddress>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-23
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            The BIS Weeds system accepts records for state priority weeds regulated under the NSW Biosecurity Act 2015, regional priority weeds listed in Appendix 1.2 of the 11 NSW Local Land Services Regional Strategic Weed Management Plans, and other weeds with profiles in NSW WeedWise.
+ 
+These records are generalised and not specific to an exact location. This data is provided to assist with monitoring and evaluation of weed extents at a regional and state level. This generalised data is already publicly available for each weed species on NSW WeedWise at https://weeds.dpi.nsw.gov.au. NSW land owners, managers and occupiers are encouraged to visit NSW WeedWise (through the website or though an app on their smart device), to view additional information relating to the Biosecurity obligations, management advice and general information on each weed species. In NSW, for further technical advice and assistance with identification and management of these weeds, please contact your local council biosecurity (weeds) officer.
+ 
+Use of this data and publications must cite: NSW Department of Primary Industries and Regional Development (2024). Weed location data collected by Local Control Authorities for Weeds under Section 371(e) of the NSW Biosecurity Act 2015 and submitted to NSW Department of Primary Industries and Regional Development into the Biosecurity Information System (BIS - Weeds) in line with the NSW BIS Weeds Data Standard (November 2021)
+        </abstract>
+        <additionalInfo>
+            <para>Location obscured for privacy</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://dwca-exports.ala.org.au/dr27665.zip</url>
+            </online>
+        </distribution>
+        <purpose><para/></purpose>
+        <contact>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>weeds@dpi.nsw.gov.au</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:50Z</dateStamp>
+                <citation>Atlas of Living Australia (2026). NSW Biosecurity Information System - Weeds. Occurrence dataset https://doi.org/10.15468/ctvmns accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

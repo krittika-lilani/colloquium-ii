@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="cb45ec5b-e2d8-4ccc-ba9f-8caeb8a5c26c"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/n6fkli</alternateIdentifier>
+        <alternateIdentifier>cb45ec5b-e2d8-4ccc-ba9f-8caeb8a5c26c</alternateIdentifier>
+        <alternateIdentifier>https://ipt.sprep.org/resource?r=solomon_islands_biodiversity_database</alternateIdentifier>
+        <title>Solomon Islands Invasive Species Database</title>
+        <creator>
+            <individualName>
+                <givenName>Josef</givenName>
+                <surName>Hurutarau</surName>
+            </individualName>
+            <organizationName>MECDM</organizationName>
+            <positionName>unknown</positionName>
+            <address>
+                <deliveryPoint>P.O. Box 21, Honiara,</deliveryPoint>
+                <city>Honiara</city>
+                <administrativeArea>Guadalcanal</administrativeArea>
+                <country>SOLOMON_ISLANDS</country>
+            </address>
+            <phone>(677) 27062 or (677) 23031</phone>
+            <electronicMailAddress>JHurutarau@mecdm.gov.sb</electronicMailAddress>
+            <onlineUrl>http://www.mecdm.gov.sb</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ikuo Gumo</givenName>
+                <surName>Tigulu</surName>
+            </individualName>
+            <organizationName>Ecological Solution Solomon Islands</organizationName>
+            <positionName>Field Research Officer</positionName>
+            <address>
+                <deliveryPoint>Ecological Solution Solomon Islands, P.O.Box 180, Gizo, Western Province</deliveryPoint>
+                <city>Gizo</city>
+                <administrativeArea>Western Province</administrativeArea>
+                <country>SOLOMON_ISLANDS</country>
+            </address>
+            <phone>+677 60940</phone>
+            <electronicMailAddress>itigulu@gmail.com</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Josef</givenName>
+                <surName>Hurutarau</surName>
+            </individualName>
+            <organizationName>MECDM</organizationName>
+            <positionName>unknown</positionName>
+            <address>
+                <deliveryPoint>P.O. Box 21, Honiara,</deliveryPoint>
+                <city>Honiara</city>
+                <administrativeArea>Guadalcanal</administrativeArea>
+                <country>SOLOMON_ISLANDS</country>
+            </address>
+            <phone>(677) 27062 or (677) 23031</phone>
+            <electronicMailAddress>JHurutarau@mecdm.gov.sb</electronicMailAddress>
+            <onlineUrl>http://www.mecdm.gov.sb</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Ainsof</givenName>
+                <surName>So&apos;o</surName>
+            </individualName>
+            <organizationName>SPREP</organizationName>
+            <positionName>Systems Developer and Analyst</positionName>
+            <address>
+                <city>Apia</city>
+                <country>SAMOA</country>
+            </address>
+            <phone>+685 21929</phone>
+            <electronicMailAddress>gbifnodemanager@sprep.org</electronicMailAddress>
+            <onlineUrl>https://www.sprep.org</onlineUrl>
+            <role>PROGRAMMER</role>
+        </associatedParty>
+        <pubDate>
+                2018-04-20
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            Solomon Islands Biodiversity Database was developed using various sources publicly available and supplied during a national stakeholders data mobilisation process, especially in the case of Invasive species.
+
+We wish to acknowledge the various sources and rights over these data from Government Agencies &amp; Departments(Division of Biosecurity  Solomon Islands),Academia(Including Universities) &amp; Experts(Researchers), NGOs(local &amp; International), outside hosts and funders. 
+
+** Thank you to GBIF and the BID programme for their support in mobilizing this dataset ** Publication of this dataset was funded by the European Union
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.sprep.org/archive.do?r=solomon_islands_biodiversity_database</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Solomon Islands is an archipelago in the south-west Pacific, consists of a double chain of rocky islands and some small coral islands. The major islands are Guadalcanal, Choiseul, Santa Isabel, New Georgia, Malaita and Makira (or San Cristobal).Most of the islands are part of the Solomon Islands rain forests ecoregion.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Josef</givenName>
+                <surName>Hurutarau</surName>
+            </individualName>
+            <organizationName>MECDM</organizationName>
+            <positionName>Deputy Director Conservation</positionName>
+            <address>
+                <deliveryPoint>P.O. Box 21, Honiara,</deliveryPoint>
+                <city>Honiara</city>
+                <administrativeArea>Guadalcanal</administrativeArea>
+                <country>SOLOMON_ISLANDS</country>
+            </address>
+            <phone>(677) 27062 or (677) 23031</phone>
+            <electronicMailAddress>JHurutarau@mecdm.gov.sb</electronicMailAddress>
+            <onlineUrl>http://www.mecdm.gov.sb</onlineUrl>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Ikuo Gumo</givenName>
+                <surName>Tigulu</surName>
+            </individualName>
+            <organizationName>Ecological Solution Solomon Islands</organizationName>
+            <positionName>Field Research Officer</positionName>
+            <address>
+                <deliveryPoint>Ecological Solution Solomon Islands, P.O.Box 180, Gizo, Western Province</deliveryPoint>
+                <city>Gizo</city>
+                <administrativeArea>Western Province</administrativeArea>
+                <country>SOLOMON_ISLANDS</country>
+            </address>
+            <phone>+677 60940</phone>
+            <electronicMailAddress>itigulu@gmail.com</electronicMailAddress>
+        </contact>
+
+            <project id="BID-PA2016-0005-REG">
+                <title>Regional and national alien and invasive species data mobilization and capacity building in the Pacific</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Josef</givenName>
+                    <surName>Hurutarau</surName>
+                    </individualName>
+                    <role>AUTHOR</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>Publication of this dataset was funded by the European Union</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:33Z</dateStamp>
+                <citation>Hurutarau J, Tigulu I G (2018). Solomon Islands Invasive Species Database. Version 1.3. Ministry of Environment, Climate Change, Disaster Management &amp; Meteorology. Occurrence dataset https://doi.org/10.15468/n6fkli accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="99ccf1cc-03e3-4bd4-8a78-50d46dee8cb7"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/4aeqbg</alternateIdentifier>
+        <alternateIdentifier>https://cloud.gbif.org/africa/resource?r=seynotinchecklist</alternateIdentifier>
+        <title>Occurrence data for unidentified species and for species not yet listed in the species checklist of Seychelles</title>
+        <creator>
+            <organizationName>Seychelles Key Biodiversity Areas National Coordination Group</organizationName>
+            <address>
+                <deliveryPoint>Bel Etang</deliveryPoint>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>P.O. Box 720</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>bsenterre@gmail.com</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Bruno</givenName>
+                <surName>Senterre</surName>
+            </individualName>
+            <organizationName>Seychelles National Herbarium</organizationName>
+            <address>
+                <deliveryPoint>Bel Etang</deliveryPoint>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>P.O. Box 720</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <phone>+2482746862</phone>
+            <electronicMailAddress>bsenterre@gmail.com</electronicMailAddress>
+            <onlineUrl>https://www.researchgate.net/profile/Bruno_Senterre</onlineUrl>
+            <userId directory="https://orcid.org/"> 0000-0001-5581-3744</userId>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Seychelles National Herbarium</organizationName>
+            <address>
+                <deliveryPoint>Bel Etang</deliveryPoint>
+                <city>Victoria</city>
+                <postalCode>P.O. Box 720</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>charles6422@gmail.com</electronicMailAddress>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plant Conservation Action group</organizationName>
+            <address>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>P.O. Box 392</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <phone>+248 4241104</phone>
+            <electronicMailAddress>pca.seychelles@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.pcaseychelles.org/</onlineUrl>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Island Conservation Society</organizationName>
+            <address>
+                <city>Pointe Larue</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <country>SEYCHELLES</country>
+            </address>
+            <phone>+248 437 5354</phone>
+            <electronicMailAddress>science@ics.sc</electronicMailAddress>
+            <onlineUrl>http://www.islandconservationseychelles.com/</onlineUrl>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Seychelles Parks and Garden Authority</organizationName>
+            <address>
+                <deliveryPoint>Unit 5C – 8C, Second Floor, Orion Mall</deliveryPoint>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>P.O. Box 1240</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <phone>+248 2818800</phone>
+            <electronicMailAddress>a.cedras@gov.sc</electronicMailAddress>
+            <onlineUrl>https://www.spga.gov.sc/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Island Biodiversity and Conservation center</organizationName>
+            <address>
+                <city>Anse Royale</city>
+                <postalCode>P.O. Box 1348</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>Gerard.Rocamora@unisey.ac.sc</electronicMailAddress>
+            <onlineUrl>https://unisey.ac.sc/island-biodiversity-conservation-centre/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Ministry of Agriculture, Climate Change and Environment – Department of Conservation</organizationName>
+            <address>
+                <city>Victoria</city>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>a.dias@env.gov.sc</electronicMailAddress>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Terrestrial Restoration Action Society of Seychelles</organizationName>
+            <address>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>trass.seychelles@gmail.com</electronicMailAddress>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Seychelles Island Foundation</organizationName>
+            <address>
+                <deliveryPoint>La Ciotat building, Mont Fleuri</deliveryPoint>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>PO Box 853</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>ceo@sif.sc</electronicMailAddress>
+            <onlineUrl>https://www.sif.sc/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Marine Conservation Society Seychelles</organizationName>
+            <address>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>PO Box 384</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>mcssoffice@gmail.com</electronicMailAddress>
+            <onlineUrl>https://www.mcss.sc/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <pubDate>
+                2022-12-20
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            This dataset follows the same format as for the checklist based on occurrence dataset https://www.gbif.org/dataset/d0b7cc29-8ce3-49ad-b1b6-675fd39412ee (seychecklist dataset). It provides all occurrences data from the BIO database that could not be included in the seychecklist dataset, for not being linked to one of the listed names. It requires attention as it contains either records for occurrences identified to species where infraspecific taxa are recognized in Seychelles, and species that are identified but not yet listed in seychecklist and which are either isindentifications or new records for the country.
+        </abstract>
+        <keywordSet>
+            <keyword>Checklist</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Inventoryregional</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The Republic of Seychelles</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>46.1</westBoundingCoordinate>
+                    <eastBoundingCoordinate>56.3</eastBoundingCoordinate>
+                    <northBoundingCoordinate>-3.6</northBoundingCoordinate>
+                    <southBoundingCoordinate>-10.3</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1600-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2022-12-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>At the time of the first version of this dataset, we filtered only elements of Plantae, but in future the idea is to extend this dataset to a complete checklist of all species of Seychelles, for all taxonomic groups.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>This dataset ultimately aims at prioritizing conservation needs such as evaluating Key Biodiversity Areas, improving the Protected Area network, listing species that most need conservation action in Seychelles, and invasive species that require different types of actions.</para></purpose>
+        <maintenance>
+            <description>
+                <para>New data is being collected in the field weekly or monthly. Taxonomic reviews are done slowly by regularly every year, and species distribution data  or species identifications are corrected episodically, every year.</para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Bruno</givenName>
+                <surName>Senterre</surName>
+            </individualName>
+            <organizationName>Seychelles National Herbarium</organizationName>
+            <address>
+                <deliveryPoint>Bel Etang</deliveryPoint>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>P.O. Box 720</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <phone>+2482746862</phone>
+            <electronicMailAddress>bsenterre@gmail.com</electronicMailAddress>
+            <onlineUrl>https://www.researchgate.net/profile/Bruno_Senterre</onlineUrl>
+            <userId directory="https://orcid.org/"> 0000-0001-5581-3744</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>see https://www.gbif.org/dataset/d0b7cc29-8ce3-49ad-b1b6-675fd39412ee</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>The Republic of Seychelles</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>see https://www.gbif.org/dataset/d0b7cc29-8ce3-49ad-b1b6-675fd39412ee</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>see https://www.gbif.org/dataset/d0b7cc29-8ce3-49ad-b1b6-675fd39412ee</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project id="BID-AF2020-094-NAC">
+                <title>Mainstreaming recent species and ecosystem distribution data into Seychelles Key Biodiversity Areas assessments</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Bruno</givenName>
+                    <surName>Senterre</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/"> 0000-0001-5581-3744</userId>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Tarah</givenName>
+                    <surName>Padayachy</surName>
+                    </individualName>
+                    <role>DISTRIBUTOR</role>
+                </personnel>
+                <abstract>
+                    <para>see https://www.gbif.org/dataset/d0b7cc29-8ce3-49ad-b1b6-675fd39412ee</para>
+                </abstract>
+                <funding>
+                    <para>see https://www.gbif.org/dataset/d0b7cc29-8ce3-49ad-b1b6-675fd39412ee</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Seychelles</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>This dataset complements the main seychecklist dataset (https://www.gbif.org/dataset/d0b7cc29-8ce3-49ad-b1b6-675fd39412ee) and is useful to explore potentially new species to be added to the checklist or to evaluate exploration effort and ignorance maps.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:22:05Z</dateStamp>
+                <citation>Seychelles National Herbarium (2022). Occurrence data for unidentified species and for species not yet listed in the species checklist of Seychelles. Metadata dataset https://doi.org/10.15468/4aeqbg accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>https://cloud.gbif.org/africa/logo.do?r=seynotinchecklist</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

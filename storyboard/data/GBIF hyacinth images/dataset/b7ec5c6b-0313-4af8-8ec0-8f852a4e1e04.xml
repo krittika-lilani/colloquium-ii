@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="b7ec5c6b-0313-4af8-8ec0-8f852a4e1e04"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/ktaf2u</alternateIdentifier>
+        <shortName>01_2026_kbif_joint_survey_observation_information_NSMK_PL_548</shortName>
+        <title>2026_kbif_joint_survey_observation_information_NSMK_PL_548</title>
+        <creator>
+            <individualName>
+                <surName>info</surName>
+            </individualName>
+            <organizationName>National Science Museum of Korea</organizationName>
+            <address>
+                <country>KOREA_SOUTH</country>
+            </address>
+            <electronicMailAddress>info@nsmk.kr</electronicMailAddress>
+            <onlineUrl>https://naris.science.go.kr</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>info</surName>
+            </individualName>
+            <organizationName>National Science Museum of Korea</organizationName>
+            <address>
+                <country>KOREA_SOUTH</country>
+            </address>
+            <electronicMailAddress>info@nsmk.kr</electronicMailAddress>
+            <onlineUrl>https://naris.science.go.kr</onlineUrl>
+        </metadataProvider>
+        <pubDate>
+                2026-11-25
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains biodiversity occurrence records collected through the KBIF Joint Institutional Biodiversity Survey, which is conducted in selected regions at approximately 10-year intervals. In 2026, biodiversity surveys were conducted in Gyeongju, South Korea, in May and August.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://naris.science.go.kr/kbif/archive.do?r=2026_kbif_joint_survey_observation_information_nsmk_pl_548</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The geographic coverage of this dataset includes Gyeongju, Gyeongsangbuk-do, South Korea, where biodiversity surveys were conducted as part of the KBIF Joint Institutional Biodiversity Survey in May and August 2026.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <acknowledgements><para>This research was supported by the National Research Foundation of Korea (NRF) under grant number RS-2022-NR068406.</para></acknowledgements>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unknown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <surName>info</surName>
+            </individualName>
+            <organizationName>National Science Museum of Korea</organizationName>
+            <address>
+                <country>KOREA_SOUTH</country>
+            </address>
+            <electronicMailAddress>info@nsmk.kr</electronicMailAddress>
+            <onlineUrl>https://naris.science.go.kr</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:58Z</dateStamp>
+                <citation>info (2026). 2026_kbif_joint_survey_observation_information_NSMK_PL_548. National Science Museum of Korea. Occurrence dataset https://doi.org/10.15468/ktaf2u accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,817 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="887677ec-c307-4398-8fe5-0676c40b57ca"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/daaflf</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=sda_flora</alternateIdentifier>
+        <alternateIdentifier>887677ec-c307-4398-8fe5-0676c40b57ca</alternateIdentifier>
+        <alternateIdentifier>http://ipt.biodiversidad.co/sib/resource?r=sda_flora</alternateIdentifier>
+        <title>Flora de las Reservas Distritales de Humedal de Bogotá, D.C.</title>
+        <creator>
+            <individualName>
+                <givenName>Diana</givenName>
+                <surName>Medellín-Zabala</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Contratista</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>dimarmedellinz@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-2775-8922</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Andres</givenName>
+                <surName>Espitia Villarraga</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Contratista</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>andresespitia1993@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sandy</givenName>
+                <surName>Arroyo</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Coordinadora Grupo de Monitoreo de la Biodiversidad</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>sandy.arroyo@ambientebogota.gov.co</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Natalia María</givenName>
+                <surName>Ramírez Martínez</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Subdirectora de Ecosistemas y Ruralidad</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Juliana</givenName>
+                <surName>Rodríguez Ortíz</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Coordinadora Grupo de Monitoreo de la Biodiversidad</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>JULIANA.RODRIGUEZ@ambientebogota.gov.co</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Mireya Patricia</givenName>
+                <surName>Córdoba Sánchez</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Contratista</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sandra Milena</givenName>
+                <surName>Sierra Vega</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Contratista</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <userId directory="https://orcid.org/">0009-0003-1408-206X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jesús Antonio</givenName>
+                <surName>Barrera Cabrera</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Contratista</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sandra Catalina</givenName>
+                <surName>Torres Palacios</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Medio Ambiente</organizationName>
+            <address>
+                <city>Bogotá</city>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>catalina.palacios@ambientebogota.gov.co</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Claudia</givenName>
+                <surName>Santofimio</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Medio Ambiente</organizationName>
+            <address>
+                <city>Bogotá</city>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>claudia.santofimio@ambientebogota.gov.co</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Christian Fabián</givenName>
+                <surName>Chica Cárdenas</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Medio Ambiente</organizationName>
+            <address>
+                <city>Bogotá</city>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>crismancho@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Daniela</givenName>
+                <surName>Díaz</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Medio Ambiente</organizationName>
+            <address>
+                <city>Bogotá</city>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>dadiazac.156@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Erika</givenName>
+                <surName>Angel</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Medio Ambiente</organizationName>
+            <address>
+                <city>Bogotá</city>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>erikaeangels@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Luis Eduardo</givenName>
+                <surName>Rojas</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Medio Ambiente</organizationName>
+            <address>
+                <city>Bogotá</city>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>leduardo.rojasm@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Luz Estefanía</givenName>
+                <surName>Guzman Moreno</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Medio Ambiente</organizationName>
+            <address>
+                <city>Bogotá</city>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>Lestefaniagm@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>María Fernanda</givenName>
+                <surName>Cadena</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Medio Ambiente</organizationName>
+            <address>
+                <city>Bogotá</city>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>fernanda.cadena@ambientebogota.gov.co</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>David Camilo</givenName>
+                <surName>Martínez</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Medio Ambiente</organizationName>
+            <address>
+                <city>Bogotá</city>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>martinezd.camilo@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Darly</givenName>
+                <surName>Rodríguez Jiménez</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Medio Ambiente</organizationName>
+            <address>
+                <city>Bogotá</city>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>darly.rodriguez@ambientebogota.gov.co</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Federico</givenName>
+                <surName>Mosquera Guerra</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Medio Ambiente</organizationName>
+            <address>
+                <city>Bogotá</city>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>federico.mosquera@ambientebogota.gov.co</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Iván Dario</givenName>
+                <surName>Melo Cuellar</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Medio Ambiente</organizationName>
+            <address>
+                <city>Bogotá</city>
+            </address>
+            <electronicMailAddress>ivan.melo@ambientebogota.gov.co</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Andres</givenName>
+                <surName>Espitia Villarraga</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Contratista</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>andresespitia1993@gmail.com</electronicMailAddress>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Natalia María</givenName>
+                <surName>Ramírez Martínez</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Subdirectora de Ecosistemas y Ruralidad</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Yeny Rocio</givenName>
+                <surName>López Perilla</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Contratista</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá D.C.</city>
+                <administrativeArea>Bogotá D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>yrocio.lopez@gmail.com</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Adriana Lucia</givenName>
+                <surName>Santa Méndez</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Directora de Gestión Ambiental</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C</city>
+                <administrativeArea>Bogotá, D.C</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>adriana.santa@ambientebogota.gov.co</electronicMailAddress>
+            <role>CUSTODIAN_STEWARD</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Jimmy</givenName>
+                <surName>García Beltrán</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Subdirector de Ecosistemas y Ruralidad</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>jimmy.beltran@ambientebogota.gov.co</electronicMailAddress>
+            <role>EDITOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Wendy Francy</givenName>
+                <surName>López Meneses</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Coordinadora Grupo de Monitoreo de la Biodiversidad</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>wendyfrancy@gmail.com</electronicMailAddress>
+            <role>PROCESSOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Oscar Yandy</givenName>
+                <surName>Romero Goyeneche</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Apoyo a la Coordinación del Grupo de Monitoreo de la Biodiversidad</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>oyromerog@gmail.com</electronicMailAddress>
+            <role>PROCESSOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Leidy Yuliana</givenName>
+                <surName>Vallejo Mayo</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Contratista</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <userId directory="https://orcid.org/">0000-0001-7591-3005</userId>
+            <role>CURATOR</role>
+        </associatedParty>
+        <pubDate>
+                2026-06-12
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>Los programas de monitoreo de biodiversidad en las áreas de reserva Distrital evalúan el estado de la biodiversidad, al establecer la distribución y abundancia de las especies presentes y relacionarla con patrones especiales, temporales y con posibles tensionantes asociados. Los resultados obtenidos de los programas de monitoreo consolidan la línea base del territorio, establecen instrumentos y plataformas de difusión de información, orientan técnicamente las intervenciones, priorizan acciones de recuperación de los ecosistemas, de conservación de especies focales y de control de especies invasoras.</para><para>El monitoreo de la flora hace parte fundamental para estudiar la composición florística actual del territorio, de modo que se pueda a mediano y largo plazo evaluar y conocer los cambios que se dan a lo largo del tiempo en la vegetación y componentes asociados, como consecuencia de factores conocidos.</para><para>En este recurso, el Grupo de Monitoreo de la Biodiversidad de la Secretaría Distrital de Ambiente (SDA) adscrito a la Subdirección de Ecosistemas y Ruralidad, presenta un consolidado de los registros biológicos de flora, producto del monitoreo de biodiversidad realizado a las Reservas Distritales de Humedal (RDH) durante los años 2016, 2017, 2021, 2022, 2023 Y 2025. En total, se tiene un registro 443 especies vegetales presentes en 15 RDH declaradas en el Distrito Capital.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Plantas vasculares</keyword>
+            <keyword>Distrito Capital</keyword>
+            <keyword>Santa María del Lago</keyword>
+            <keyword>Tunjo</keyword>
+            <keyword>Burro</keyword>
+            <keyword>La Conejera</keyword>
+            <keyword>Capellanía o La Cofradía</keyword>
+            <keyword>Hyntiba - La Isla</keyword>
+            <keyword>Jaboque</keyword>
+            <keyword>Torca y Guaymaral</keyword>
+            <keyword>Meandro del Say</keyword>
+            <keyword>Salitre</keyword>
+            <keyword>Techo</keyword>
+            <keyword>Juan Amarillo o Tibabuyes</keyword>
+            <keyword>Tibanica</keyword>
+            <keyword>Humedales de Bogotá</keyword>
+            <keyword>Córdoba y Niza</keyword>
+            <keyword>La Vaca</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=sda_flora</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El área de estudio abarca 15 Reservas Distritales de Humedal de la ciudad de Bogotá, D.C.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-74.21536</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-74.00972</eastBoundingCoordinate>
+                    <northBoundingCoordinate>4.82169</northBoundingCoordinate>
+                    <southBoundingCoordinate>4.57152</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2016-11-03
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2025-10-20
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Todas las plantas reportadas se identificaron mínimo a nivel de filo. En total, se registran 443 especies, 305 géneros, 109 familias, 39 ordenes y cinco clases.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Alismatales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Apiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Aquifoliales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Arecales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Asparagales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Asterales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Boraginales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Brassicales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Caryophyllales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chloranthales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Commelinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cucurbitales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Dipsacales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ericales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Escalloniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fabales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fagales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gentianales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Lamiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Laurales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Magnoliales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malpighiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malvales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Myrtales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Oxalidales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Pinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Piperales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Poales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Polypodiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ranunculales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Rosales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Salviniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sapindales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Saxifragales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Solanales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zingiberales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Juliana</givenName>
+                <surName>Rodríguez Ortiz</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Coordinadora Grupo de Monitoreo de la Biodiversidad</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>JULIANA.RODRIGUEZ@ambientebogota.gov.co</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Natalia María</givenName>
+                <surName>Ramírez Martínez</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital Ambiente (SDA)</organizationName>
+            <positionName>Subdirectora de Ecosistemas y Ruralidad</positionName>
+            <address>
+                <deliveryPoint>Av. Caracas No. 54-38</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Federico</givenName>
+                <surName>Mosquera Guerra</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Medio Ambiente</organizationName>
+            <address>
+                <city>Bogotá</city>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>federico.mosquera@ambientebogota.gov.co</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>El Grupo de Monitoreo de la Biodiversidad adscrito a la SDA fijo los puntos y transectos de muestreo sistemáticamente en los 15 humedales del Distrito teniendo en cuenta el área de cada uno, así como las condiciones topográficas y coberturas vegetales presentes. La jornada de campo se realizó entre las 7:00 y 8:30 a.m. hasta las 12 de medio día. En cada humedal se hizo el registro de las especies vegetales presentes de tipo herbáceo, arbustivo y arbóreo.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Para evaluar los hábitos arbóreos y arbustivos, se realizaron un total de cuatro transectos por cada tipo de cobertura. Cada transecto abarcaba una distancia de 30 m y se dividía en cinco parcelas de 5x5 m2, separadas por un metro entre sí.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Para las coberturas herbáceas y la vegetación acuática, se establecieron cuatro transectos para cada tipo de cobertura. Estos transectos tenían una longitud de 10 m y se dividieron en cinco parcelas de 1x1 m2, también separadas por un metro entre ellas.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El área de estudio abarca 15 áreas de Reserva Distrital de Humedal (RDH) de Bogotá, a saber: Tunjo, Capellanía o La Cofradía, Córdoba y Niza, Hyntiba - La Isla, Jaboque, Juan Amarillo o Tibabuyes, La Conejera, La Vaca, Santa María del Lago, Techo, Tibanica, Burro, Meandro del Say, Salitre, Torca y Guaymaral. Las RDH actualmente cubren un total de 9296.45 ha de la EEP de Bogotá.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>El método de transectos lineales es de los protocolos más comunes para hacer este tipo de registros. Este método sugiere identificar la vegetación a aproximadamente 10 metros a lado y lado del transecto y con una longitud de 100 m aproximadamente. Los transectos establecidos entre los puntos de monitoreo presentan una longitud y ancho variable dependiendo de la cobertura y diversidad vegetal presente. Este método puede ser sensible a sesgos en función de la experiencia y calidad al momento de identificar las plantas mientras se camina, lo cual es un reto para las habilidades del observador.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Se realizó ajuste de vocabularios controlados en los elementos basisOfRecord, type, eventDate, etc., de acuerdo a la naturaleza de los datos. En el proceso de re-estructuración en el estándar Darwin Core 4.0 (DwC) y validación de los datos, se realizó el control de la calidad de la información a partir de la revisión de la información documentada asociada a los datos biológicos reportados; se realizó la validación y limpieza de la información consignada en el DwC en OpenRefine siguiendo las rutinas listadas en los laboratorios del SiB Colombia. Finalmente, para revisar la validez de los nombres científicos reportados, se consultó The Catalogue of Life, Tropicos, Catálogo de Plantas y Líquenes de Colombia, y el Inventario de la flora vascular de Bogotá D.C.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project >
+                <title>Registros Biológicos para el Desarrollo de Acciones de Evaluación, Seguimiento y Monitoreo en los Elementos Priorizados de la Estructura Ecológica Principal del Distrito Capital</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Wendy Francy</givenName>
+                    <surName>López Meneses</surName>
+                    </individualName>
+                    <role>PROCESSOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Sandy</givenName>
+                    <surName>Arroyo</surName>
+                    </individualName>
+                    <role>EDITOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Andres</givenName>
+                    <surName>Espitia Villarraga</surName>
+                    </individualName>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Diana</givenName>
+                    <surName>Medellín-Zabala</surName>
+                    </individualName>
+            <userId directory="http://orcid.org/">0000-0003-2775-8922</userId>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Yeny Rocio</givenName>
+                    <surName>López Perilla</surName>
+                    </individualName>
+                    <role>PUBLISHER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Juliana</givenName>
+                    <surName>Rodríguez Ortiz</surName>
+                    </individualName>
+                    <role>PUBLISHER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Natalia María</givenName>
+                    <surName>Ramírez Martínez</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Mireya Patricia</givenName>
+                    <surName>Córdoba Sánchez</surName>
+                    </individualName>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Sandra Milena</givenName>
+                    <surName>Sierra Vega</surName>
+                    </individualName>
+            <userId directory="http://orcid.org/">0009-0003-1408-206X</userId>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <abstract>
+                    <para>En este recurso, el Grupo de Monitoreo de la Biodiversidad de la Secretaría Distrital de Ambiente (SDA), adscrito a la Subdirección de Ecosistemas y Ruralidad, presenta un consolidado de los registros biológicos de flora, producto del monitoreo de biodiversidad realizado en las Reservas Distritales de Humedal (RDH) durante los años 2016, 2017, 2021 y 2022. En este se incluye información del grupo biológico, localizados en 15 Humedales (RDH) declarados en el Distrito Capital. Dentro de los resultados obtenidos se tiene para el grupo de flora un registro total de 322 especies vegetales en todos los RDH del Distrito.</para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>El Distrito Capital abarca un marco ecosistémico que se extiende desde los páramos de Sumapaz, en los valles aluviales del río Bogotá, en este ámbito se ubican los humedales, bajo tres tipologías: humedales de páramo, de ladera y planicie. La morfología de este altiplano tiene como frontera por el oriente con los cerros de Monserrate (3.152 m.s.n.m.) y Guadalupe (3.260 msnm) que determinan en gran parte las características hídricas de esta área. El drenaje natural de estos cerros en su vertiente occidental se desarrolla a través de una gran cantidad de quebradas que se convierten en los afluentes de los principales ríos de la ciudad: Torca, Salitre, Fucha y Tunjuelo. En general, los cuerpos hídricos que discurren por los cerros orientales tienen un importante gradiente de altura desde más de los 3.200 m.s.n.m. alcanzar los 2.540 m.s.n.m. en la zona baja de la ciudad de Bogotá. El área de estudio comprendió los humedales de planicie, los cuales se ubican en el Distrito Capital que en su totalidad suman 15 RDH. 
+
+El sistema hidrográfico de Bogotá está formado por las cuencas de los ríos Salitre o Juan Amarillo, Fucha y Tunjuelo, las cuales drenan el agua de más del 90 % del área urbanizada actual. Deben tenerse en cuenta las cuencas de Torca, La Conejera, El Jaboque y el Tintal. El río Bogotá recorre el Distrito Capital en su cuenca media a lo largo del costado occidental de su área urbana, y esta cuenca está conformada por múltiples cauces y canales de drenaje, provenientes de los cerros orientales. En esta cuenca media se identifican las siguientes subcuencas en el perímetro urbano de Bogotá: los ríos Torca, Salitre, Fucha y Tunjuelo.
+
+Hacen parte de la cuenca del Salitre, las quebradas Delicias, La Vieja, La Chorrera, Cataluña, La Canadá, Luce, Moraji, Chico, Los Cerros, Los Rosales, entre otras. También hacen parte de ella los humedales Jaboque, Santa María del Lago, Córdoba y Juan Amarillo o Tibabuyes. La cuenca del río Fucha dada su conformación y longitud, se subdivide en tres sectores, cuenca alta la cual corresponde a la parte montañosa, cuenca media que inicia a la entrada del río al perímetro urbano de la ciudad de Bogotá hasta la avenida Boyacá y la cuenca baja desde la avenida Boyacá hasta su desembocadura en el río Bogotá. Está localizada en el sector centro-sur del Distrito Capital, y drena las aguas de oriente a occidente para finalmente entregarlas al río Bogotá.
+
+Hacen parte de esta cuenca los canales San Blas, Los Comuneros, Albina, Río Seco y las quebradas Finca, San José, La Pena, Los Laches, San Cristóbal, San Francisco, Santa Isabel, Honda, entre otras. Como ecosistemas asociados se encuentran los humedales de Techo, El Burro, La Vaca y Capellanía.
+
+El río Tunjuelo nace a partir de la confluencia de los ríos Chisacá, Mugroso y Curubital en las estribaciones del Páramo del Sumapaz, las cuales convergen al Embalse La Regadera a 2.900 msnm de altitud que tiene la capacidad de contener un volumen de agua de 4 millones de m3.
+El sistema pluvial del río Tunjuelo lo constituyen las quebradas Chigüaza, Limas, Yomasa, El Triángulo, El Zuque, Santa Librada, Juan Rey, La Pichosa, Moralvia, Nueva Delhi, Gaviotas, Zanjón de la Estrella y Trompeta; canales como San Carlos, San Vicente I y II; el sistema de amortiguación de crecientes (cuencas altas rural y urbana hasta San Benito) y la presa de Cantarrana. Como ecosistemas asociados se encuentra el humedal, Tibaníca, y los humedales Tunjo e Isla declarado recientemente.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:22Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/daaflf">Medellín-Zabala D, Espitia Villarraga A, Arroyo S, Ramírez Martínez N M, Rodríguez Ortíz J, Córdoba Sánchez M P, Sierra Vega S M, Barrera Cabrera J A, Torres Palacios S C, Santofimio C, Chica Cárdenas C F, Díaz D, Angel E, Rojas L E, Guzman Moreno L E, Cadena M F, Martínez D C, Rodríguez Jiménez D, Mosquera Guerra F, Melo Cuellar I D, López Perilla Y R (2026). Flora de las Reservas Distritales de Humedal de Bogotá, D.C.. Version 1.12. Secretaría Distrital de Ambiente. Occurrence dataset https://doi.org/10.15472/daaflf accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Madriñán, S. (2012). Flora ilustrada del páramo de Chingaza: Guía de campo de plantas comunes (No. Doc. 26071) CO-BAC, Bogotá).</citation>
+                <citation>Secretaría Distrital de Ambiente - SDA. (2013). Documento Técnico De Soporte-Evaluación de la Viabilidad para la declaratoria de un área protegida en el sector de Arborizadora Alta - Ciudad Bolívar Bogotá DC.</citation>
+                <citation>Jardín Botánico de Bogotá José Celestino Mutis. (2004). Manual de Silvicultura Urbana para Bogotá. Resolución No. 043 del 13 de febrero de 2004, artículo 1°.</citation>
+                <citation>Briceño, R. (2011). Parque Ecológico Entre Nubes de Bogotá: ¿Un espacio público para el mejoramiento de la calidad de vida de los habitantes del sur de la ciudad? Universidad Piloto de Colombia.</citation>
+                <citation>Secretaría Distrital de Ambiente - SDA. (2009). Plan de Manejo Ambiental del Parque Ecológico Distrital Humedal Tibanica. Bogotá DC.</citation>
+                <citation>Ruíz-T., F.L., Otero-G., J., Ramírez-A., D.P. &amp; Trespalacios-G., O.L. (2008).  Biodiversidad y conectividad ecológica en la localidad de Suba. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt.  Bogotá, D.C. Colombia 52p.</citation>
+                <citation>IavH - INSTITUTO DE INVESTIGACIÓN DE RECURSOS BIOLÓGICOS ALEXANDER VON HUMBOLDT. (2005). Diseño E Implementación De Un Sistema De Indicadores De La Biodiversidad Dentro De La Jurisdicción De La Car E Identificación De Especies Potenciales Como Objeto De Conservación. Informe final de resultados. Corporación Autónoma Regional de Cundinamarca–CAR.</citation>
+                <citation>DAMA. (2006). Política de Humedales del Distrito Capital. Primera Edición. Bogotá D.C. – Colombia.</citation>
+                <citation>Estupiñan, L. &amp; Cabrera, L. (2008). Los alrededores: Todo un ambiente en en la U.D.C.A. Revista U.D.C.A Actualidad &amp; Divulgación Científica 11 (2). Pg: 3-9.</citation>
+                <citation>Moreno, V., García, J. &amp; Villalba, J. (2002). Descripción General de los Humedales de Bogotá. Sociedad Geográfica de Colombia – Academia de Ciencias Geográficas. Bogotá. P. 28.</citation>
+                <citation>Rangel, O. (2003). El Antiguo Lago de la Sabana de Bogotá, su vegetación y flora en el tiempo. En: Empresa Acueducto y Alcantarillado de Bogotá &amp; Conservación Internacional Colombia (Eds.) Los Humedales de Bogotá y la Sabana. Acueducto de Bogotá. Bogotá, D.C. Pg: 53-70.</citation>
+                <citation>Van der Hammen, T. (1998). Plan Ambiental de la Cuenca Alta del Río Bogotá, Análisis y Orientaciones para el Ordenamiento Territorial. Corporación Autónoma Regional de Cundinamarca, CAR. Bogotá, D.C. Pg: 142.</citation>
+                <citation>Van der Hammen, T. (2003). Los humedales de la sabana: Origen, evolución, degradación y restauración. En: GUARNIZO A. y B. CALVACHI. Los humedales de Bogotá y la sabana. Acueducto de Bogotá y Conservación Internacional. Colombia.</citation>
+                <citation>Bernal, R., S.R. Gradstein &amp; Celis, M. (eds.). (2019). Catálogo de plantas y líquenes de Colombia. Instituto de Ciencias Naturales, Universidad Nacional de Colombia, Bogotá. http://catalogoplantasdecolombia.unal.edu.co</citation>
+                <citation>Fajardo-Gutiérrez, F., Moreno, D., Medellín-Zabala, D., Rodríguez-Calderón, Ángela, Urbano-Apraez, S., Vargas, C. A., Orejuela, A., Muñoz, J. A., Aguirre-Santoro, J., Jara-Muñoz, O. A., Rivera-Díaz, O., Ávila, F., Valencia-D., J., Marín, C., Montoya-Quiroga, Ángela M., Rivera-Daza, Y. A., Cabrera-Amaya, D. M., Calbi, M., Brokamp, G., Borsch, T., Contreras-Ortiz, N., Castro, C., Ramírez-Narváez, P. N., Reina-E., M., Del Risco, A., Orozco, N., Currea, S., Ruíz, Óscar, Sarmiento, J. C., Ariza, W., Bernal, J., Portillo, A., Paternina, F., Castillo, J., Estrada, D., Canal, D., Diazgranados, M., &amp; Celis, M. (2020). Inventario de la flora vascular de Bogotá D.C., Colombia. Pérez-Arbelaezia, 21(1), 17–49. Recuperado a partir de https://perezarbelaezia.jbb.gov.co/index.php/pa/article/view/19</citation>
+                </bibliography>
+                <resourceLogoUrl>https://gitlab.com/sib-colombia/logos/-/raw/main/socio-SiB-sda.png</resourceLogoUrl>
+                <collection>
+                    <parentCollectionIdentifier>https://scientific-collections.gbif.org/collection/5c7a89a2-1ca9-4d32-a648-1219fd42a95d</parentCollectionIdentifier>
+                    <collectionIdentifier>Registro Nacional de Colecciones Biológicas: 021</collectionIdentifier>
+                    <collectionName>Herbario Jardín Botánico José Celestino Mutis</collectionName>
+                </collection>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

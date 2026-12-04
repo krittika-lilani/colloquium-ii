@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="86dcbe42-705b-4417-9d3c-92323cd28a70"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/ejnfwq</alternateIdentifier>
+        <alternateIdentifier>https://cloud.gbif.org/asia/resource?r=flora_pakhibitan_2019</alternateIdentifier>
+        <title>Occurrence Dataset for Plant Species in Pakhibitan, Ecopark, Newtown, North 24 Parganas, West Bengal, India, 2019</title>
+        <creator>
+            <individualName>
+                <givenName>Swapna</givenName>
+                <surName>Biswas</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Section In charge, Flora</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>biswas.swaapna@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.naturematesindia.org/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Arjan</givenName>
+                <surName>Basu Roy</surName>
+            </individualName>
+            <organizationName>Nature Mate-Nature Club</organizationName>
+            <positionName>Secretary</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <phone>98743 57414</phone>
+            <electronicMailAddress>basuroyarjan@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-9872-3562</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Tarak</givenName>
+                <surName>Samanta</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Affiliate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>taraksamanta995@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-6809-0549</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lina</givenName>
+                <surName>Chatterjee</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Affiliate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>lina.linachatterjee@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-5626-5046</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Nivedita</givenName>
+                <surName>Sengupta</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Intern</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>niveditasngpta.ns@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0003-1085-7385</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Vijay</givenName>
+                <surName>Barve</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Advisor</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>vijay.barve@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-4852-2567</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Lina</givenName>
+                <surName>Chatterjee</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Affiliate</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>lina.linachatterjee@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-5626-5046</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Nivedita</givenName>
+                <surName>Sengupta</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Intern</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>niveditasngpta.ns@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0003-1085-7385</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Vijay</givenName>
+                <surName>Barve</surName>
+            </individualName>
+            <organizationName>Nature Mates-Nature Club</organizationName>
+            <positionName>Research Advisor</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <electronicMailAddress>vijay.barve@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-4852-2567</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Nivedita</givenName>
+                <surName>Sengupta</surName>
+            </individualName>
+            <electronicMailAddress>niveditasngpta.ns@gmail.com</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2023-10-28
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            The Occurrence Dataset for Plant Species in Pakhibitan, Ecopark, Newtown, North 24 Parganas, West Bengal, India, 2019 is published by Nature Mates-Nature Club
+The study area covers an area of about 3 acres and consists of different types of habitat like grassland, forest land and wetland.
+Marshland of Pakhibitan is mostly covered with elephant grass (Typha sp.) surrounded by a forested patch. In the summer (April-May), the maximum temperature of the area reaches around 41°C. During the winter (December-February), the temperature drops to 9°C while the average rainfall is 1836.5 mm per year. The soil type is alluvial because it is located in the Indo-Gangetic plain.
+This dataset includes all the plants recorded in the year 2019 . All the species are identified up to the species or genus level. A total of 127  plant species are recorded belonging to 49 families and 28 orders.
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://naturematesindia.org/</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://cloud.gbif.org/asia/archive.do?r=flora_pakhibitan_2019</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The study area has been carried out in Ecopark, North 24 Pargannas Ecopark covers an area of  3 acres consisting of different types of habitat like grassland, forest land, marshland and wetland.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>88.458</westBoundingCoordinate>
+                    <eastBoundingCoordinate>88.475</eastBoundingCoordinate>
+                    <northBoundingCoordinate>22.619</northBoundingCoordinate>
+                    <southBoundingCoordinate>22.588</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2019-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2019-12-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>All the species are identified up to the species or genus level. A total of 127  plant species are recorded belonging to 49 families and 28 orders.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                    <commonName>Plants</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>This dataset is a part of a long term project under the WBHIDCO with a purpose to support urban biodiversity, conserving the natural landmass of New Town along with the conservation of all species diversity. It can also provide a scope for a comparative study on the effect of increasing urbanization on the species diversity.</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>notPlanned</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Arjan</givenName>
+                <surName>Basu Roy</surName>
+            </individualName>
+            <organizationName>Nature Mate-Nature Club</organizationName>
+            <positionName>Secretary</positionName>
+            <address>
+                <deliveryPoint>6/7 Bijoygarh</deliveryPoint>
+                <city>Kolkata</city>
+                <administrativeArea>West Bengal</administrativeArea>
+                <postalCode>700032</postalCode>
+                <country>INDIA</country>
+            </address>
+            <phone>98743 57414</phone>
+            <electronicMailAddress>basuroyarjan@gmail.com</electronicMailAddress>
+            <onlineUrl>https://naturematesindia.org/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-9872-3562</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Direct observation</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>The study area has been carried out in Ecopark, North 24 Pargannas Ecopark covers an area of  3 acres consisting of different types of habitat like grassland, forest land, marshland and wetland</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Random</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:25Z</dateStamp>
+                <citation>Biswas S, Basu Roy A, Samanta T, Chatterjee L, Sengupta N, Barve V (2023). Occurrence Dataset for Plant Species in Pakhibitan, Ecopark, Newtown, North 24 Parganas, West Bengal, India, 2019. Nature Mates-Nature Club. Occurrence dataset https://doi.org/10.15468/ejnfwq accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Krishen, P. (2006). Trees of Delhi: A Field Guide. India: Dorling Kindersley (India).</citation>
+                <citation>Krishen, P. (2013). Jungle Trees of Central India: A Field Guide for Tree Spotters. India: Penguin Books.</citation>
+                </bibliography>
+                <resourceLogoUrl>https://cloud.gbif.org/asia/logo.do?r=flora_pakhibitan_2019</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

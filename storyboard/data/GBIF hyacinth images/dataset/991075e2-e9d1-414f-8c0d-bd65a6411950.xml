@@ -1,0 +1,815 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="991075e2-e9d1-414f-8c0d-bd65a6411950"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/djlbc2</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=cortolima_0673_21-318_025</alternateIdentifier>
+        <title>Biota presente en el humedal Corinto, departamento del Tolima</title>
+        <creator>
+            <individualName>
+                <givenName>Edison Jahir</givenName>
+                <surName>Duarte Ramos</surName>
+            </individualName>
+            <organizationName>Universidad del Tolima (UT)</organizationName>
+            <positionName>Investigador Plancton</positionName>
+            <address>
+                <deliveryPoint>Barrio Santa Helena Parte Alta Cl 42 1-02</deliveryPoint>
+                <city>Ibagué</city>
+                <administrativeArea>Tolima</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Katiuska</givenName>
+                <surName>Fonseca Prada</surName>
+            </individualName>
+            <organizationName>Universidad del Tolima (UT)</organizationName>
+            <positionName>Investigadora Mastozoología</positionName>
+            <address>
+                <deliveryPoint>Barrio Santa Helena Parte Alta Cl 42 1-02</deliveryPoint>
+                <city>Ibagué</city>
+                <administrativeArea>Tolima</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0160-7691</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sergio</givenName>
+                <surName>Losada Prado</surName>
+            </individualName>
+            <organizationName>Universidad del Tolima (UT)</organizationName>
+            <positionName>Coordinador - Investigador Ornitología</positionName>
+            <address>
+                <deliveryPoint>Barrio Santa Helena Parte Alta Cl 42 1-02</deliveryPoint>
+                <city>Ibagué</city>
+                <administrativeArea>Tolima</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>revista.mutis@utadeo.edu.co</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0001-6916-3893</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Diana Carolina</givenName>
+                <surName>Montoya Ospina</surName>
+            </individualName>
+            <organizationName>Universidad del Tolima (UT)</organizationName>
+            <positionName>Coordinadora Técnica del Proyecto - Investigadora Ictiología</positionName>
+            <address>
+                <deliveryPoint>Barrio Santa Helena Parte Alta Cl 42 1-02</deliveryPoint>
+                <city>Ibagué</city>
+                <administrativeArea>Tolima</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Daniel</givenName>
+                <surName>Ramírez Cottes</surName>
+            </individualName>
+            <organizationName>Universidad del Tolima (UT)</organizationName>
+            <positionName>Investigador Flora</positionName>
+            <address>
+                <deliveryPoint>Barrio Santa Helena Parte Alta Cl 42 1-02</deliveryPoint>
+                <city>Ibagué</city>
+                <administrativeArea>Tolima</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gladys</givenName>
+                <surName>Reinoso Flórez</surName>
+            </individualName>
+            <organizationName>Universidad del Tolima (UT)</organizationName>
+            <positionName>Coordinadora Grupo de Investigación en Zoología de la Universidad del Tolima - Investigadora Macroinvertebrados Acuáticos, Mastozoología y Plancton</positionName>
+            <address>
+                <deliveryPoint>Barrio Santa Helena Parte Alta Cl 42 1-02</deliveryPoint>
+                <city>Ibagué</city>
+                <administrativeArea>Tolima</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-2002-1645</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jessica Nathalia</givenName>
+                <surName>Sánchez Guzmán</surName>
+            </individualName>
+            <organizationName>Universidad del Tolima (UT)</organizationName>
+            <positionName>Investigadora Ornitología</positionName>
+            <address>
+                <deliveryPoint>Barrio Santa Helena Parte Alta Cl 42 1-02</deliveryPoint>
+                <city>Ibagué</city>
+                <administrativeArea>Tolima</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>jessicanathaliasanchez@hotmail.com</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0002-2181-8325</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Diana Carolina</givenName>
+                <surName>Vargas</surName>
+            </individualName>
+            <organizationName>Universidad del Tolima (UT)</organizationName>
+            <positionName>Investigadora Macroinvertebrados Acuáticos</positionName>
+            <address>
+                <deliveryPoint>Barrio Santa Helena Parte Alta Cl 42 1-02</deliveryPoint>
+                <city>Ibagué</city>
+                <administrativeArea>Tolima</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Francisco Antonio</givenName>
+                <surName>Villa Navarro</surName>
+            </individualName>
+            <organizationName>Universidad del Tolima (UT)</organizationName>
+            <positionName>Coordinador del Proyecto - Investigador Ictiología</positionName>
+            <address>
+                <deliveryPoint>Barrio Santa Helena Parte Alta Cl 42 1-02</deliveryPoint>
+                <city>Ibagué</city>
+                <administrativeArea>Tolima</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-5913-188X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Andrés</givenName>
+                <surName>Viuche Lozano</surName>
+            </individualName>
+            <organizationName>Universidad del Tolima (UT)</organizationName>
+            <positionName>Investigador Herpetología</positionName>
+            <address>
+                <deliveryPoint>Barrio Santa Helena Parte Alta Cl 42 1-02</deliveryPoint>
+                <city>Ibagué</city>
+                <administrativeArea>Tolima</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-3289-7871</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Luis Fernando</givenName>
+                <surName>Poveda Cabezas</surName>
+            </individualName>
+            <organizationName>Corporación Autónoma Regional del Tolima (CORTOLIMA)</organizationName>
+            <positionName>Profesional Universitario - Área Planeación CORTOLIMA</positionName>
+            <address>
+                <deliveryPoint>Av del Ferrocarril Calle 44 Esquina</deliveryPoint>
+                <city>Ibagué</city>
+                <administrativeArea>Tolima</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(8) 265 5378 - 2654553</phone>
+            <electronicMailAddress>fernando.poveda@cortolima.gov.co</electronicMailAddress>
+            <onlineUrl>https://www.cortolima.gov.co/</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>Universidad del Tolima</surName>
+            </individualName>
+            <organizationName>Universidad del Tolima (UT)</organizationName>
+            <positionName>Investigador</positionName>
+            <address>
+                <deliveryPoint>Barrio Santa Helena Parte Alta Cl 42 1-02</deliveryPoint>
+                <city>Ibagué</city>
+                <administrativeArea>Tolima</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <onlineUrl>https://www.ut.edu.co/</onlineUrl>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2022-08-27
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>Los humedales sirven para mitigar los impactos generados por el ciclo hidrológico de una región y, paralelamente, proveen de hábitat a distintos organismos, incluyendo aquellas especies que recurren a la migración como estrategia adaptativa. Proveen de hábitat, alimento, refugio, y áreas de crianza y reproducción a un elevado número de especies de peces, aves, anfibios, reptiles, mamíferos e invertebrados. Son reconocidos por su alto nivel de endemismos, en particular de peces e invertebrados, por su fauna altamente especializada y por ser refugio de una gran diversidad de especies de aves migratorias. Los humedales tienen también un papel ecológico muy importante en el control de la erosión, la sedimentación y las inundaciones; en el abastecimiento y depuración del agua, y en el mantenimiento de pesquerías. En la actualidad estos sistemas han reducido su extensión considerablemente debido al drenado y relleno de sus áreas para diferentes usos (Aguilar, 2003).</para>
+<para>En el departamento del Tolima se registran como los humedales más importantes 300 lagunas de cordillera, de origen glaciar, localizadas en la cordillera central en áreas de los Parques Nacionales Naturales y numerosas lagunas y sistemas de humedales en las zonas bajas. A pesar de esta variedad de humedales en el departamento del Tolima solo se han realizado evaluaciones iniciales de los humedales ubicados en el Parque Natural Nacional Los Nevados y en su área amortiguadora.</para>
+<para>Teniendo en cuenta lo anterior y consciente de la importancia de los humedales, de la fauna y flora que los caracteriza, la Corporación Autónoma del Tolima CORTOLIMA y el Grupo de Investigación en Zoología (GIZ) de la Universidad del Tolima, han considerado muy relevante desarrollar el proyecto de estudio de nueve humedales ubicados en las zonas bajas y altas del departamento del Tolima cuyo objetivo es la caracterización de la fauna y flora presente en ellos y generar la línea base para plantear el Plan de Manejo para su conservación.</para>
+<para>En un esfuerzo de monitorear y documentar la biodiversidad presente en los humedales del Tolima, se muestreó en el año 2019, la biota presente o que hace uso del humedal Corinto, localizado el municipio de Melgar, departamento del Tolima. En total, se registran 35 especies de aves, cinco mamíferos, un herpeto, un pez y siete plantas. Los macroinvertebrados fueron identificados mínimo a nivel de clase, mientras el plancton lo fue a nivel de familia.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Humedales</keyword>
+            <keyword>Herpetos</keyword>
+            <keyword>Corinto</keyword>
+            <keyword>Flora</keyword>
+            <keyword>Plancton</keyword>
+            <keyword>Macroinvertebrados</keyword>
+            <keyword>CORTOLIMA</keyword>
+            <keyword>Peces</keyword>
+            <keyword>Mamíferos</keyword>
+            <keyword>Aves</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>La estructuración y validación de los registros, se realizó con el apoyo de la Corporación Autónoma Regional del Tolima (CORTOLIMA). Agradecemos a CORTOLIMA y al SiB Colombia por facilitar la publicación de estos datos asegurando que estén disponibles de manera libre y gratuita para las personas de la región y para el público interesado en familiarizarse con la gran diversidad y riqueza natural que alberga el departamento del Tolima.</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=cortolima_0673_21-318_025</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El proyecto fue llevado a cabo en el humedal Corinto, ubicado en la municipio de Melgar, departamento del Tolima.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-74.659</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-74.651</eastBoundingCoordinate>
+                    <northBoundingCoordinate>4.203</northBoundingCoordinate>
+                    <southBoundingCoordinate>4.194</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2019-04-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2019-05-03
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Todas las aves, herpetos y mamíferos fueron identificados a nivel de especie, mientras los macroinvertebrados, el plancton y la flora fueron identificados mínimo a nivel de clase. En total, se registran 50 especies entre los siete grupos evaluados para el humedal Corinto, así:
+
+AVIFAUNA: Se reportan 35 especies, pertenecientes a 34 géneros, 20 familias y nueve ordenes. El orden más diverso corresponde a Passeriformes con 23 especies.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Anatidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Ardeidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Charadriidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cuculidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Emberizidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Falconidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Furnariidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Galbulidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Jacanidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Parulidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Picidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Podicipedidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Psittacidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Thamnophilidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Thraupidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Threskiornithidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Troglodytidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Turdidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Tyrannidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Vireonidae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>HERPETOFAUNA: Se reporta una especie de la clase Amphibia.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Leptodactylidae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>ICTIOFAUNA: Se reporta una especie de la clase Actinopterygii.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Characidae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>MACROINVERTEBRADOS: Se reportan 19 taxones pertenecientes a los phyllum Annelida, Arthropoda y Mollusca. Dentro de estos,  el orden más rico corresponde a Diptera con cinco familias registradas.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Branchiopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Clitellata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Collembola</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>MASTOFAUNA: Se registran cinco especies agrupados en cinco géneros y tres familias. La familia más diversa corresponde a Phyllostomidae con tres especies reportados.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Didelphidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Phyllostomidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Vespertilionidae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>FLORA: Todas las plantas se identificaron a nivel de género, y en un 48% nivel de especie. Se reportan siete especies de plantas vasculares agrupadas en seis géneros, seis familias, seis ordenes y tres clases. Cyperaceae es la familia más diversa en el humedal Corinto con dos especies reportadas.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cyperaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Poaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Pontederiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Asteraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Euphorbiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Fabaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lamiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Malvaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Myrtaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Onagraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Salviniaceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>PLANCTON: Se reportan cerca de 44 taxones pertenecientes a los reinos Animalia (15), Plantae (14), Chromista (6), Protozoa (6) y Bacteria (3). El phyllum Rotifera (Animalia) es el que presenta la mayor diversidad con diez géneros registrados.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cymbellaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Fragilariaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Naviculaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Pinnulariaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Chydoridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Macrothricidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Scenedesmaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Selenastraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Sphaerocystidaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Zygnemataceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Nostocaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Oscillatoriaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Spirulinaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Peridiniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Trichuridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Euglenaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Brachionidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Euchlanidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lecanidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lepadellidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Notommatidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Philodinidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Synchaetidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Trichotriidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Euglyphidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cyclopidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Arcellidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Centropyxidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Nebelidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Chlorellaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Closteriaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Desmidiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Peniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Zygnemataceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Clathrulinidae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>Este recurso tiene como propósito incrementar, hacer pública y disponible la información sobre la biodiversidad presente en el departamento del Tolima.</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Luis Fernando</givenName>
+                <surName>Poveda Cabezas</surName>
+            </individualName>
+            <organizationName>Corporación Autónoma Regional del Tolima (CORTOLIMA)</organizationName>
+            <positionName>Profesional Universitario - Área Planeación CORTOLIMA</positionName>
+            <address>
+                <deliveryPoint>Av del Ferrocarril Calle 44 Esquina</deliveryPoint>
+                <city>Ibagué</city>
+                <administrativeArea>Tolima</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(8) 265 5378 - 2654553</phone>
+            <electronicMailAddress>fernando.poveda@cortolima.gov.co</electronicMailAddress>
+            <onlineUrl>https://www.cortolima.gov.co/</onlineUrl>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Se realizó el inventario de las aves, herpetos, mamíferos, peces, macroinvertebrados acuáticos, plancton y flora presente en el humedal Corinto, para ello se llevó a cabo la siguiente estrategia metodológica:
+
+AVIFAUNA
+i. Trabajo de campo: i.i. Redes de niebla. En zonas cercanas al humedal se extendieron cinco redes de niebla de 2.5 m de alto x 12 m de largo y 36 mm de malla, según el procedimiento descrito por Ralph et al. (1996). La instalación de las redes se realizó poco antes de iniciar el muestreo (Wunderle, 1994) y se abrieron en los 15 minutos siguientes al amanecer. La revisión se llevó a cabo en intervalos de 30 minutos para asegurar la integridad de los ejemplares (NABC, 2003); Ralph et al. 2008). Las redes se abrieron durante un día en horario de 06:00-11:00 y 15:00-18:00, para conseguir un esfuerzo de 40 horas red/muestreo. La extracción de las aves capturadas se realizó bajo los métodos de sujeción del cuerpo y la técnica de patas primero, descritas por Ralph et al. (1993) y Ralph et al. (1996), la cual proporciona agilidad en la extracción de los individuos y garantiza su integridad. A cada uno de los individuos capturados, se les registraron los datos relacionados con edad, condición física, estado reproductivo y medidas morfométricas, los cuales fueron consignados en formatos de campo siguiendo las recomendaciones de la North American Banding Council (NABC, 2003) y Ralph et al. (2008). Una vez procesadas, las aves fueron liberadas no obstante, algunos individuos fueron colectados, preparados e ingresados a la Colección Zoológica de la Universidad del Tolima (CZUT-OR); i.ii. Conteo por puntos. Mediante el uso de binoculares, se contaron, identificaron y registraron las aves detectadas desde un sitio definido o “punto de conteo”. Cada punto (en total cinco) abarcó una superficie circular de 50 m de radio y dentro de este se contaron todas las aves avistadas y escuchadas a lo largo de diez minutos, anotándolas en el orden en que fueron detectadas, junto con los datos correspondientes a localidad: número del punto, fecha, hora, coordenadas, tipo de registro (visual y/o auditivo), nombre de la especie, número de individuos, hábitat y distancia del individuo al borde del agua (Modificado de Ralph et al., 1996). Una vez pasado el tiempo, se realizó un nuevo muestreo en el punto de conteo consecutivo, procurando causar el mínimo de perturbación a las aves e iniciando el conteo desde la llegada al lugar, con el fin de evitar contar a un mismo individuo en puntos de conteo diferentes, estos estuvieron separados entre sí a una distancia aproximada de 100 m (Ralph et al. 1996). Debido a que en ocasiones la identificación in situ de algunas especies resultó difícil, se procedió a ubicar el individuo mediante el método de “Búsqueda Intensiva” (Ralph et al., 1996), con el fin de fotografiarlo para su posterior identificación; i.iii. Observaciones libres. Se realizó con el fin de complementar el inventario de la avifauna presente en el área de estudio, mediante la cual se registraron los individuos que fueron observados o escuchados fuera de los puntos de conteo establecidos.
+
+ii. Trabajo de laboratorio: Para la determinación hasta el nivel de especie de los individuos capturados en campo y los observados en los puntos de conteo (u observaciones libres), se emplearon las guías de Hilty y Brown (2001), Restall et al. (2006), McMullan et al. (2010) y Ayerbe (2018). El listado general de las aves siguió la nomenclatura y orden taxonómico sugerido por Remsen et al. (2019). Los individuos colectados fueron preparados e ingresados a la Colección de referencia (CZUT-OR) como pieles redondas acorde a la metodología convencional de las colecciones científicas propuesta por Villareal et al. (2004). A cada uno de los individuos se le registró la información correspondiente a su peso, sexo, tamaño/desarrollo gonadal, coloración de las gónadas, cantidad de grasa subcutánea, estado de la osificación del cráneo, número de colector, número de catálogo y comentarios.
+
+iii. Análisis de Datos. Se calculó la abundancia relativa a nivel de órdenes, familia y especies de aves registradas. Asimismo, a cada uno de los registros de aves obtenidos mediante las metodologías empleadas, se les documentó la categoría ecológica siguiendo las recomendaciones de  Stiles y Bohórquez (2000).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>HERPETOFAUNA
+i. Métodos de campo. Se evaluaron aquellas áreas cercanas a cuerpos de agua, así como microhábitats predispuestos para encontrar anfibios o reptiles, como troncos, rocas, arbustos, entre otros (Heyer et al., 1994). El muestreo tuvo una periodicidad alternada en los distintos períodos del día: en horas de la mañana, entre las 6:00 a las 8:00 con el fin de detectar aquellas especies de hábitos diurnos como los pertenecientes a la familia Dendrobatidae; en horas del mediodía, entre las 11:00 y las 14:00 para aquellos reptiles, principalmente lagartos, que se exhiben y posan con el fin de termoregularse. Y en la noche entre las 18:00 y las 22:00, para organismos que demuestran una mayor actividad nocturna (Angulo et al., 2006). Los animales colectados fueron fotografiados, realizando anotaciones en libreta de campo de su coloración en vida, descripción de caracteres morfológicos determinantes, caracteres morfométricos como Longitud rostro cloaca (LRC), empleando un calibrador digital Mitutoyo ABSOLUTE. Adicionalmente, se tomó registro del despliegue vocal que pueda estar efectuándose empleando una grabadora TASCAM DR100, así como la descripción general del lugar de encuentro, georreferenciando al individuo empleando un GPS GARMIN 62s, teniendo en cuenta la hora de captura, presencia de cuerpos de agua, tipo de sustrato donde se encontraba, condiciones climáticas, temperatura del ambiente y humedad relativa, empleando un termohigrómetro y la actividad que realizaban al momento de la captura. Los animales colectados fueron fotografiados y determinados, se realizaron anotaciones respecto a su coloración en vida y la actividad que realizaba al momento de la captura. Aquellos individuos seleccionados se sacrificaron mediante técnica de punción cardiaca con roxicaina al 2%, para las serpientes y animales de tamaño considerable, para el resto de los anfibios, debido a la capacidad de respirar a través de la piel, fueron sacrificados empleando garhocaína benzocaina al 20%, hasta evidenciar inmovilidad y disminución total de pulsaciones. Se tomó muestra de tejido, muscular, cardiaco o hepático, destinado a investigación molecular. Los organismos sacrificados se dispusieron en bandejas plásticas con papel filtro y absorbente impregnados con formol al 10%, acomodando los especímenes en la mejor posición natural con el fin de evaluar sus caracteres morfológicos apropiadamente (Heyer et al., 1994; Angulo et al., 2006).
+
+ii. Métodos de laboratorio: Los individuos colectados se transportaron al laboratorio de Zoología de la Universidad del Tolima, mantenidos en formol al 10% hasta pasado los tiempos de fijación (15 días reptiles, 5-10 días anfibios), posteriormente, se desarrolló la eliminación del fijador, de acuerdo al protocolo propuesto por McDiarmid (1994), a través de lavados de disolución de alcohol y almacenados finalmente en frascos de vidrio con alcohol al 70%. Se realizó y confirmó la determinación de cada uno de los organismos, empleando descripciones taxonómicas, claves dicotómicas y/o publicaciones, así como la comparación diagnostica de los individuos colectados confrontados con los especímenes dispuestos en la Colección Zoológica de la universidad del Tolima, sección anfibios y reptiles (CZUT-A; CZUT-R). Finalmente fueron ingresados a la CZUT sección Anfibios y Reptiles (Heyer et al., 1994; Angulo et al., 2006). 
+
+iii. Análisis de Datos. Se calculó la abundancia relativa (%) de las especies de herpetofauna encontrada.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>ICTIOFAUNA
+i. Métodos de campo: i.i. Colecta. Para la colecta de los individuos se empleó la electropesca por las ventajas que representa frente a otros artes de pesca convencionales, en términos de volumen y talla de captura de los organismos (Mojica y Galvis, 2002). Adicionalmente, es el método que más se ajusta a las condiciones que presentan los cuerpos de agua andinos, y el más utilizado para estimar la abundancia y composición en ecosistemas dulceacuícolas (Maldonado-Ocampo et al., 2005), su principal limitación se observa en aguas con mala conductividad (Mojica y Galvis, 2002). El equipo de electropesca se empleó en las zonas cercanas a los márgenes y, en general, en profundidades no mayores a 1.5-2 m. La unidad de muestreo estuvo constituida por un transecto de 100 m lineales, y ancho variable, con un esfuerzo de muestreo de una hora de trabajo por estación de muestreo; i.ii. Métodos de sacrificio, fijación y transporte de muestras. Sacrificio: Los ejemplares fueron sumergidos en una solución de aceite de clavo o eugenol (17 mg/L, por 10 minutos) y se recambió el agua para evitar su muerte. Los ejemplares se mantuvieron en la solución descrita anteriormente hasta que el movimiento opercular cesó, siguiendo lo propuesto por American Veterinary Medical Association AVMA, 2013. Fijación: Una vez cesaron los movimientos operculares, los ejemplares se sumergieron en una solución de formol al 10%, para su transporte, evitando así la descomposición de tejidos. Transporte: Los especímenes fueron depositados en bolsas plásticas de sello hermético, con la correspondiente etiqueta de campo, y se transportaron vía terrestre en una nevera hermética, hasta el Laboratorio de Investigación en Zoología (LABINZO) de la Universidad del Tolima, en la ciudad de Ibagué. Una vez en el laboratorio, el material biológico se pasó a alcohol al 70% para su preservación final.
+
+ii. Métodos de Laboratorio: El material íctico se determinó taxonómicamente empleando literatura especializada de Maldonado-Ocampo et al. (2005); posteriormente, se realizó el ingreso del material a la Colección Zoológica de la Universidad del Tolima, sección Ictiología (CZUT-IC).
+
+iii. Análisis de datos: Se determinó la composición y abundancia con el fin de determinar la importancia y proporción en la cual se encuentra cada una de las especies con respecto a la comunidad, se calculó la abundancia relativa a partir del número de individuos colectados de cada especie y su relación con el número total de individuos colectados, en el humedal. Asimismo, para determinar si las especies se encuentran bajo alguna categoría de amenaza, o si son migratorias, o utilizadas como especies ornamentales y de consumo, se realizó una revisión de literatura especializada (Ajiaco-Martínez et al., 2012; Lasso, 2011; Mojica et al., 2011; Zapata y Usma, 2013).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>MACROINVERTEBRADOS
+i. Métodos de campo: Se empleó una red D-Net, con la cual se realizó un barrido a lo largo de las orillas, sobre la vegetación y el fondo, también se utilizó un juego de tamices con los cuales se tomaron muestras de fondo blando. Diferentes replicas se realizaron para la colecta de las muestras en función de los microhábitats encontrados. Las muestras fueron depositadas en frascos debidamente rotulados y conservadas en una solución de formol al 10%.
+
+ii. Métodos de Laboratorio: Las muestras colectadas fueron identificadas, separadas, contadas y puestas en alcohol al 70%, posteriormente fueron determinadas hasta el mínimo nivel taxonómico posible, con un estéreo- microscopio Olympus SZ40, siguiendo la guía de las claves y descripciones taxonómicas de autores como, McCafferty (1981), Machado (1989), Needham y Needham (1991), Rosemberg y Resh (1993), Lopretto y Tell (1995), Roldán (1996, 2003), Merrit y Cummins (2008), Domínguez y Fernández (2009), y posteriormente fueron ingresados a la Colección Zoológica de la Universidad del Tolima sección macroinvertebrados (CZUT-Ma).
+
+iii. Análisis de Datos: A partir de la determinación taxonómica de los organismos, se determinó la composición y la estructura de la comunidad de macroinvertebrados, con base en el cálculo del índice de abundancia relativa (%AR).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>MASTOFAUNA
+i. Trabajo de campo: Para el registro de mamíferos voladores se usaron cinco redes de niebla (12x2.5 m), dispuestas a nivel del suelo, que permanecieron abiertas desde las 17:30 hasta las 22:30 horas y fueron revisadas cada 15-20 minutos. Los individuos capturados se depositaron en bolsas de tela, para ser posteriormente medidos y fotografiados. Los datos morfométricos y morfológicos relevantes fueron consignados en fichas de campo. Para el registro de mamíferos no voladores se realizaron recorridos libres a baja velocidad con el fin de lograr detecciones visuales o auditivas. Asimismo, se realizó una búsqueda de rastros (huellas, heces, madrigueras comederos, entre otras). 
+
+ii. Métodos de laboratorio: La determinación taxonómica en campo se realizó siguiendo las claves y guías ilustradas de Gardner (2007), Aranda (2012), Sánchez-Londoño et al. (2014), Suarez y Ramírez-Chaves (2015), Patton et al. (2015), Díaz et al. (2016), entre otras. Para complementar los datos obtenidos, y teniendo en cuenta que los hábitos elusivos de los mamíferos dificultan su registro en tiempos cortos, se realizaron entrevistas semiestructuradas a pobladores locales apoyadas en fotografías de mamíferos de Colombia y complementando con preguntas específicas sobre las especies reconocidas (Sánchez et al., 2004).
+
+iiI. Análisis de datos: Se calculó la abundancia relativa y la riqueza específica. Se consignó la información sobre gremios tróficos, categorías de amenaza nacional (MADS, 2017) y global (IUCN, 2019), apéndices CITES (2017), uso local, endemismo (Ramírez-Chaves, 2016) y migración (MADVT, 2009).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>FLORA
+i. Métodos de campo: El muestreo se realizó con base a la metodología RAP (Rapid Assessment Program), en el cual se trazó un perímetro de 50x2 m, teniendo presente a los individuos con DAP≥1 cm a lo largo. Se colectaron especies arbustivas y herbáceas, a las cuales se les realizó la descripción morfológica y el registro fotográfico, posterior a ello se conservó el material vegetal mediante la utilización de prensa (Esquivel, 1997), lo que permitió su transporte hasta el Herbario TOLI de la Universidad del Tolima.
+
+ii. Métodos de laboratorio: Las muestras colectadas en campo, luego de reposar en el laboratorio del Herbario TOLI se secaron, montaron y se determinaron taxonómicamente utilizando claves botánicas de Mahecha y Echeverri (1983), Barrera y Murillo (1996), González y López (2012), consultas con expertos y bases de datos de herbarios digitales.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>PLANCTON. Fitoplancton y zooplancton.
+i. Métodos de campo:  Se seleccionaron cuatro puntos sobre el humedal donde se encontraba el espejo de agua despejado, en cada uno de ellos se realizó el filtrado de 100 L de agua utilizando redes planctónicas (poro de malla estándar de 25 y 55 µ). Las muestras filtradas se almacenaron en frascos de 250 ml e inmediatamente fueron fijadas en solución Transeau (Vercellino y Bicudo, 2006).
+
+ii. Métodos de laboratorio: La determinación y conteo de la comunidad zooplanctónica y fitoplancton se realizó con un microscopio invertido OLYMPUS, usando la cámara de sedimentación Sedgwick-Rafter (McAlice, 1971). Los individuos fueron contados en campos aleatorios. Las especies abundantes se registraron un mínimo de 100 individuos (Bicudo, 1990). Los valores de densidad fueron convertidos por unidad de área (No/mL, No/m3), de acuerdo a lo establecido por la APHA (2005) (10200F-10200G). Para la determinación taxonómica, se revisaron claves específicas para zooplancton (Elmoor-Loureiro, 1997; Thorp y Covich, 2001; Dodson et al., 2001; Ruggiero et al., 2015), y se soportó con las bases de datos electrónica Video atlas de los microorganismos acuáticos (Pujante, 2011); RWC (Jersabek y Leitner, 2013); Plingfactory (Plewka, 2019); Microworld (Siemensma, 2019), y fitoplancton (Kudo, 1980; Alves da Silva et al., 2011; Oliveira et al., 2011; Oliveira et al., 2013; Da Silva et al., 2016; Tremarin, 2005; Tremarin et al., 2010; Bellinger y Sigee, 2015; Bicudo y Meneses, 2006; Ruggiero et al., 2015). Adicionalmente, se soportó con las bases de datos electrónica Algaebase (Guiry y Guiry, 2018), y para ambos grupos con las bases de datos ITIS, GBIF y CoL.
+
+iii. Análisis de datos: 1) Densidad. Se hizo el cálculo de la densidad de organismos por unidad de volumen; 2) Análisis de Correspondencia. Se analizaron las posibles asociaciones entre las variables fisicoquímicas evaluadas y la comunidad zooplanctónica del humedal, con el programa Canoco (Ter Braak y Smilauer, 1998), unido a esto se realizó el test de Monte Carlo con 1000 permutaciones.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El proyecto se ejecutó en el humedal Corinto ubicado en el barrio Verde Sol, dentro de la zona urbana del municipio de Melgar, departamento de Tolima. Pertenece a la subzona hidrográfica río Sumapaz, que a su vez tributa sus aguas a la zona hidrográfica del Alto Magdalena (IDEAM, 2013); comprende un área inundable aproximada de 1.2 ha y una altura promedio de 323 m.s.n.m.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>AVIFAUNA: Para realizar el inventario de las especies de aves registradas en el área, se implementaron dos metodologías según lo propuesto por Ralph et al. (1996), con el objetivo de abarcar una mayor área circundante al humedal.
+
+HERPETOFAUNA: El muestreo se realizó mediante la técnica de búsqueda libre, sin restricciones, por encuentro visual.
+
+ICTIOFAUNA: Los individuos se colectaron mediante el empleó la electropesca.
+
+MACROINVERTABRADOS: Para la colecta de individuos se empleó  una red D-Net y un juego de tamices. Diferentes replicas se realizaron para la colecta de las muestras en función de los microhábitats encontrados (plantas sumergidas, emergentes y flotantes).
+
+MASTOFAUNA:  La metodología utilizada se basó en la propuesta por García et al. (2015), establecida para mamíferos voladores y no voladores.
+
+FLORA: Para la colecta del material vegetal en el humedal, se utilizó la técnica propuesta por Villareal et al. (2004).
+
+PLANCTON: Se utilizaron redes de malla fina. Para la determinación taxonómica, se revisaron claves específicas.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>En el proceso de estructuración y validación de los datos, se realizó el control de la calidad de la información. A continuación, se enumeran los procesos asociados a esta actividad: 1. Revisión de la información documentada asociada a los datos biológicos; 2. Estructuración de los datos en el estándar Darwin Core (DwC) según elementos, definiciones y vocabularios controlados; 3. Validación y limpieza de la información consignada en el DwC, 3.1. Corrección de errores de tipeo, para esta tarea se usó OpenRefine, adicionalmente se identificaron datos erróneos como sinonimias, con el uso de Species Matching, COL | The Catalogue of Life; 4. Finalmente, la base datos DwC se validó haciendo uso del Validador de datos - GBIF.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project >
+                <title>Ampliación del conocimiento sobre especies de Fauna Silvestre, Ampliación del conocimiento sobre especies de Flora Silvestre</title>
+                <personnel>
+                    <individualName>
+                    <givenName>UT</givenName>
+                    <surName>Universidad del Tolima</surName>
+                    </individualName>
+                    <role>CONTENT_PROVIDER</role>
+                </personnel>
+                <abstract>
+                    <para>La recuperación de la diversidad y el crecimiento de las poblaciones de fauna dependen directamente de las políticas de manejo implementadas y el conocimiento que tiene la comunidad sobre su ecología y función dentro de los ecosistemas. Debido a esto es necesario ampliar el conocimiento que se tiene sobre las especies de fauna silvestre con el fin de establecer lineamientos de manejo de las mismas y reducir las presiones antrópicas ejercidas sobre ella. La información de línea base generada durante los diferentes proyectos y programas propuestos dentro  del plan de manejo Plan de Manejo Ambiental (PMA) Humedal Corinto, debe ser socializada y discutida con la comunidad en aras de desarrollar programas de control y protección de la fauna al punto de lograr establecer planes de manejo específicos para cada una de las especies registradas en la región con algún grado de vulnerabilidad o amenaza. 
+
+Adicionalmente, la alta demanda nacional e internacional del recurso forestal ha conllevado cada día a incrementar el número de especies objeto de uso, es por eso que también es necesario realizar estudios para conocer la flora silvestre, establecer planes manejo y controlar los aprovechamientos que se hagan ilegalmente. Todos estos estudios deben ser incluidos en los planes de desarrollo de los municipios y los planes trienales de las corporaciones a fin de tener un norte frente al control y uso de los recursos, lo cual permitirá la recuperación de las áreas degradadas y optimizara el uso de los recursos.</para>
+                </abstract>
+                <funding>
+                    <para>Este proyecto fue financiado por CORTOLIMA.</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>El proyecto se ejecutó en el humedal Corinto ubicado en el barrio Verde Sol, dentro de la zona urbana del municipio de Melgar, departamento de Tolima. Pertenece a la subzona hidrográfica río Sumapaz, que a su vez tributa sus aguas a la zona hidrográfica del Alto Magdalena (IDEAM, 2013); comprende un área inundable aproximada de 1.2 ha y una altura promedio de 323 m.s.n.m.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>Los humedales son considerados ecosistemas muy sensibles a la intervención de origen antrópico, en Colombia son vitales dentro de la amplia variedad de ecosistemas y, al ofrecer distintos bienes y servicios, constituyen en un reglón importante de la economía nacional, regional y local (Ministerio del Medio Ambiente, 2002). Los humedales sirven para mitigar los impactos generados por el ciclo hidrológico de una región y, paralelamente, proveen de hábitat a distintos organismos, incluyendo aquellas especies que recurren a la migración como estrategia adaptativa. Proveen de hábitat, alimento, refugio, y áreas de crianza y reproducción a un elevado número de especies de peces, aves, anfibios, reptiles, mamíferos e invertebrados. Son reconocidos por su alto nivel de endemismos, en particular de peces e invertebrados, por su fauna altamente especializada y por ser refugio de una gran diversidad de especies de aves migratorias. Los humedales tienen también un papel ecológico muy importante en el control de la erosión, la sedimentación y las inundaciones; en el abastecimiento y depuración del agua, y en el mantenimiento de pesquerías. En la actualidad estos sistemas han reducido su extensión considerablemente debido al drenado y relleno de sus áreas para diferentes usos (Aguilar, 2003). 
+
+Su afectación obedece a distintos factores, generalmente antrópicos. Uno de ellos ha sido la inadecuada planificación y el uso de técnicas nocivas, así la ejecución de políticas de desarrollo sectorial inconsistentes y desarticuladas (Ministerio del Medio Ambiente, 2002). Con el fin de detener la pérdida de humedales se han desarrollado distintas iniciativas, una de ellas es la Convención Relativa a los Humedales de Importancia Internacional, especialmente como hábitat de aves acuáticas, adoptada en RAMSAR en 1971 (Sánchez, 1998). Igualmente, la Agenda 21 plantea como prioridad para los recursos de agua dulce la protección de los ecosistemas y la ordenación integrada de los recursos hídricos (Ministerio del Medio Ambiente, 2002). 
+
+La declinación en la producción de las especies acuáticas en general se ha asociado a la pérdida de diversos tipos de hábitat estuarinos y ribereños, como la vegetación acuática sumergida, vegetación marginal halófita, sustratos someros lodosos, arrecifes ostrícolas y restos de vegetación arbórea. Sin embargo, la declinación en el tamaño de las poblaciones de igual manera es causada por una serie de procesos biológicos, geológicos, físicos y químicos, tales como la alteración física de los hábitats, la modificación de los influjos de agua dulce y la contaminación crónica o accidental (Barba, 2004). Los humedales poseen atributos o valores intrínsecos que los distinguen de otros ecosistemas y es ahí donde reside su gran importancia en el sistema vital del planeta y el hecho de detentar la máxima consideración desde el punto de vista de la conservación (Viñals, 2004). 
+
+Situaciones como la agricultura intensiva, la urbanización, la contaminación, la desecación, sobreexplotación de recursos y la introducción de especies foráneas, han afectado los procesos naturales que se dan en los humedales convirtiéndolos en ecosistemas frágiles con pérdida de capacidad productiva. Las acciones antrópicas sobre los humedales tienen efectos negativos tanto en las especies silvestres, como en las mismas comunidades humanas, ya que se ven afectado los servicios ecosistémicos de los cuales se benefician (Lasso et al., 2014). Debido a la alteración de estos ecosistemas el Estado propone su protección mediante la Ley 99 de 1993, en su artículo 5 numeral 24, donde establece la responsabilidad del Ministerio del Medio Ambiente en relación con los humedales, y menciona que: &quot;le corresponde regular las condiciones de conservación y manejo de ciénagas, pantanos, lagos, lagunas y demás ecosistemas hídricos continentales&quot;. El Ministerio del Medio Ambiente adopta esta responsabilidad por medio de la Resolución 157 del 12 de febrero de 2004, y en su artículo 4, dispone en relación con el Plan de Manejo Ambiental, que las Autoridades Ambientales competentes deberán elaborarlos y ejecutarlos para los humedales prioritarios de su jurisdicción, los cuales deberán partir de una delimitación, caracterización y zonificación para la definición de medidas de manejo, con la participación de los distintos interesados. Así mismo, el Plan de Manejo Ambiental deberá garantizar el uso sostenible y el mantenimiento de su diversidad y productividad biológica (Resolución 196 Ministerio de Ambiente, Vivienda y Desarrollo Territorial, 01 de febrero de 2006). 
+
+En el departamento del Tolima se registran como los humedales más importantes 300 lagunas de cordillera, de origen glaciar, localizadas en la cordillera central en áreas de los Parques Nacionales Naturales y numerosas lagunas y sistemas de humedales en las zonas bajas. A pesar de esta variedad de humedales en el departamento del Tolima solo se han realizado evaluaciones iniciales de los humedales ubicados en el Parque Natural Nacional Los Nevados y en su área amortiguadora. Teniendo en cuenta lo anterior y consciente de la importancia de los humedales, de la fauna y flora que los caracteriza, la Corporación Autónoma del Tolima CORTOLIMA y el Grupo de Investigación en Zoología (GIZ) de la Universidad del Tolima, han considerado muy relevante desarrollar el proyecto de estudio de cuatro humedales ubicados en las zonas bajas y altas del departamento del Tolima cuyo objetivo es la caracterización de la fauna y flora presente en ellos y generar la línea base para plantear el Plan de Manejo para su conservación.  
+
+El objetivo general del proyecto es establecer medidas, estrategias y acciones necesarias para fomentar la conservación in situ, uso racional sostenible, evitar la degradación y potenciar algunas funciones del humedal Corinto en el municipio de Melgar; priorizando sus características ecológicas y socioeconómicas. Asimismo, se busca diagnosticar los problemas ambientales y socioeconómicos que caracterizan el humedal y su zona de influencia, al igual que las oportunidades de servicios ambientales que pueden brindar este sistema para finalmente determinar las acciones de mitigación, compensación y de solución a la problemática presente en el municipio de Melgar mediante el plan de acción.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:36Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/djlbc2">Duarte Ramos E J, Fonseca Prada K, Losada Prado S, Montoya Ospina D C, Ramírez Cottes D, Reinoso Flórez G, Sánchez Guzmán J N, Vargas D C, Villa Navarro F A, Viuche Lozano A, Poveda Cabezas L F (2022). Biota presente en el humedal Corinto, departamento del Tolima. Cortolima - Corporación Autónoma Regional del Tolima. Occurrence dataset https://doi.org/10.15472/djlbc2 accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Ajiaco-Martínez, R. E., H. Ramírez-Gil, P. Sánchez- Duarte, C. A. Lasso y F. Trujillo (Eds.). 2012. IV. Diagnóstico de la pesca ornamental en Colombia. Serie Editorial Recursos Hidrobiológicos y Pesqueros Continentales de Colombia. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt. Bogotá, D. C., Colombia. 152 pp.</citation>
+                <citation>Aguilar, V. (2003). Aguas continentales y diversidad biológica de México: un recuento actual. Biodiversitas, 48, 2-16.</citation>
+                <citation identifier="10.1590/S0102-33062011000300024">Alves da Silva, S. M., Pereira, V. C., Moreira, C. S., y Friedrich, F. (2011). The genus Phacus (Euglenophyceae), in a subtropical urban lake, in the Jardim Botânico of Porto Alegre, Río Grande do Sul, Brazil. Acta Botanica Brasilica, 25(3), 713-726.</citation>
+                <citation>Angulo A., Rueda-Almonacid, J. V., Rodríguez-Mahecha, J. V., y La Marca, E. (Eds) (2006). Técnicas de inventarío y monitoreo para los anfibios de la región tropical andina. Conservación Internacional. Serie Manuales de campo #2. Bogotá D.C., Colombia: Panamericana Formas e Impresos S.A.</citation>
+                <citation>Bellinger, E. G. y Sigee, D. C. (2015). Freshwater algae: identification and use as bioindicators. Oxford, U.K.: John Wiley y Sons Ltda.</citation>
+                <citation>Bicudo, D. C. (1990). Considerações sobre metodologías de contagem de algas do perifíton. Acta Limnologica Brasiliensia, 3(1), 459-475.</citation>
+                <citation>Bicudo, C. E. D. M. y Menezes, M. (2006). Gêneros de algas de águas continentais do Brasil: chave para identificação e descrições. Sao Paolo, Brasil: Rima.</citation>
+                <citation identifier="http://www.scielo.br/pdf/bn/v16n1/1676-0611-bn-1676-0611-2015-0028">Da Silva, W. J., Ruwer, D., Nogueira, I., y Dunck, B. (2016). The genus Pinnularia (Bacillariophyta, Pinnulariaceae) from Lago dos Tigres, Britânia, Goiás, Brazil. Biota Neotropica, 16(1), 1-26.</citation>
+                <citation>Darrigran, G., Vilches, A., Legarralde, T. y Damborenea, C. (2007). Guía para el estudio de macroinvertebrados. Métodos de colecta y técnicas de fijación. La plata, Argentina: ASFA C.S.A.</citation>
+                <citation>Díaz, M., Solari, S., y Aguirre, F. (2016). Clave de identificación de los murciélagos de Sudamérica. Tucumán, Argentina: Editorial Magna.</citation>
+                <citation>Domínguez, E. y Fernández, H. (2009). Macroinvertebrados bentónicos sudamericanos: sistemática y biología. Tucumán, Argentina: Fundación Miguel Lillo.</citation>
+                <citation>Elmoor-Loureiro, L. M. (1997). Manual de Identificação de Cladóceros Límnicos do Brasil. Brasilia, Brasil: Universa.</citation>
+                <citation>Esquivel, H. E. (1997). Herbarios en los jardines botánicos. Ibagué, Colombia: Ministerio del Medio Ambiente, Red Nacional de Jardines Botánicos.</citation>
+                <citation>García, L., Ramírez, L., y Reinoso-Flórez, G. (2015). Mamíferos en relictos de bosque seco tropical del Tolima, Colombia. Mastozoología Neotropical, 22(1), 11- 21.</citation>
+                <citation>Gardner, L. A. (2007). Mammals of South America, Volume 1. Marsupials, Xenarthrans, Shrews, and Bats. Chicago, U.S.A: The University of Chicago Press.</citation>
+                <citation>Gentry, A. H. (1993). A field guide to the families and genera of woody plants of northwest South America (Colombia, Ecuador, Perú) whit supplementary notes on herbaceous taxa. Washington D.C., U.S.A.: Conservation International.</citation>
+                <citation identifier="http://www.algaebase.org">Guiry, M. D., y Guiry, G. M. (2018). AlgaeBase. Publicación electrónica mundial, Universidad Nacional de Irlanda, Galway.</citation>
+                <citation>Hammer, Ø., Harper, D. A., y Ryan, P. D. (2001). PAST : Paleontological statistics software package for education and data analysis. Education, 4(1), 1-9.</citation>
+                <citation>Heyer, W. R., Donnelly, M. A., McDiarmid R. W., Hayek, L. C. y Foster, M. S. (1994). Measuring and Monitoring Biological Diversity: Standard Methods for Amphibians. Washington, D.C., U.S.A.: Smithsonian Institution Press.</citation>
+                <citation>Hilty, S. L. y Brown, W. L. (2001). Guía de las aves de Colombia, Edición en español. Cali, Colombia: American bird conservation (ABC).</citation>
+                <citation>Instituto de Hidrología, Meteorología y Estudios Ambientales [IDEAM] (2013). Zonificación y codificación de unidades hidrográficas e hidrogeológicas de Colombia. Bogotá D.C., Colombia: Comité de Comunicaciones y Publicaciones del IDEAM.</citation>
+                <citation>Lasso, C. A., Gutiérrez, F. de P. y Morales-B., D. (Eds) (2014). X. Humedales interiores de Colombia: identificación, caracterización y establecimiento de límites según criterios biológicos y ecológicos. Bogotá, D.C., Colombia: Serie editorial Recursos Hidrobiológicos y pesqueros Continentales de Colombia. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (IAvH).</citation>
+                <citation>Lopretto, E. C. y Tell, G. (1995). Ecosistemas de aguas continentales. Métodos para su estudio, Tomos I, II y III. La Plata, Argentina: Ediciones Sur.</citation>
+                <citation>Machado, T. A. (1989). Distribución ecológica e identificación de los coleópteros acuáticos en diferentes pisos altitudinales del departamento de Antioquia. Medellín (Proyecto de investigación). Universidad de Antioquia. Facultad de ciencias exactas y naturales.</citation>
+                <citation>Maldonado-Ocampo, J.A., Ortega-Lara, A., Usma, J.S., Galvis, G., Villa- Navarro, F., Vásquez, L., Prada-Pedreros, S., et al. (2005). Peces de los Andes de Colombia (1st ed. p. 346). Bogotá D.C: Instituto de Investigación de Recursos Biológicos Alexander von Humboldt.</citation>
+                <citation identifier="https://aslopubs.onlinelibrary.wiley.com/doi/epdf/10.4319/lo.1971.16.1.0019">McAlice, B. J. (1971). Phytoplankton sampling with the Sedgwick-Rafter cell. Limnology and Oceanography, 16(1), 19-28.</citation>
+                <citation>McCafferty, W. P. (1981). Aquatic entomology: the fisherman’s and ecologist’s illustrated guide to insects and their relatives. Boston, U.S.A.: Science Book International.</citation>
+                <citation>McMullan, M., Quevedo, A. y Donegan, T.M. (2010). Guía de campo de las aves de Colombia. Bogotá, Colombia: Fundación ProAves.</citation>
+                <citation>Melo, V. y Vargas, R. (2003). Evaluación ecológica y silvicultural de ecosistemas boscosos. Ibagué, Colombia: Universidad del Tolima. CRQ-CARDER- CORPOCALDAS-CORTOLIMA.</citation>
+                <citation>Merrit, R. W. y Cummins, K. W. (Eds) (2008). An Introduction to the Aquatic Insects of North America. U.S.A.: Kendall/Hunt Publishing Company.</citation>
+                <citation>Ministerio del Medio Ambiente [MMA] (2002). Política Nacional para Humedales Interiores de Colombia: Estrategia para su Conservación y Uso Sostenible. En W. Mitsch y G. Gosselink. Wetlands (pp. 582). N.Y., U.S.A.: John Willey y Sons Inc.</citation>
+                <citation>Mojica, J., Usma, J.S., Alvarez-Leon, R. y Lasso, C. (2012). Libro Rojo de Peces Dulceacuicolas de Colombia (2012) (p. 153). Bogotá D.C: Instituto de Investigación de Recursos Biológicos Alexander von Humboldt.</citation>
+                <citation>Mostacedo, B. y Fredericksen, T. (2000). Manual de métodos básicos de muestreo y análisis en ecología vegetal. Santa Cruz, Bolivia: El País.</citation>
+                <citation>North American Banding Council (NABC) (2003). Manual para anillar Passeriformes y cuasi-Passeriformes del anillador de Norteamérica (excluyendo colibríes y búhos). California, U.S.A.: The North American Banding Council, point Reyes station.</citation>
+                <citation>Oliveira, I. B., Bicudo, C. E. D. M., y Moura, C. W. (2013). Novos registros e raros táxons de Closterium e Spinoclosterium (Closteriaceae, Zygnematophyceae) para a Bahía, Brasil. Iheringia. Série Botânica, 68(1), 115-138.</citation>
+                <citation>Ralph, C. J., Geupel, G. R., Pyle, P., Martin, T. E., y Desante, D. F. (1993). Handbook of field methods for monitoring landbirds. Albany, California, U.S.A.: Pacific Southwest Research Station, Forest Service, U.S. Department of Agriculture.</citation>
+                <citation>Ralph, C. J., Geupel, G. R., Pyle, P., Martin, T. E., De Sante, D. F., y Milá, B. (1996). Manual de métodos de campo para el monitoreo de aves terrestres. General technical report. Albany, California, U.S.A.: Pacific Southwest Research Station, Forest service, U.S. Department of agriculture.</citation>
+                <citation>Ralph, C. J., Widdowson, M., Widdowson, B., O’donnell, B., y Frey, R. I. (2008). Tortuguero bird monitoring station protocol for the Tortuguero integrated bird monitoring program. Arcata, California, U.S.A.: U.S. Forest Service, Redwood Sciences Laboratory.</citation>
+                <citation>Roldán, G. (Ed) (1988). Guía para el Estudio de los Macroinvertebrados del Departamento de Antioquia, Colombia. Bogotá D.C., Colombia: Editorial Presencia LTDA.</citation>
+                <citation>Roldán, G. (1996). Guía para el estudio de los macroinvertebrados acuáticos del departamento de Antioquia. Colombia: Fondo para la Protección del Medio Ambiente “José Celestino Mutis”-FEN COLOMBIA- Fondo colombiano de Investigaciones Científicas y Proyectos Especiales “Francisco José de Caldas”- COLCIENCIAS- Universidad de Antioquia.</citation>
+                <citation>Roldán, G. (2003). Bioindicación de la calidad del agua en Colombia: Uso del método BMWP/Col. Medellín, Colombia: Editorial Universidad de Antioquia.</citation>
+                <citation>Roldán, G. y Ramírez, J. (2008). Fundamentos de limnología neotropical 2a Edición. Medellín, Colombia: Editorial Universidad de Antioquia.</citation>
+                <citation>Sánchez, H. (1998). Generalidades respecto a la convención RAMSAR. En E. Guerrero (Ed), Una aproximación a los humedales en Colombia (pp. 24-30) Colombia: FEN.</citation>
+                <citation identifier="https://revistas.unal.edu.co/index.php/cal/article/download/17551/18402">Stiles, F. G., y Bohórquez, C. I. (2000). Evaluando el estado de la biodiversidad: el caso de la avifauna de la Serranía de la Quinchas, Boyacá, Colombia. Caldasia, 22(1), 61-92.</citation>
+                <citation>Ter Braak, C. J. K. y Smilauer, P. (1998). CANOCO reference manual and user’s guide to CANOCO for windows: software for Canonical Community Ordination version 4. Ithaca, New York, U.S.A.: Microcomputer Power.</citation>
+                <citation>Thorp, J. H. y Covich, A.P. (Eds) (2001). Ecology and classification of North American freshwater invertebrates. San Diego, U.S.A: Academic press.</citation>
+                <citation>Tremarin, P. I. (2005). Diatomáceas (Ochrophyta) do río Guaraguaçu, litoral do Paraná, Brasil (Doctoral dissertation). Setor de Ciências Biológicas, Universidade Federal do Paraná, Curitiba, Brasil.</citation>
+                <citation identifier="10.1590/S0100-84042006000300004">Vercellino, I. S., y Bicudo, D. D. C. (2006). Sucessão da comunidade de algas perifíticas em reservatórío oligotrófico tropical (São Paulo, Brasil): comparação entre período seco e chuvoso. Brazilian Journal of Botany, 29(3), 363-377.</citation>
+                <citation>Villareal, H., Álvarez, M., Córdoba, S., Escobar, F., Fagua, G., Gast, F., Mendoza, H., Ospina, M. y Umaña A. M. (2004). Manual de métodos para el desarrollo de inventarios de biodiversidad. Programa de Inventarios de Biodiversidad. Bogotá, Colombia: Instituto de Investigación de Recursos Biológicos Alexander von Humboldt.</citation>
+                <citation>Viñals (2004). New tools to manage wetland cultural heritage. 5th European Regional Meeting of the RAMSAR Convention. Organizado por Convenio Internacional sobre Humedales o de RAMSAR. Yerevan (Armenia), 4-8 diciembre, 2004.</citation>
+                <citation>Wunderle, J. M. Jr. (1994). Census methods for Caribbean land birds. New Orleans, Louisiana, U.S.A.: Southern forest experiment Station, Forest service, U.S. Department of agriculture.</citation>
+                <citation>Zapata Madrid, J. (2006). Estado de conocimiento de los tecamebianos dulceacuícolas de Chile. Gayana (Concepción), 70(1), 27-30.</citation>
+                <citation>Zuñiga-Upegüi, P., Villa-Navarro, F., Ortega-Lara, A., Reinoso-Flórez, G. (2005). &quot;Relación longitud-peso y frecuencias de tallas para los peces del género Chaetostoma (Siluriformes, Loricariidae) de la cuenca del río Coello, Colombia&quot;. En: Colombia Dahlia ISSN: 0122-9982 ed: Unibiblos Universidad Nacional De Colombia v. fasc.8 p.47 – 52</citation>
+                </bibliography>
+                <resourceLogoUrl>https://statics.sibcolombia.net/sib-resources/images/logos-socios/500px/cortolima.jpg</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

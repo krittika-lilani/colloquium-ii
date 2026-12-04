@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="6183f1f7-0513-4587-bee6-cad11e23002d"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/7c2j4n</alternateIdentifier>
+        <alternateIdentifier>http://196.32.215.240:8081/ipt/resource?r=alien_invasivespeciesmw</alternateIdentifier>
+        <alternateIdentifier>6183f1f7-0513-4587-bee6-cad11e23002d</alternateIdentifier>
+        <alternateIdentifier>http://41.77.13.208:8081/ipt/resource?r=alien_invasivespeciesmw</alternateIdentifier>
+        <title>Invasive Alien plant species of Malawi</title>
+        <creator>
+            <individualName>
+                <givenName>Donald</givenName>
+                <surName>Mpalika</surName>
+            </individualName>
+            <organizationName>National Herbarium and Botanic Gardens of Malawi</organizationName>
+            <positionName>Data Manager</positionName>
+            <address>
+                <deliveryPoint>P.O. Box 528</deliveryPoint>
+                <city>Zomba</city>
+                <administrativeArea>Southern</administrativeArea>
+                <country>MALAWI</country>
+            </address>
+            <phone>+265888329900</phone>
+            <electronicMailAddress>dmpalika@yahoo.co.uk</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Montfort</givenName>
+                <surName>Mwanyambo</surName>
+            </individualName>
+            <organizationName>National Herbarium and Botanic Gardens of Malawi</organizationName>
+            <positionName>Senior Scientific Officer</positionName>
+            <address>
+                <deliveryPoint>P.O. Box 528</deliveryPoint>
+                <city>Zomba</city>
+                <administrativeArea>Southern</administrativeArea>
+                <country>MALAWI</country>
+            </address>
+            <phone>+265999089169</phone>
+            <electronicMailAddress>mlmwany@gmail.com</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Donald</givenName>
+                <surName>Mpalika</surName>
+            </individualName>
+            <organizationName>National Herbarium and Botanic Gardens of Malawi</organizationName>
+            <positionName>Data Manager</positionName>
+            <address>
+                <deliveryPoint>P.O. Box 528</deliveryPoint>
+                <city>Zomba</city>
+                <administrativeArea>Southern</administrativeArea>
+                <country>MALAWI</country>
+            </address>
+            <phone>+265888329900</phone>
+            <electronicMailAddress>dmpalika@yahoo.co.uk</electronicMailAddress>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Donald</givenName>
+                <surName>Mpalika</surName>
+            </individualName>
+            <organizationName>National Herbarium and Botanic Gardens of Malawi</organizationName>
+            <positionName>Data Manager</positionName>
+            <address>
+                <deliveryPoint>P.O. Box 528</deliveryPoint>
+                <city>Zomba</city>
+                <administrativeArea>Southern</administrativeArea>
+                <country>MALAWI</country>
+            </address>
+            <phone>+265888329900</phone>
+            <electronicMailAddress>dmpalika@yahoo.co.uk</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Montfort</givenName>
+                <surName>Mwanyambo</surName>
+            </individualName>
+            <organizationName>National Herbarium &amp; Botanic Gardens of Malawi</organizationName>
+            <positionName>Senior Scientific Officer</positionName>
+            <address>
+                <deliveryPoint>P.O. Box 528</deliveryPoint>
+                <city>Zomba</city>
+                <administrativeArea>Southern</administrativeArea>
+                <country>MALAWI</country>
+            </address>
+            <phone>+265999089169</phone>
+            <electronicMailAddress>mlmwany@gmail.com</electronicMailAddress>
+            <role>POINT_OF_CONTACT</role>
+        </associatedParty>
+        <pubDate>
+                2022-05-31
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            Invasive alien plant species of Malawi information was extracted from the report on Invasive Alien species in Southern Africa National Reports and Directory Resources. The data set is derived from the plant specimens held at National Herbarium and Botanic Gardens of Malawi. The specimen records were extracted from BRAHMS Database.
+        </abstract>
+        <keywordSet>
+            <keyword>invasive</keyword>
+            <keyword>Occurrence</keyword>
+            <keyword>alien</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">http://196.32.215.240:8081/ipt/archive.do?r=alien_invasivespeciesmw</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Malawi is a landlocked country in southeast Africa. It is wholly within the tropics; from about 9°30S at its northernmost point to about 17°S at the southernmost tip.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>32.673</westBoundingCoordinate>
+                    <eastBoundingCoordinate>35.947</eastBoundingCoordinate>
+                    <northBoundingCoordinate>-9.319</northBoundingCoordinate>
+                    <southBoundingCoordinate>-17.162</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1928
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2003
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>The plants were identified up to subspecies level or kingdom.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Donald</givenName>
+                <surName>Mpalika</surName>
+            </individualName>
+            <organizationName>NHBG</organizationName>
+            <positionName>Data Manager</positionName>
+            <address>
+                <deliveryPoint>P.O. Box 528</deliveryPoint>
+                <city>Zomba</city>
+                <administrativeArea>Southern</administrativeArea>
+                <country>MALAWI</country>
+            </address>
+            <phone>+265888329900</phone>
+            <electronicMailAddress>dmpalika@yahoo.co.uk</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Montfort</givenName>
+                <surName>Mwanyambo</surName>
+            </individualName>
+            <organizationName>National Herbarium and Botanic Gardens of Malawi</organizationName>
+            <positionName>Senior Scientific Officer</positionName>
+            <address>
+                <deliveryPoint>P.O. Box 528</deliveryPoint>
+                <city>Zomba</city>
+                <administrativeArea>Southern</administrativeArea>
+                <country>MALAWI</country>
+            </address>
+            <phone>+265999089169</phone>
+            <electronicMailAddress>mlmwany@gmail.com</electronicMailAddress>
+        </contact>
+
+            <project id="BID-AF2017-0385-NAC">
+                <title>Strengthening Malawi&apos;s Biodiversity information Facility</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Donald</givenName>
+                    <surName>Mpalika</surName>
+                    </individualName>
+                    <role>METADATA_AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Montfort</givenName>
+                    <surName>Mwanyambo</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para>This BID Project is coordinated by National Herbarium and Botanic Gardens of Malawi(NHBGM) in partnership with Museums of Malawi (MoM),Forestry Research Institute of Malawi (FRIM) and the Department of Environmental Affairs. Its main focus is to strengthen Malawi&apos;s biodiversity information infrastructure by mobilizing, digitising and publishing selected biodiversity data. It will also provide access to reliable biodiversity information for research and natural resource management. The main data sets focused are invasive alien and threatened plant species of Malawi as well as pollinator species.</para>
+                </abstract>
+                <funding>
+                    <para>GBIF</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Malawi is a landlocked country in southeast Africa. It is wholly within the tropics; from about 9°30S at its northernmost point to about 17°S at the southernmost tip.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>The data set is based on a list of invasive alien plant species as recorded  in a report on Invasive Alien species in Southern Africa National Reports and Directory Resources. All the records are the plant specimens held at National Herbarium of Malawi in Zomba and have been extracted from BRAHMS Database.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:47Z</dateStamp>
+                <citation>Mpalika D, Mwanyambo M (2022). Invasive Alien plant species of Malawi. Version 1.4. National Herbarium &amp; Botanic Gardens of Malawi. Occurrence dataset https://doi.org/10.15468/7c2j4n accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>http://41.77.13.208:8081/ipt/logo.do?r=alien_invasivespeciesmw</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

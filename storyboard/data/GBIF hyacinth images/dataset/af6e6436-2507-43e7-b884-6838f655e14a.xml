@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="af6e6436-2507-43e7-b884-6838f655e14a"  system="http://gbif.org" scope="system"
+xml:lang="pt">
+    <dataset>
+        <alternateIdentifier>10.15468/qqbh94</alternateIdentifier>
+        <alternateIdentifier>https://ipt.jbrj.gov.br/reflora/resource?r=flor_herbarium</alternateIdentifier>
+        <alternateIdentifier>af6e6436-2507-43e7-b884-6838f655e14a</alternateIdentifier>
+        <alternateIdentifier>http://ipt.jbrj.gov.br/reflora/resource?r=flor_herbarium</alternateIdentifier>
+        <title>FLOR herbarium - Universidade Federal de Santa Catarina - Herbário Virtual REFLORA</title>
+        <creator>
+            <individualName>
+                <givenName>Juliana</givenName>
+                <surName>de Paula Souza</surName>
+            </individualName>
+            <organizationName>Departamento de Botânica/CCB/UFSC</organizationName>
+            <positionName>Curadora Geral</positionName>
+            <address>
+                <deliveryPoint>R. Eng. Agronômico Andrei Cristian Ferreira, 216 - Carvoeira</deliveryPoint>
+                <city>Florianópolis</city>
+                <administrativeArea>SC</administrativeArea>
+                <postalCode>88040-535</postalCode>
+            </address>
+            <phone>55 (48) 3721-2905</phone>
+            <electronicMailAddress>herbarioflor.bot@contato.ufsc.br</electronicMailAddress>
+            <onlineUrl>http://www.herbarioflor.ccb.ufsc.br/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Juliana</givenName>
+                <surName>de Paula Souza</surName>
+            </individualName>
+            <organizationName>Departamento de Botânica/CCB/UFSC</organizationName>
+            <positionName>Curadora Geral</positionName>
+            <address>
+                <deliveryPoint>R. Eng. Agronômico Andrei Cristian Ferreira, 216 - Carvoeira</deliveryPoint>
+                <city>Florianópolis</city>
+                <administrativeArea>SC</administrativeArea>
+                <postalCode>88040-535</postalCode>
+            </address>
+            <phone>55 (48) 3721-2905</phone>
+            <electronicMailAddress>herbarioflor.bot@contato.ufsc.br</electronicMailAddress>
+            <onlineUrl>http://www.herbarioflor.ccb.ufsc.br/</onlineUrl>
+        </metadataProvider>
+        <pubDate>
+                2026-11-01
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            <para>The FLOR Herbarium of the Federal University of Santa Catarina (UFSC) was founded in 1964 by Professors Ranulpho José de Souza Sobrinho and Roberto Miguel Klein. Its collection includes specimens of vascular plants, fungi, and algae, with a primary focus on the flora of the state of Santa Catarina. Terms of Use for Data: The data are primarily intended for educational, scientific, science communication, and public management purposes. They must not be used for commercial purposes or for any activities generating revenue through access or manipulation of the information without explicit authorization from the Curatorship. All usage must properly cite the source, and whenever possible, be reported to the FLOR Herbarium. How to Cite: FLOR Herbarium, Federal University of Santa Catarina.
+</para><para>
+#--------------------
+</para><para>
+O Herbário FLOR da Universidade Federal de Santa Catarina foi fundado em 1964 pelos professores Ranulpho José de Souza Sobrinho e Roberto Miguel Klein. Seu acervo compreende exemplares de plantas vasculares, fungos e algas. Está voltado especialmente para a flora do estado de Santa Catarina. Condições para utilização dos dados: Os dados são de utilização prioritária para fins educacionais, científicos, de divulgação científica e de gestão pública. Não deverão ser utilizados para finalidade comercial ou que resulte renda através do acesso ou manipulação das informação sem autorização expressa da Curadoria. Toda utilização deverá citar a fonte e, sempre que possível, ser informada ao Herbário FLOR. Como citar: Herbário FLOR, Universidade Federal de Santa Catarina.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.jbrj.gov.br/reflora/archive.do?r=flor_herbarium</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>América do Sul e Brasil, com ênfase na Região Sul do Brasil e Estado de Santa Catarina</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-53.877</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-47.944</eastBoundingCoordinate>
+                    <northBoundingCoordinate>-25.998</northBoundingCoordinate>
+                    <southBoundingCoordinate>-29.573</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>weekly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Juliana</givenName>
+                <surName>de Paula Souza</surName>
+            </individualName>
+            <organizationName>Departamento de Botânica/CCB/UFSC</organizationName>
+            <positionName>Curadora Geral</positionName>
+            <address>
+                <deliveryPoint>R. Eng. Agronômico Andrei Cristian Ferreira, 216 - Carvoeira</deliveryPoint>
+                <city>Florianópolis</city>
+                <administrativeArea>SC</administrativeArea>
+                <postalCode>88040-535</postalCode>
+            </address>
+            <phone>55 (48) 3721-2905</phone>
+            <electronicMailAddress>herbarioflor.bot@contato.ufsc.br</electronicMailAddress>
+            <onlineUrl>http://www.herbarioflor.ccb.ufsc.br/</onlineUrl>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Maria Alice</givenName>
+                <surName>Neves</surName>
+            </individualName>
+            <organizationName>Departamento de Botânica/CCB/UFSC</organizationName>
+            <positionName>Curadora do fungário</positionName>
+            <electronicMailAddress>maria.alice.neves@ufsc.br</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Laise Orsi</givenName>
+                <surName>Becker</surName>
+            </individualName>
+            <organizationName>Departamento de Botânica/CCB/UFSC</organizationName>
+            <positionName>Equipe técnica</positionName>
+            <electronicMailAddress>laise.orci@ufsc.br</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Luiza Petter</givenName>
+                <surName>Garcia</surName>
+            </individualName>
+            <organizationName>Departamento de Botânica/CCB/UFSC</organizationName>
+            <positionName>Equipe técnica</positionName>
+            <electronicMailAddress>luiza.garcia@ufsc.br</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:36Z</dateStamp>
+                <citation>de Paula Souza J (2026). FLOR herbarium - Universidade Federal de Santa Catarina - Herbário Virtual REFLORA. Version 1.303. Instituto de Pesquisas Jardim Botanico do Rio de Janeiro. Occurrence dataset https://doi.org/10.15468/qqbh94 accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>http://ipt.jbrj.gov.br/reflora/logo.do?r=flor_herbarium</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

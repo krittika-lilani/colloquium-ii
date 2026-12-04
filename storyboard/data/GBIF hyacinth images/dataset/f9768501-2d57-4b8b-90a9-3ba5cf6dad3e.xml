@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="f9768501-2d57-4b8b-90a9-3ba5cf6dad3e"  system="http://gbif.org" scope="system"
+xml:lang="pt">
+    <dataset>
+        <alternateIdentifier>10.15468/9dsd2d</alternateIdentifier>
+        <alternateIdentifier>f9768501-2d57-4b8b-90a9-3ba5cf6dad3e</alternateIdentifier>
+        <alternateIdentifier>https://ipt.jbrj.gov.br/reflora/resource?r=r_herbarium</alternateIdentifier>
+        <title>R herbarium - Museu Nacional - Herbário Virtual REFLORA</title>
+        <creator>
+            <individualName>
+                <givenName>Nílber</givenName>
+                <surName>Silva</surName>
+            </individualName>
+            <organizationName>Museu Nacional/UFRJ</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Herbário, Departamento de Botânica, Museu Nacional, Quinta da Boa Vista s/n</deliveryPoint>
+                <city>Rio de Janeiro</city>
+                <administrativeArea>RJ</administrativeArea>
+                <postalCode>20940-040</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>nilber@mn.ufrj.br</electronicMailAddress>
+            <onlineUrl>http://herbariumr.jbrj.gov.br/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Nílber</givenName>
+                <surName>Silva</surName>
+            </individualName>
+            <organizationName>Museu Nacional/UFRJ</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Herbário, Departamento de Botânica, Museu Nacional, Quinta da Boa Vista s/n</deliveryPoint>
+                <city>Rio de Janeiro</city>
+                <administrativeArea>RJ</administrativeArea>
+                <postalCode>20940-040</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>nilber@mn.ufrj.br</electronicMailAddress>
+            <onlineUrl>http://herbariumr.jbrj.gov.br/</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Eduardo</givenName>
+                <surName>Dalcin</surName>
+            </individualName>
+            <organizationName>JBRJ</organizationName>
+            <positionName>Tecnologista</positionName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>edalcin@jbrj.gov.br</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-4661-0272</userId>
+            <role>CUSTODIAN_STEWARD</role>
+        </associatedParty>
+        <pubDate>
+                2026-07-01
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            <para>O Herbário do Museu Nacional é o mais antigo do Brasil, com cerca de 500.000 espécimes, incluindo duplicatas, aproximadamente 7.000 tipos nomenclaturas, e diversos materiais históricos. Em razão de sua composição qualitativa e quantitativa, constitui importante patrimônio nacional de notório registro da flora do Brasil, representado por espécimes de todos os biomas neotropicais.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.jbrj.gov.br/reflora/archive.do?r=r_herbarium</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Brasil</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-73.828</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-34.102</eastBoundingCoordinate>
+                    <northBoundingCoordinate>5.616</northBoundingCoordinate>
+                    <southBoundingCoordinate>-33.87</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>continually</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Nílber</givenName>
+                <surName>Silva</surName>
+            </individualName>
+            <organizationName>Museu Nacional/UFRJ</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Herbário, Departamento de Botânica, Museu Nacional, Quinta da Boa Vista s/n</deliveryPoint>
+                <city>Rio de Janeiro</city>
+                <administrativeArea>RJ</administrativeArea>
+                <postalCode>20940-040</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>nilber@mn.ufrj.br</electronicMailAddress>
+            <onlineUrl>http://herbariumr.jbrj.gov.br/</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:22:09Z</dateStamp>
+                <citation>Silva N (2026). R herbarium - Museu Nacional - Herbário Virtual REFLORA. Version 1.6. Instituto de Pesquisas Jardim Botanico do Rio de Janeiro. Occurrence dataset https://doi.org/10.15468/9dsd2d accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

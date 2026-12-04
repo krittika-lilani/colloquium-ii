@@ -1,0 +1,1536 @@
+Dataset: The 2nd and 3rd National Survey on the Natural Environment: Vegetation Survey (common species) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Victorian Biodiversity Atlas 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Registros de biodiversidad asociados a los procesos de ahuyentamiento de fauna del PMAI Casabe y Peñas Blanca 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: ICN - Herbário do Instituto de Ciências Naturais 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: World Plant Specimen from the Herbaria in China 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbario EMMA. Colección principal. Herbario de la Escuela Técnica Superior de Ingeniería de Montes, Forestal y del Medio Natural. UPM 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Nagoya-Plants 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Allan Herbarium (CHR) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Wikiplantbase Sicilia 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: EVB herbarium - Universidade Federal da Integração Latino-Americana - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: PNG Invasive Species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Silver Bluff Audubon Center Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Fauna y flora asociada al Plan de Ordenación y Manejo Ambiental de la cuenca del caño Caranal 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: UEC - Herbário da Universidade Estadual de Campinas 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Brisbane City Council 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Spermatophyta Specimens of Kawasaki Municipal Science Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: National Herbarium of Victoria (MEL) AVH data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Registros biológicos de especies de plantas del Bosque Seco en Colombia presentes en el Herbario JBGP 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: NIEK_NES_2024 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Plant specimens of Tochigi Prefectural Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plantas útiles de Colombia reportadas por las comunidades de tres áreas piloto de estudio: Bahía Solano (Chocó), Becerril (Cesar) y Otanche (Boyacá) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Michigan State University 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Carnet en Ligne 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: UNOP Herbarium - Universidade Estadual do Oeste do Paraná - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: MACF - MacFadden Herbarium, California State University Fullerton 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Conservation Atlas Surveys 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Plants of Ghana 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: RON herbarium - Universidade Federal de Rondônia - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HFSL - Herbário Dr. Ary Tupinambá Penna Pinheiro 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Plant specimens in the Museum of Nature and Human Activities, Hyogo 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Actualización de la base de datos sobre la flora de la Reserva de la Biósfera Sierra de Manantlán, Jalisco-Colima, México 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Vascular Plant Herbarium (H): Herbarium Generale 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Biodiversidad asociada a la modificación del Plan de Manejo Ambiental Integral de Mares 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: UESC - Herbário Universidade Estadual de Santa Cruz 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: CEN - Herbário da Embrapa Recursos Genéticos e Biotecnologia 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Base de Datos de Flora de la Cuenca del Río Orinoco en Colombia 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Occurrence dataset for plant species in Banabitan Biodiversity Park(Central Park), North 24 Parganas, West Bengal, India 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Plantae of Costa Rica (INBio) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Fauna y flora asociada al Plan de Manejo Ambiental para el Distrito Regional de Manejo Integrado Mata de la Urama 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: SBBG - Clifton Smith Herbarium, Santa Barbara Botanic Garden 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Azorean Biodiversity Portal 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Angelo State University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Northern Rivers Koala Habitat Restoration Project 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Flora vascular de la Sierra de las Candelas, Municipio Jerez de García Salinas, Zacatecas, México 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: IRAI - Herbário do Parque da Ciência Newton Freire Maia 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Computarización del Herbario ENCB. Fase I (Base de datos de los ejemplares del Valle de México) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UFG - Herbário da Universidade Federal de Goiás 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Census of the flora of Benin 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: ALA species sightings and OzAtlas 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Vascular Plant Herbarium, UiB 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Indiana University Herbarium, Deam Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Flora acuática vascular y de zonas inundables del área de protección de flora y fauna Laguna de Términos, Campeche, México 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Pacific Northwest Herbarium (Western Washington University, Washington, USA) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The vascular plants collection (P) at the Herbarium of the Muséum national d'Histoire Naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Monitoring of invasive alien species by the Province East Flanders, Belgium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: PLADIAS.SK dataset: Floristic literature 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Regroupement de données de la Société Botanique du Centre-Ouest (SBCO) et atlas anciens 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Brigham Young University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Occurrence (survey) data of invasive alien plants of Nepal 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Northern Territory Herbarium (DNA) AVH data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Ohio State University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Colección de Tejidos del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (IAvH-CT) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: New Zealand Department of Conservation Weeds Observation Data 1983 - 2023 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CardObs : Observations naturalistes issues de l'outil CardObs-Données naturalistes des correspondants d'Olivier ESCUDER 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Weeds Australia 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium Specimens of Bonin and Ryukyu Islands 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Some Plant Specimens from KUN, IBSC, NAS  Herbarium in China from 1900 to 1950 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UFP - Herbário UFP - Geraldo Mariz 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Documentation of Plant Diversity of Santragachi Jheel(significant for migratory ducks), Howrah, West Bengal, India 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Flora acuática de Querétaro 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Invasive Species in Vanuatu 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Actualización y depuración de la base de datos del Herbario del Instituto de Ecología, AC, Centro Regional del Bajío. Fase 2 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Caracterización de los grupos hidrobiológicos asociados al Estudio de impacto ambiental para la modificación de la licencia ambiental de Campo Estero, Maní, Casanare 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: niek_nes_22 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Puntos de presencia en Baja California (Botany) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Arkansas Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: IPA - Herbário - IPA Dárdano de Andrade Lima 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: CDA - California Department of Food and Agriculture 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium, Biodiversity Research Museum, Academia Sinica (HAST) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: NMNH Material Samples (USNM) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: SANT Herbarium vascular plants collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Pl@ntNet observations 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: alien_flora_of_nepal_tuch 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: 500,000 plant Specimens from PE Herbarium in China from 1950 to 1999 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Jardin botanique de Montréal (JBM) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Census of medicinal plants of Benin. 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: HBRA - Herbário do Instituto de Estudos Costeiros da Universidade Federal do Pará 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: FURB herbarium - Universidade Regional de Blumenau - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: INC PAS Alien Species in Poland 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Western Australian Herbarium (PERTH) AVH data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbario Museo de La Salle Bogotá (BOG) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Formación del banco de datos del herbario (UCAM) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: MHA Herbarium: collections of vascular plants and bryophytes 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Desert Botanical Garden Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: OUPR - Herbário "Professor José Badini" 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: ACQUISITION_CBNMC - Atlas de la Loire 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Medicinal plants and associated plant collections at Ghana Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HRCB - Herbário Rioclarense 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Museo Argentino de Ciencias Naturales "Bernardino Rivadavia" (MACN). Actuopalynology National Collection (BAPa) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Monitoreo hidrobiológico asociado al Estudio de Impacto Ambiental (EIA) para la construcción y operación de la línea de flujo Belleza - Casacará 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Flora-On: occurrence data of the flora of mainland Portugal 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: ALCB herbarium - Universidade Federal da Bahia - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Caracterización de fauna y flora del humedal El Pondaje de Cali, Valle del Cauca 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Natural History Collections of the Faculty of Biology AMU 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Phanerogamic Botanical Collections (S) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Database for alien invasive plants occurrences in Germany 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: NIEK_NES 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Botanical Research Institute of Texas, Philecology Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Dutch Vegetation Database 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UFRN herbarium - Universidade Federal do Rio Grande do Norte - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: PHYTOPLANKTON AND FLORA COMPOSITION OF SOUTH WESTERN REGION OF THE NIGERIAN COASTAL ENVIRONMENTS 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: 6 - Inventaire général de la flore vasculaire et de la fonge sur le TAG du CBNMed-Divers jeux de données floristiques produits par le CEN du Languedoc-Roussillon dans les départements du 06, 11, 13, 30, 34, 48, 66, 83, 84 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Occurrences from the Alien CSI Bioblitz: citizen science to engage society in invasive species monitoring 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: HACAM - Herbário da Universidade Estadual da Paraíba. Jabot - Banco de Dados da Flora Brasileira 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Centralisation des observations floristiques dans le cadre du SINP - Observations floristiques - plateforme SINP régionale SILENE   PACA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Actualización de las bases de datos de colecciones, especies en peligro de extinción, colecta y propagación de germoplasma 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbário João de Carvalho e Vasconcellos, I.S.A./U.L. 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Wisconsin State Herbarium, Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Colección Herbario Federico Medem Bogotá - FMB 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Biodiversidad asociada al Estudio de Impacto Ambiental del proyecto: Interconexión Cuestecitas - Copey - Fundación 500/220 mil voltios 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Botanic Garden of the Finnish Museum of Natural History 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Computarización de las colectas del estado de Morelos depositadas en el Herbario HUMO de la Universidad Autónoma del Estado de Morelos 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CEPEC - Herbário do Centro de Pesquisas do Cacau 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Données acquises par le Conservatoire botanique national du Bassin parisien et son réseau (bénévoles, associations, autres structures professionnelles) - Flore du Bassin parisien (CBNBP) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Valdosta State University Herbarium - Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Cultivated plants of the Central Botanical Garden of the National Academy of Sciences of Belarus 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Plantas del sistema lagunar y fluvial del bajo río Guayabero y alto río Guaviare - Expedición BIO 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: RBR - Herbário do Departamento de Botânica da Universidade Federal Rural do Rio de Janeiro. Jabot - Banco de Dados da Flora Brasileira 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: jamaica_invasive_alien_species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Caracterización de los grupos hidrobiológicos asociados al Estudio de Impacto Ambiental del proyecto: Interconexión Cuestecitas - Copey - Fundación 500/220 mil voltios 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Database of Aquatic Macrophytes in Japanese lakes 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: FCAB - Herbário Friburguense 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Angiosperm specimens preserved at NHM, TU, Nepal 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Natuurmuseum Brabant, Tilburg - Botany 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Vascular plants collection of Hiratsuka City Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Miami University Turrell Herbarium - Vascular Plants 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: NY herbarium - The New York Botanical Garden - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Natural History Museum (London) Collection Specimens 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Lund University Biological Museum - Botanical collection (LD) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: United Herbaria of the University and ETH Zurich 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: BRI AVH Data and Images 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: IAC - Herbário do Instituto Agronômico de Campinas 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: DAV - University of California, Davis Center for Plant Diversity - Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbier du Québec (QUE) - Collection de plantes vasculaires 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: SysTax - Botanical Gardens 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: herbario 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CSIC-Real Jardín Botánico-Colección de Plantas Vasculares (MA) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Caracterización de grupos hidrobiológicos en Área de perforación exploratoria LLANOS 87, departamento de Casanare, Colombia 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Caracterización biológica de la ventana de biodiversidad del Complejo Cenagoso de Zapatosa, Municipio de Chimichagua, Cesar, Colombia 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: African Plants - a photo guide 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Edinburgh (E) Herbarium Specimens 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Colección general del plantas vasculares del Herbario JBB 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: VIC - Herbário da Universidade Federal de Viçosa 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: SPSF - Herbário Dom Bento José Pickel 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Washington Herbarium (WTU) - Vascular Plant Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Biodiversidad selecta de los humedales de Laguna de Términos - Pantanos de Centla (Plantas) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ASE - Herbário da Universidade Federal de Sergipe 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Washington State University Marion Ownbey Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: HURB herbarium - Herbário da Universidade do Recôncavo da Bahia - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HTSA - Herbário do Trópico Semiárido 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: HCF herbarium - Universidade Tecnológica Federal do Paraná - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: NCW Beadle Herbarium AVH Data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Biodiversidad asociada al gasoducto Loop Mamonal-Paiva 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: General Herbarium – Cryptogamy & Phanerogamy (CJBG-G) of Jardin botanique de Genève 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HVAT - Herbário do Vale do Taquari 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: UCR - University of California, Riverside Herbarium - Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Tropicos Specimens Non-MO 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UFRN herbarium - Universidade Federal do Rio Grande do Norte - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium, University Archives and Collections, Fukushima University, Japan (FKSE) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Monitoreo hidrobiológico asociado al Estudio de Impacto Ambiental (EIA) para la obtención de la licencia ambiental global para el área de desarrollo VIM-1 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbario TULV - Jardín Botánico "Juan María Céspedes" 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: ASE herbarium - Universidade Federal de Sergipe - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Some Plant Specimens from PE Herbarium in China from 1900 to 1950 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SAMES herbarium - Universidade Federal do Espírito Santo - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CNMT - Herbário Centro Norte Mato Grossense 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium of Taiwan Biodiversity Research Institute, TAIWAN (TAIE) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: MFS - Herbário Profª. Drª. Marlene Freitas da Silva 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The New York Botanical Garden Herbarium (NY) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: FLORUS: miscellaneous records 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Flora y fauna asociada al hábitat del Manatí antillano en la Ciénaga de Paredes, Magdalena Medio Santandereano 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: MISS_DC_01MAR2006 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Comunidades hidrobiológicas asociadas al proyecto piloto de investigación integral - PPII Platero, departamento de Santander 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Dr Mary Gillham Archive Project 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: FURB - Herbário Dr. Roberto Miguel Klein 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Arizona State University Vascular Plant Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SJRP herbarium - Universidade Estadual Paulista Júlio de Mesquita Filho - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plant Specimen from Herbarium (LBG) in China, Lushan Botanical Garden, Jiangxi and Chinese Academy of Sciences 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Digital Florula - Palo Verde Biological Station 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Catálogo y base de datos preliminar de la flora de Sinaloa 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Census of invasive alien plant species of Benin (West Africa) by SOS Biodiversity 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbario de la Universidad de Extremadura (UNEX) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Merseyside BioBank (unverified) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Manchester Museum, University of Manchester, Botany Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Flora vascular acuática de las áreas naturales protegidas del estado de Morelos, México 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Seychelles National Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Centre for Australian National Biodiversity Research (CANB) AVH data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: NATURING_CS_Observation_Dataset 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Plantas de la Ecoreserva Predio Isla IV (Cantagallo, Bolívar) - Proyecto FIBRAS 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vanderbilt University Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Ecological Survey of Beigang River and Puzi River Basin in 2023 to 2024 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Natural History Museum, Vienna - Herbarium W 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Mississippi State University 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: MPUC - Herbário do Museu da Pontifícia Universidade Católica do Rio Grande do Sul 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: William & Mary Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Freshwater Pest Plants 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: CABI Africa Invasive and Alien Species data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Bhutan: Invasive Plant Species Observations 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UPCB - Herbário do Departamento de Botânica 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Caracterización de los grupos hidrobiológicos asociados al Estudio de Impacto Ambiental área de explotación Dionicio 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Caracterización de Fauna y Flora en ecosistemas de piedemonte, montaña y humedales en el departamento del Casanare 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CRI Herbarium - Universidade do Extremo Sul Catarinense - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Flora of Lagos Coastal Environment, Lagos, Nigeria 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HPBR - Herbário Padre Balduino Rambo 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Rutgers University, Chrysler Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Propuesta de diagnóstico, erradicación y monitoreo post-erradicación, de especies exóticas invasoras en oasis de Baja California Sur, centrándose en las dos más relevantes: rana toro Lithobates catesbeianus y manto de cristo Cryptostegia grandiflora 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: W herbarium - Naturhistorisches Museum Wien - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Sistematización del Herbario Nacional Forestal Biól Luciano Vela Gálvez 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: INPN - Données flore des CBN agrégées par la FCBN 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plants of Papua New Guinea 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plant specimens of Horaiji-san Museum of Natural History Kiichi T. collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Occurrence Data of Vascular Plants collected or compiled for the Flora of Bavaria 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: RB - Coleção do Herbário do Jardim Botânico do Rio de Janeiro 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Référentiel taxonomique national (TAXREF) - Inventaire des Collectivités d'outre-mer et de la métropole (ICOM_14) issu des données biogéographiques de TAXREF v14 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Checklist of aquatic and marshy Monocotyledons from the Araguaia River basin, Brazilian Cerrado 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Référentiel taxonomique national (TAXREF) - Inventaire des Collectivités d'outre-mer et de la métropole (ICOM_15) issu des données biogéographiques de TAXREF v15 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Oklahoma Vascular Plants Database Provider 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Biodiversity4all Research-Grade Observations 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Données du Parc national de la Guadeloupe - Données de type contact en Guadeloupe (PNG-obsocc - Observations occasionnelles) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: BioBlitz Azores: Multitaxa inventories of the biodiversity of “Jardim Duque da Terceira” (Angra do Heroísmo,Terceira Island, Azores, Portugal). 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plant specimens deposited in Osaka Museum of Natural History, Japan 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbario Universidad de Antioquia (HUA) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Hidrobiológicos del embalse Topocoro, río Sogamoso y ciénaga El Llanito, 2022-2024. Central Hidroeléctrica Sogamoso 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium of the University of Coimbra (COI) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: 2007-2022_nibr_simpl_vp 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: NATURING_CS_Observation_2020 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Earth Guardians Weekly Feed 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Alien plant presence dataset from the point-radius plot surveys in 2010-2015 in Taiwan 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Living plant collection of Meise Botanic Garden 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: 65 - Données flore validées CBNC 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: FloraCAT: Banco de datos de los cormófitos de Cataluña 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Royal Botanic Gardens, Kew - Herbarium Specimens 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CardObs : Observations naturalistes issues de l'outil CardObs-Données naturalistes de PIOLAIN Julien 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: WeedScan 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Référentiel taxonomique national (TAXREF)-Inventaire des Collectivités d'outre-mer et de la métropole issu des données biogéographiques de TAXREF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Robert K. Godfrey Herbarium  at Florida State University 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CBCGDF-Green-Youth 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Flora de las Reservas Distritales de Humedal de Bogotá, D.C. 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: US herbarium - Smithsonian Institution - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Nevada, Reno (UNR) Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: NMNH Extant Specimen Records (USNM, US) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Central Arkansas Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CEN herbarium -  Embrapa Recursos Genéticos e Biotecnologia - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Royal Ontario Museum - Botany 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plant Specimen from Herbarium (IBK) in China, Guangxi Institute of Botany, Chinese Academy of Sciences 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ACQUISITION_CBNMC - Atlas d'Auvergne 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Puget Sound, Slater Museum Herbarium Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: MBML-Herbario - Herbário Mello Leitão 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: VIT Herbarium - Vascular Plants (The Natural History Museum of Alava) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Ibaraki Nature Museum, Vascular Plants collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The University and Jepson Herbaria -- Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: New Mexico State University Herbaria 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: OBI - Robert F. Hoover Herbarium, Cal Poly State University 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Flora acuática vascular del estado de Morelos, México 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: RSA - California Botanic Garden Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium Specimens of Tokushima Prefectural Museum, Japan 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: E. C. Smith Herbarium (ACAD) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CSLA - Cal State LA Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: MAC - Herbário do Instituto do Meio Ambiente do Estado de Alagoas 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Plant Specimen in Yunnan, China from Herbarium (PE),Institute of Botany, Chinese Academy of Sciences 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: USGS Nonindigenous Aquatic Species database 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: SBT-Living 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Higher Plant Collections of the Lagos University Herbarium (LUH): Families A - Z 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Alabama Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Plants of Nepal (Gymnosperms and Angiosperms) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Photographs of higher plants, mosses, fungi, lichens, and algae 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vegetación asociada a la ciénaga de Bete, municipio del Medio Atrato, Chocó 2008 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Taxon occurrence data for the FungalRoot database 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: MOSS - Herbário Dárdano de Andrade Lima 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: SPFR - Herbário do Departamento de Biologia da FFCLRP-USP 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium SUNY Oswego 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vascular Plant Collection of Natural History Museum and Institute, Chiba 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Occurrence Dataset for Plant Species in Pakhibitan, Ecopark, Newtown, North 24 Parganas, West Bengal, India, 2019 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Leiner-Herbar Konstanz 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: JPB - Herbário Lauro Pires Xavier 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: NU: KwaZulu-Natal Invasive Alien Species (1821-2011) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Estudio de Impacto Ambiental (EIA) para la Explotación de Hidrocarburos en el Bloque Bolívar 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: UTEP Plants (Arctos) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CSIC-Real Jardín Botánico-Anthos. Sistema de Información de las Plantas de España 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The AAU Herbarium Database 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: FUEL - Herbário da Universidade Estadual de Londrina 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Colección del Herbario de la Universidad Tecnológica del Chocó 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: HUFU - Herbarium Uberlandense 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbario Amazónico Colombiano Dairon Cárdenas López 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Academy of Natural Sciences of Drexel University 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: INNS Data: All Taxa (South East Wales) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UB herbarium - Universidade de Brasília - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: PEUFR - Herbário Professor Vasconcelos Sobrinho 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Baylor University Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Texas A&M University, S.M. Tracy Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: HUTO - Herbário da Universidade Estadual do Tocantins 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbario CTES Plantas Vasculares 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Caracterización de fauna y flora para el establecimiento de límites funcionales de humedales en tres ventanas piloto: Ciénaga de la Virgen,  Ciénaga Zapatosa y  Complejo de humedales Paz de Ariporo - Hato Corozal 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Royal Botanic Gardens, Kew - Economic Botany Collection Specimens 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: FSC - Fresno State Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: EEIKO Base de datos sobre plantas invasoras 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ZOBODAT (Zoological Botanical Database) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: MAR - Herbário do Maranhão 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Qweeds - Queensland 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: George R. Cooley Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Plant (JJHA-PL) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Documentation of Plant Diversity of Dumurjala Stadium, Howrah, West Bengal, India 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Observations.be - Non-native species occurrences in Wallonia, Belgium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Flora de la reserva de la biósfera de los Pantanos de Centla, en el estado de Tabasco, México 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Texas Tech University, E. L. Reed Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CRI - Herbário Pe. Dr. Raulino Reitz 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: MEXU/Colección de Plantas Acuáticas 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Olga Lakela Herbarium, University of Minnesota Duluth 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: HUEM - Herbário da Universidade Estadual de Maringá 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Université Pédagogique Nationale de Kinshasa (UPN) - Plantes fourragères de la République démocratique du Congo - Projet CABIN 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Tennessee, Chattanooga Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Digitalización de la colección científica del Herbario de Querétaro "Dr. Jerzy Rzedowski" QMEX 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Observation.org, Nature data from around the World 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: North Carolina State University Vascular Plant Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: MBM herbarium - Museu Botânico Municipal - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Flora del municipio de Culiacán, Sinaloa 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Vascular Plant Herbarium, Oslo (O) UiO 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: PLADIAS.SK dataset: Matej Dudáš, UPJŠ 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UFMT - Herbário UFMT 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: EAC - Herbário Prisco Bezerra 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: National vegetation diversity inventory and mapping plan 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Colorado Museum of Natural History Herbarium Vascular Plant Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Faunistic and floristic records in the Kharkiv and some other regions in 2022-2024 period and some earlier years 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Centralisation des observations floristiques - Observations floristiques floutées issues de la base de données flore du Conservatoire botanique national alpin 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SANParks Herbarium Data for the Skukuza Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: ChromoDB: chromosome counts database for vascular plants 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Línea base general de recursos hidrobiológicos para el valle medio del Magdalena - VMM 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: WELT Herbarium at Museum of New Zealand Te Papa Tongarewa 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plant of Folklore (KIDR-PL) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Fundación Carl Faust: Herbario del Jardí Botànic Marimurtra: HMIM 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: MVSC; The James C. Parks Herbarium at Millersville University 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Inventario multitaxonómico: PN El Potosí y RB Sierra del Abra Tanchipa (San Luis Potosí) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Arkansas at Monticello 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of South Carolina Upstate Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: LERN Records 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Australian Tropical Herbarium (CNS) AVH data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: West Virginia University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Apoyo a las colecciones biológicas de la Facultad de Ciencias de la UNAM: Fase 1 (Plantas vasculares) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Las monocotiledóneas mexicanas, una sinopsis florística. Parte II 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SMDB - Santa Maria Departamento de Biologia 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Flora acuática vascular del estado de Hidalgo: Cuenca hidrológica del Río Moctezuma, México 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Waarnemingen.be - Non-native plant occurrences in Flanders and the Brussels Capital Region, Belgium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Colección del Herbario PSO de la Universidad de Nariño 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: HUSC - Herbário Unisanta 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: S herbarium - Naturhistoriska Riksmuseet - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CEPEC herbarium - Centro de Pesquisas do Cacau - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Observations occasionnelles faune et flore dans la RNN Etang de Saint-Paul - Observations opportunistes dans la RNNESP (RNNESP, 2018) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: VIES herbarium - Universidade Federal do Espírito Santo - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SysTax - Herbaria 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbario virtual bosques secos de Colombia - sección herbario FMB (IAvH) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: UNIP herbarium - Universidade Paulista - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Biodiversidad asociada al gasoducto Loop San Mateo-Mamonal 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Fairchild Tropical Botanic Garden (FTG) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Registros de fauna y flora tomados en el marco de la actualización del Plan de Ordenación y Manejo de Cuenca del río Alto Suárez 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Caracterizaciones rápidas de biodiversidad en grupos biológicos de la planicie del valle del río Cauca 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: UFACPZ - Herbário da Universidade Federal do Acre 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Inventario de la vegetación acuática vascular de cuatro regiones hidrológicas prioritarias del centro de México 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Moorea Biocode Project 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Florabank1 - A grid-based database on vascular plant distribution in the northern part of Belgium (Flanders and the Brussels Capital region) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Données du Parc national de la Guadeloupe - Données de type Occurrence de taxons 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Flora asociada a la ciénaga de Guineo, Riosucio, Chocó. 2016 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: OAC-BIO Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Herbario Virtual Bosques Secos de Colombia - Sección Herbario Universidad de Córdoba (HUC) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The System-wide Information Network for Genetic Resources (SINGER) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HAMAB - Herbário Amapaense 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Flora y vegetación de la región terrestre prioritaria Tacaná-Boquerón, Chiapas, México 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The Vascular Plant Collection at the Botanische Staatssammlung München 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Solomon Islands Invasive Species Database 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: ESA - Herbário da Escola Superior de Agricultura Luiz de Queiroz 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: MCCC - Mendocino College Coast Center Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Howard University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: SD - SD Herbarium, San Diego Natural History Museum 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vascular plants database of Atsugi City Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: MEXU/Flora de Oaxaca 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: HEPH - Herbário Ezechias Paulo Heringer 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Tennessee Vascular Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Registros de fauna y flora semestral tomados en la jurisdicción de la Corporación Autónoma Regional de Cundinamarca - CAR en los años 2016 - 2025 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: R - Herbário do Museu Nacional 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: HUESB - Herbário da Universidade Estadual do Sudoeste da Bahia 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Materials of the project "Open biodiversity data: serving nature conservation in Ukraine" 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SACT - California State University, Sacramento 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Plant Resources Center 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Vermont, Pringle Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Specimens from the National Herbarium of Trinidad and Tobago 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium Dresdense 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Floral Diversity in the Wetlands of Ibeju-Lekki Area, Lagos, Nigeria 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Louisiana at Monroe Herbarium, R. Dale Thomas Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Albion R. Hodgdon Herbarium, University of New Hampshire 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Western Carolina University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Universidad de Oviedo. Departamento de Biología de Organismos y Sistemas: FCO 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Etapa final de la captura y catalogación del Herbario del Instituto de Ecología, A.C., Centro Regional del Bajío 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Berea College, Ralph L. Thompson Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Colección del Herbario de la Universidad ICESI 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Biota presente en el humedal Corinto, departamento del Tolima 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: KTU Herbarium - Flora of Cuba 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: CHSC - Ahart Herbarium, CSU Chico - Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Base de datos del Herbario CIQR de El Colegio de la Frontera Sur, unidad Chetumal 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: FLOR herbarium - Universidade Federal de Santa Catarina - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Catálogo de Plantas das Unidades de Conservação do Brasil 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Southern Oregon University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: MO herbarium -  Missouri Botanical Garden - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Monitoreos en áreas de compensación por pérdida de biodiversidad relacionadas al Gasoducto Mamonal-Paiva 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: MBM - Herbário do Museu Botânico Municipal 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Newberry College Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: JABU - Herbarium Jaboti 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: James Cook University Herbarium (JCT) AVH data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Natural History Museum of Utah, Garrett Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium Senckenbergianum (FR) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Central Michigan University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Auckland Museum Botany Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: BARO Herbarium, The M.S University of Baroda 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Hope College 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Gunma Museum of Natural History, Vascular Plant Specimen 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbario HSS Finca La Orden-Valdesequera (CICYTEX). Junta de Extremadura 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Lynchburg, Ramsey-Freer Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Western Illinois University, ​R. M. Myers Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Incremento de los bancos florístico y etnobotánico de la Península de Yucatán 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Caracterización florística de las ciénagas en Gamarra y Barrancabermeja de 2012 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Mississippi, Thomas M. Pullen Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Fauna y flora en áreas con cultivos de palma de aceite en el norte y oriente de Colombia 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Field Museum of Natural History (Botany) Seed Plant Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Herbário da Pontifícia Universidade Católica do Paraná - HUCP 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Plantas del Jardín Botánico Reinaldo Espinosa de la Universidad Nacional de Loja 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium - Instituto Nacional de Pesquisas da Amazônia (INPA) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Checklist and distribution of the species of Seychelles for conservationists 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plantae collection of Hokkaido Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SP - Herbário do Estado "Maria Eneyda P. Kaufmann Fidalgo" - Coleção de Fanerógamas 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Muestreo hidrobiológico asociado al Estudio de Impacto Ambiental (EIA) para la obtención de la licencia ambiental global para el área de desarrollo VIM-43 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: UCSB - University of California Santa Barbara Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Lord Fairfax Community College Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbario de la Universidad Pedagógica y Tecnológica de Colombia 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HUEFS - Herbario da Universidade Estadual de Feira de Santana 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Intermountain Herbarium (Vasc. & Algae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: HUFU herbarium - Universidade Federal de Uberlândia - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: 5 - Données flore du CBNMed issues des herbiers-Divers jeux de données issues de la saisie des herbiers par le CBNMED 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of South Carolina, A. C. Moore Herbarium Vascular Plant Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Natural History Museum Rotterdam - Specimens 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Deaver Herbarium (Northern Arizona University) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HUEFS herbarium - Universidade Estadual de Feira de Santana - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Propuesta para sistematizar la colección palinológica de polen reciente y fósil del IGLUNAM 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Sammmlung Ule Brasilien Herbarium Hamburgense HBG 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plantas de los humedales de La Mojana, Colombia 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: B herbarium - Berlin Botanical Garden and Botanical Museum - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CGMS - Herbário da Fundação Universidade Federal de Mato Grosso do Sul 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Activité générale du bureau d'étude BIOTOPE (1994 - 2013) - Données acquises dans le cadre de l'activité du bureau d'étude BIOTOPE Océan Indien depuis 2003 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HUFSJ - Herbário da Universidade Federal de São João del-Rei 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Registros biológicos  en áreas protegidas obtenidos de documentos impresos 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: PMSP herbarium - Prefeitura do Município de São Paulo - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Colección de plantas vasculares del herbario de la Universitat de València (VAL) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Korean Ethnobotany Database 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Investigation Current Status of River in Taiwan between 2002 to 2022 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HCF - Herbário da Universidade Tecnológica Federal do Paraná Campus Campo Mourão 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vascular Plant Specimens of Kochi Prefectural Makino Botanical Garden 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Tasmanian Herbarium (HO) AVH data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Idaho State University, Ray J. Davis Herbarium Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Harvard University Herbaria: All Records 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Université Lyon 1 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: SPF - Herbário da Universidade de São Paulo 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Palynological Reference Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Tarleton State University Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: JOI - Herbário Joinvillea 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Flora of the Dutch Caribbean Islands 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: John T. Waterhouse Herbarium (UNSW) AVH data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ALCB - Herbário Alexandre Leal Costa 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Caracterización de las plantas herbáceas de las microcuencas de Bogotá, D.C. 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Botany Division, Yale Peabody Museum 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Delaware State University, Claude E. Phillips Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Appalachian State University, I. W. Carpenter, Jr. Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Vascular plant records verified via iRecord 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: P herbarium - Muséum national d’Histoire naturelle - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Oregon State University Vascular Plant Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: HPL - Herbário do Jardim Botânico Plantarum 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Données d’observations floristiques agrégées au sein de Mascarine (CBN-CPIE Mascarin) - Données d’observations floristiques acquises par le CBN-CPIE Mascarin 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: iNaturalist Research-grade Observations 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: UB herbarium - Universidade de Brasília - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Records of Invasive Non Native Species held on the Cofnod database 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: NABU|naturgucker 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Biodiversidad acuática del río Amacuzac, Morelos, México (Plantas Acuaticas Río Amacuzac) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: NATURING_CS_Observation_Dataset_2 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Communautés de macrophytes sur les étangs de Cazaux-Sanguinet et de Parentis-Biscarrosse par l'INRAE (33,40)-Inventaire des macrophytes sur les secteurs de rives des étangs de Cazaux-Sanguinet et de Parentis-Biscarrosse par l'INRAE (2005, 2006, 2016) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Saidabad Water Treatment Plant Project, Phase III 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Recurso Hidrobiológico del proyecto: Estudio de Impacto Ambiental - EIA para el Área de Desarrollo - AD Golondrina 2023 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: flora&fauna(NIBR)2019 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Marshall University 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Colección viva del Jardín Botánico de la Universidad de Caldas (JBUC) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vascular plant specimens of Akita Prefectural Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Protocole d'inventaire de la flore vasculaire à l'échelle communale-Inventaire de la flore vasculaire par commune 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Kosrae Invasive Database 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Atlas Flora Danica 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The scientific articles of the Falz-Fein readings 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Col·lecció de plantes de l'herbari de la Universitat de Barcelona 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Museo Argentino de Ciencias Naturales "Bernardino Rivadavia" (MACN). Vascular Plants National Collection (BAv) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Sightings Map of Invasive Plants in Portugal 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Colorado State University, Charles Maurer Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Census of invasive alien and threatened species plants of Benin 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: FLOR - Herbário do Departamento de Botânica da Universidade Federal de Santa Catarina 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Freshwater Pest Plants Observations 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vascular plants of south-central China 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Liste de quelques espèces envahissantes de l'herbier du Centre National de Floristique (CNF) en Côte d'Ivoire 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Tennessee Technological University, Hollister Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: SLUI - Herbário Rosa Mochel 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Evaluation de la dynamique des espèces envahissantes (Pistia stratioides et Eichhornia crassipes) et de la flore aquatique au Bénin 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Rapid Assessment Program (RAP) Biodiversity Survey Database 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Caracterización de grupos hidrobiológicos en Área de perforación exploratoria LLANOS 34, departamento de Casanare, Colombia 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Botanical Database of Southern Africa (BODATSA): Botanical Collections 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HCDAL - Herbário Caririense Dárdano de Andrade-Lima 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Staatliches Museum für Naturkunde Stuttgart, Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbario Universidad de Caldas - FAUC 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Banco de Datos de la Biodiversidad de la Comunitat Valenciana 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Louisiana State University, Shirley C. Tucker Herbarium - Vascular Plants 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: South Pacific Regional Herbarium_Monocotyledons 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: BOTU - Herbário Irina Delanova Gemtchújnicov 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Funed-Pol - Coleção de lâminas de grãos de pólen 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Flora vascular de las llanuras aluviales del bajo río Nechí (Antioquia, Colombia) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The flora and fauna at Ram and Mula river confluence, Baner-Aundh link road, Pune, India 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Wiktrop - What Is the Knowledge on TROpical and mediterranean Plants in agrosystems 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Inventario nacional de especies vegetales y animales de uso artesanal 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbario Jardín Botánico de Cartagena "Guillermo Piñeres" 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CardObs : Observations naturalistes issues de l'outil CardObs-Données naturalistes de MICHALKE Friedrich 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plant Atlas 2020 - vascular plant and charophyte 10 x 10 km grid square locations, subdivided by survey period, up to 2019 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Biodiversity of Bayelsa Coastal Communities, Nigeria 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Nijmegen Natural History Museum (NL) - Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Les spermaphytes de l'Herbier du Centre National de Floristique de Côte d'Ivoire: quatrième partie. 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: G. S. Torrey Herbarium at the University of Connecticut (CONN) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: FLOTROP, a massive contribution to plant diversity data for open ecosystems in Tropical Africa. 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Eastern Kentucky University, Ronald L. Jones Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Effets and cartography of exotic and pervasive aboriginale species in benin agro-ecological zones 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Erskine College Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Plant Systematics Laboratory, Ajou University, Korea 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium of the Basel Botanical Society (UNIBAS:HERBARIA-BASBG) of Universität Basel, Herbaria Basel 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of North Carolina at Chapel Hill Herbarium: Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: New records from Poland based on published data 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Invasive Alien plant species of Malawi 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Herbario Pontificia Universidad Javeriana 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Arkansas Natural Heritage Commission Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plant Specimens of Kurashiki Museum of Natural History 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Observations occasionnelles faune et flore dans la RNN Etang de Saint-Paul - Observations opportunistes dans la RNNESP (RNNESP, 2019) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Coastal Carolina University Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CPAP - Herbário CPAP da Embrapa Pantanal 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The digitization of plant specimens of NTU 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: CESJ - Herbário Leopoldo Krieger 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Banco de datos florísticos del Herbario CHAP 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HSTM herbarium - Universidade Federal do Oeste do Pará - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Bernice P. Bishop Museum 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of South Florida Herbarium (USF) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Système d’évaluation de l’état des Eaux (SEEE) - Données hydrobiologiques sur l'état des eaux de surface - Système d’évaluation de l’état des Eaux (SEEE) - Macrophytes 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbier Blasco (plantes d'Inde, TL 120) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Local floras of Russia: records from literature 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: 16 - Inventaire général de la flore et de la fonge - Inventaires de la flore et de la fonge réalisées par les botanistes du réseau des botanistes du CBNA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: WildNet - Queensland Wildlife Data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Moscow University Herbarium (MW) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Colección científica del Museo de Historia Natural Alfredo Dugés 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Inventario florístico de la Sierra de Huautla, Morelos 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: IICT Herbário LISC 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbario de Plantas Vasculares de la Universidad de Salamanca: SALA 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: NSW AVH feed 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Occurrences des échantillons de plantes de l'Herbier du Centre Suisse de Recherches Scientifiques (CSRS) en Côte d'Ivoire 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SJRP - Herbário de São José do Rio Preto 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: NSW Biosecurity Information System - Weeds 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Flora vascular acuática de la cuenca del Río Tamesí 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Instituto de Botánica Darwinion 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Chadron State College, High Plains Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vegetation of Lagos Wetland Ecosystems, Lagos, Nigeria 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of North Carolina at Pembroke Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: UPCB herbarium - Universidade Federal de Paraná - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Maryland, Norton-Brown Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Images and observations of mostly edible plants in Stephen Barstow’s Edible Garden in Norway, taken between 2005 and 2014 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: furb_herbarium_database_11-09-2014 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbier National du Gabon 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Données d'occurrences Espèces issues de l'inventaire des ZNIEFF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Asociación Jardín Botánico La Laguna - Herbarium LAGU 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CardObs : Observations naturalistes issues de l'outil de saisie et gestion CardObs mis en place par le Service du Patrimoine Naturel (MNHN) / UMS PatriNat (OFB - CNRS - MNHN) - Données naturalistes d'Olivier ESCUDER 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ICMBio | Dados de ocorrência de espécies do Sistema de Autorização e Informações de Biodiversidade (SISBio) do ICMBio 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Colección del Herbario de la Universidad Católica de Oriente 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Flora del Nororiente Colombiano: Colecciones del Herbario Regional Catatumbo Sarare 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Digitalización y Sistematización de las Colecciones Biológicas Nacionales del Instituto de Biología, UNAM (Plantas vasculares) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Database of Vascular Plants of Himalaya 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Morton Arboretum - Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: International Barcode of Life project (iBOL) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plantas Acuáticas de la Orinoquía Colombiana 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Wisconsin - Green Bay 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: 16 - Inventaire général de la flore et de la fonge - Divers relevés de terrain saisis par le CBNA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Records of alien species in Ukraine 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium Specimens of The Kagoshima University Museum (KAG) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Weeds in Australia 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Louisiana State University Shreveport, D. T. MacRoberts Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Pittsburg State University, Theodore M. Sperry Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Southern Mississippi Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Henderson State University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Tropicos MO Specimen Data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: 6 - Inventaire général de la flore vasculaire et de la fonge sur le TAG du CBNMed-Divers jeux de données flore en provenance du bureau d'études ECOMED dans les départements du 06, 11, 13, 30, 34, 48, 66, 83, 84 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Caracterización de fauna y flora del humedal Isaías Duarte Cancino de Cali, Valle del Cauca 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vascular Plant Specimen database of Kanagawa Prefectural Museum of Natural History 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Dutch Foundation for Applied Water Research (STOWA) - Limnodata Neerlandica 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Etude floristique de la forêt marécageuse de Lokoli au Bénin 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HURB - Herbário do Recôncavo da Bahia 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Royal Botanical Gardens Herbarium (HAM) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: An updated checklist of aquatic plants of Myanmar and Thailand 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: 2023 pl_observation_nsmk_1070 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Vascular flora of the Przylasek Rusiecki housing estate area (Kraków, Małopolska Province) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Wikiplantbase #Toscana 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: INPA - Observations 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Base de datos computarizada del herbario CIB, Instituto de Investigaciones Biológicas, Universidad Veracruzana 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Catálogo electrónico de especímenes depositados en el Herbario de la Universidad de Texas en Austin, Fase IV (Ejemplaresimagenes) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Registros biológicos del Humedal Santa María del Lago 1999-2013 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Botany 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: COR herbarium - Universidade Federal de Mato Grosso do Sul - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UB - Herbário da Universidade de Brasília 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Mecklenburg County Park and Recreation Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Duke University Vascular Plant Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Erbario generale del Museo di Storia naturale di Firenze | General Herbarium of the Natural History Museum of Florence 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: EAC herbarium - Universidade Federal do Ceará - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Fauna y flora asociada al Plan de Ordenación y Manejo Ambiental de la cuenca del río Cravo Norte, jurisdicción del departamento de Arauca 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbario Nacional Colombiano (COL) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CAS Botany (BOT) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Artportalen 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Wisconsin-LaCrosse 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Floral Diversity of the various wetlands and its associated area of Purba Medinipur, West Bengal, January 2021. 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Données du Parc amazonien de Guyane - Modernisation 2009-2012 des ZNIEFF de Guyane 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of New Mexico Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: SJSU - Carl W. Sharsmith Herbarium, San Jose State University 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: A checklist of seed plant of Gaoligongshan National Nature Reserve 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: PACA-AGP - Herbarium Anchieta 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium of the French Institute of Pondicherry 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HUCS - Herbário da Universidade de Caxias do Sul 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Digitalización y sistematización de las colecciones biológicas del INECOL (Herbario) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HISA - Herbário de Ilha Solteira 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Computarización de colecciones y adquisición de infraestructura (mobiliario) para el herbario CIIDIR-Durango 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Estudio florístico, ecológico y etnobotánico, en el área natural protegida "Tenancingo-Malinalco-Zumpahuacan", Estado de México 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: 2026_kbif_joint_survey_observation_information_NSMK_PL_548 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: HST - Herbário Sérgio Tavares 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Carnegie Museum of Natural History Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Anciennes données CBNBP-Anciennes données Flora CBNBP 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Flora von Deutschland (Phanerogamen) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Observations du Conservatoire botanique national du Bassin parisien. 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbario ABH (Universidad de Alicante) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: INSDC Sequences 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: JRS Wetands data Rwanda, 2019 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Clemson University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Downing Herbarium AVH data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Florística y biogeografía de algunos bosques mesófilos de la Huasteca Hidalguense: Fase I (Tenango de Doria y Tlanchinol) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plant 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Mississippi Museum of Natural Science Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plant specimens of Toyota City Nature Sanctuary (from non-museum circle) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Auburn University, John D. Freeman Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium of Taiwan Forestry Research Institute 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: National Herbarium of Suriname Historical Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: DEMNA-DNE : Early warning system on Introduced Species in Wallonia 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Lista florística de la Costa Grande del estado de Guerrero 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium Pacificum (Bishop Museum) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vascular plant specimens of National Museum of Nature and Science (TNS) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: EVB - Herbário Evaldo Buttura. Jabot - Banco de Dados da Flora Brasileira 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Distribution of Alien Invasive Plants in Cuba 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Spermatophyta collection of Museum of Natural and Environmental History, Shizuoka 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Rwanda's wetlands biodiversity data from different inventories that were conducted between year 2008 and 2017 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Fauna y flora asociada al proyecto piloto de investigación integral - PPII Platero, departamento de Santander 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: H.A. Stephens Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Nebraska State Museum, C.E. Bessey Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Oskarshamn herbarium (OHN) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Vascular plant specimens of Toyama Science Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Record species dataset covering Cheshire, Halton, Warrington & Wirral 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vascular plant herbarium TRH, NTNU University Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Texas Lutheran University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: MUFAL herbarium - Universidade Federal de Alagoas - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SDSU - Vascular Plants of the San Diego State University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: BHCB - Herbário da Universidade Federal de Minas Gerais 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: UCBG TAPIR Provider 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: IAN herbarium - Embrapa Amazônia Oriental - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Plant Atlas 2020 - vascular plant and charophyte 2 x 2 km grid square locations, subdivided by survey period, up to 2019 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Registros de la vegetación presente en la Cienaga de Beté, Municipio del Medio Atrato, Chocó - 2018 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Fauna y flora asociada a 18 humedales del valle geográfico del río Cauca 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Michigan Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: SHTC - CSU Stanislaus Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: IBGE herbarium - Herbário IBGE - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: MIL: Milwaukee Public Museum (MPM) Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: MEXU/Colección Histórica 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Actualización de las bases de datos de las colecciones de plantas vasculares y macromicetos del herbario de la UJAT (Plantas) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium GZU 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HERBAM - Herbário da Amazônia Meridional 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Digitalización y sistematización de las colecciones biológicas del INECOL (Herbario) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Actualización del banco de datos florístico de la Península de Yucatán (BAFLOPY) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Fortalecimiento del herbario SERO 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collections of Bioclass, school #179, Moscow 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: HUENF herbarium - Universidade Estadual do Norte Fluminense - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Natural History Museum Rotterdam - Observations 2 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: BHZB - Herbário do Jardim Botânico da Fundação de Parques Municipais e Zoobotânica 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Flora of Worcestershire 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium specimens of Herbiers Universitaires de Clermont-Ferrand (CLF) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SHPR - Herbário da Universidade Tecnológica Federal do Paraná (UTFPR), campus Santa Helena 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: HVASF - Herbário Vale do São Francisco 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium Berolinense, Berlin (B) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: HAS - Herbário Alarich Rudolf Holger Schultz 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Botany (UPS) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Museu Paraense Emilio Goeldi Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: EFC - Herbário Escola de Florestas Curitiba 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Georgia Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Phytochorologie des départements français 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbier Dulau (Plantes de Guadeloupe, TL 134) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: India Biodiversity Portal publication grade dataset 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Whitman College Herbarium Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Occurrence data for unidentified species and for species not yet listed in the species checklist of Seychelles 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Canadian Museum of Nature Palynology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HUCP herbarium - Pontífica Universidade Católica do Paraná - Herbário Virtual Reflora 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: K herbarium - Royal Botanic Gardens, Kew - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Registros de fauna y flora tomados en el marco de la actualización del Plan de Ordenación y Manejo de Cuenca del río Bogotá 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Plantas de la Ecoreserva Predio Refinería (Barrancabermeja, Santander) - Proyecto FIBRAS 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbier du Bénin 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Colección de plantas vasculares del Herbario "Jaime Andrés Rodríguez". LEB 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: HRSN - Herbário de Referência do Sertão Nordestino 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Buffalo Society of Natural Sciences Clinton Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Caracterización de los grupos hidrobiológicos asociados al Estudio de Impacto Ambiental (EIA) de la Plataforma Flamencos en Puerto Wilches-Santander 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Trinity College Dublin Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: New Zealand National Forestry Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Depuración de la colección y base de datos del Herbario CICY. Fase IV 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collections des Herbiers d’Afrique de l'Ouest et d'Afrique Centrale 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of North Texas, Benjamin B. Harris Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: VIES - Herbário Central da Universidade Federal do Espírito Santo 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Colección Botánica del Herbario IVIC 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Biodiversity of "Sahaj Path", Donki Wetlands, Amta (2021-2024) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Herbier du CIRAD 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: BSBI data from several English counties, up to 2018 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: NSW BioNet Atlas 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: AD AVH Data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Northern Illinois University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Flora acuática vascular de las regiones hidrológicas R66 (Lagos Cráter del Nevado de Toluca) y R67 (Río Amacuzac-Lagunas de Zempoala), México 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium Specimens of Museum of Nature and Human Activities, Hyogo Pref., Japan 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: R. L. McGregor Herbarium Vascular Plants Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: 2023 Contributions of Plant Specimen Data inside China 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: iSpot British Isles observations 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Tejidos colectados en la ventana de biodiversidad del Complejo Cenagoso de Zapatosa, Municipio de Chimichagua, Cesar, Colombia. 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: MEXU/Plantas Vasculares 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Meise Botanic Garden Herbarium (BR) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Monitoreo de grupos hidrobiológicos asociados al programa de adquisición sísmica Flamencos 3D 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Invasive Plant Atlas of the MidSouth (IPAMS) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Royal Botanic Garden Edinburgh Living Plant Collections (E) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Joseph F. Rock Herbarium (Univ. of Hawaiʻi at Mānoa) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SA Flora 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Biodiverskripsi: Biodiversity Theses Database 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Colección de Plantas Vasculares del Herbario Forestal UDBC "Gilberto Emilio Mahecha Vega" 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium areqvipense (HUSA) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Canadian Museum of Nature Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Warsaw Herbarium (WA): Flora Polonica 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: TEPB - Herbário Graziela Barroso 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vascular Plants Collection of Sagamihara City Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Biodiversidad asociada al Área de perforación exploratoria - VIM46 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Florida Herbarium (FLAS) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Welsh BSBI data (ex-VPDB dataset) at hectad resolution 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: IIAPPoa 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: R herbarium - Museu Nacional - Herbário Virtual REFLORA 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Programme d'observation naturaliste participative avec l'application mobile INPN Espèces - Application INPN Espèces: Observations naturalistes, participatives et opportunistes, fondées sur des photographies 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Occurrences data of Eichhornia crassipes in Southern Benin, inventoried in the framework of master degree in  Biodiversity Informatics 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Northern Colorado Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Biodiversity of Delta Coastal Environment, Delta State, Nigeria 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Inventario de la vegetación acuática vascular de la Reserva de la Biosfera Pantanos de Centla, Tabasco 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbario del Museo de Historia Natural C.J. Marinkelle 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Marie-Victorin Herbarium (MT) - Plantes vasculaires 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Colección de Celastrales hasta Escalloniales del Museo Botánico CORD - IMBIV 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode

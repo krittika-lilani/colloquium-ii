@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water Hyacinth · 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  /* Same colours as the storyboard */
+  :root { --bg: #07110c; --ink: #e6e1ee; --dim: #8f9a93; }
+  html, body { margin: 0; height: 100%; background: var(--bg); overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; cursor: grab; }
+  canvas.dragging { cursor: grabbing; }
+  .note { position: fixed; left: 24px; bottom: 20px; font: 300 11px/1.7 'IBM Plex Mono', monospace; color: var(--dim); }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="note">drag · turn the plant &nbsp; · &nbsp; scroll · zoom &nbsp; · &nbsp; N · flower numbers</div>
+
+<!-- The points on the 3D model (made by data/make_flower3d.py from Water_Hyacinth.obj) -->
+<script src="data/flower3d.js"></script>
+<script>
+/* =====================================================================
+   A PREVIEW OF THE 3D WATER HYACINTH, DRAWN AS POINTS
+   The model's surfaces were turned into points (data/make_flower3d.py).
+   Here they are turned in 3D with the mouse and drawn as small dots,
+   in the same style as the storyboard. No 3D library needed: each point
+   is rotated with a little trigonometry and then projected onto the
+   screen with a simple perspective (further away = smaller and dimmer).
+   ===================================================================== */
+const M = window.FLOWER3D;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+// 1. Put every point in one list, with its colour.
+//    (Plain colours for now. Once the texture images are here, the tepals
+//     can read their real colours, including the yellow eye, from u and v.)
+const COLORS = {
+  tepal: [201, 178, 238],   // lilac
+  pollen: [236, 226, 250],  // pale stamens
+  bud: [190, 214, 160],     // green-lilac bud
+  plant: [120, 180, 95]     // leaves and stem
+};
+const pts = [];
+M.flowers.forEach((f, fi) => f.tepals.forEach((tp, ti) => tp.forEach(p => pts.push({ p, kind: 'tepal', flower: fi, tepal: ti }))));
+M.pollen.forEach(p => pts.push({ p, kind: 'pollen' }));
+M.bud.forEach(p => pts.push({ p, kind: 'bud' }));
+M.plant.forEach(p => pts.push({ p, kind: 'plant' }));
+
+// 2. Centre the model: the middle of the flower spike becomes (0, 0, 0)
+const flowerPts = pts.filter(d => d.kind !== 'plant');
+const mid = [0, 1, 2].map(i => flowerPts.reduce((s, d) => s + d.p[i], 0) / flowerPts.length);
+const span = Math.max(...pts.map(d => Math.hypot(d.p[0] - mid[0], d.p[1] - mid[1], d.p[2] - mid[2])));
+
+// 3. The camera: turn (yaw = around the vertical axis, pitch = tilt), zoom
+let yaw = 0.6, pitch = 0.15, zoom = 1;
+let dpr = 1;
+function resize() {
+  dpr = window.devicePixelRatio || 1;
+  canvas.width = innerWidth * dpr;
+  canvas.height = innerHeight * dpr;
+}
+resize();
+addEventListener('resize', resize);
+
+// Rotates a point by yaw and pitch, then projects it onto the screen
+function project(p, cy, sy, cp, sp, scale, cx0, cy0) {
+  const x = p[0] - mid[0], y = p[1] - mid[1], z = p[2] - mid[2];
+  const x1 = x * cy + z * sy, z1 = -x * sy + z * cy;          // turn around the vertical axis
+  const y2 = y * cp - z1 * sp, z2 = y * sp + z1 * cp;          // tilt
+  const persp = 3 / (3 + z2 / span * 1.2);                     // perspective: closer = bigger
+  return [cx0 + x1 * scale * persp, cy0 - y2 * scale * persp, z2, persp];
+}
+
+let showNumbers = false;
+function frame() {
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.fillStyle = '#07110c';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  const scale = Math.min(canvas.width, canvas.height) * 0.42 / span * zoom;
+  const cx0 = canvas.width / 2, cy0 = canvas.height / 2;
+  const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+  for (const d of pts) {
+    const [x, y, z, persp] = project(d.p, cy, sy, cp, sp, scale, cx0, cy0);
+    const depth = 0.35 + 0.65 * (1 - (z / span + 1) / 2);      // far side dimmer
+    const [r, g, b] = COLORS[d.kind];
+    ctx.globalAlpha = depth * (d.kind === 'plant' ? 0.55 : 0.9);
+    ctx.fillStyle = `rgb(${r},${g},${b})`;
+    const s = (d.kind === 'plant' ? 1.1 : 1.3) * dpr * persp;
+    ctx.fillRect(x - s / 2, y - s / 2, s, s);
+  }
+  // Flower numbers (0 = lowest on the spike), to choose which flower holds the data
+  if (showNumbers) {
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = '#ffffff';
+    ctx.font = `${11 * dpr}px "IBM Plex Mono", monospace`;
+    ctx.textAlign = 'center';
+    M.flowers.forEach((f, i) => {
+      const [x, y] = project(f.center, cy, sy, cp, sp, scale, cx0, cy0);
+      ctx.fillText(String(i), x, y);
+    });
+  }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+// 4. Mouse: drag to turn, scroll to zoom, N to show the flower numbers
+let drag = null;
+canvas.addEventListener('pointerdown', e => {
+  drag = { x: e.clientX, y: e.clientY, yaw, pitch };
+  canvas.setPointerCapture(e.pointerId);
+  canvas.classList.add('dragging');
+});
+canvas.addEventListener('pointermove', e => {
+  if (!drag) return;
+  yaw = drag.yaw + (e.clientX - drag.x) * 0.008;
+  pitch = Math.max(-1.4, Math.min(1.4, drag.pitch + (e.clientY - drag.y) * 0.008));
+});
+canvas.addEventListener('pointerup', () => { drag = null; canvas.classList.remove('dragging'); });
+canvas.addEventListener('wheel', e => {
+  e.preventDefault();
+  zoom = Math.max(0.4, Math.min(8, zoom * Math.exp(-e.deltaY * 0.0015)));
+}, { passive: false });
+addEventListener('keydown', e => { if (e.key === 'n' || e.key === 'N') showNumbers = !showNumbers; });
+</script>
+</body>
+</html>

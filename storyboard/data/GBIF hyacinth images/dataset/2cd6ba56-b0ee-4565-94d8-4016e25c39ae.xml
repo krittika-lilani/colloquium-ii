@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="2cd6ba56-b0ee-4565-94d8-4016e25c39ae"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/ckgeye</alternateIdentifier>
+        <alternateIdentifier>2cd6ba56-b0ee-4565-94d8-4016e25c39ae</alternateIdentifier>
+        <alternateIdentifier>https://collections.ala.org.au/public/show/dr17831</alternateIdentifier>
+        <alternateIdentifier>4e286b6b-cb57-3eda-871c-730b7b3b856e</alternateIdentifier>
+        <title>Northern Rivers Koala Habitat Restoration Project</title>
+        <creator>
+            <organizationName>BioCollect</organizationName>
+            <electronicMailAddress>biocollect-support@ala.org.au</electronicMailAddress>
+            <onlineUrl>https://www.ala.org.au/biocollect/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <organizationName>BioCollect</organizationName>
+            <electronicMailAddress>biocollect-support@ala.org.au</electronicMailAddress>
+            <onlineUrl>https://www.ala.org.au/biocollect/</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Atlas of Living Australia</organizationName>
+            <address>
+                <deliveryPoint>CSIRO Ecosystems Services</deliveryPoint>
+                <city>Canberra</city>
+                <administrativeArea>ACT</administrativeArea>
+                <postalCode>2601</postalCode>
+                <country>AUSTRALIA</country>
+            </address>
+            <electronicMailAddress>info@ala.org.au</electronicMailAddress>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-24
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            The Northern Rivers region of New South Wales has a long history of active and innovative vegetation restoration programs. However, there is no central repository for documenting these efforts. Participants in the Northern Rivers Koala Habitat Restoration Webinar in 2020 identified standardised data capture for restoration works as a priority action. This project has been developed to address that need. The format and content were developed by experienced ecological restoration practitioners. 
+Data acquired on the location and characteristics of restoration sites, the work undertaken at the sites and the outcomes achieved create an information base for coordinating and planning large-scale restoration programs, and provide data for summarising and analysing restoration work at different spatial and temporal scales. 
+Data is entered into standard forms. The Site Information and Work Details form captures characteristics of the work site and details the on-ground restoration activities conducted at the site. A second data form, currently in development, will log the results of site monitoring programs. The data entry templates developed for this project are available to ALA BioCollect Ecoscience Projects in other regions and with other vegetation restoration goals. 
+Assistance with navigating the project and entering data is available in the User Guide which can be found in the Resources page. 
+The project is jointly funded by American National Science Foundation Grant CNH-L: Dynamics of zoonotic systems: human-bat-pathogen interactions and the NSW Koala Strategy.
+        </abstract>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://dwca-exports.ala.org.au/dr17831.zip</url>
+            </online>
+        </distribution>
+        <purpose><para/></purpose>
+        <contact>
+            <organizationName>Atlas of Living Australia</organizationName>
+            <address>
+                <deliveryPoint>CSIRO Ecosystems Services</deliveryPoint>
+                <city>Canberra</city>
+                <administrativeArea>ACT</administrativeArea>
+                <postalCode>2601</postalCode>
+                <country>AUSTRALIA</country>
+            </address>
+            <electronicMailAddress>info@ala.org.au</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Northern Rivers Koala - combined site and work description method:
+systematic
+Habitat Restoration
+
+Northern Rivers Koala Habitat Restoration - Vegetation Monitoring method:
+opportunistic
+Opportunistic/ad-hoc observation recording
+
+Northern Rivers Koala Habitat Restoration - Work Progress and Follow-up method:
+opportunistic
+Opportunistic/ad-hoc observation recording
+
+Northern Rivers Koala Habitat Restoration - Vegetation Monitoring Design method:
+opportunistic
+Opportunistic/ad-hoc observation recording
+
+Northern Rivers Koala - Work Progress and Follow-up method:
+systematic
+Habitat Restoration
+
+Northern Rivers Koala - Vegetation Monitoring method:
+opportunistic
+Opportunistic/ad-hoc observation recording</para>
+                </description>
+            </methodStep>
+            <qualityControl>
+                <description>
+                    <para>Northern Rivers Koala - combined site and work description data quality description:
+Data quality assurance methods: dataownercurated, systemsupported, subjectexpertverification
+Data quality assurance description: The data stored in the Habitat Restoration Hub has been created from the original records of habitat restoration work and represents a secondary use of the original data (see Description of Methods).  The original source records are obtained from organisations that manage or fund local habitat restoration programs, such as local government and Landcare groups. These organisations are referred to in the Hub variously as the ‘data owner’ and ‘the entity responsible for the data’.  Source records are typically created to support an application to receive funding for habitat restoration work, and/or to report on the work carried out in response to having received funding following a successful funding application.  The original source records are of sufficiently high quality to result in receipt of funding and satisfy the grant-giving bodies that funds had been spent as intended.  Records on the precise nature of habitat restoration activities at different sites form part of the data records.  The original source records are scrutinised by funders and program managers during these assessment processes and are deemed to be of high quality.
+
+The information held in the Habitat Restoration Hub is a subset of information contained in the original source data.  The original data sources are formatted differently and in different documentation types, to meet the application and reporting requirements of the data owners and funding bodies. The location of information for each data element/field in the Combined Site and Work Detail form has been identified in the source data by those tasked with data entry, in consultation with the data owner.
+
+Categorical or numeric data entry fields are used to increase uniformity of data entry, reduce data input errors and ensure consistency with a common data set. For example, the ALA’s lists of species (including vegetation species) is available as a drop-down list at all data capture points where species are required.
+
+A protocol / naming convention for Site Name has been developed with users and supports creation of Site Names which are meaningful for them. Unique Site Codes assigned by the Project Administrator prevent duplication and ensures each record&apos;s uniqueness. By requiring users to input the unique Site Code for each survey, the HUB guarantees that every record is distinctly identified within the system. 
+
+Guidance information is available in the form for every data capture point, which assists the user in entering the correct information required.
+
+A drop-down list of organisations is made available to users when selecting the ‘Organisation setting up the Project’.  Users may also add a new name to the list. The same list is available in three other data capture points where the name of an organisation is required.  The list is maintained by Biocollect/ Atlas of Living Australia.
+
+Some text boxes are currently free text, rather than drop-down boxes. Drop down boxes are the preferred option, but in order to increase the probability that the options are perfectly suited to users preferences, where those preferences are not well-known in advance, free text boxes are used, to avoid forcing users to select an option which is inaccurate in order to proceed with further data entry. Free text boxes also allow for the capture of additional pertinent information.   It is the intention to replace free text boxes wherever appropriate in future.
+
+Data Management policy description: The Habitat Restoration Hub aims to provide a reliable and accessible resource for collecting descriptive information on habitat restoration activities for use by practitioners, program managers, researchers and other interested parties, while safeguarding data quality and privacy. Data management and governance are thoroughly described in the Habitat Restoration Hub Data Management and Governance document and CRUD matrix posted on the ‘Documents and Resources’ tab in the HUB landing page. The material provided in the document aims to ensure effective and responsible data management and governance of projects in the Habitat Restoration HUB. 
+
+The responsibilities and roles of various stakeholders are clearly set out. The ultimate responsibility for the quality of data collected in survey forms lies with the &quot;Organisation running the Habitat Restoration Project,&quot; who acts as the Legal Custodian of the data entered. In practice, data originate from local restoration programs, and the Data Owners (source organisations and members of projects) who make the records available to the HUB projects are responsible for obtaining necessary permissions for data entry and ensuring data accuracy.
+
+Open, free accessibility of data and enduring secure data storage are provided through the Atlas of Living Australia&apos;s systems and protocols. Data privacy preferences are respected. Individuals and property addresses are not identified in the data. Access to information on sensitive sites is controlled by member rights, and options for obscuring data visibility are made available via project administrators as required. See The Habitat Restoration HUB User Guide posted in the ‘Documents and Resources’ tab. 
+
+Data quality standards are maintained through implementing system controls that promote best practice in data capture and by providing data quality information to users. Errors in data entry and other matters that may reduce data quality are addressed by data editing and cleaning. This work is conducted by the various data owners and project administrators. Data users are responsible for checking the data they access for errors and may contact the relevant project administrator for assistance and to report. 
+
+Northern Rivers Koala Habitat Restoration - Vegetation Monitoring data quality description:
+Data quality assurance methods: dataownercurated, systemsupported
+Data quality assurance description: The data stored in the Habitat Restoration Hub has been created from the original records of habitat restoration work and represents a secondary use of the original data (see Description of Methods).  The original source records are obtained from organisations that manage or fund local habitat restoration programs, such as local government and Landcare groups. These organisations are referred to in the Hub variously as the ‘data owner’ and ‘the entity responsible for the data’.  Source records are typically created to support an application to receive funding for habitat restoration work, and/or to report on the work carried out in response to having received funding following a successful funding application.  The original source records are of sufficiently high quality to result in receipt of funding and satisfy the grant-giving bodies that funds had been spent as intended.  Records on the precise nature of habitat restoration activities at different sites form part of the data records.  The original source records are scrutinised by funders and program managers during these assessment processes and are deemed to be of high quality.
+
+The information held in the Habitat Restoration Hub is a subset of information contained in the original source data.  The original data sources are formatted differently and in different documentation types, to meet the application and reporting requirements of the data owners and funding bodies. The location of information for each data element/field in the Combined Site and Work Detail form has been identified in the source data by those tasked with data entry, in consultation with the data owner.
+
+Categorical or numeric data entry fields are used to increase uniformity of data entry, reduce data input errors and ensure consistency with a common data set. For example, the ALA’s lists of species (including vegetation species) is available as a drop-down list at all data capture points where species are required.
+
+A protocol / naming convention for Site Name has been developed with users and supports creation of Site Names which are meaningful for them. Unique Site Codes assigned by the Project Administrator prevent duplication and ensures each record&apos;s uniqueness. By requiring users to input the unique Site Code for each survey, the HUB guarantees that every record is distinctly identified within the system. 
+
+Guidance information is available in the form for every data capture point, which assists the user in entering the correct information required.
+
+A drop-down list of organisations is made available to users when selecting the ‘Organisation setting up the Project’.  Users may also add a new name to the list. The same list is available in three other data capture points where the name of an organisation is required.  The list is maintained by Biocollect/ Atlas of Living Australia.
+
+Some text boxes are currently free text, rather than drop-down boxes. Drop down boxes are the preferred option, but in order to increase the probability that the options are perfectly suited to users preferences, where those preferences are not well-known in advance, free text boxes are used, to avoid forcing users to select an option which is inaccurate in order to proceed with further data entry. Free text boxes also allow for the capture of additional pertinent information.   It is the intention to replace free text boxes wherever appropriate in future.
+
+Data Management policy description: The Habitat Restoration Hub aims to provide a reliable and accessible resource for collecting descriptive information on habitat restoration activities for use by practitioners, program managers, researchers and other interested parties, while safeguarding data quality and privacy. Data management and governance are thoroughly described in the Habitat Restoration Hub Data Management and Governance document and CRUD matrix posted on the ‘Documents and Resources’ tab in the HUB landing page. The material provided in the document aims to ensure effective and responsible data management and governance of projects in the Habitat Restoration HUB. 
+
+The responsibilities and roles of various stakeholders are clearly set out. The ultimate responsibility for the quality of data collected in survey forms lies with the &quot;Organisation running the Habitat Restoration Project,&quot; who acts as the Legal Custodian of the data entered. In practice, data originate from local restoration programs, and the Data Owners (source organisations and members of projects) who make the records available to the HUB projects are responsible for obtaining necessary permissions for data entry and ensuring data accuracy.
+
+Open, free accessibility of data and enduring secure data storage are provided through the Atlas of Living Australia&apos;s systems and protocols. Data privacy preferences are respected. Individuals and property addresses are not identified in the data. Access to information on sensitive sites is controlled by member rights, and options for obscuring data visibility are made available via project administrators as required. See The Habitat Restoration HUB User Guide posted in the ‘Documents and Resources’ tab. 
+
+Data quality standards are maintained through implementing system controls that promote best practice in data capture and by providing data quality information to users. Errors in data entry and other matters that may reduce data quality are addressed by data editing and cleaning. This work is conducted by the various data owners and project administrators. Data users are responsible for checking the data they access for errors and may contact the relevant project administrator for assistance and to report. 
+
+Northern Rivers Koala Habitat Restoration - Work Progress and Follow-up data quality description:
+Data quality assurance methods: dataownercurated, systemsupported
+Data quality assurance description: The data stored in the Habitat Restoration Hub has been created from the original records of habitat restoration work and represents a secondary use of the original data (see Description of Methods).  The original source records are obtained from organisations that manage or fund local habitat restoration programs, such as local government and Landcare groups. These organisations are referred to in the Hub variously as the ‘data owner’ and ‘the entity responsible for the data’.  Source records are typically created to support an application to receive funding for habitat restoration work, and/or to report on the work carried out in response to having received funding following a successful funding application.  The original source records are of sufficiently high quality to result in receipt of funding and satisfy the grant-giving bodies that funds had been spent as intended.  Records on the precise nature of habitat restoration activities at different sites form part of the data records.  The original source records are scrutinised by funders and program managers during these assessment processes and are deemed to be of high quality.
+
+The information held in the Habitat Restoration Hub is a subset of information contained in the original source data.  The original data sources are formatted differently and in different documentation types, to meet the application and reporting requirements of the data owners and funding bodies. The location of information for each data element/field in the Combined Site and Work Detail form has been identified in the source data by those tasked with data entry, in consultation with the data owner.
+
+Categorical or numeric data entry fields are used to increase uniformity of data entry, reduce data input errors and ensure consistency with a common data set. For example, the ALA’s lists of species (including vegetation species) is available as a drop-down list at all data capture points where species are required.
+
+A protocol / naming convention for Site Name has been developed with users and supports creation of Site Names which are meaningful for them. Unique Site Codes assigned by the Project Administrator prevent duplication and ensures each record&apos;s uniqueness. By requiring users to input the unique Site Code for each survey, the HUB guarantees that every record is distinctly identified within the system. 
+
+Guidance information is available in the form for every data capture point, which assists the user in entering the correct information required.
+
+A drop-down list of organisations is made available to users when selecting the ‘Organisation setting up the Project’.  Users may also add a new name to the list. The same list is available in three other data capture points where the name of an organisation is required.  The list is maintained by Biocollect/ Atlas of Living Australia.
+
+Some text boxes are currently free text, rather than drop-down boxes. Drop down boxes are the preferred option, but in order to increase the probability that the options are perfectly suited to users preferences, where those preferences are not well-known in advance, free text boxes are used, to avoid forcing users to select an option which is inaccurate in order to proceed with further data entry. Free text boxes also allow for the capture of additional pertinent information.   It is the intention to replace free text boxes wherever appropriate in future.
+
+Data Management policy description: The Habitat Restoration Hub aims to provide a reliable and accessible resource for collecting descriptive information on habitat restoration activities for use by practitioners, program managers, researchers and other interested parties, while safeguarding data quality and privacy. Data management and governance are thoroughly described in the Habitat Restoration Hub Data Management and Governance document and CRUD matrix posted on the ‘Documents and Resources’ tab in the HUB landing page. The material provided in the document aims to ensure effective and responsible data management and governance of projects in the Habitat Restoration HUB. 
+
+The responsibilities and roles of various stakeholders are clearly set out. The ultimate responsibility for the quality of data collected in survey forms lies with the &quot;Organisation running the Habitat Restoration Project,&quot; who acts as the Legal Custodian of the data entered. In practice, data originate from local restoration programs, and the Data Owners (source organisations and members of projects) who make the records available to the HUB projects are responsible for obtaining necessary permissions for data entry and ensuring data accuracy.
+
+Open, free accessibility of data and enduring secure data storage are provided through the Atlas of Living Australia&apos;s systems and protocols. Data privacy preferences are respected. Individuals and property addresses are not identified in the data. Access to information on sensitive sites is controlled by member rights, and options for obscuring data visibility are made available via project administrators as required. See The Habitat Restoration HUB User Guide posted in the ‘Documents and Resources’ tab. 
+
+Data quality standards are maintained through implementing system controls that promote best practice in data capture and by providing data quality information to users. Errors in data entry and other matters that may reduce data quality are addressed by data editing and cleaning. This work is conducted by the various data owners and project administrators. Data users are responsible for checking the data they access for errors and may contact the relevant project administrator for assistance and to report. 
+
+Northern Rivers Koala Habitat Restoration - Vegetation Monitoring Design data quality description:
+Data quality assurance methods: dataownercurated, systemsupported
+Data quality assurance description: The data stored in the Habitat Restoration Hub has been created from the original records of habitat restoration work and represents a secondary use of the original data (see Description of Methods).  The original source records are obtained from organisations that manage or fund local habitat restoration programs, such as local government and Landcare groups. These organisations are referred to in the Hub variously as the ‘data owner’ and ‘the entity responsible for the data’.  Source records are typically created to support an application to receive funding for habitat restoration work, and/or to report on the work carried out in response to having received funding following a successful funding application.  The original source records are of sufficiently high quality to result in receipt of funding and satisfy the grant-giving bodies that funds had been spent as intended.  Records on the precise nature of habitat restoration activities at different sites form part of the data records.  The original source records are scrutinised by funders and program managers during these assessment processes and are deemed to be of high quality.
+
+The information held in the Habitat Restoration Hub is a subset of information contained in the original source data.  The original data sources are formatted differently and in different documentation types, to meet the application and reporting requirements of the data owners and funding bodies. The location of information for each data element/field in the Combined Site and Work Detail form has been identified in the source data by those tasked with data entry, in consultation with the data owner.
+
+Categorical or numeric data entry fields are used to increase uniformity of data entry, reduce data input errors and ensure consistency with a common data set. For example, the ALA’s lists of species (including vegetation species) is available as a drop-down list at all data capture points where species are required.
+
+A protocol / naming convention for Site Name has been developed with users and supports creation of Site Names which are meaningful for them. Unique Site Codes assigned by the Project Administrator prevent duplication and ensures each record&apos;s uniqueness. By requiring users to input the unique Site Code for each survey, the HUB guarantees that every record is distinctly identified within the system. 
+
+Guidance information is available in the form for every data capture point, which assists the user in entering the correct information required.
+
+A drop-down list of organisations is made available to users when selecting the ‘Organisation setting up the Project’.  Users may also add a new name to the list. The same list is available in three other data capture points where the name of an organisation is required.  The list is maintained by Biocollect/ Atlas of Living Australia.
+
+Some text boxes are currently free text, rather than drop-down boxes. Drop down boxes are the preferred option, but in order to increase the probability that the options are perfectly suited to users preferences, where those preferences are not well-known in advance, free text boxes are used, to avoid forcing users to select an option which is inaccurate in order to proceed with further data entry. Free text boxes also allow for the capture of additional pertinent information.   It is the intention to replace free text boxes wherever appropriate in future.
+
+Data Management policy description: The Habitat Restoration Hub aims to provide a reliable and accessible resource for collecting descriptive information on habitat restoration activities for use by practitioners, program managers, researchers and other interested parties, while safeguarding data quality and privacy. Data management and governance are thoroughly described in the Habitat Restoration Hub Data Management and Governance document and CRUD matrix posted on the ‘Documents and Resources’ tab in the HUB landing page. The material provided in the document aims to ensure effective and responsible data management and governance of projects in the Habitat Restoration HUB. 
+
+The responsibilities and roles of various stakeholders are clearly set out. The ultimate responsibility for the quality of data collected in survey forms lies with the &quot;Organisation running the Habitat Restoration Project,&quot; who acts as the Legal Custodian of the data entered. In practice, data originate from local restoration programs, and the Data Owners (source organisations and members of projects) who make the records available to the HUB projects are responsible for obtaining necessary permissions for data entry and ensuring data accuracy.
+
+Open, free accessibility of data and enduring secure data storage are provided through the Atlas of Living Australia&apos;s systems and protocols. Data privacy preferences are respected. Individuals and property addresses are not identified in the data. Access to information on sensitive sites is controlled by member rights, and options for obscuring data visibility are made available via project administrators as required. See The Habitat Restoration HUB User Guide posted in the ‘Documents and Resources’ tab. 
+
+Data quality standards are maintained through implementing system controls that promote best practice in data capture and by providing data quality information to users. Errors in data entry and other matters that may reduce data quality are addressed by data editing and cleaning. This work is conducted by the various data owners and project administrators. Data users are responsible for checking the data they access for errors and may contact the relevant project administrator for assistance and to report. 
+
+Northern Rivers Koala - Work Progress and Follow-up data quality description:
+Data quality assurance methods: dataownercurated, systemsupported
+Data quality assurance description: The data stored in the Habitat Restoration Hub has been created from the original records of habitat restoration work and represents a secondary use of the original data (see Description of Methods).  The original source records are obtained from organisations that manage or fund local habitat restoration programs, such as local government and Landcare groups. These organisations are referred to in the Hub variously as the ‘data owner’ and ‘the entity responsible for the data’.  Source records are typically created to support an application to receive funding for habitat restoration work, and/or to report on the work carried out in response to having received funding following a successful funding application.  The original source records are of sufficiently high quality to result in receipt of funding and satisfy the grant-giving bodies that funds had been spent as intended.  Records on the precise nature of habitat restoration activities at different sites form part of the data records.  The original source records are scrutinised by funders and program managers during these assessment processes and are deemed to be of high quality.
+
+The information held in the Habitat Restoration Hub is a subset of information contained in the original source data.  The original data sources are formatted differently and in different documentation types, to meet the application and reporting requirements of the data owners and funding bodies. The location of information for each data element/field in data entry forms has been identified in the source data by those tasked with data entry, in consultation with the data owner.
+Data Management policy description: The Habitat Restoration Hub aims to provide a reliable and accessible resource for collecting descriptive information on habitat restoration activities for use by practitioners, program managers, researchers and other interested parties, while safeguarding data quality and privacy. Data management and governance are thoroughly described in the Habitat Restoration Hub Data Management and Governance document and CRUD matrix posted on the ‘Documents and Resources’ tab in the HUB landing page. The material provided in the document aims to ensure effective and responsible data management and governance of projects in the Habitat Restoration HUB. 
+
+The responsibilities and roles of various stakeholders are clearly set out. The ultimate responsibility for the quality of data collected in survey forms lies with the &quot;Organisation running the Habitat Restoration Project,&quot; who acts as the Legal Custodian of the data entered. In practice, data originate from local restoration programs, and the Data Owners (source organisations and members of projects) who make the records available to the HUB projects are responsible for obtaining necessary permissions for data entry and ensuring data accuracy.
+
+Open, free accessibility of data and enduring secure data storage are provided through the Atlas of Living Australia&apos;s systems and protocols. Data privacy preferences are respected. Individuals and property addresses are not identified in the data. Access to information on sensitive sites is controlled by member rights, and options for obscuring data visibility are made available via project administrators as required. See The Habitat Restoration HUB User Guide posted in the ‘Documents and Resources’ tab. 
+
+Data quality standards are maintained through implementing system controls that promote best practice in data capture and by providing data quality information to users. Errors in data entry and other matters that may reduce data quality are addressed by data editing and cleaning. This work is conducted by the various data owners and project administrators. Data users are responsible for checking the data they access for errors and may contact the relevant project administrator for assistance and to report. 
+
+Northern Rivers Koala - Vegetation Monitoring data quality description:
+Data quality assurance methods: dataownercurated, systemsupported
+Data quality assurance description: The data stored in the Habitat Restoration Hub has been created from the original records of habitat restoration work and represents a secondary use of the original data (see Description of Methods).  The original source records are obtained from organisations that manage or fund local habitat restoration programs, such as local government and Landcare groups. These organisations are referred to in the Hub variously as the ‘data owner’ and ‘the entity responsible for the data’.  Source records are typically created to support an application to receive funding for habitat restoration work, and/or to report on the work carried out in response to having received funding following a successful funding application.  The original source records are of sufficiently high quality to result in receipt of funding and satisfy the grant-giving bodies that funds had been spent as intended.  Records on the precise nature of habitat restoration activities at different sites form part of the data records.  The original source records are scrutinised by funders and program managers during these assessment processes and are deemed to be of high quality.
+
+The information held in the Habitat Restoration Hub is a subset of information contained in the original source data.  The original data sources are formatted differently and in different documentation types, to meet the application and reporting requirements of the data owners and funding bodies. The location of information for each data element/field in data entry forms has been identified in the source data by those tasked with data entry, in consultation with the data owner.
+Data Management policy description: The Habitat Restoration Hub aims to provide a reliable and accessible resource for collecting descriptive information on habitat restoration activities for use by practitioners, program managers, researchers and other interested parties, while safeguarding data quality and privacy. Data management and governance are thoroughly described in the Habitat Restoration Hub Data Management and Governance document and CRUD matrix posted on the ‘Documents and Resources’ tab in the HUB landing page. The material provided in the document aims to ensure effective and responsible data management and governance of projects in the Habitat Restoration HUB. 
+
+The responsibilities and roles of various stakeholders are clearly set out. The ultimate responsibility for the quality of data collected in survey forms lies with the &quot;Organisation running the Habitat Restoration Project,&quot; who acts as the Legal Custodian of the data entered. In practice, data originate from local restoration programs, and the Data Owners (source organisations and members of projects) who make the records available to the HUB projects are responsible for obtaining necessary permissions for data entry and ensuring data accuracy.
+
+Open, free accessibility of data and enduring secure data storage are provided through the Atlas of Living Australia&apos;s systems and protocols. Data privacy preferences are respected. Individuals and property addresses are not identified in the data. Access to information on sensitive sites is controlled by member rights, and options for obscuring data visibility are made available via project administrators as required. See The Habitat Restoration HUB User Guide posted in the ‘Documents and Resources’ tab. 
+
+Data quality standards are maintained through implementing system controls that promote best practice in data capture and by providing data quality information to users. Errors in data entry and other matters that may reduce data quality are addressed by data editing and cleaning. This work is conducted by the various data owners and project administrators. Data users are responsible for checking the data they access for errors and may contact the relevant project administrator for assistance and to report.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:04Z</dateStamp>
+                <citation>DEPARTMENT OF PLANNING AND ENVIRONMENT - Environment and Heritage (2026). Northern Rivers Koala Habitat Restoration Project. Occurrence dataset https://doi.org/10.15468/ckgeye accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>https://collections.ala.org.au/data/dataProvider/bc-brandmark-final_logo-stackedfc.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

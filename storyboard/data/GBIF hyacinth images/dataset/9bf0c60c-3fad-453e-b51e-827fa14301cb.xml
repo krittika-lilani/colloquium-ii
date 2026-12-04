@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="9bf0c60c-3fad-453e-b51e-827fa14301cb"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/scom9z</alternateIdentifier>
+        <alternateIdentifier>9bf0c60c-3fad-453e-b51e-827fa14301cb</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=parex_gasoducto-labelleza_hidrobiologicos</alternateIdentifier>
+        <title>Monitoreo hidrobiológico asociado al Estudio de Impacto Ambiental (EIA) para la construcción y operación de la línea de flujo Belleza - Casacará</title>
+        <creator>
+            <individualName>
+                <surName>Parex Resources (Colombia) AG Sucursal</surName>
+            </individualName>
+            <organizationName>Parex Resources (Colombia) AG Sucursal</organizationName>
+            <positionName>Empresa</positionName>
+            <address>
+                <deliveryPoint>Cl. 113 #7 21</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>Atención Social Integral ASI S.A.S.</surName>
+            </individualName>
+            <organizationName>Atención Social Integral ASI S.A.S.</organizationName>
+            <positionName>Consultora ambiental</positionName>
+            <address>
+                <deliveryPoint>Calle 113 # 7 – 45 Torre B Oficina 1009 Teleport Business Park</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57 5082610</phone>
+            <electronicMailAddress>comercial@asiltda.co</electronicMailAddress>
+            <onlineUrl>https://www.asiltda.co/</onlineUrl>
+            <userId directory="https://www.linkedin.com/profile/view?id=">atencion-social-integral-asi-ltda</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>Parex Resources (Colombia) AG Sucursal</surName>
+            </individualName>
+            <organizationName>Parex Resources (Colombia) AG Sucursal</organizationName>
+            <address>
+                <deliveryPoint>Cl. 113 #7 21</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </metadataProvider>
+        <pubDate>
+                2023-12-11
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>El presente conjunto de datos está relacionado con las actividades de caracterización del medio biótico realizadas en el marco del Estudio de Impacto Ambiental (EIA) desarrollado para obtener la Licencia Ambiental para el proyecto &amp;#34;Infraestructura de transporte línea de flujo estación Belleza - El Difícil - Casacará&amp;#34;. Lo anterior, teniendo en cuenta los términos de referencia para la elaboración de Estudios de Impacto Ambiental para Proyectos de Explotación de Hidrocarburos HI-TER-1-03 (Resolución ANLA 1544 del 06 de agosto de 2010) y siguiendo la Resolución 1402 del 25 de julio de 2018 del Ministerio de Ambiente Vivienda y Desarrollo Sostenible (MADS).</para>
+<para>Este recurso consta de 3.623 registros biológicos, distribuidos en los reinos Chromista (1.305), Plantae (923), Protozoa (661), Animalia (550) y Bacteria (184). Se caracterizó las comunidades hidrobiológicas presentes en los mismos sitios donde se realizó el muestreo de los parámetros fisicoquímicos y microbiológicos de forma simultánea, teniendo presente las variaciones en sus atributos comunitarios y sus características como bioindicadores. Durante la fase de campo, se realizaron mediciones in situ de algunos parámetros y se colectaron muestras de agua para los posteriores análisis fisicoquímicos, microbiológicos e hidrobiológicos en laboratorio.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Samplingevent</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Quebrada</keyword>
+            <keyword>Zooplancton</keyword>
+            <keyword>Arroyo</keyword>
+            <keyword>Caño</keyword>
+            <keyword>Canal</keyword>
+            <keyword>Macrófitas</keyword>
+            <keyword>Fitoplancton</keyword>
+            <keyword>EIA.</keyword>
+            <keyword>Macrofauna</keyword>
+            <keyword>Pantano</keyword>
+            <keyword>Jaguey</keyword>
+            <keyword>Macroinvertebrados</keyword>
+            <keyword>Perífiton</keyword>
+            <keyword>Monitoreo puntual</keyword>
+            <keywordThesaurus>N/A</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=parex_gasoducto-labelleza_hidrobiologicos</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>La toma de la información se realizó en el departamento de Magdalena, específicamente en los municipios de Plato, Nueva Granada y Ariguaní, como también en el departamento del Cesar, en los municipios de Bosconia, Valledupar, La Paz y Agustín Codazzi.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-74.599</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-73.272</eastBoundingCoordinate>
+                    <northBoundingCoordinate>9.931</northBoundingCoordinate>
+                    <southBoundingCoordinate>9.793</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2021-12-11
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2022-04-13
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>1.305 registros biológicos pertenecientes al reino Chromista, distribuidos en 7 clases, 21 órdenes, 27 familias, 34 géneros y una especie. Del total, un 99.1% fue identificado a nivel de género y un 0.9% identificado a nivel de filo.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bacillariophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ciliatea</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Coscinodiscophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Filosia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Lobosa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Mediophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Xanthophyceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>923 registros biológicos pertenecientes al reino Plantae, distribuidos en 7 clases, 24 órdenes, 38 familias, 61 géneros y 6 especies. Del total, un 95.2% fue identificado a nivel de género, un 2.8% a nivel de especie y el 2% restante, identificado a nivel de familia.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bryopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chlorophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Conjugatophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Polypodiopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Trebouxiophyceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>661 registros biológicos pertenecientes al reino Protozoa, distribuidos en 3 clases, 4 órdenes, 8 familias, 11 géneros y 3 especies. Del total, un 84.8% fue identificado a nivel de género y un 15.6% identificado a nivel de género.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Aconchulinida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Amoebida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Arcellinida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Euglenales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>550 registros biológicos pertenecientes al reino Animalia, distribuidos en 13 clases, 26 órdenes, 67 familias, 86 géneros y 11 especies. Del total, un 55.4% fue identificado a nivel de género, un 14.3% identificado a nivel de familia, un 9.2% a nivel de especie y el 21.1% restante, identificado a nivel de orden, clase, subclase y filo.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Actinopterygii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Arachnida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bivalvia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Branchiopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Clitellata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Collembola</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Eurotatoria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Malacostraca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Maxillopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ostracoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Teleostei</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>184 registros biológicos pertenecientes al reino Bacteria, distribuidos en 5 órdenes, 9 familias y 12 géneros. El 100% de los registros fue identificado a nivel de género.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chroococcales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Nostocales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Oscillatoriales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Spirulinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Synechococcales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Laura</givenName>
+                <surName>Lozano</surName>
+            </individualName>
+            <organizationName>Parex Resources (Colombia) AG Sucursal</organizationName>
+            <positionName>Profesional ambiental</positionName>
+            <address>
+                <deliveryPoint>Cl. 113 #7 21</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>colaborador.ambientalv4@parexresources.com</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>PERIFITON: La colecta de las muestras se efectuó raspando los sustratos naturales presentes en las estaciones monitoreadas (troncos, piedras y hojas), en un área conocida (cuadrante de perifíton de 7,82 cm2) con un cepillo en 10 ocasiones. Posteriormente, el material acumulado se disolvió en un frasco de vidrio ámbar que contenía solución Transeau (conformada por agua destilada, alcohol al 90% y formol al 40%, mezclados en proporción 6:3:1) y se le agregaron unas gotas de Lugol para facilitar su identificación en el laboratorio. Las muestras fueron marcadas, registradas en las planillas de campo y almacenadas en una nevera de icopor para su posterior traslado al laboratorio.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>COMUNIDAD BENTÓNICA: Las muestras fueron colectadas con una red Surber de diámetro de ojo de malla de 300 μm. La red fue depositada en 10 ocasiones sobre el sustrato con la abertura en dirección contraria a la corriente, para así barrer el fondo desplazando los sedimentos dentro del cono, este procedimiento se realizó 10 veces. El material colectado fue depositado en bolsas de seguridad, fijado con la solución Transeau y teñido con el colorante Rosa de Bengala. Una vez colectadas las muestras, se rotularon y almacenaron en una nevera de icopor, una vez se realizó su respectivo registro, cumpliendo con los requisitos expuestos en las planillas de campo.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>FITOPLANCTON: Las muestras fueron tomadas con la ayuda de una red de plancton, con diámetro de ojo de malla de 23 μm, que permite la colecta de organismos mayores a este diámetro, además de la concentración de la muestra. Se utilizó un recipiente de volumen de agua conocido (balde de 10 L) para efectuar la filtración de la muestra por la red (100L). Esta consta de un cono o colector ubicado en la parte inferior, en el cual se concentran los organismos colectados. Posterior a la filtración, se prosiguió con el almacenamiento de las muestras en frascos ámbar, las cuales fueron fijadas utilizando solución Transeau en proporción 1:1 por volumen de muestra; adicionalmente se agregaron unas gotas de Lugol para facilitar la identificación en el laboratorio. Por último, se procedió con la marcación y almacenamiento en las neveras de icopor.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>ZOOPLANCTON: La colecta de las muestras se efectuó de forma similar al fitoplancton, con la ayuda de una red de plancton de mayor micraje (55 μm), ya que el tamaño de estos organismos es superior al del fitoplancton, filtrando un total de 100L. Una vez tomadas las muestras se procedió a depositarlas en los frascos debidamente etiquetados. Posteriormente, se agregó un agente narcótico (soda), adicionando a la muestra trazas de bórax que evita o reduce la contracción o distorsión de los organismos. Una vez narcotizados y luego de 30 minutos, se añadió la solución conservante o fijadora (Etanol 70%) para su posterior traslado al laboratorio.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>ICTIOFAUNA: La toma de muestra de la comunidad íctica se realizó empleando una nasa, anzuelos y atarraya realizando varios arrastres y lances en cada cuerpo de agua. Igualmente se empleó un esfuerzo de muestreo de una hora en cada uno de los puntos de muestreo. Los datos de los organismos capturados fueron registrados en los formatos de campo. Las especies obtenidas, serán fotografiadas en vista lateral, superior e inferior. Adicionalmente se tomaron fotografías detalladas de las aletas pélvicas, pectorales, anal, dorsal y caudal, así como de la cabeza en vista lateral, superior, inferior y frontal. Posteriormente, dichas especies serán liberadas nuevamente al medio. Para especies pequeñas de difícil identificación, además del registro fotográfico, posteriormente se colectarán los especímenes en frascos de vidrio transparentes preservados con formol al 10%. Los datos de los organismos capturados fueron registrados en los formatos de campo.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>MACRÓFITAS: Para la caracterización de esta comunidad se realizó un transecto de 10 m paralelo a la orilla del sistema, dividiendo éste entre el área terrestre y el área acuática (zona litoral), dependiendo la longitud de los parches de macrófitas (Esteves, 1998), en cada cuerpo de agua. Por medio de un cuadrante de dimensiones conocidas (1m x 1m), se estimaron las coberturas (en porcentaje) de las diferentes plantas que quedaban ubicadas dentro del cuadrante, realizando tres réplicas en la interfase agua – tierra y tres réplicas en la fase acuática. En la cadena de custodia y el formato de campo respectivo se registró la información de cada morfoespecie como características de la planta y nombre común, relacionando, el tipo de crecimiento, hábitos y algunas características taxonómicas relevantes de los especímenes, para finalmente estimar el porcentaje de cobertura.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El proyecto se encuentra ubicado en los departamentos de Magdalena y Cesar, municipios de Plato, Nueva Granada, Ariguaní, Bosconia, Valledupar, La Paz y Agustín Codazzi.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Se realizó una caracterización del medio biótico en el área de influencia del proyecto, teniendo en cuenta los términos de referencia para la elaboración del Estudio de Impacto Ambiental en proyectos de conducción de fluidos por ductos en el sector de hidrocarburos HI-TER 1-05 (MAVDT, 2006) y la Metodología general para la elaboración y presentación de Estudios Ambientales (ANLA, 2018), enfocado en un diagnóstico de cada uno de los componentes de los ecosistemas acuáticos.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T03:51:43Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/scom9z">Parex Resources (Colombia) AG Sucursal, Atención Social Integral ASI S.A.S. (2023). Monitoreo hidrobiológico asociado al Estudio de Impacto Ambiental (EIA) para la construcción y operación de la línea de flujo Belleza - Casacará. Version 2.1. Parex Resources Colombia - AG Sucursal. Sampling event dataset https://doi.org/10.15472/scom9z accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation identifier="https://www.andi.com.co/Uploads/Metodolog%C3%ADa%20Estudios%20Ambientales%202018.pdf">Autoridad Nacional de Licencias Ambientales - ANLA (2018) Metodología general para la elaboración y presentación de Estudios Ambientales</citation>
+                <citation>IDEAM, et. al. Ecosistemas continentales, costeros y marinos de Colombia. Bogotá, D.C: Instituto de Hidrología, Meteorología y Estudios Ambientales, Instituto Geográfico Agustín Codazzi, Instituto de Investigación de Recursos Biológicos Alexander von Humboldt, Instituto de Investigaciones Ambientales del Pacífico Jhon von Neumann, Instituto de Investigaciones Marinas y Costeras José Benito Vives De Andréis e Instituto Amazónico de Investigaciones Científicas Sinchi, 2007. 276 p. + 37 hojas cartográficas.</citation>
+                <citation identifier="https://www.anla.gov.co/documentos/normativa/terminos_referencia/Res1275-30-06-06.pdf">Ministerio de Ambiente, Vivienda y Desarrollo Territorial (2006) términos de referencia para la elaboración del Estudio de Impacto Ambiental en proyectos de conducción de fluidos por ductos en el sector de hidrocarburos HI-TER 1-05</citation>
+                </bibliography>
+                <resourceLogoUrl>https://raw.githubusercontent.com/SIB-Colombia/logos/main/socio-SiB-parex.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

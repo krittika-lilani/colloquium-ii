@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="08052899-d409-4b08-8a98-bcee2c350494"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/9n63xc</alternateIdentifier>
+        <alternateIdentifier>https://kbif.naris.go.kr/ipt/resource?r=2007-2022_nibr_simpl_vp</alternateIdentifier>
+        <title>2007-2022_nibr_simpl_vp</title>
+        <creator>
+            <individualName>
+                <surName>Info</surName>
+            </individualName>
+            <organizationName>Info</organizationName>
+            <address>
+                <city>Incheon</city>
+                <postalCode>22689</postalCode>
+                <country>KOREA_SOUTH</country>
+            </address>
+            <onlineUrl>http://nibr.go.kr</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>KyungMin</givenName>
+                <surName>Park</surName>
+            </individualName>
+            <address>
+                <city>Incheon</city>
+                <postalCode>22689</postalCode>
+            </address>
+            <electronicMailAddress>kmpark315@korea.kr</electronicMailAddress>
+            <onlineUrl>http://nibr.go.kr</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>KyungMin</givenName>
+                <surName>Park</surName>
+            </individualName>
+            <electronicMailAddress>kmpark315@korea.kr</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2023-07-27
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            2007-2022_nibr_simpl_vp Data
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://orphans.gbif.org/KR/08052899-d409-4b08-8a98-bcee2c350494.37.zip</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>NIBR 2007-2022_nibr_simpl_vp Collection List</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <surName>Info</surName>
+            </individualName>
+            <organizationName>Info</organizationName>
+            <address>
+                <city>Incheon</city>
+                <postalCode>22689</postalCode>
+                <country>KOREA_SOUTH</country>
+            </address>
+            <onlineUrl>http://nibr.go.kr</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:21Z</dateStamp>
+                <citation>Info, Park K (2023). 2007-2022_nibr_simpl_vp. National Institute of Biological Resources. Occurrence dataset https://doi.org/10.15468/9n63xc accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

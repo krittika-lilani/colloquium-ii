@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="98407d8d-ff58-4298-90f1-0d59f3421df2"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/gfwydn</alternateIdentifier>
+        <title>Asociación Jardín Botánico La Laguna - Herbarium LAGU</title>
+        <creator>
+            <organizationName>Herbarium LAGU</organizationName>
+        </creator>
+        <metadataProvider>
+            <organizationName>n/a</organizationName>
+            <address>
+                <deliveryPoint>Antiguo Cuscatlán, La Libterad, El Salvador</deliveryPoint>
+            </address>
+            <phone>+503 (2243) 2013, (2243) 2012</phone>
+            <electronicMailAddress>jardinbotanico@jardinbotanico.org.sv</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2026-01-01
+        </pubDate>
+        <language>en</language>
+        <abstract>
+            <para>This dataset contains the complete holdings of the herbarium of the Acociación Jardín Botánico La Laguna (LAGU)</para>
+        </abstract>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://access.jacq.org/biocase/downloads/gbif_lagu/Asociacion%20Jardin%20Botanico%20La%20Laguna%20-%20Herbarium%20LAGU.DwCA.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <surName>n/a</surName>
+            </individualName>
+            <address>
+                <deliveryPoint>Antiguo Cuscatlán, La Libterad, El Salvador</deliveryPoint>
+            </address>
+            <phone>+503 (2243) 2013, (2243) 2012</phone>
+            <electronicMailAddress>jardinbotanico@jardinbotanico.org.sv</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:51Z</dateStamp>
+                <citation>Botanic Garden and Botanical Museum Berlin (2026). Asociación Jardín Botánico La Laguna - Herbarium LAGU. Occurrence dataset https://doi.org/10.15468/gfwydn accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

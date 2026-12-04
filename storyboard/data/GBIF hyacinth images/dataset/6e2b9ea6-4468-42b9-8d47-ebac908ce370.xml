@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="6e2b9ea6-4468-42b9-8d47-ebac908ce370"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/4eusqq</alternateIdentifier>
+        <alternateIdentifier>https://ipt.ibbr.cnr.it/ipt/resource?r=fi-gen</alternateIdentifier>
+        <shortName>FI-GEN</shortName>
+        <title>Erbario generale del Museo di Storia naturale di Firenze | General Herbarium of the Natural History Museum of Florence</title>
+        <creator>
+            <individualName>
+                <givenName>Lorenzo</givenName>
+                <surName>Cecchi</surName>
+            </individualName>
+            <organizationName>Università degli Studi di Firenze, Sistema museale di Ateneo, Museo di Storia naturale, Collezioni di Botanica Filippo Parlatore</organizationName>
+            <address>
+                <city>Firenze</city>
+                <postalCode>IT-50121</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>l.cecchi@unifi.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-9706-0947</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Matteo</givenName>
+                <surName>Conti</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0009-0003-4917-2639</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Luca</givenName>
+                <surName>Di Nuzzo</surName>
+            </individualName>
+            <organizationName>Università degli Studi di Firenze, Sistema museale di Ateneo, Museo di Storia naturale, Collezioni di Botanica Filippo Parlatore</organizationName>
+            <address>
+                <city>Firenze</city>
+                <postalCode>IT-50121</postalCode>
+                <country>ITALY</country>
+            </address>
+            <userId directory="https://orcid.org/">0000-0002-5558-9401</userId>
+        </creator>
+        <associatedParty>
+            <organizationName>Università degli Studi di Padova</organizationName>
+            <address>
+                <city>Padova</city>
+                <administrativeArea>Veneto</administrativeArea>
+                <postalCode>IT-35122</postalCode>
+                <country>ITALY</country>
+            </address>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Università degli Studi di Firenze</organizationName>
+            <address>
+                <city>Firenze</city>
+                <administrativeArea>Tuscany</administrativeArea>
+                <postalCode>IT-50121</postalCode>
+                <country>ITALY</country>
+            </address>
+            <role>OWNER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>National Biodiversity Future Center</organizationName>
+            <address>
+                <city>Palermo</city>
+                <administrativeArea>Sicily</administrativeArea>
+                <postalCode>IT-90133</postalCode>
+                <country>ITALY</country>
+            </address>
+            <role>OWNER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Picturae</organizationName>
+            <address>
+                <city>Heerhugowaard</city>
+                <administrativeArea>Noord-Holland</administrativeArea>
+                <postalCode>1703 DH</postalCode>
+                <country>NETHERLANDS</country>
+            </address>
+            <role>PROCESSOR</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Alembo NV</organizationName>
+            <address>
+                <city>Paramaribo</city>
+                <administrativeArea>Paramaribo</administrativeArea>
+                <country>SURINAME</country>
+            </address>
+            <role>PROCESSOR</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-30
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            The General Herbarium, until 2024 indicated as Italian Central Herbarium (Herbarium Centrale Italicum, HCI) is the largest Italian herbarium, and among the most important in Europe and in the world in terms of size and historical value. It was founded by the Sicilian naturalist and botanist Filippo Parlatore (1816-1877), who was called to its direction in 1842 by the Grand Duke of Tuscany Leopold II of Lorraine, and has been organised and grown since then, steadily, as a single-series, ‘open’ herbarium. The collection has been traditionally divided between seeded plants (‘phanerogams’: angiosperms and gymnosperms) and other organisms without flowers and seeds (‘cryptogams’: pteridophytes, bryophytes, algae, fungi, lichens etc.), with two additional open collections devoted to galls and teratological specimens. Over 4,000 collectors have been censed till now, who contributed to its growth. Just to mention a few of the, the most importat contributions are those by Parlatore himself, Pier Virgilio Arrigoni (1932-2026), Antonio Baldacci (1867-1950), Odoardo Beccari (1843-1920), Augusto Béguinot (1875-1940), Antonio Bertoloni (1775-1869), Angelo Bettini (1883-1951), Antonio Biondi (1848-1929), Antonio de Bivona-Bernardi (1774-1837), Oliviero Boggiani (1859-1933), Pio Bolzon (1867-1940), Camillo Camperio (1846-1911), Teodoro Caruel (1830-1898), Fridiano Cavara (1857-1929), Maria Cengia Sambo (1888-1939), Vincenzo Cesati (1806-1883), Alfred Charles Chabert (1836-1916), Rodolfo Chiosi (1906-1993),  Jacob Corinaldi (1782-1847), Roberto Corti (1909-1986), Bartolomeo Giacomo Rinaldo Corradi (1897-1976), Giotto Dainelli (1877-1968), Giovanni Battista De Toni (1864-1924), Ardito Desio (1897-2001), Ludovico Di Caporiacco (1900-1951), Fernando Fabbri (1929-2007), Erminio Ferrarini (1919-2002), Adriano Fiori (1865-1950), Elisabetta Fiorini Mazzanti (1799-1879), Charles Immanuel Forsyth Major (1843-1923), Israele Achille Italo Forti (1878-1937), Eleonora Francini (1904-1984), Guglielmo Gasparrini (1804-1866), Orazio Gavioli (1871-1944), Patrizio Gennari (1820-1897), Giuseppe Giraldi (1848-1901), Henry Groves (1835-1891), Giovanni Gussone (1787-1866), Rupert Huter (1834-1919), Giorgio Jan (1791-1866), Benedetto Lanza (1924-2016), Émile Levier (1839-1911), Adolfo Lunardi (1878-1956), Carlo de Marchesetti (1850-1926), Ugolino Martelli (1860-1934), Giuseppe Martinoli (1911-1970), Caro Benigno Massalongo (1852-1928), Oreste Mattirolo (1856-1947), Giuseppe Giovanni Antonio Meneghini (1811-1889), Albina Messeri (1904-1972), Francesco Minà Palumbo (1814-1899), Michelangelo Minio (1872-1960), Guido Moggi (1927-2026), Giuseppe Giacinto Moris (1796-1869), Giovanni Negri (1877-1960), Antonio Orsini (1788-1870), Renato Pampanini (1875-1949), Rodolfo Emilio Giuseppe Pichi Sermolli (1912-2005), Porta, Pietro (1832-1923), Giuseppe Raddi (1770-1829), Eugène de Reboul (1781-1851), Vincenzo Ricasoli (1814-1891), Carlo Ricceri (1933-), Gregorio Rigo (1841-1922), Hermann Ross (1862-1942), Pier Andrea Saccardo (1845-1920), Martino Savelli (1894-1918), Benedetto Scortechini (1845-1886), Carlo Siemoni (1805-1878), Cipriano Silvestri (1872-1955), Carlo Pietro Stefano Sommier (1848-1922), Carlo Hermann Steinberg (1923-1981), Enrico Tanfani (1848-1892), Michele Tenore (1780-1861), Nicola Terracciano (1837-1921), Lino Vaccari (1873-1951), Aristocle Vatova (1897-1992), Giovanni Antonio Maria Zanardini (1804-1878), Silvia Zenari (1895-1956), Carl Ludwig Philip Zeyher (1799-1858) and Attilio Zuccagni (1754-1807). Also, a number of important series of duplicates of renowned serial collections had been received/purchased by other sources and botanists from all over the world, e.g., those collected by Pierre Martin Rémi Aucher-Éloy (1792-1838), Karl Gabriel Baenitz (1837-1913), Pierre Edmond Boissier (1810-1885), Alexander Andrejewitsch von Bunge (1803-1890), Christian Frederik Ecklon (1795-1868), Adolph Daniel Edward Elmer (1870-1942), Theodor Heinrich Hermann von Heldreich (1822-1902), Joseph Dalton Hooker (1817-1911), Alfred Huet du Pavillon (1829-1907), Victor Janka von Bulcs (1837-1890), Ferdinand Kaetanovic Karo (1845-1927), Anton Joseph Kerner von Marilaun (1831-1898), George King (1840-1909), Karl Georg Theodor Kotschy (1813-1866), Carl Johann Iwanovich Maximovicz (1827-1891), Jean Pierre François Camille Montagne (1784-1866), Ferdinand Jacob Heinrich von Müller (1825-1896), Theodhoros Georgios Orphanides (1817-1886), Elisée Reverchon (1835-1914), Paul Ernst Emil Sintenis (1847-1907), Thomas Thomson (1817-1878), Richard von Wettstein (1863-1931) and Heinrich Zollinger (1818-1859). Typical specimens (holo-, lecto-, neo-types and other original material) surveyed to date number about 20,000. At the time of the last census (Athenaeum Museum System dashboard compiled as part of the DiSSCo Prepare project in October 2021), in line with previously published assessments, cryptogamic collections were still estimated at approx. 800,000 specimens (sorted according to different classification criteria between the different taxonomic groups): 24,500 fungi (sensu lato), 32,000 lichens, 21,600 algae, 680,000 bryophytes an 65,000 pteridophytes. The phanerogamic collections were still estimated at approx. 3,800,000 specimens (sorted according to three successive classification levels: genera in systematic order according to Thophile Durand&amp;#39; &amp;#34;Index Kewensis Plantarum Phanerogamarum&amp;#34;, 1888; species and other infraspecific taxa in alphabetical order; specimens referring to the same taxon in geographical order): 25,000 gymnosperms and ca. 3,800,000 angiosperms, as well as 1,500 galls double-specimens and 50,000 teratological specimens. Instead following the launch of a large, massive digitisation project in February 2024, financed by the National Biodiversity Future Centre (NBFC) and promoted by the University of Padua, counts calibrated to the actual progression of the work soon revealed that previous estimates were excessive and the actual number of FI-GEN (pending final verification) may not exceed 1,700,000 in total. There are thousands of different sources and collectors represented in the herbarium. In addition to the ordered collections, there is a large storage room, named after Alfred Chabert, which houses both duplicate materials that are being released and materials (thousands of specimens) awaiting musealisation and integration. There is also a small so-called ‘didactic’ herbarium, created towards the end of the 1980s at the suggestion of Prof. Guido Moggi, never conceived as a stable collection really distinct from the central Herbarium, but only as a practical tool for comparison, i.e., as a a sub-collection consisting of a few representative specimens of Italian flora only (it has been never used for the purpose for which it had been set up, despite the possibility of recovering and completing it has been under consideration again since March 2023, with the start of the research projects for the NBFC, which include the massive genotyping of the Italian flora - DNA barcoding - performed by Milano Bicocca University, when the selected, revised specimens took the new role of  molecular vouchers).
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.ibbr.cnr.it/ipt/archive.do?r=fi-gen</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>World.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-177.368563</westBoundingCoordinate>
+                    <eastBoundingCoordinate>179.868312</eastBoundingCoordinate>
+                    <northBoundingCoordinate>81.854509</northBoundingCoordinate>
+                    <southBoundingCoordinate>-76.700038</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <acknowledgements>This dataset was created thanks to the National Recovery and Resilience Plan of Italian Ministry of University and Research funded by EU – Next Generation EU Mission 4 “Education and Research” – Component 2: “From research to business” – Investment 1.4 (NBFC, National Biodiversity Future Center). This collection was imaged within a massive herbaria digitization project led by the University of Padua (leader of NBFC Spoke 7 "Outreach"), and held by Picturae (Amsterdam, NL), between February 2024 and December 2025, while its first databasing was achieved with the support of Alembo (Paramaribo, SR). The Picturae imaging equipment was settled and hosted in the Italian Central Herbarium, which is part of the Florence University Museal System (SMA). The final outcome is the result of a collective effort; as a consequence, the authors of this dataset aknowledge it is just the final stage of a long walk and wish to express their deep gratitude to all those who, in various capacities, have contributed to such final achievement. First of all, we wish to thank the two project scientific responsible, Elena Canadelli in Padua and Alessio Papini in Florence who, together with the technical reponsible - Lorenzo Cecchi - followed each project phase since 2023, ensuring its execution and contributing to solve unforeseen events. Special thanks are due to the Florence (FI) herbarium staff (Stefano Di Natale, Anna Donatelli, Lorenzo Lastrucci and Chiara Nepi) for their unmissable assistance, to Stefano Martellos (University of Trieste) for his consistent support and advise, to Victor Shields and Julia Szalewicz, the two irrepleaceable Picturae project managers, to Alessio Galletti, responsible for herbarium logistics, and to the whole Picturae staff in Florence, i.e., the people who carefully handled the herbarium specimens and got their imaging at the conveyor belts: Stefania Bigi, Giulia Cavezza, Martina Coppi, Simona De Francisci, Giulia De Robertis, Andra Ioana Dumitru, Annalisa Ferro, Livia Garomersini, Tania Gianoncelli, Giulia Grassini, Leila Harkat, Martina Marcucci, Genni Serena Olivieri, Enrico Pecchioli, Valentina Rappazzo, Francesca Ravello, Daniele Romeo, Monia Ruccione, Eliana Santella, Federica Scali, Matteo Scarpelli and Elena Succi. Many other people participated to specific stages of the project, including its drafting and design, the execution of the work, the finalization of the results. From the University of Padua: Daniela Mapelli, rector; Dietelmo Pievani and Luigi Bubacco, spoke 7 managers; Nicola De Conti, Mirco Maccarone, managers in charge of different strategic units; Simone Canesso, project administrative responsible; Roberto Galati, Sara Gei, Fabiola Macarone, Elisabetta Maritan, Chiara Passarelli and Maria Laura Pintonello, members of administrative staff; Francesco Dal Grande and Gabriele Sales, in charge of data cleaning and management; Chiara Anzolini, Tiziana Beltrame, Fabio De Pascale, Mariella Berica Rasotto and Luca Tonetti, in charge of communication actions. From the University of Florence: Alessandra Petrucci, rector; Stefano Cannicci, NBFC local responsible; Carmen Carrera, Vincenzo De Marco, Francesca Farnararo, Gabriele Gentilini and Luca Pettini, managers in charge of different strategic units; Valentina Orvieto, advisor at the legal affairs office; Marco Benvenuti and David Caramelli, presidents of SMA; Lucilla Conigliello, SMA technical director; Stefano Dominici, "La Pira" headquarter responsible. From the University of Bologna: Matteo Conti, in charge of final data cleaning and datasets assemblage. From the NBFC: Luigi Fiorentino, president; Riccardo Coratella, general manager; Massimo Labra, chief scientist; Giuseppe Antonio Domenico Brundu, Antonio Costantini, Jessica Frigerio, Andrea Galimberti, Giuseppe Melfi, Simone Mereu, Gabriella Scipione, Isabella Seggio, Donatella Spano and Pietro Zannini, members of the composite "valorization team". From Picturae: Ingrid Bader and Kristina Leipold, CEOs; Martijn Roelofs and Sebastiaan Bouten, sales office; Jan Arie Karels, chief technology officer; Lars Veling, head of operations. From Alembo: Mellery Tomoredjo and Kevin Hunklar, main point of contacts; Jair Asmoredjo, Rick Guijken, Yaira Jon, Marc Kenkel, Chelshea Mahes-Waidi, Akash Mathoera, Sharon Rakijo and Frank Veldhuizen, managers; all the transcribers in Paramaribo. From the Pastor company, in charge of logistics: Mauro, Riccardo and Diego Aggio. From the Adecco company, in charge of personnel recruitment: Elena Cova and Cosimo Lucio Perrotta.</acknowledgements>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Lorenzo</givenName>
+                <surName>Cecchi</surName>
+            </individualName>
+            <organizationName>Università degli Studi di Firenze, Sistema museale di Ateneo, Museo di Storia naturale, Collezioni di Botanica Filippo Parlatore</organizationName>
+            <address>
+                <city>Firenze</city>
+                <postalCode>IT-50121</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>l.cecchi@unifi.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-9706-0947</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Luca</givenName>
+                <surName>Di Nuzzo</surName>
+            </individualName>
+            <organizationName>Università degli Studi di Firenze, Sistema museale di Ateneo, Museo di Storia naturale, Collezioni di Botanica Filippo Parlatore</organizationName>
+            <address>
+                <city>Firenze</city>
+                <postalCode>IT-50121</postalCode>
+                <country>ITALY</country>
+            </address>
+            <userId directory="https://orcid.org/">0000-0002-5558-9401</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Usual herbarium specimen preparation: collecting, drying, labelling, storing. | Digitization: QRcode-labelling of cubbies, folders and sheets, and imaging (Picturae); remote transcription (Alembo); transcription files merging, DarwinCore alignment, data cleaning (by the &quot;resource creators&quot; of the present dataset).</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Procariotes, protozoans, fungi, algae and plants from the World.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Herbarium specimens had been prepared through usual gathering, fixing and storing practices, within an unquantifiable number of collecting and research activities, either organised and managed by the owner institution/person or by a donor involved in later material exchanges. Mass digitization was performed thanks to a workflow set by Picturae and adapted within the NBFC project, in order to achieve both high-resolution imaging and databasing (label transcription) at MIDS2 level; the basic Darwin Core filled at the first version of present dataset, thanks to the transcription effort performed by Alembo, were those related to collection (verbatimLocality, recordedBy, eventDate) and first identification (verbatimIdentification, identifiedBy, dateIdentified) events, as retrieved from specimens labels, plus - when available - the scientific name and higer geography retrieved from the first-level organisational unit (folders) labels. Pre-existing unique identifiers (either barcodes or QRcodes) have been also transcribed to allow future allignment of new data with those already recorded. Further information, including corrections and integrations to the first version of this dataset, has been and will be object of forthcoming, new versions.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project id="CUP D43C22001280006 | CN_00000033 | C.F. 07058500823">
+                <title>NBFC - National Biodiversity Future Center</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Elena</givenName>
+                    <surName>Canadelli</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-3287-9115</userId>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Lorenzo</givenName>
+                    <surName>Cecchi</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-9706-0947</userId>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Stefano</givenName>
+                    <surName>Martellos</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-5201-8948</userId>
+                    <role>REVIEWER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Alessio</givenName>
+                    <surName>Papini</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-7904-0336</userId>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Victor</givenName>
+                    <surName>Shield</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para>The National Biodiversity Future Center (NBFC) is the first National Research and Innovation Center dedicated to biodiversity, funded by the MUR through European Union funds - NextGenerationEU. It is a coordinating structure that unites and enhances research efforts, while simultaneously making knowledge and technologies accessible to diverse actors working on theterritory. There are more than 2,000 researchers from research centers, universities and companies working within the center implementing basic, applied and innovation research actions dedicated to Mediterranean biodiversity to generate value for the country. The objective of this project is to identify suitable strategies for monitoring, conserving, restoring and valorising the biodiversity of species and habitats in different Italian regions. The Center provides scientific knowledge and technological innovation that make it possible to face biodiversity loss, support ecosystem resilience, monitor endangered species, and restore disturbed biological communities, contributing to the goal of protecting 30% of Italy&apos;s territory by 2030, as required by the European Union. The NBFC also has the important function of training young researchers and qualified workers l and transferring to the territory the knowledge and skills needed to protect the natural heritage, as enshrined in Article 9 of the Constitution, and generate socio-economic value. Through participatory research actions, shared planning and citizen science activities, the NBFC contributes to generate the culture of nature, bringing the knowledge of biodiversity to different contexts starting from school of different levels, raising public awareness and supporting policy makers in land planning and management.</para>
+                </abstract>
+                <funding>
+                    <para>EU – Next Generation EU PNRR - Next Generation EU Mission 4 “Education and Research” – Component 2: “From research to business” – Investment 1.4.</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T03:52:16Z</dateStamp>
+                <citation>Cecchi L, Conti M, Di Nuzzo L (2026). Erbario generale del Museo di Storia naturale di Firenze | General Herbarium of the Natural History Museum of Florence. Università degli Studi di Firenze, Sistema Museale di Ateneo. Occurrence dataset https://doi.org/10.15468/4eusqq accessed via GBIF.org on 2026-12-02.</citation>
+                <collection>
+                    <parentCollectionIdentifier>https://registry.gbif.org/collection/19961847-31f6-4abb-9b92-18a391ba9b0d</parentCollectionIdentifier>
+                    <collectionIdentifier>https://registry.gbif.org/collection/c558350a-e9e3-4861-809d-6dd30f970a98</collectionIdentifier>
+                    <collectionName>Erbario generale del Museo di Storia naturale di Firenze | General Herbarium of the Natural History Museum of Florence</collectionName>
+                </collection>
+                <specimenPreservationMethod>MICROSCOPIC_PREPARATION</specimenPreservationMethod>
+                <livingTimePeriod>1766/</livingTimePeriod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

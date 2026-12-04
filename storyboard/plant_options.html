@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plant Options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #07110c; --ink: #e6e1ee; --dim: #8f9a93; }
+  html, body { margin: 0; height: 100%; background: var(--bg); overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; cursor: grab; }
+  canvas.dragging { cursor: grabbing; }
+  .ui { position: fixed; left: 24px; top: 20px; font: 300 11px/1.7 'IBM Plex Mono', monospace; color: var(--dim); }
+  .ui button { font: inherit; color: var(--dim); background: none; border: 1px solid rgba(230,225,238,0.25);
+               border-radius: 999px; padding: 4px 12px; margin: 0 6px 8px 0; cursor: pointer; }
+  .ui button.on { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  #what { max-width: 420px; }
+  .legend { position: fixed; left: 24px; bottom: 20px; font: 300 11px/1.9 'IBM Plex Mono', monospace; color: var(--dim); }
+  .legend i { display: inline-block; width: 9px; height: 9px; margin-right: 8px; vertical-align: -1px; }
+  #tip { position: fixed; pointer-events: none; max-width: 300px; padding: 8px 10px; background: rgba(7,17,12,0.92);
+         border: 1px solid rgba(230,225,238,0.25); font: 300 11px/1.6 'IBM Plex Mono', monospace; color: var(--ink); display: none; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="ui">
+  <button data-m="1" class="on">1 · points of light</button><button data-m="2">2 · stories by flower</button><button data-m="3">3 · pixel grid</button>
+  <div id="what"></div>
+</div>
+<div class="legend" id="legend"></div>
+<div id="tip"></div>
+
+<!-- The whole plant as points (data/make_flower3d.py) and the data -->
+<script src="data/flower3d.js"></script>
+<script src="data/map2_cells.js"></script>
+<script src="data/history_records.js"></script>
+<script src="data/statements.js"></script>
+<script>
+/* =====================================================================
+   THREE WAYS TO PUT THE DATA ON THE WHOLE PLANT (a test page)
+   1 · points of light   the data is mixed over all 16 flowers; colour tells
+                          the datasets apart
+   2 · stories by flower each group of flowers holds one story, from the
+                          bottom of the spike to the top: history (the past),
+                          then the map, then the quotes (the present); the
+                          top flowers and the bud stay empty = future stories
+   3 · pixel grid        the plant seen through a fixed grid of squares (like
+                          the Cavalry recording); a data square shows where its
+                          spot faces us and sinks into a dot when it turns away
+   Keys 1 / 2 / 3 switch too. Drag to turn the plant. Hover data to read it.
+   ===================================================================== */
+const M = window.FLOWER3D;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const tip = document.getElementById('tip');
+
+// ---- The plant's points --------------------------------------------------
+const BASE = { tepal: [201, 178, 238], pollen: [236, 226, 250], bud: [190, 214, 160], plant: [120, 180, 95] };
+const pts = [];
+M.flowers.forEach((f, fi) => f.tepals.forEach(tp => tp.forEach(p => pts.push({ p, kind: 'tepal', flower: fi }))));
+M.pollen.forEach(p => pts.push({ p, kind: 'pollen' }));
+M.bud.forEach(p => pts.push({ p, kind: 'bud' }));
+M.plant.forEach(p => pts.push({ p, kind: 'plant' }));
+const flowerPts = pts.filter(d => d.kind !== 'plant');
+const mid = [0, 1, 2].map(i => flowerPts.reduce((s, d) => s + d.p[i], 0) / flowerPts.length);
+const span = Math.max(...pts.map(d => Math.hypot(d.p[0] - mid[0], d.p[1] - mid[1], d.p[2] - mid[2])));
+
+// ---- The data and its colours (the same as the storyboard) ------------------
+function hexToRgb(h) { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; }
+function rampColor(stops, t) {
+  t = Math.min(1, Math.max(0, t));
+  const f = t * (stops.length - 1), i = Math.min(stops.length - 2, Math.floor(f));
+  const a = hexToRgb(stops[i]), b = hexToRgb(stops[i + 1]), k = f - i;
+  return [0, 1, 2].map(j => Math.round(a[j] + (b[j] - a[j]) * k));
+}
+const CELLS = window.MAP2_DATA.cells;
+const RES_LIMIT = Math.max(...CELLS.map(c => Math.abs(c.residual)));
+const MAP2_STOPS = ['#241733', '#955294', '#e4b8c9', '#de9f52', '#e9c456'];
+const REGIONS = Object.fromEntries((window.HISTORY_REGIONS || []).map(g => [g.id, g]));
+const BROUGHT = { British: '#e0876a', French: '#8fa7d6', Belgian: '#9cc49a', American: '#e3c169', unknown: '#b9b2c2' };
+const SPEAKER = { 'Scientist': '#22d3ee', 'International body': '#ffffff', 'Science communicator': '#c6f432', 'Journalist': '#ffe14d',
+  'Industry': '#ff8a00', 'Fisher': '#3b82f6', 'Community / craft': '#ff4fa3', 'Government': '#9aa39e', 'NGO': '#9aa39e', 'Other': '#9aa39e' };
+const items = {
+  history: [...HISTORY_RECORDS].sort((a, b) => a.sortYear - b.sortYear)
+    .map(r => ({ kind: 'history', rgb: hexToRgb(BROUGHT[(REGIONS[r.region] || {}).brought] || '#b9b2c2'), r })),
+  cell: [...CELLS].sort((a, b) => a.residual - b.residual)
+    .map(c => ({ kind: 'cell', rgb: rampColor(MAP2_STOPS, 0.5 + c.residual / (2 * RES_LIMIT)), c })),
+  quote: STATEMENTS.statements.map(s => ({ kind: 'quote', rgb: hexToRgb(SPEAKER[s.speaker] || '#999999'), s }))
+};
+const ALL = [...items.history, ...items.cell, ...items.quote];
+
+// Picks n points evenly from a list, after a fixed shuffle (golden ratio), so they spread out
+function spread(list, n) {
+  const order = list.map((d, i) => [(i * 0.6180339887) % 1, d]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+  return Array.from({ length: n }, (_, i) => order[Math.floor((i + 0.5) * order.length / n)]);
+}
+const tepalPts = pts.filter(d => d.kind === 'tepal');
+
+// Option 1 (and 3): all the data mixed over all the flowers
+const PLACE1 = new Map();
+spread(tepalPts, ALL.length).forEach((d, i) => PLACE1.set(ALL[i], d.p));
+
+// Option 2: flowers from the bottom of the spike (0) to the top (15) hold the stories in order
+const STORY_FLOWERS = { history: [0, 1, 2], cell: [3, 4, 5, 6, 7, 8, 9, 10], quote: [11, 12] };   // 13–15 + bud = future
+const PLACE2 = new Map();
+for (const [kind, fl] of Object.entries(STORY_FLOWERS)) {
+  const pool = tepalPts.filter(d => fl.includes(d.flower));
+  spread(pool, items[kind].length).forEach((d, i) => PLACE2.set(items[kind][i], d.p));
+}
+// where to write each story's name (the middle of its flowers)
+const storyCentre = kind => {
+  const c = STORY_FLOWERS[kind].map(i => M.flowers[i].center);
+  return [0, 1, 2].map(k => c.reduce((s, p) => s + p[k], 0) / c.length);
+};
+
+// ---- Camera ------------------------------------------------------------------
+let yaw = 0.6, pitch = 0.12, zoom = 1.25, dpr = 1, mode = 1;
+function resize() { dpr = window.devicePixelRatio || 1; canvas.width = innerWidth * dpr; canvas.height = innerHeight * dpr; }
+resize();
+addEventListener('resize', resize);
+let cyw, syw, cpt, spt, scale, cx0, cy0;
+function camera() {
+  cyw = Math.cos(yaw); syw = Math.sin(yaw); cpt = Math.cos(pitch); spt = Math.sin(pitch);
+  scale = Math.min(canvas.width, canvas.height) * 0.42 / span * zoom;
+  cx0 = canvas.width / 2; cy0 = canvas.height / 2;
+}
+function project(p) {                         // → [screen x, screen y, depth (+ = toward us), size factor]
+  const x = p[0] - mid[0], y = p[1] - mid[1], z = p[2] - mid[2];
+  const x1 = x * cyw + z * syw, z1 = -x * syw + z * cyw;
+  const y2 = y * cpt - z1 * spt, z2 = y * spt + z1 * cpt;
+  const persp = 3 / (3 + z2 / span * 1.2);
+  return [cx0 + x1 * scale * persp, cy0 - y2 * scale * persp, -z2, persp];
+}
+
+// ---- Drawing -----------------------------------------------------------------
+let shown = [];          // data on screen this frame, for hovering: [x, y, item]
+function drawPlant(dim = 1) {
+  for (const d of pts) {
+    const [x, y, z, persp] = project(d.p);
+    const depth = 0.35 + 0.65 * (z / span + 1) / 2;          // far side dimmer
+    const [r, g, b] = BASE[d.kind];
+    ctx.globalAlpha = depth * (d.kind === 'plant' ? 0.55 : 0.9) * dim;
+    ctx.fillStyle = `rgb(${r},${g},${b})`;
+    const s = (d.kind === 'plant' ? 1.1 : 1.3) * dpr * persp;
+    ctx.fillRect(x - s / 2, y - s / 2, s, s);
+  }
+}
+function drawData(place) {
+  shown = [];
+  for (const [it, p] of place) {
+    const [x, y, z, persp] = project(p);
+    const depth = 0.45 + 0.55 * (z / span + 1) / 2;
+    const r = 2.0 * dpr * persp;
+    ctx.globalAlpha = depth * 0.14;                           // a soft halo
+    ctx.fillStyle = `rgb(${it.rgb})`;
+    ctx.beginPath(); ctx.arc(x, y, r * 2, 0, Math.PI * 2); ctx.fill();
+    ctx.globalAlpha = Math.min(1, depth * 1.2);
+    ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+    shown.push([x, y, it]);
+  }
+}
+function label(text, p, dx = 0) {
+  const [x, y] = project(p);
+  ctx.globalAlpha = 0.85;
+  ctx.fillStyle = '#e6e1ee';
+  ctx.font = `300 ${11 * dpr}px "IBM Plex Mono", monospace`;
+  ctx.fillText(text, x + dx * dpr, y);
+}
+
+// Option 3: the pixel grid
+const CELL = 10;
+function drawGrid() {
+  const C = CELL * dpr, gw = Math.ceil(canvas.width / C), gh = Math.ceil(canvas.height / C);
+  const count = new Float32Array(gw * gh), front = new Float32Array(gw * gh).fill(-1e9);
+  const col = new Float32Array(gw * gh * 3);
+  for (const d of pts) {
+    const [x, y, z] = project(d.p);
+    const gx = Math.floor(x / C), gy = Math.floor(y / C);
+    if (gx < 0 || gy < 0 || gx >= gw || gy >= gh) continue;
+    const q = gy * gw + gx, w = d.kind === 'plant' ? 0.6 : 1;
+    count[q] += w;
+    front[q] = Math.max(front[q], z);
+    const c = BASE[d.kind];
+    col[q * 3] += c[0] * w; col[q * 3 + 1] += c[1] * w; col[q * 3 + 2] += c[2] * w;
+  }
+  let sum = 0, n = 0;
+  for (const c of count) if (c > 0) { sum += c; n++; }
+  const avg = n ? sum / n : 1;
+  for (let gy = 0; gy < gh; gy++) for (let gx = 0; gx < gw; gx++) {
+    const q = gy * gw + gx, c = count[q], x = gx * C, y = gy * C;
+    if (c === 0) {                                            // background: tiny dots near the plant
+      let close = false;
+      for (let dy = -2; dy <= 2 && !close; dy++) for (let dx = -2; dx <= 2; dx++) {
+        const nx = gx + dx, ny = gy + dy;
+        if (nx >= 0 && ny >= 0 && nx < gw && ny < gh && count[ny * gw + nx] > 0) { close = true; break; }
+      }
+      if (close) { ctx.globalAlpha = 0.3; ctx.fillStyle = '#96a09b'; ctx.fillRect(x + C / 2 - dpr, y + C / 2 - dpr, 2 * dpr, 2 * dpr); }
+      continue;
+    }
+    const dens = c / avg;
+    ctx.fillStyle = ctx.strokeStyle = `rgb(${col[q * 3] / c | 0},${col[q * 3 + 1] / c | 0},${col[q * 3 + 2] / c | 0})`;
+    ctx.globalAlpha = 1;
+    if (dens > 1.1) ctx.fillRect(x, y, C + 0.5, C + 0.5);                          // dense: solid, merging
+    else if (dens > 0.5) ctx.fillRect(x + 1.5 * dpr, y + 1.5 * dpr, C - 3 * dpr, C - 3 * dpr);   // medium
+    else if (dens > 0.2) { ctx.lineWidth = dpr; ctx.strokeRect(x + 2 * dpr, y + 2 * dpr, C - 4 * dpr, C - 4 * dpr); }  // thin: outline
+    else { const s = C * 0.35; ctx.fillRect(x + (C - s) / 2, y + (C - s) / 2, s, s); }  // the edge dissolves
+  }
+  // the data: a coloured square where its spot is in front, a small dot where it is hidden
+  shown = [];
+  for (const [it, p] of PLACE1) {
+    const [x, y, z] = project(p);
+    const gx = Math.floor(x / C), gy = Math.floor(y / C);
+    if (gx < 0 || gy < 0 || gx >= gw || gy >= gh) continue;
+    const q = gy * gw + gx;
+    ctx.fillStyle = `rgb(${it.rgb})`;
+    if (z >= front[q] - span * 0.04) {
+      ctx.globalAlpha = 1;
+      ctx.fillRect(gx * C + dpr, gy * C + dpr, C - 2 * dpr, C - 2 * dpr);
+      shown.push([gx * C + C / 2, gy * C + C / 2, it]);
+    } else {
+      ctx.globalAlpha = 0.6;
+      ctx.fillRect(gx * C + C / 2 - 1.5 * dpr, gy * C + C / 2 - 1.5 * dpr, 3 * dpr, 3 * dpr);
+    }
+  }
+}
+
+function frame() {
+  camera();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.globalAlpha = 1;
+  ctx.fillStyle = '#07110c';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  if (mode === 1) { drawPlant(); drawData(PLACE1); }
+  if (mode === 2) {
+    drawPlant();
+    drawData(PLACE2);
+    label('history?', storyCentre('history'), 40);
+    label('data?', storyCentre('cell'), 40);
+    label('invasion?', storyCentre('quote'), 40);
+    label('future', M.flowers[14].center, 40);
+  }
+  if (mode === 3) drawGrid();
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+// ---- Buttons, text, legend --------------------------------------------------------
+const WHAT = {
+  1: 'The data is mixed over all 16 flowers. Colour tells the datasets apart.',
+  2: 'Each group of flowers holds one story, bottom to top: history (the past), the map, the quotes (the present). The top flowers and the bud stay empty: future stories.',
+  3: 'The plant through a fixed grid of squares. A data square shows where its spot faces us and sinks into a dot when it turns away.'
+};
+function legend() {
+  document.getElementById('legend').innerHTML =
+    `<div><i style="background:#e0876a"></i>history? · 46 records</div>
+     <div><i style="background:#de9f52"></i>data? · 320 map cells</div>
+     <div><i style="background:#ffe14d"></i>invasive? · 21 quotes</div>
+     <div style="margin-top:6px">drag · turn &nbsp;·&nbsp; scroll · zoom &nbsp;·&nbsp; hover · read</div>`;
+}
+function setMode(m) {
+  mode = m;
+  document.querySelectorAll('.ui button').forEach(b => b.classList.toggle('on', +b.dataset.m === m));
+  document.getElementById('what').textContent = WHAT[m];
+}
+document.querySelectorAll('.ui button').forEach(b => b.addEventListener('click', () => setMode(+b.dataset.m)));
+addEventListener('keydown', e => { if ('123'.includes(e.key)) setMode(+e.key); });
+setMode(1); legend();
+
+// ---- Mouse: drag to turn, scroll to zoom, hover to read ------------------------------
+function describe(it) {
+  if (it.kind === 'cell') return `map cell · ${it.c.lat}°, ${it.c.lon}°<br>${it.c.species} invasive species recorded, ${it.c.expected} expected<br>residual ${it.c.residual > 0 ? '+' : ''}${it.c.residual}`;
+  if (it.kind === 'history') return `${it.r.year} · ${it.r.place}<br>${it.r.what}<br><span style="color:#8f9a93">${it.r.source}</span>`;
+  const q = it.s.quote.length > 160 ? it.s.quote.slice(0, 160) + '…' : it.s.quote;
+  return `${it.s.speaker} · ${it.s.year || ''}<br>“${q}”`;
+}
+let drag = null;
+canvas.addEventListener('pointerdown', e => {
+  drag = { x: e.clientX, y: e.clientY, yaw, pitch };
+  canvas.setPointerCapture(e.pointerId); canvas.classList.add('dragging');
+});
+canvas.addEventListener('pointermove', e => {
+  if (drag) {
+    yaw = drag.yaw + (e.clientX - drag.x) * 0.008;
+    pitch = Math.max(-1.4, Math.min(1.4, drag.pitch + (e.clientY - drag.y) * 0.008));
+    tip.style.display = 'none';
+    return;
+  }
+  const mx = e.clientX * dpr, my = e.clientY * dpr;
+  let best = null, bd = 8 * dpr;
+  for (const [x, y, it] of shown) { const d = Math.hypot(x - mx, y - my); if (d < bd) { bd = d; best = it; } }
+  if (best) {
+    tip.innerHTML = describe(best);
+    tip.style.display = 'block';
+    tip.style.left = Math.min(e.clientX + 14, innerWidth - 320) + 'px';
+    tip.style.top = (e.clientY + 14) + 'px';
+  } else tip.style.display = 'none';
+});
+canvas.addEventListener('pointerup', () => { drag = null; canvas.classList.remove('dragging'); });
+canvas.addEventListener('wheel', e => {
+  e.preventDefault();
+  zoom = Math.max(0.4, Math.min(8, zoom * Math.exp(-e.deltaY * 0.0015)));
+}, { passive: false });
+</script>
+</body>
+</html>

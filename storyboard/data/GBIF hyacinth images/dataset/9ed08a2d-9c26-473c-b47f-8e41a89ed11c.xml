@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="9ed08a2d-9c26-473c-b47f-8e41a89ed11c"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/rux1ow</alternateIdentifier>
+        <alternateIdentifier>9ed08a2d-9c26-473c-b47f-8e41a89ed11c</alternateIdentifier>
+        <alternateIdentifier>https://ipt.sprep.org/resource?r=vu_invasive_species_slyverio_bule</alternateIdentifier>
+        <title>Invasive Species in Vanuatu</title>
+        <creator>
+            <individualName>
+                <givenName>Mimosa</givenName>
+                <surName>Bethel</surName>
+            </individualName>
+            <organizationName>Vanuatu Department of Environmental Protection and Conservation</organizationName>
+            <positionName>Biosafety and Invasive species officer</positionName>
+            <address>
+                <city>Port Vila</city>
+                <country>VANUATU</country>
+            </address>
+            <phone>(+678) 7763385</phone>
+            <electronicMailAddress>mbethel@vanuatu.gov.vu</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Silverio</givenName>
+                <surName>Bule</surName>
+            </individualName>
+            <organizationName>Biosecurity Vanuatu</organizationName>
+            <positionName>unknown</positionName>
+            <address>
+                <city>Port VIla</city>
+                <administrativeArea>Shefa</administrativeArea>
+                <country>VANUATU</country>
+            </address>
+            <electronicMailAddress>biosecurity@vanuatu.gov.vu</electronicMailAddress>
+            <onlineUrl>https://biosecurity.gov.vu/biosecurity/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Mimosa</givenName>
+                <surName>Bethel</surName>
+            </individualName>
+            <organizationName>Vanuatu Department of Environmental Protection and Conservation</organizationName>
+            <positionName>Biosafety and Invasive species officer</positionName>
+            <address>
+                <city>Port Vila</city>
+                <country>VANUATU</country>
+            </address>
+            <phone>(+678) 7763385</phone>
+            <electronicMailAddress>mbethel@vanuatu.gov.vu</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Ainsof</givenName>
+                <surName>So&apos;o</surName>
+            </individualName>
+            <organizationName>SPREP</organizationName>
+            <positionName>Systems Developer and Analyst</positionName>
+            <address>
+                <city>Apia</city>
+                <country>SAMOA</country>
+            </address>
+            <phone>+685 21929</phone>
+            <electronicMailAddress>gbifnodemanager@sprep.org</electronicMailAddress>
+            <onlineUrl>https://www.sprep.org</onlineUrl>
+            <role>PROGRAMMER</role>
+        </associatedParty>
+        <pubDate>
+                2018-05-14
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            Invasive Species in Vanuatu collected during Country workshops funded by BID in 16 Feb, 2018 in Vanuatu
+
+--
+Thank you to GBIF and the BID programme for their support in mobilizing this dataset
+
+Publication of this dataset was funded by the European Union
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.sprep.org/archive.do?r=vu_invasive_species_slyverio_bule</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Vanuatu</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2015-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2015-12-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Mimosa</givenName>
+                <surName>Bethel</surName>
+            </individualName>
+            <organizationName>Vanuatu Department of Environmental Protection and Conservation</organizationName>
+            <positionName>Biosafety and Invasive species officer</positionName>
+            <address>
+                <city>Port Vila</city>
+                <country>VANUATU</country>
+            </address>
+            <phone>(+678) 7763385</phone>
+            <electronicMailAddress>mbethel@vanuatu.gov.vu</electronicMailAddress>
+        </contact>
+
+            <project id="BID-PA2016-0005-REG">
+                <title>Regional and national alien and invasive species data mobilization and capacity building in the Pacific</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Mimosa</givenName>
+                    <surName>Bethel</surName>
+                    </individualName>
+                    <role>AUTHOR</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>Publication of this dataset was funded by the European Union</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:06Z</dateStamp>
+                <citation>Bethel M, Bule S (2018). Invasive Species in Vanuatu. Version 1.2. Vanuatu Department of Environmental Protection and Conservation. Occurrence dataset https://doi.org/10.15468/rux1ow accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>https://environment.gov.vu/images/logo.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

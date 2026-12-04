@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="97802be9-3e72-4468-8611-0c9cd3a905a7"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/ztzkde</alternateIdentifier>
+        <alternateIdentifier>https://ipt.jbrj.gov.br/reflora/resource?r=hstm</alternateIdentifier>
+        <alternateIdentifier>97802be9-3e72-4468-8611-0c9cd3a905a7</alternateIdentifier>
+        <alternateIdentifier>http://ipt.jbrj.gov.br/reflora/resource?r=hstm</alternateIdentifier>
+        <title>HSTM herbarium - Universidade Federal do Oeste do Pará - Herbário Virtual REFLORA</title>
+        <creator>
+            <individualName>
+                <givenName>Leandro</givenName>
+                <surName>Giacomin</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Oeste do Pará</organizationName>
+            <positionName>Professor/Vice-Curator and database curator</positionName>
+            <address>
+                <deliveryPoint>Herbário HSTM, Universidade Federal do Oeste do Pará, Campus Santarém, Unidade Tapajós, Prédio de Laboratórios do ICED (Bloco 13), Rua Vera Paz, sn</deliveryPoint>
+                <city>Santarém</city>
+                <administrativeArea>PA</administrativeArea>
+                <postalCode>68040255</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>hstm@ufopa.edu.br</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Thaís Elias</givenName>
+                <surName>Almeida</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Oeste do Pará</organizationName>
+            <positionName>Curator of HSTM</positionName>
+            <electronicMailAddress>hstm@ufopa.edu.br</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Leandro</givenName>
+                <surName>Giacomin</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Oeste do Pará</organizationName>
+            <positionName>Professor/Vice-Curator and database curator</positionName>
+            <address>
+                <deliveryPoint>Herbário HSTM, Universidade Federal do Oeste do Pará, Campus Santarém, Unidade Tapajós, Prédio de Laboratórios do ICED (Bloco 13), Rua Vera Paz, sn</deliveryPoint>
+                <city>Santarém</city>
+                <administrativeArea>PA</administrativeArea>
+                <postalCode>68040255</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>hstm@ufopa.edu.br</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2026-11-01
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            <para>Founded in 2004, the HSTM Herbarium is a regional collection primarily comprising specimens from western Pará state. It holds significant collections of Solanaceae, ferns, and lycophytes, enhanced by material exchanges with other herbaria in Brazil and abroad. The entire collection database is accessible online through the JABOT platform (hstm.jbrj.gov.br), with images available for over two-thirds of the specimens—nearly 14,000 as of August 2021. HSTM serves as a reference collection for protected areas such as Floresta Nacional do Tapajós and Parque Nacional da Amazônia. The herbarium currently houses twelve type specimens, primarily isotypes and paratypes.
+</para><para>
+#--------------------
+</para><para>
+Fundado em 2004, o Herbário HSTM é uma coleção regional composta principalmente por espécimes do oeste do estado do Pará. Abriga coleções significativas de Solanaceae, samambaias e licófitas, enriquecidas por intercâmbios de material com outros herbários no Brasil e no exterior. Todo o banco de dados da coleção está acessível online por meio da plataforma JABOT (hstm.jbrj.gov.br), com imagens disponíveis para mais de dois terços dos espécimes—quase 14.000 em agosto de 2021. O HSTM serve como coleção de referência para áreas protegidas, como a Floresta Nacional do Tapajós e o Parque Nacional da Amazônia. Atualmente, o herbário abriga doze espécimes-tipo, principalmente isótipos e parátipos.
+
+</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.jbrj.gov.br/reflora/archive.do?r=hstm</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Mainly western Pará state; it is a reference collection for two Amazonian protected areas: Floresta Nacional do Tapajós and Parque Nacional da Amazônia.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-59.019</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-46.055</eastBoundingCoordinate>
+                    <northBoundingCoordinate>2.811</northBoundingCoordinate>
+                    <southBoundingCoordinate>-10.012</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>monthly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Leandro</givenName>
+                <surName>Giacomin</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Oeste do Pará</organizationName>
+            <positionName>Professor/Vice-Curator and database curator</positionName>
+            <address>
+                <deliveryPoint>Herbário HSTM, Universidade Federal do Oeste do Pará, Campus Santarém, Unidade Tapajós, Prédio de Laboratórios do ICED (Bloco 13), Rua Vera Paz, sn</deliveryPoint>
+                <city>Santarém</city>
+                <administrativeArea>PA</administrativeArea>
+                <postalCode>68040255</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>hstm@ufopa.edu.br</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Rafaela</givenName>
+                <surName>Forzza</surName>
+            </individualName>
+            <organizationName>Jardim Botânico do Rio de Janeiro</organizationName>
+            <positionName>REFLORA - coordinator</positionName>
+            <address>
+                <deliveryPoint>Rua Pacheco Leão - 915</deliveryPoint>
+                <city>Rio de Janeiro</city>
+                <administrativeArea>RJ</administrativeArea>
+                <postalCode>22460-030</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>+552132042082</phone>
+            <electronicMailAddress>reflora@jbrj.gov.br</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:48Z</dateStamp>
+                <citation>Giacomin L, Almeida T E (2026). HSTM herbarium - Universidade Federal do Oeste do Pará - Herbário Virtual REFLORA. Version 1.79. Instituto de Pesquisas Jardim Botanico do Rio de Janeiro. Occurrence dataset https://doi.org/10.15468/ztzkde accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>http://ipt.jbrj.gov.br/reflora/logo.do?r=hstm</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="4d04dfb5-8998-4a82-9bcf-02043a7ba076"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/yluyx7</alternateIdentifier>
+        <alternateIdentifier>4d04dfb5-8998-4a82-9bcf-02043a7ba076</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=001_bio-rrbb_sc_2017005</alternateIdentifier>
+        <title>Caracterización de las plantas herbáceas de las microcuencas de Bogotá, D.C.</title>
+        <creator>
+            <individualName>
+                <givenName>José Wilfredo</givenName>
+                <surName>López Cruz</surName>
+            </individualName>
+            <organizationName>Jardín Botánico de Bogotá José Celestino Mutis</organizationName>
+            <positionName>Contratista - Línea Biodiversidad y Servicios Ecosistémicos</positionName>
+            <address>
+                <deliveryPoint>Avenida Calle 63 No. 68-95</deliveryPoint>
+                <city>Bogotá D.C.</city>
+                <administrativeArea>Bogotá D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>5714377060</phone>
+            <electronicMailAddress>jlopez@jbb.gov.co</electronicMailAddress>
+            <onlineUrl>https://www.jbb.gov.co/</onlineUrl>
+            <userId directory="http://scholar.google.com/citations?user=">AB7hD6UAAAAJ&amp;hl=es</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>José Wilfredo</givenName>
+                <surName>López Cruz</surName>
+            </individualName>
+            <organizationName>Jardín Botánico de Bogotá José Celestino Mutis</organizationName>
+            <positionName>Subdirectora Científica</positionName>
+            <address>
+                <deliveryPoint>Avenida Calle 63 No. 68-95</deliveryPoint>
+                <city>Bogotá D.C.</city>
+                <administrativeArea>Bogotá D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>5714377060</phone>
+            <electronicMailAddress>jlopez@jbb.gov.co</electronicMailAddress>
+            <onlineUrl>https://www.jbb.gov.co/</onlineUrl>
+            <userId directory="http://scholar.google.com/citations?user=">AB7hD6UAAAAJ&amp;hl=es</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Jairo Hernán</givenName>
+                <surName>Solorza Bejarano</surName>
+            </individualName>
+            <organizationName>Jardín Botánico de Bogotá José Celestino Mutis</organizationName>
+            <positionName>Contratista - Línea Biodiversidad y Servicios Ecosistémicos</positionName>
+            <address>
+                <deliveryPoint>Avenida Calle 63 No. 68-95</deliveryPoint>
+                <city>Bogotá D.C.</city>
+                <administrativeArea>Bogotá D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>5714377060</phone>
+            <electronicMailAddress>jsolorza@jbb.gov.co</electronicMailAddress>
+            <onlineUrl>https://www.jbb.gov.co/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <surName>Sistema de Información y Datos de Investigaciones Científicas</surName>
+            </individualName>
+            <organizationName>Jardín Botánico de Bogotá José Celestino Mutis</organizationName>
+            <positionName>Componente Gestión de Datos</positionName>
+            <address>
+                <deliveryPoint>Avenida Calle 63 No. 68-95</deliveryPoint>
+                <city>Bogotá D.C.</city>
+                <administrativeArea>Bogotá D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>5714377060</phone>
+            <electronicMailAddress>sidi-data@jbb.gov.co</electronicMailAddress>
+            <onlineUrl>https://www.jbb.gov.co/</onlineUrl>
+            <role>CUSTODIAN_STEWARD</role>
+        </associatedParty>
+        <pubDate>
+                2026-06-11
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>La falta de información acerca de las especies que se encuentran creciendo al lado de nuestras plantas de jardín y/o cultivos, hace que no nos importe y que siempre queramos erradicarlas. En la literatura se encuentra información acerca de las plantas herbáceas asociadas a cultivos del departamento del Tolima, del altiplano Cundiboyacense, algunos estudios por diferentes autores sobre especies puntuales de la Sabana de Bogotá, por tal motivo se ve la necesidad de hacer una caracterización exhaustiva de las especies que se puedan encontrar en la Sabana de Bogotá, y registrar información de diferentes fuentes ya sean primarias o secundarias donde se puedan conseguir datos, acerca de los usos y beneficios que nos pueden presentar las diferentes especies que se encuentran ya sea en nuestro jardín o nuestros cultivos, la descripción general de la especie para lograr una identificación y descartar posibles confusiones con otras especies.</para><para>En vista de la falta de información se ve pertinente la elaboración de un catálogo que brinde conocimiento acerca de  las diferentes plantas herbáceas de las microcuencas de Bogotá, información que pueda llevar a determinar qué especie es y la utilidad que le podemos dar como: la descripción morfológica de la especie, los usos ya sean de carácter medicinal, materia prima, o forraje, la fauna que se encuentra asociada a estas especies y la distribución a nivel local.</para><para>Este recurso consta de 1.504 registros biológicos de 248 herbáceas y fueron recopilados durante noviembre de 2016 y noviembre del 2018 en Bogotá, D.C. De estos registros, 113 cuentan con al menos un archivo multimedia por medio de Internet Archive, correspondientes a 111 herbáceas.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Valoración</keyword>
+            <keyword>Caracterización</keyword>
+            <keyword>Servicios ecosistémicos</keyword>
+            <keyword>Especies arvenses</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>NOMBRE DEL PROYECTO: Plantas herbáceas de Bogotá
+ID DEL PROYECTO: SC_2017005
+ID DEL RECURSO: 001_BIO-RRBB_SC_2017005</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=001_bio-rrbb_sc_2017005</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El muestreo se realizó en Bogotá D.C, en donde se priorizaron la microcuenca Teusacá, que está ubicada en zona rural de Bogotá, dentro de las localidades de Santa Fe y Chapinero en el costado oriental dentro de la reserva forestal protectora de Bogotá, Bosque Oriental y la microcuenca Salitre, que se encuentra en la parte urbana de Bogotá dentro de las localidades Barrios Unidos, Chapinero, Engativá, Santa Fe, Suba, Teusaquillo y Usaquén.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-74.17</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-73.994</eastBoundingCoordinate>
+                    <northBoundingCoordinate>4.821</northBoundingCoordinate>
+                    <southBoundingCoordinate>4.482</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2016-11-18
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2018-11-21
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>El presente conjunto de datos cuenta con 1.504 recursos de plantas herbáceas correspondiente a 236 especies de 4 clases, 29 ordenes y 60 familias.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Asterales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Caryophyllales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fabales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Rosales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Poales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Brassicales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Geraniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Lamiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Apiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Polypodiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Dipsacales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cucurbitales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gentianales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Lycopodiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Asparagales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malpighiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Oxalidales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malvales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Myrtales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Commelinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Solanales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Alismatales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ericales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sapindales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Salviniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Saxifragales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ranunculales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Boraginales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Equisetales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>Identificar las especies arvenses encontradas en los procesos de caracterización y valoración de los servicios ecosistémicos.</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>notPlanned</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Claudia Alexandra</givenName>
+                <surName>Pinzón Oosorio</surName>
+            </individualName>
+            <organizationName>Jardín Botánico de Bogotá José Celestino Mutis</organizationName>
+            <positionName>Subdirectora Científica</positionName>
+            <address>
+                <deliveryPoint>Avenida Calle 63 No. 68-95</deliveryPoint>
+                <city>Bogotá D.C.</city>
+                <administrativeArea>Bogotá D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>5714377060</phone>
+            <electronicMailAddress>cpinzon@jbb.gov.co</electronicMailAddress>
+            <onlineUrl>https://www.jbb.gov.co/</onlineUrl>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Se registraron las especies mediante observación directa, se realizó un registro fotográfico de la planta en general, se fotografió la flor de la especie y el fruto, en las especies que se encontraron fértiles, también se recogió el fruto que se guardó en bolsas de papel con medidas de 7 x 18 cm, se tomaron medidas con cinta métrica de costura, como la altura de la especie, desde el suelo hasta la parte más alta de la copa, se midió con pie de reyel ancho y el grosor de la hoja más grande, se registraron datos de ubicación y elevación.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Se coordinó con la profesional Juliana Durán Prieto, de la línea de Interacciones y Coberturas, para utilizar el estereoscopio con cámara y el software Motic 3.5, para tomarle fotografías a las semillas que se recolectaron en campo.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Como áreas de estudio, se priorizaron, la microcuenca Teusacá, que está ubicada en zona rural de Bogotá, dentro de las localidades de Santa Fe y Chapinero en el costado oriental dentro de la reserva forestal protectora de Bogotá Bosque Oriental y la microcuenca Salitre que se encuentra en la parte urbana de Bogotá dentro de las localidades, Barrios Unidos, Chapinero, Engativá, Santa Fe, Suba, Teusaquillo y Usaquén.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Se realizaron recorridos en las vías principales y secundarias de la microcuenca Teusacá, esto se hizo solo donde el acceso era público ya que algunas vías se encuentran dentro de predios privados. También se realizó muestreo en dos lugares de páramo, el páramo Cruz Verde y el páramo del Cerro La Viga. Para la microcuenca Salitre el muestreo se enfocó en los canales y los humedales que están dentro de la microcuenca, ya que debido al mantenimiento de los parques y separadores es muy baja la presencia y diversidad de plantas herbáceas.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project id="1121">
+                <title>Proyecto de inversión 1121 - Investigación para la conservación de los ecosistemas y la flora de Bogotá, D.C. y la región</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Claudia Alexandra</givenName>
+                    <surName>Pinzón Oosorio</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para>Este proyecto tuvo por objetivo “Generar conocimiento para la conservación in situ y ex situ, sostenibilidad y restablecimiento de los ecosistemas, de comunidades, poblaciones y especies vegetales prioritarias de la ciudad de Bogotá D.C. y la Región.&quot;</para>
+                </abstract>
+                <funding>
+                    <para>Se identifican dos tipos de fuentes de financiamiento para el presente proyecto de inversión: transferencias del Distrito y aportes a recursos propios, a través de la suscripción de convenios. Contrato de prestación de servicios No. 099-2017.</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>El proyecto tiene previsto realizar acciones de conservación ex situ en las instalaciones del Jardín Botánico José Celestino Mutis ubicado en la Av. Calle 63 # 68 – 95, en la Localidad de Engativá (Bogotá D.C.) y acciones de conservación in situ en las 20 localidades del Distrito Capital y el territorio de la región capital, especialmente en aquellas que tienen áreas rurales o que presentan mayor relevancia de la EEP.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>Este proyecto de inversión de inversión estará encaminado a dar respuesta en diferentes escenarios: (1) aquellos conservados, en donde se desarrollarán acciones de caracterización ecológica, servicios ecosistémicos e identificación del patrimonio florístico. (2) Escenarios alterados, en donde se definirán acciones de recuperación de atributos ecosistémicos, con énfasis en la reconfiguración de la estructura de la cobertura vegetal, para dar alcance a la funcionalidad del sistema. (3) Para ello, se requiere el conocimiento integral de las especies de interés, a través de estudios que permitan manejar poblaciones estructurantes tanto en el entorno urbano como rural. (4) En cumplimiento de nuestra misionalidad como Jardín Botánico, se da alcance al conocimiento de la Flora de Bogotá y a la representatividad poblacional en el área del Jardín Botánico, para la conservación, investigación y educación ambiental. (5) Como entidad promotora de investigación se proyecta ampliar la red de conocimiento, a través de la asignación de los estímulos académicos, que permitan facilitar procesos de investigación en los ecosistemas andinos.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:42Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/yluyx7">López Cruz J W (2026). Caracterización de las plantas herbáceas de las microcuencas de Bogotá, D.C.. Version 2.3. Jardín Botánico José Celestino Mutis. Occurrence dataset https://doi.org/10.15472/yluyx7 accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>https://statics.sibcolombia.net/sib-resources/images/logos-socios/500px/jbb.jpg</resourceLogoUrl>
+                <collection>
+                    <parentCollectionIdentifier>JBB</parentCollectionIdentifier>
+                    <collectionIdentifier>https://scientific-collections.gbif.org/collection/5c7a89a2-1ca9-4d32-a648-1219fd42a95d</collectionIdentifier>
+                    <collectionName>Herbario del Jardín Botánico José Celestino Mutis</collectionName>
+                </collection>
+                <specimenPreservationMethod>DRIED_AND_PRESSED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

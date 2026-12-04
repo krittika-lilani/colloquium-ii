@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="b0c0fea3-f43e-49b4-93b7-3683143de843"  system="http://gbif.org" scope="system"
+xml:lang="fr">
+    <dataset>
+        <alternateIdentifier>10.15468/0aoqi5</alternateIdentifier>
+        <alternateIdentifier>http://ipt-cotedivoire.gbif.fr/resource?r=invasive_plantes_cotedivoire</alternateIdentifier>
+        <alternateIdentifier>b0c0fea3-f43e-49b4-93b7-3683143de843</alternateIdentifier>
+        <title>Liste de quelques espèces envahissantes de l&apos;herbier du Centre National de Floristique (CNF) en Côte d&apos;Ivoire</title>
+        <creator>
+            <individualName>
+                <givenName>Akossoua Faustine</givenName>
+                <surName>KOUASSI</surName>
+            </individualName>
+            <organizationName>Université Felix Houphouet Boigny, Centre National de Floristique</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>22 BP 522 Abidjan 22</deliveryPoint>
+                <city>Abidjan</city>
+                <administrativeArea>District Autonome</administrativeArea>
+                <postalCode>+225</postalCode>
+                <country>CÔTE_DIVOIRE</country>
+            </address>
+            <phone>47589664</phone>
+            <electronicMailAddress>akossouafifi@yahoo.fr</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ablan Emma</givenName>
+                <surName>AKE-ASSI</surName>
+            </individualName>
+            <organizationName>Institut Botanique AKE-ASSI d&apos;Andokoi</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>08 BP 172 Abidjan 08</deliveryPoint>
+                <city>Abidjan</city>
+                <administrativeArea>District Autonome</administrativeArea>
+                <postalCode>+225</postalCode>
+                <country>CÔTE_DIVOIRE</country>
+            </address>
+            <phone>07464294</phone>
+            <electronicMailAddress>emmaaak@yahoo.fr</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Konan</givenName>
+                <surName>YAO</surName>
+            </individualName>
+            <organizationName>Université Felix Houphouët-Boigny, Centre National de Floristique</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>22 BP 582 Abidjan 22</deliveryPoint>
+                <city>Abidjan</city>
+                <administrativeArea>District Autonome</administrativeArea>
+                <postalCode>+225</postalCode>
+                <country>CÔTE_DIVOIRE</country>
+            </address>
+            <phone>08017956</phone>
+            <electronicMailAddress>yao83konan@gmail.com</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Béranger</givenName>
+                <surName>N&apos;Goran</surName>
+            </individualName>
+            <organizationName>Université Felix Houphouët-Boigny, Centre National de Floristique</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>22 BP 582 Abidjan 22</deliveryPoint>
+                <city>Abidjan</city>
+                <administrativeArea>District Autonome</administrativeArea>
+                <postalCode>+225</postalCode>
+                <country>CÔTE_DIVOIRE</country>
+            </address>
+            <phone>58415317</phone>
+            <electronicMailAddress>kouaberanger@yahoo.fr</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Koua Serge Béranger</givenName>
+                <surName>N&apos;GORAN</surName>
+            </individualName>
+            <organizationName>Université Félix Houphouët Boigny, Centre National de Floristique (CNF)</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>22 BP 582 Abidjan 22</deliveryPoint>
+                <city>Abidjan</city>
+                <administrativeArea>District Autonome</administrativeArea>
+                <postalCode>+225</postalCode>
+                <country>CÔTE_DIVOIRE</country>
+            </address>
+            <phone>58415317</phone>
+            <electronicMailAddress>kouaberanger@yahoo.fr</electronicMailAddress>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <pubDate>
+                2018-11-23
+        </pubDate>
+        <language>FRENCH</language>
+        <abstract>
+            Cette étude a été conduite dans l&amp;#39;herbier du Centre National de Floristique (CNF). Elle a porté essentiellement sur les espèces envahissantes de la Côte d’Ivoire. Depuis plusieurs millénaires, les plantes sont sollicitées pour leurs multiples produits et avantages qu’elles offrent (nourritures, combustibles, remèdes thérapeutiques, etc.). En effet, En Afrique, des centaines sinon des milliers de plantes sauvages sont utilisées quotidiennement par la communauté paysanne. La dégradation accélérée des habitats au cours du XXème siècle, a entrainé une augmentation des taux instantanés d’extinction de certaines espèces végétales (Teyssedre, 2012) et la prolifération des espèces envahissantes. Les espèces invasives sont des taxons exotiques causant des dommages ou ayant des potentialités pour détruire l’environnement, la santé ou la production agricole. Elles sont considérées comme la deuxième source de destruction des écosystèmes terrestres et aquatiques (Lowe et al., 2000, UICN, 2000, Perrings, 2005). La problématique des plantes invasives fait aujourd’hui l’objet d’un intérêt croissant pour la conservation et le sujet d’une coopération internationale. Des initiatives comme le programme global des espèces invasives répertorient et informent l’opinion internationale sur le danger de ces taxons (Lowe et al., 2000). De même l’UICN à travers son programme sur les espèces invasives a mis en place des définitions et des cadres légaux surtout pour leur éradication dans les aires protégées (UICN, 2000). En Côte d’Ivoire, il n’existe pas à ce jour une liste globale des espèces exotiques envahissantes même si des travaux parcellaires existent (Aké Assi, 1962, Aké Assi, 1970, Aké Assi, 1977, Aké Assi, 1980, Alexandre, 1982, Aké Assi, 2002, Aké Assi &amp; Ipou, 2006) ; traitant à chaque fois de quelques taxons ou de quelques fléaux comme la jacinthe d’eau (Eichhornia crassipes (Mat.) Solms) ou de la plante de l’indépendance (Chromolaena odorata L.)R.M.King&amp;H.Rob.).
+        </abstract>
+        <keywordSet>
+            <keyword>envahissantes</keyword>
+            <keyword>Espèces exotiques</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">http://ipt-cotedivoire.gbif.fr/archive.do?r=invasive_plantes_cotedivoire</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The data digitized and published in the framework of this project are gathered throughout the country members on the targeted species</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-2.5</westBoundingCoordinate>
+                    <eastBoundingCoordinate>4.5</eastBoundingCoordinate>
+                    <northBoundingCoordinate>10.5</northBoundingCoordinate>
+                    <southBoundingCoordinate>-8.5</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1900-08-29
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2001-05-12
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>This dataset describes 22 families: Anacardiaceae, Araceae, Asteraceae, Cariophyllaceae, Cluciaceae, Convolvulaceae, Cyperaceae, Euphorbiaceae, Lamiaceae, Leguminosae, Malvaceae, Meliaceae, Myrtaceae, Phytolaccaceae, Poaceae, Polygonaceae, Pontederiaceae, Rhamnaceae, Salviniaceae, Solanaceae, Urticaceae, Verbenaceae</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Acanthospermum hispidum</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Kouao Jean</givenName>
+                <surName>KOFFI</surName>
+            </individualName>
+            <organizationName>Université Nangui Abrogoua</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>02 BP 802 Abidjan 02</deliveryPoint>
+                <city>Abidjan</city>
+                <administrativeArea>District Autonome</administrativeArea>
+                <postalCode>+225</postalCode>
+                <country>CÔTE_DIVOIRE</country>
+            </address>
+            <phone>47589663</phone>
+            <electronicMailAddress>kouaojean@yahoo.fr</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Bibliography</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Côte d&apos;Ivoire</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Inventory</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project id="BID-AF2015-0066-REG">
+                <title>Capacity building and biodiversity data mobilization for conservation, sustainable use, and decision making in Africa and Madagascar</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Kouao Jean</givenName>
+                    <surName>KOFFI</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para>This project to mobilize biodiversity data and identify conservation priorities will be implemented by a consortium of eight African countries – Senegal, Côte-d’Ivoire, Mali, Guinea, DRC, Niger, Madagascar, and Benin.
+Training workshops organized by the University of Kansas will help build the data publishing capacity of project partners. The consortium will identify priority invasive alien species and threatened species for data mobilization, and publish relevant data from collections in France, Netherlands and Belgium. More than 200,000 records of biodiversity data will be made available through GBIF.org and national portals.
+Based on published data, the consortium will develop distribution maps of priority species, suggest actions to monitor and control the spread of invasive alien species and provide recommendations for the conservation of threatened species.</para>
+                </abstract>
+                <funding>
+                    <para>The funding of this project is generously provided by European Union in the framework of Biodiversity Information for Development program managed by GBIF Secretariat</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>The data digitized and published in the framework of this project are gathered throughout the country members on the targeted species</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>Despite its utmost importance to the survival of humanity, biodiversity is subject to many threats. As a significant step toward overcoming these threats, we submit this project in the framework of a consortium of eight African countries - Senegal, Côte-d’Ivoire, Mali, Guinea, DRC, Niger, Madagascar, and Benin - to achieve the following goals: 
+1) Establish and strengthen international collaborations to mobilize biodiversity data; to achieve that goal, we will identify priority invasive alien species and threatened species to be considered in the consortium. We will organize workshops at regional level under the umbrella of the University of Kansas (USA), our Non-ACP partner, to capacitate project partners. We will digitize and publish data of consortium countries deposited in France, Netherlands, and Belgium. 
+2) Increase available biodiversity data, within and beyond the grant period, by capacitating and providing financial assistance to in-country partners to encourage them mobilize and publish their data through GBIF and national portals. 
+3) Apply biodiversity data in response to conservation priorities by achieving the following: elaborate distribution maps of threatened species and invasive alien species; identify the main threats to species and suggest efficient actions to protect and conserve them; identify and suggest efficient actions to monitor and eradicate invasive alien species; evaluate the efficiency of protected areas with respect to biodiversity conservation and make adequate suggestions; finally, from our results, elaborate and broadcast communication and outreach via diverse media so as to demonstrate to policy- and decision-makers the value chain: data → knowledge → applications.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:44Z</dateStamp>
+                <citation>KOUASSI A F, AKE-ASSI A E, YAO K, N&apos;Goran B (2018). Liste de quelques espèces envahissantes de l&apos;herbier du Centre National de Floristique (CNF) en Côte d&apos;Ivoire. Version 1.2. INSTITUT BOTANIQUE AKE-ASSI D’ANDOKOI (IBAAN). Occurrence dataset https://doi.org/10.15468/0aoqi5 accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Aké-Assi E., 2002. Contribution à l’étude des plantes ornementales cultivées dans la région d’Abidjan et de San-Pédro en Côte d’Ivoire. Thèse, Université de Cocody, Abidjan, 242p.</citation>
+                <citation>Aké-Assi E. et Ipou J., 2006. Litsea glutinosa (Lour.) C. B. Robinson (Lauraceae): de son introduction en Côte d’Ivoire à la conquête de l’espace. Sci. Nat. 3 (2): 113–220.</citation>
+                <citation>Aké-Assi L., 1962. Une composée nouvelle pour l’Afrique Occidentale. Bulletin de l’IFAN 24 (1): 168–170.</citation>
+                <citation>Aké-Assi L.,1970. Deux espèces d’introduction récentes en basse Côte d’ivoire. Bulletin de l’IFAN 32 (4): 989–995.</citation>
+                <citation>Aké-Assi L., 1977. Salvinia nymphellula desv.: Fléau en extension vers l’ouest de l’Afrique intertropicale. 
+Bulletin de l’IFAN 39: 555–562.</citation>
+                <citation>Aké-Assi L., 1977. Salvinia nymphellula desv.: Fléau en extension vers l’ouest de l’Afrique intertropicale. 
+Bulletin de l’IFAN 39: 555–562.</citation>
+                <citation>Aké-Assi L., 1980. Cecropia peltata Linné (Moracées): ses origines, introduction et expansion dans l’est de la Côte d’Ivoire. Bulletin de l’IFAN 42 (1): 23–32.</citation>
+                <citation>Alexandre D.Y., 1982. La dispersion de Solanum verbascifolium en Côte d’ivoire : rôle des céphalophes. 
+Terre et vie 36 (2): 293–295.</citation>
+                <citation>Lowe S, Browne M, Boudjelas S. and De Poorter M., 2000. 100 of the most world’s worst invasive alien species. A selective from global invasive database. Technical report, The Invasive Species Specialist Group (ISSG), Species Survival Commission (SSC), World Conservation Union (IUCN), 11p.</citation>
+                <citation>Perrings C., 2005. The socioeconomic link between invasives alien species and poverty. Technical report, Global Invasive Species Program, 36 p.</citation>
+                <citation>Teyssedre A., 2012. Quelle est l’ampleur de la crise actuelle de biodiversité ? », A paraître dans Biosystema en 2007. Département d’Ecologie et de Gestion de la Biodiversité. Observatoires et conservation de la biodiversité. ADPF, Paris 132p.</citation>
+                <citation>UICN, 2000. Lignes directrices de l’UICN pour la prévention de la perte de la diversité biologique causée par les espèces exotiques envahissantes. UICN, Commission de sauvegarde des espèces, 25 p.</citation>
+                </bibliography>
+                <resourceLogoUrl>http://ipt-cotedivoire.gbif.fr/logo.do?r=invasive_plantes_cotedivoire</resourceLogoUrl>
+                <collection>
+                    <parentCollectionIdentifier>UCJ</parentCollectionIdentifier>
+                    <collectionIdentifier>IBAAN</collectionIdentifier>
+                    <collectionName>Institut Botanique Ake-Assi d&apos;Andokoi</collectionName>
+                </collection>
+                <specimenPreservationMethod>DRIED_AND_PRESSED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

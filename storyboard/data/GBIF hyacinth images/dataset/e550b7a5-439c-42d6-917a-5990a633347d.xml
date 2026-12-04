@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="e550b7a5-439c-42d6-917a-5990a633347d"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/fvmxmo</alternateIdentifier>
+        <alternateIdentifier>e550b7a5-439c-42d6-917a-5990a633347d</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=caracterizacion_humedales_ecosistemaspiemontana</alternateIdentifier>
+        <title>Caracterización de Fauna y Flora en ecosistemas de piedemonte, montaña y humedales en el departamento del Casanare</title>
+        <creator>
+            <individualName>
+                <givenName>Dina Luz</givenName>
+                <surName>Diaz Lopez</surName>
+            </individualName>
+            <organizationName>Fundación Reserva Natural la Palmita, Centro de Investigación</organizationName>
+            <positionName>Investigador</positionName>
+            <address>
+                <deliveryPoint>Carrera 24 # 16-16</deliveryPoint>
+                <city>Yopal</city>
+                <administrativeArea>Casanare</administrativeArea>
+                <postalCode>850001</postalCode>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3214943842</phone>
+            <electronicMailAddress>casanarebiodiversa@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Carolina</givenName>
+                <surName>Mora Fernández</surName>
+            </individualName>
+            <organizationName>Fundación Reserva Natural la Palmita, Centro de Investigación</organizationName>
+            <positionName>Directora</positionName>
+            <address>
+                <deliveryPoint>Carrera 24 # 16-16</deliveryPoint>
+                <city>Yopal</city>
+                <administrativeArea>Casanare</administrativeArea>
+                <postalCode>850001</postalCode>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3125223734</phone>
+            <electronicMailAddress>investigacion@lapalmita.com.co</electronicMailAddress>
+            <onlineUrl>http://www.lapalmita.com.co/</onlineUrl>
+            <userId directory="https://www.linkedin.com/profile/view?id=">4850852a</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Miguel E</givenName>
+                <surName>Rodríguez Posada</surName>
+            </individualName>
+            <organizationName>Fundación Reserva Natural la Palmita, Centro de Investigación</organizationName>
+            <positionName>Director científico</positionName>
+            <address>
+                <deliveryPoint>Carrera 24 # 16-16</deliveryPoint>
+                <city>Yopal</city>
+                <administrativeArea>Casanare</administrativeArea>
+                <postalCode>850001</postalCode>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3125223734</phone>
+            <electronicMailAddress>director.cientifico@lapalmita.com.co</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>Consorcio Casanare Biodiversa</surName>
+            </individualName>
+            <organizationName>Consorcio Casanare Biodiversa</organizationName>
+            <positionName>Consultor</positionName>
+            <address>
+                <deliveryPoint>Carrera 24 # 16-16</deliveryPoint>
+                <city>Yopal</city>
+                <administrativeArea>Casanare</administrativeArea>
+                <postalCode>850001</postalCode>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3125223734</phone>
+            <electronicMailAddress>casanarebiodiversa@gmail.com</electronicMailAddress>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <surName>Fundación reserva natural la palmita, centro de investigación</surName>
+            </individualName>
+            <organizationName>Fundación reserva natural la palmita, centro de investigación</organizationName>
+            <positionName>Fundación</positionName>
+            <address>
+                <deliveryPoint>Carrera 24 No. 16-16</deliveryPoint>
+                <city>Yopal</city>
+                <administrativeArea>Yopal</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(57+)3132675017</phone>
+            <electronicMailAddress>contacto@lapalmita.com.co</electronicMailAddress>
+            <onlineUrl>https://www.lapalmita.com.co/</onlineUrl>
+            <role>CUSTODIAN_STEWARD</role>
+        </associatedParty>
+        <pubDate>
+                2023-02-02
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>Los registros biológicos que hacen parte de este recurso fueron colectados en el marco del contrato de consultoría No. 1918 del 16 de octubre de 2014 Cuyo Objeto es: “Realizar los estudios de caracterización de humedales, riqueza de biodiversidad de ecosistemas de piedemonte y montaña, identificación de incentivos socioeconómicos para la conservación y servicios ecosistémicos asociados a adaptación de cambio climático en el departamento de Casanare”, celebrado entre la Gobernación de Casanare y el Consorcio Casanare Biodiversa 2014 integrado por la Fundación reserva natural la Palmita, centro de investigación y 2C Ingenieros S.A.</para>
+<para>Este recurso contiene la información de 2.699 registros, correspondiente a 1.415 plantas y 1.284 animales. Comprende un total de 336 especies agrupadas en 273 géneros, con un 85% clasificado a nivel de especie, 10% a género y 5% a categorías superiores. Los datos fueron tomados en el año 2015 entre marzo y agosto en 5 municipios del departamento de Casanare.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Casanare</keyword>
+            <keyword>Reptiles</keyword>
+            <keyword>Biodiversidad</keyword>
+            <keyword>Anfibios</keyword>
+            <keyword>Vegetación</keyword>
+            <keyword>Peces</keyword>
+            <keyword>Mamíferos</keyword>
+            <keyword>Aves</keyword>
+            <keywordThesaurus>na</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>PERMISO_COLECTA</keyword>
+            <keywordThesaurus>SiB Colombia</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=caracterizacion_humedales_ecosistemaspiemontana</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Departamento de Casanare, municipios : Paz de Ariporo, Pore, Hato Corozal, Támara, San Luis de Palenque y Trinidad.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-73.158</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-69.862</eastBoundingCoordinate>
+                    <northBoundingCoordinate>6.424</northBoundingCoordinate>
+                    <southBoundingCoordinate>4.16</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2015-03-03
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2015-09-21
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Contiene la información de 2.699 registros, pertenecientes a dos reinos, Plantae (1.415) y Animalia (1.284).
+El reino plantae tiene presencia de 3 clases, 23 ordenes, 70 familias, 117 géneros y 225 especies. Con un 76% clasificado a especie, 14% a género, 9% a familia y 1% a catogerias superiores.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Polypodiopsida</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>El reino Animalia tiene presencia de 5 clases, 14 ordenes, 44 familias, 96 géneros y 111 especies. Con un 95% clasificado a especie y 5% a género.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Actinopterygii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Amphibia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Aves</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Mammalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Reptilia</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Carolina</givenName>
+                <surName>Mora Fernández</surName>
+            </individualName>
+            <organizationName>Fundación Reserva Natural la Palmita, Centro de Investigación</organizationName>
+            <positionName>Directora</positionName>
+            <address>
+                <deliveryPoint>Carrera 24 # 16-16</deliveryPoint>
+                <city>Yopal</city>
+                <administrativeArea>Casanare</administrativeArea>
+                <postalCode>850001</postalCode>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3125223734</phone>
+            <electronicMailAddress>investigacion@lapalmita.com.co</electronicMailAddress>
+            <onlineUrl>http://www.lapalmita.com.co/</onlineUrl>
+            <userId directory="https://www.linkedin.com/profile/view?id=">4850852a</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Metodología mamíferos voladores
+La captura de murciélagos se llevará a cabo mediante redes de niebla con un total de 65 metros-red noche durante 16 días efectivos de muestreo, distribuidos de la siguiente manera, ocho días en la vereda el Banco de la Cañada, área de influencia directa del pozo de exploración petrolera y ocho días en la vereda Bélgica área sin influencia del pozo de exploración petrolera, para un total de 5200 mrh, durante dos salidas de campo, en dos temporadas climáticas, seca y lluvias. 
+Las redes serán instaladas en el sotobosque, entre 0 y 3 m de altura, la distribución de las redes dentro de cada una de las estaciones se realizará aprovechando posibles sitios de paso para murciélagos dentro de la vegetación como senderos, fuentes de agua, en los bordes del bosque, fuentes de alimento, entre otros. Las redes serán abiertas de las 17:30 a las 22:30 horas, periodo de mayor actividad entre los murciélagos filostómidos del neotrópico.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Metodología pequeños mamíferos no  voladores (PMNV)
+Para PMNV se estudiarán las coberturas naturales presentes, dentro de cada uno de estos sitios se ubicarán dos transectos de 25 trampas tipo Sherman y 25 trampas de golpe, las trampas serán ubicadas a una distancia de 5 metros entre cada una de las trampas y diez metros de distancia entre transecto, aunque la ubicación de cada uno de los transectos es aleatoria, las trampas serán ubicadas, dentro del transecto, sobre sitios que mejoren las probabilidades de captura de especímenes (arbustos, senderos, madrigueras, vegetación herbácea en forma de macoya, entre otros)_(Se construirán parcelas de 90 x 40 metros, trampas ubicadas cada cinco metros, dos réplicas por sitio de muestreo). Las trampas serán cebadas y revisadas una vez al día durante horas de la mañana. El cebo será una mezcla de diferentes ingredientes (avena, mantequilla de maní, pescado y esencias) utilizadas comúnmente en diferentes trabajos con PMNV. 
+Los animales capturados serán depositados en bolsas de tela, posteriormente serán identificados, fotografiados y liberados. Se anotaron datos para confirmar la identificación relacionada con la morfología corporal y las medidas morfométricas convencionales para mamíferos (Hall 1962) como longitud total, longitud de la cola, longitud de la pata, longitud de la oreja y peso; también se anotaron datos de sexo, edad, categoría de edad y estado reproductivo. Se recolectaron algunos individuos para formar una colección de referencia que se depositará en la colección de mamíferos del Instituto de Ciencias Naturales de la Universidad Nacional de Colombia sede Bogotá. El orden taxonómico sigue a Wilson &amp; Reeder (1005).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Metodología mamíferos Medianos y Grandes (MMG)
+Para el registro de mamíferos medianos y grandes dentro de las coberturas naturales presentes se instalará 20 trampas cámara Bushnell con sensor infrarrojo, en modo hibrido, fotografía y video, con un intervalo de 60 segundos entre el video, con duración de 10 segundos y las fotografías un total de tres por intervalo. Las cámaras serán colocadas a una altura de 50 cm del suelo en sitios donde se hayan identificado la presencia de senderos transitados por mamíferos. 
+El muestreo con cámaras trampa consta de una réplica de 19 cámaras por día ubicadas a una distancia de 0.1 a 0.15 Km cámara en un transecto dentro del bosque de galería. El esfuerzo de muestreo será el tiempo de registro de las 19 cámaras dentro de cada uno de los sitios de muestreo. La abundancia relativa de MMG será medida dividiendo el número de registros por especie y el tiempo total empleado en el método de registro.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Metodología Aves
+La detección de las aves se realizara mientras se recorren los senderos preestablecidos, de aproximadamente 3-5 km, en cada tipo de paisaje o hábitat presente en el área de interés. Los muestreos se hicieron en las horas de mayor actividad de las aves, justo antes del amanecer (entre las 5:00 y 6:00) hasta las 10:30 y en la tarde desde las 15:00 y hasta que comience a oscurecer (19:00). Esta actividad se repetira por cinco días en cada tipo de paisaje o hábitat. El esfuerzo de muestreo se midió en horas totales de detección (visual y auditiva) por distancia total recorrida. Para calcularlo, se registró diariamente la distancia recorrida y la hora de inicio y hora final de detección.   
+Para captura de aves se utilizaran redes de niebla, 10 redes de 6 a 12 m de longitud por 2 m de altura y 30 ó 32 mm de ojo de malla, Varillas de aluminio, Bolsas de tela, Equipo de medición: calibrador, regla metálica, pesolas de diferente gramaje (10, 50, 100 y 500g), Guías de campo para la identificación de las aves, Cuerda o pita. Las redes se abrieran desde el amanecer (5:30-6:00) y se mantienen abiertas hasta las 10:30-11:00 de la mañana, cuando la actividad de las aves disminuye.
+El equipo necesario para realizar detecciones visuales y auditivas de aves incluye: binoculares 10x42, libreta de anotaciones, lápiz/rapidógrafo, guías de campo de Colombia, Venezuela y Orinoquia. Igualmente se utilizó una grabadora digital Sony PCMD50 y micrófono Senheisser unidireccional.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Metodología Anfibios y Reptiles
+Se realizaran dos salidas de campo durante el 2015, la primera en la época de sequía y la segunda en la época de lluvias, invirtiendo 20 días efectivos de muestro en cada época. El esfuerzo de muestro será de 8 horas /hombre/día, contado con 2 a 3 personas en el equipo de trabajo en campo. 
+
+El levantamiento y caracterización del ensamble de anfibios y reptiles se llevara a través de tres técnicas: búsqueda libre sin restricciones, trapas de caída, nasas y búsqueda selectiva en hábitats y micro-hábitats (Angulo et al,  2006). Esta última técnica se llevara acabo en las unidades de paisajes y coberturas naturales presentes en la aérea de estudio.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Metodología Peces
+Teniendo en cuenta las condiciones climáticas de la región, serán realizadas colectas tanto en la época seca (20 días) como de lluvias (20 días). En cada caño seleccionado se estableció un transecto de 100 m de longitud en el cual se desarrollaron las colectas de los peces. Este transecto fue subdivido en cuatro tramos de 25 m para la caracterización y descripción del hábitat (Figura 1). Esta información fue consignada en planillas pre-establecidas.   
+Para las capturas de los peces se empleara cuatro artes de pesca: atarraya (de 2,5 cm de diámetro ojo de malla), se realizaron cinco lances por tramo para un total de 20 lances por caño; red de arrastre (8 m de largo por 2.0 m de alto y ojo de malla de 0,5 cm), un arrastre por tramo para un total de cuatro arrastres por caño; tres redes agalleras (ojo de malla de 1, 2,5 y 4 cm y entre 13 – 15 m de longitud), las cuales se dejaron por un periodo de 2,5 horas entre las 5:00 - 7:35 pm, en cada uno de los caños; Jamas que consisten en un aro de aluminio y una bolsa de anjeo de tamaño del ojo de malla de 1 mm, las cuales se utilizaron en las márgenes de cada caño, realizando dos jameos por tramo en cada una de las márgenes para un total de 20 jameos por caño. 
+
+Los peces capturados serán fijados directamente en campo con solución de formalina al 10%. Para cada una de las especies fue realizado el registro fotográfico. Los peces fueron empacados en bolsas de selle hermético, a las cuales se les anexo una etiqueta de campo con los datos del nombre del caño, fecha y colector.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Metodología Flora para Sabana
+El muestreo se realizara en dos salidas de campo, durante la temporada seca, y la segunda durante la temporada de lluvias. En cada una de las estaciones se muestrearan tres ambientes de sabana inundable: bajos, bancos y esteros, donde se establecerán parcelas de una hectárea. 
+
+En cada parcela se trazaran cinco líneas (0, 25, 50, 75, 100 m.), sobre las cuales se ubicaron cuadrantes de un metro cuadrado (Figura 2a), con subdivisiones cada 10 cm; estas se emplearon para medir la cobertura de las especies presentes. En cada cuadrante se utilizara una varilla metálica de un metro de longitud, con marcas cada 10cm para definir la frecuencia de aparición de las especies en diferentes alturas; para ello se ubicaran verticalmente de manera aleatoria en nueve de las intersecciones formadas por las subdivisiones del cuadrante de un metro cuadrado, y se contaron las veces que la varilla tocaba una especie en cada franja de altura (Figura 2b). En todos los levantamientos se recolectaran y preservaran ejemplares de referencia tal como se describe en el capítulo precedente.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Metodología Flora para Piedemonte y montaña
+
+El estudio se realizara durante el mes de Marzo de 2015 durante la temporada seca. En Julio, durante la temporada de lluvias, se realizó una segunda salida de campo en la cual se complementó el muestreo con muestras fértiles del material botánico y se realizaron los levantamientos para el estudio de composición y estructura de la vegetación.
+El muestreo se realizara según su accesibilidad y se identificaran las zonas de muestreo dentro del área de estudio en cada una de las estaciones, las cuales incluyeran bosques ribereños asociados a ríos y caños, así como otras formaciones vegetales afines. Se levantaran cuatro parcelas. 
+
+En cada estación los levantamientos de vegetación se realizaran con parcelas de 20x50 m por cada tipo de bosque, esto con el fin de determinar la diversidad y la estructura del componente leñoso. Se muestrearan los individuos con un diámetro a la altura del pecho (DAP) mayor a 10 cm. Las variables registradas seran: número de individuos por especie, y para cada individuo, a su vez, se registró su DAP, cobertura de la copa (diámetro mayor y diámetro menor), altura total y altura del fuste. Se realizó un muestreo complementario de la regeneración natural para otras categorías de DAP, haciéndolo con diferente área de muestreo según su diámetro: En la mitad de la parcela se midieron todos los individuos con DAP entre 10 y 5 cm, en un cuarto de la parcela se midieron todos los individuos con DAP entre 5 y 2,5 cm, y en un octavo de la parcela se midieron los individuos con DAP entre 2,5 y 1 cm de DAP. Finalmente, se realizaron 5 subparcelas de 1x1 m para el estrato herbáceo, en donde solamente se midió altura de los individuos. (Figura 2). Se recolectaran muestras botánicas para su identificación en el herbario, las cuales se prensaran y preservaran en alcohol al 70% hasta su llegada al laboratorio según la metodología planteada por Rangel &amp; Velázquez (1997) y el herbario de la Universidad Distrital (UDBC).</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El proyecto de Investigación contemplo 5 ventanas de trabajo en el departamento (2 ventanas en piedemonte y montaña y 3 ventanas en Sabanas inundables que contemplan una de las coberturas humedales y morichales) y para realizar en cada ventana como mínimo 2 puntos de muestreo por coberturas presentes en las ventanas.
+
+A continuación, se relacionan las áreas de estudio o ventanas de trabajo:
+
+1 Ventana de montaña ubicada en los siguientes municipios:
+
+Municipio de Tamara, Veredas (Quebrada Honda, La Guchuva, La Laja, La Isabeles, Las Guacamayas, La Zuquia, Tablón de Tamara, Cruz Verde, La Primavera, Santa Helena, La Fragua, San Pedro, Las Garzas, Ecce Homo, El Alton, Tabloncito, La Victoria, El Ceibo.) Municipio de Nunchia Veredas (Romero, Caucho, Cazadero, Alto Tamuria.)
+
+2 Ventana de piedemonte ubicada en los municipios de 
+
+Municipio de Recetor Veredas (Los Alpes, San Rafael, Cerro Rico, Volcanes.) Municipio de Chameza, Veredas (Jordan Alto, Jordan Bajo, San Rafael, Morgui, Brisas del Tonce, Providencia, Centro Norte, Mundo Viejo)
+
+3 Ventana de sabanas inundables ubicada en los siguientes municipios:
+
+Municipio de Paz de Ariporo, Veredas (Varzovia)
+
+
+4 Ventana de sabanas inundables ubicada en los siguientes municipios:
+
+Municipio de Pore, Veredas (Altamira, Ramón Nonato Pérez, San Isidro, Mata Larga, Brisas del Pauto, La Plata, Regalito, Mirolindo.), Municipio de TRINIDAD (Matapalo, El Milagro.) Municipio de San Luis de Palenque (El Merey, Caucho, Macuco)
+5 Ventana de sabanas inundables ubicada en los siguientes municipios:
+Municipio de Hato Corozal, Veredas, (San Nicolás, La Manga, El café</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>METODOLOGÍA GRUPO DE MAMÍFEROS
+Se realizarán dos salidas de campo de aproximadamente 20 días en dos temporadas climáticas de la sabana inundable, seca y lluviosa, en los meses de marzo (Temporada seca) y julio (temporada de lluvias). Para el componente de mamíferos se evaluaran tres grupos: Mamíferos voladores o murciélagos, pequeños mamíferos no voladores (PMNV) y mamíferos medianos y grandes (MMG). El muestreo de estos tres grupos será enfocado en los sitios de interés de la consultoría. Dentro de cada uno de estos sitios de muestreo se realizan estudios en todas las coberturas naturales presentes.
+
+
+METODOLOGÍA GRUPO AVES
+Villareal et al. (2004) diseñaron una propuesta metodológica que permite en pocos días de trabajo intensivo en campo, obtener una buena aproximación sobre la composición de las especies en un área en particular. La información recopilada de esta manera sobre las comunidades de aves, tiene un gran valor al ser comparable con la de otras regiones o de la misma en distintos periodos de tiempo. Uno de los aspectos más importante de esta propuesta metodológica es que deja documentadas todas las especies registradas con algún tipo de evidencia física (ejemplar, tejido, foto, video o sonido), de manera que su presencia puede ser constatada por diferentes personas y revalidada en diferentes periodos de tiempo.
+
+
+METODOLOGÍA GRUPO ANFIBIOS Y REPTILES
+Se realizaran dos salidas de campo durante el 2015, la primera en la época de sequía y la segunda en la época de lluvias, invirtiendo 20 días efectivos de muestro en cada época. El esfuerzo de muestro será de 8 horas /hombre/día, contado con 2 a 3 personas en el equipo de trabajo en campo. 
+
+METODOLOGÍA PARA EL GRUPO DE PECES
+Se seleccionaran caños que drenan sus aguas hacia el canal principal existente. La selección de los caños tuvo en cuenta que los mismos estuvieran asociados a diferentes fuentes de intervención antrópica (p.ej. ganadería, agricultura, canalización etc.). 
+
+METODOLOGÍA PARA EL GRUPO DE FLORA Y VEGETACIÓN
+
+En el departamento de Casanare, se visitaron las ventanas de trabajo que fueron definidas por el equipo del Consorcio Casanare Biodiversa 2014, en cada una de las cuales se estableció una estación de muestreo; La zona se caracteriza por actividades como la extracción de petróleo, la ganadería, el cultivo de arroz, palma de aceite y café.
+
+El muestreo se realizara en dos salidas de campo, durante la temporada seca, y la segunda durante la temporada de lluvias. En cada una de las estaciones se muestrearan tres ambientes de sabana inundable: bajos, bancos y esteros, donde se establecerán parcelas de una hectárea.
+
+Se depositaron un total de 197 especímenes, 52 en la colección del Instituto Alexander von Humboldt, 119 en la colección de Zoología de la universidad nacional y 26 en el Museo Javeriano de Historia Natural</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>El control de calidad fue realizado mediante la verificados por expertos en cada uno de los grupos, así como expertos de las colecciones biológicas donde fue depositado el material.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project >
+                <title>Estudios de caracterización de humedales, riqueza de biodiversidad de ecosistemas de piedemonte y montaña</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Carolina</givenName>
+                    <surName>Mora fernandez</surName>
+                    </individualName>
+            <userId directory="https://www.linkedin.com/profile/view?id=">4850852a</userId>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <abstract>
+                    <para>Realizar los estudios de caracterización de humedales, riqueza de biodiversidad de ecosistemas de piedemonte y montaña, identificación de incentivos socioeconómicos para la conservación y servicios ecosistémicos asociados a la adaptación de cambio climático en el departamento de Casanare</para>
+                </abstract>
+                <funding>
+                    <para>Contrato de Consultoria No. 1918 del 16 de octubre de 2014, suscrito entre la Gobernacion de Casanare y el Consorcio casanare biodiversa</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>LOCALIDAD 1: MUNICIPIOS DE TAMARA, PORE Y NUNCHIA (Veredas Quebrada Honda, La Guchuva, La Laja, Los Isabeles, Las Guacamayas, La Zuquia, El Tablon De Tamara, Cruz Verde, La Primavera, Santa Helena, La Fragua, San pedro,  Las Garzas,  Ecce Homo, El Alton,  Tabloncito, La Victoria, El Ceibo, Altamira, Ramón Nonato Pérez y  Alto Tamuria.)
+
+LOCALIDAD 2: MUNICIPIOS DE PORE, TRINIDAD, SAN LUIS DE PALENQUE, NUNCHIA (Veredas San Isidro, Mata Larga, Brisas Del Pauto, La Plata, Regalito, Miralindo, Matapalo, El Milagro, El Merey, El Caucho, Macuco, Romero, Caucho Y Cazadero)
+
+LOCALIDAD 3:MUNICIPIOS DE HATO COROZAL Y PAZ DE ARIPORO (Veredas el Café, Morichales y la Colombia)
+
+LOCALIDAD 4:MUNICIPIOS DE PAZ DE ARIPORO(Veredas Los Morichales y los Camorucos)
+
+LOCALIDAD 5:MUNICIPIOS RECETOR, CHAMEZA(Veredas Los Alpes, San Rafael, Cerro Rico, Volcanes, Jordán Alto, Jordán Bajo, San Rafael, Morgui, Brisas Del Tonce, Providencia, Centro Norte Y Mundo Viejo.)
+
+LOCALIDAD 6:MUNICIPIOS HATO COROZAL (Veredas san Nicolás y la Manga)</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>La consultoría contemplo:
+
+Estudios de biodiversidad conocimiento de la riqueza biológica y ambiental de los ecosistemas de piedemonte y montaña de Casanare y sus productos son:
+
+a. Un documento diagnóstico de la información documental a partir de información secundaria.
+b. Un documento técnico de diagnóstico de las caracterizaciones biológicas, propuesta de nuevas áreas de conservación, todo soportado y acompañado con cartografía a escala 1:25.000. Estrategias de conservación para especies que se encuentren en peligro crítico (según libro rojo).
+c. Un juego de mapas en original y copia que contenga la información temática de cada uno de los grupos taxonómicos a escala 1:25.000.
+d. Actualización del sistema de información de áreas de alto valor de conservación en lo relacionado con la cartografía temática obtenida a escala 1:25.000.
+e. Un resumen ejecutivo que presente los resultados obtenidos.
+f. Un libro que contenga los resultados de los inventarios de biodiversidad (mil copias).</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:19Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/fvmxmo">Diaz Lopez D L, Mora Fernández C, Rodríguez Posada M E (2023). Caracterización de Fauna y Flora en ecosistemas de piedemonte, montaña y humedales en el departamento del Casanare. Version 1.5. Fundación Reserva Natural La Palmita - Centro de Investigación. Occurrence dataset https://doi.org/10.15472/fvmxmo accessed via GBIF.org on 2026-12-02.</citation>
+                <physical>
+                    <objectName>0883_conscasa_20200911</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>DWC-A</formatName>
+                            <formatVersion>1</formatVersion>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://ipt.biodiversidad.co/cr-sib/resource.do?r=0883_conscasa_20200911</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>https://raw.githubusercontent.com/SIB-Colombia/logos/main/socio-SiB-lapalmita.png</resourceLogoUrl>
+                <collection>
+                    <parentCollectionIdentifier>MPUJ</parentCollectionIdentifier>
+                    <collectionIdentifier>Registro Nacional de Colecciones Biológicas: 12</collectionIdentifier>
+                    <collectionName>Museo Javeriano de Historia Natural</collectionName>
+                </collection>
+                <collection>
+                    <parentCollectionIdentifier>ICN-MHN</parentCollectionIdentifier>
+                    <collectionIdentifier>Registro Nacional de Colecciones Biológicas: 5</collectionIdentifier>
+                    <collectionName>Instituto de Ciencias Naturales-Museo Historia Natural</collectionName>
+                </collection>
+                <collection>
+                    <parentCollectionIdentifier>IAvH</parentCollectionIdentifier>
+                    <collectionIdentifier>Registro Nacional de Colecciones Biológicas: 3</collectionIdentifier>
+                    <collectionName>Instituto Alexander von Humboldt</collectionName>
+                </collection>
+                <specimenPreservationMethod>DRIED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

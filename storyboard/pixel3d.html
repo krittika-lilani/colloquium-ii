@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixel Flower</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #07110c; --ink: #e6e1ee; --dim: #8f9a93; }
+  html, body { margin: 0; height: 100%; background: var(--bg); overflow: hidden; }
+  #view { display: block; width: 100vw; height: 100vh; cursor: grab; }
+  #view.dragging { cursor: grabbing; }
+  .legend { position: fixed; left: 24px; bottom: 20px; font: 300 11px/1.9 'IBM Plex Mono', monospace; color: var(--dim); }
+  .legend i { display: inline-block; width: 9px; height: 9px; margin-right: 8px; vertical-align: -1px; }
+  #tip { position: fixed; pointer-events: none; max-width: 300px; padding: 8px 10px; background: rgba(7,17,12,0.92);
+         border: 1px solid rgba(230,225,238,0.25); font: 300 11px/1.6 'IBM Plex Mono', monospace; color: var(--ink); display: none; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div class="legend">
+  <div><i style="background:#ffe14d"></i>quotes · near the centre</div>
+  <div><i style="background:#e0876a"></i>history · middle</div>
+  <div><i style="background:#de9f52"></i>map cells · toward the tips</div>
+  <div style="margin-top:6px">drag · turn the flower</div>
+</div>
+<div id="tip"></div>
+
+<!-- The 3D flower (flower 9 of the model, see data/flower_mesh.js) and the data -->
+<script src="data/flower_mesh.js"></script>
+<script src="data/map2_cells.js"></script>
+<script src="data/history_records.js"></script>
+<script src="data/statements.js"></script>
+<script>
+/* =====================================================================
+   THE PIXEL FLOWER (after the Cavalry recording)
+   1. The real 3D flower is drawn every frame, small and hidden, with WebGL.
+   2. A FIXED grid of squares samples that hidden picture. Each square looks
+      at how much of it the flower covers, how lit it is and how close it is:
+        - fully covered and lit      → solid (squares merge into one shape)
+        - fully covered, in shadow   → an outlined square
+        - the flower's edge          → a smaller square (the edge dissolves)
+        - empty, next to the flower  → a tiny dot (the background grid)
+   3. Every piece of data is pinned to a spot on the 3D surface. When that
+      spot faces us, its square shows the data colour; when it turns away
+      or hides behind another petal, it sinks into a tiny dot.
+   The data is NOT sorted by petal: it is spread over the whole flower,
+   in rings: quotes near the centre, history in the middle, map cells
+   toward the tips.
+   ===================================================================== */
+const M = window.FLOWER_MESH;
+const view = document.getElementById('view');
+const vctx = view.getContext('2d');
+const tip = document.getElementById('tip');
+
+const CELL = 12;      // size of one grid square, in screen pixels
+const SS = 3;         // each square looks at 3 × 3 samples of the hidden picture
+const COL = { flower: [239, 233, 246], halo: [150, 160, 155], bg: '#07110c' };
+
+// ---------------------------------------------------------------------
+// 1. The data, and where each piece sits on the flower
+// ---------------------------------------------------------------------
+function hexToRgb(h) { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; }
+function rampColor(stops, t) {
+  t = Math.min(1, Math.max(0, t));
+  const f = t * (stops.length - 1), i = Math.min(stops.length - 2, Math.floor(f));
+  const a = hexToRgb(stops[i]), b = hexToRgb(stops[i + 1]), k = f - i;
+  return [0, 1, 2].map(j => Math.round(a[j] + (b[j] - a[j]) * k));
+}
+// The same colours as the storyboard
+const CELLS = window.MAP2_DATA.cells;
+const RES_LIMIT = Math.max(...CELLS.map(c => Math.abs(c.residual)));
+const MAP2_STOPS = ['#241733', '#955294', '#e4b8c9', '#de9f52', '#e9c456'];
+const REGIONS = Object.fromEntries((window.HISTORY_REGIONS || []).map(g => [g.id, g]));
+const BROUGHT = { British: '#e0876a', French: '#8fa7d6', Belgian: '#9cc49a', American: '#e3c169', unknown: '#b9b2c2' };
+const SPEAKER = { 'Scientist': '#22d3ee', 'International body': '#ffffff', 'Science communicator': '#c6f432', 'Journalist': '#ffe14d',
+  'Industry': '#ff8a00', 'Fisher': '#3b82f6', 'Community / craft': '#ff4fa3', 'Government': '#9aa39e', 'NGO': '#9aa39e', 'Other': '#9aa39e' };
+
+const items = [
+  ...STATEMENTS.statements.map(s => ({ kind: 'quote', rgb: hexToRgb(SPEAKER[s.speaker] || '#999999'), s })),
+  ...HISTORY_RECORDS.map(r => ({ kind: 'history', rgb: hexToRgb(BROUGHT[(REGIONS[r.region] || {}).brought] || '#b9b2c2'), r })),
+  ...[...CELLS].sort((a, b) => a.residual - b.residual).map(c => ({ kind: 'cell', rgb: rampColor(MAP2_STOPS, 0.5 + c.residual / (2 * RES_LIMIT)), c }))
+];
+// Rings: each kind takes a band of the petals (t = 0 at the centre, 1 at the tips),
+// spread around all six petals.
+const BANDS = { quote: [0.12, 0.3], history: [0.3, 0.5], cell: [0.5, 0.98] };
+const P = M.pos;
+for (const kind of ['quote', 'history', 'cell']) {
+  const mine = items.filter(it => it.kind === kind);
+  const [lo, hi] = BANDS[kind];
+  const spots = M.anchors.filter(a => a.t >= lo && a.t < hi);
+  // take spots evenly from a shuffled list (a fixed shuffle: the golden ratio), so they spread out
+  const order = spots.map((a, i) => [((i * 0.6180339887) % 1), a]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+  mine.forEach((it, i) => {
+    const a = order[Math.floor((i + 0.5) * order.length / mine.length)];
+    it.p = [P[a.v * 3], P[a.v * 3 + 1], P[a.v * 3 + 2]];
+  });
+}
+
+// ---------------------------------------------------------------------
+// 2. The hidden 3D drawing (WebGL)
+// ---------------------------------------------------------------------
+const glCanvas = document.createElement('canvas');
+const gl = glCanvas.getContext('webgl', { antialias: false, preserveDrawingBuffer: true });
+// Normals (which way each point of the surface faces), from the triangles
+const nV = P.length / 3, N = new Float32Array(P.length);
+for (let i = 0; i < M.idx.length; i += 3) {
+  const [a, b, c] = [M.idx[i], M.idx[i + 1], M.idx[i + 2]];
+  const ux = P[b*3] - P[a*3], uy = P[b*3+1] - P[a*3+1], uz = P[b*3+2] - P[a*3+2];
+  const vx = P[c*3] - P[a*3], vy = P[c*3+1] - P[a*3+1], vz = P[c*3+2] - P[a*3+2];
+  const nx = uy * vz - uz * vy, ny = uz * vx - ux * vz, nz = ux * vy - uy * vx;
+  for (const k of [a, b, c]) { N[k*3] += nx; N[k*3+1] += ny; N[k*3+2] += nz; }
+}
+const VS = `attribute vec3 p; attribute vec3 n; uniform mat3 R; uniform vec2 S; varying vec3 vn; varying float vz;
+  void main() { vec3 q = R * p; vn = R * n; vz = q.z; float persp = 1.0 / (1.0 - q.z * 0.25);
+    gl_Position = vec4(q.x * S.x * persp, q.y * S.y * persp, -q.z * 0.5, 1.0); }`;
+// Red = how lit (soft light from the upper left), green = how close to us, alpha = "flower here"
+const FS = `precision mediump float; varying vec3 vn; varying float vz;
+  void main() { float lit = abs(dot(normalize(vn), normalize(vec3(-0.25, 0.35, 0.9))));
+    gl_FragColor = vec4(0.15 + 0.85 * lit, (vz + 1.0) * 0.5, 0.0, 1.0); }`;
+function shader(type, src) { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
+const prog = gl.createProgram();
+gl.attachShader(prog, shader(gl.VERTEX_SHADER, VS));
+gl.attachShader(prog, shader(gl.FRAGMENT_SHADER, FS));
+gl.linkProgram(prog);
+gl.useProgram(prog);
+function buffer(data, attr, type = gl.ARRAY_BUFFER) {
+  const b = gl.createBuffer(); gl.bindBuffer(type, b); gl.bufferData(type, data, gl.STATIC_DRAW);
+  if (attr) { const loc = gl.getAttribLocation(prog, attr); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 3, gl.FLOAT, false, 0, 0); }
+}
+buffer(new Float32Array(P), 'p');
+buffer(N, 'n');
+const useBig = M.idx.length > 0 && nV > 65535 && gl.getExtension('OES_element_index_uint');
+buffer(useBig ? new Uint32Array(M.idx) : new Uint16Array(M.idx), null, gl.ELEMENT_ARRAY_BUFFER);
+gl.enable(gl.DEPTH_TEST);
+const uR = gl.getUniformLocation(prog, 'R'), uS = gl.getUniformLocation(prog, 'S');
+
+// ---------------------------------------------------------------------
+// 3. Grid, rotation, and the same projection in JavaScript (for the data)
+// ---------------------------------------------------------------------
+let gw, gh, dpr, sx, sy, pix;
+function resize() {
+  dpr = window.devicePixelRatio || 1;
+  view.width = innerWidth * dpr; view.height = innerHeight * dpr;
+  gw = Math.ceil(innerWidth / CELL); gh = Math.ceil(innerHeight / CELL);
+  glCanvas.width = gw * SS; glCanvas.height = gh * SS;
+  gl.viewport(0, 0, glCanvas.width, glCanvas.height);
+  const m = Math.min(gw, gh);
+  sx = 0.88 * m / gw; sy = 0.88 * m / gh;           // keep the flower's proportions on any screen
+  pix = new Uint8Array(glCanvas.width * glCanvas.height * 4);
+}
+resize();
+addEventListener('resize', resize);
+
+function rotation(yaw, pitch) {                       // turn around the vertical axis, then tilt
+  const cy = Math.cos(yaw), sy_ = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+  // column-major for WebGL
+  return [cy, sp * sy_, -cp * sy_,   0, cp, sp,   sy_, -sp * cy, cp * cy];
+}
+function project(R, p) {                              // the same as the vertex shader, in JS
+  const x = R[0] * p[0] + R[3] * p[1] + R[6] * p[2];
+  const y = R[1] * p[0] + R[4] * p[1] + R[7] * p[2];
+  const z = R[2] * p[0] + R[5] * p[1] + R[8] * p[2];
+  const persp = 1 / (1 - z * 0.25);
+  return [(x * sx * persp + 1) / 2 * gw, (1 - (y * sy * persp + 1) / 2) * gh, (z + 1) / 2];
+}
+
+let dragYaw = 0, dragPitch = 0, drag = null, hoverCell = null;
+const cellItem = new Map();                           // which data item is showing in which square (for hovering)
+
+function frame(now) {
+  const t = now / 1000;
+  const yaw = 0.7 * Math.sin(t * 0.22) + dragYaw;     // a slow sway, plus whatever you drag
+  const pitch = 0.18 + 0.15 * Math.sin(t * 0.15) + dragPitch;
+  const R = rotation(yaw, pitch);
+
+  // a) draw the hidden 3D picture and read it back
+  gl.clearColor(0, 0, 0, 0);
+  gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  gl.uniformMatrix3fv(uR, false, R);
+  gl.uniform2f(uS, sx, sy);
+  gl.drawElements(gl.TRIANGLES, M.idx.length, useBig ? gl.UNSIGNED_INT : gl.UNSIGNED_SHORT, 0);
+  gl.readPixels(0, 0, glCanvas.width, glCanvas.height, gl.RGBA, gl.UNSIGNED_BYTE, pix);
+
+  // b) what each grid square sees: coverage (0–1), light, and the closest depth
+  const cov = new Float32Array(gw * gh), lit = new Float32Array(gw * gh), near = new Float32Array(gw * gh);
+  const W = glCanvas.width;
+  for (let gy = 0; gy < gh; gy++) for (let gx = 0; gx < gw; gx++) {
+    let c = 0, l = 0, z = 0;
+    for (let j = 0; j < SS; j++) for (let i = 0; i < SS; i++) {
+      const row = (gh - 1 - gy) * SS + j;             // WebGL's rows start at the bottom
+      const k = (row * W + gx * SS + i) * 4;
+      if (pix[k + 3]) { c++; l += pix[k]; z = Math.max(z, pix[k + 1]); }
+    }
+    const q = gy * gw + gx;
+    cov[q] = c / (SS * SS); lit[q] = c ? l / c / 255 : 0; near[q] = z / 255;
+  }
+
+  // c) draw the squares
+  vctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  vctx.fillStyle = COL.bg;
+  vctx.fillRect(0, 0, innerWidth, innerHeight);
+  const [fr, fg, fb] = COL.flower;
+  for (let gy = 0; gy < gh; gy++) for (let gx = 0; gx < gw; gx++) {
+    const q = gy * gw + gx, x = gx * CELL, y = gy * CELL, c = cov[q];
+    if (c === 0) {
+      // the background grid: tiny dots, only close to the flower
+      let close = false;
+      for (let dy = -2; dy <= 2 && !close; dy++) for (let dx = -2; dx <= 2; dx++) {
+        const nx = gx + dx, ny = gy + dy;
+        if (nx >= 0 && ny >= 0 && nx < gw && ny < gh && cov[ny * gw + nx] > 0) { close = true; break; }
+      }
+      if (close) { vctx.globalAlpha = 0.35; vctx.fillStyle = `rgb(${COL.halo})`; vctx.fillRect(x + CELL / 2 - 1, y + CELL / 2 - 1, 2, 2); }
+      continue;
+    }
+    const L = lit[q];
+    // where one petal lies over another, the depth jumps: draw that square as an outline,
+    // so the petals stay readable inside the solid shape (like the folds in the recording)
+    let fold = false;
+    for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+      const nx = gx + dx, ny = gy + dy;
+      if (nx >= 0 && ny >= 0 && nx < gw && ny < gh && cov[ny * gw + nx] === 1 && Math.abs(near[ny * gw + nx] - near[q]) > 0.035) fold = true;
+    }
+    vctx.globalAlpha = 0.55 + 0.45 * L;
+    if (fold && c === 1) {
+      vctx.strokeStyle = `rgb(${fr},${fg},${fb})`;
+      vctx.lineWidth = 1;
+      vctx.strokeRect(x + 2, y + 2, CELL - 4, CELL - 4);
+      continue;
+    }
+    vctx.fillStyle = vctx.strokeStyle = `rgb(${fr},${fg},${fb})`;
+    if (c < 1) {                                      // the edge: smaller squares, so it dissolves
+      const s = CELL * (0.3 + 0.55 * c);
+      vctx.fillRect(x + (CELL - s) / 2, y + (CELL - s) / 2, s, s);
+    } else if (L > 0.5) {                             // lit: solid, merging with its neighbours
+      vctx.fillRect(x, y, CELL + 0.5, CELL + 0.5);
+    } else if (L > 0.33) {                            // half-lit: a square with a gap around it
+      vctx.fillRect(x + 1.5, y + 1.5, CELL - 3, CELL - 3);
+    } else {                                          // in shadow: only an outline
+      vctx.lineWidth = 1;
+      vctx.strokeRect(x + 2, y + 2, CELL - 4, CELL - 4);
+    }
+  }
+
+  // d) the data: a coloured square where its spot faces us, a tiny dot where it is hidden
+  cellItem.clear();
+  for (const it of items) {
+    const [px, py, pz] = project(R, it.p);
+    const gx = Math.floor(px), gy = Math.floor(py);
+    if (gx < 0 || gy < 0 || gx >= gw || gy >= gh) continue;
+    const q = gy * gw + gx, x = gx * CELL, y = gy * CELL;
+    const visible = cov[q] > 0 && pz >= near[q] - 0.025;
+    const [r, g, b] = it.rgb;
+    vctx.fillStyle = `rgb(${r},${g},${b})`;
+    if (visible) {
+      vctx.globalAlpha = 1;
+      vctx.fillRect(x + 1, y + 1, CELL - 2, CELL - 2);
+      cellItem.set(q, it);
+    } else {
+      vctx.globalAlpha = 0.55;
+      vctx.fillRect(x + CELL / 2 - 1.5, y + CELL / 2 - 1.5, 3, 3);
+    }
+  }
+  // the square under the cursor
+  if (hoverCell !== null && cellItem.has(hoverCell)) {
+    vctx.globalAlpha = 1; vctx.strokeStyle = '#ffffff'; vctx.lineWidth = 1.5;
+    vctx.strokeRect((hoverCell % gw) * CELL + 0.5, Math.floor(hoverCell / gw) * CELL + 0.5, CELL - 1, CELL - 1);
+  }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+// ---------------------------------------------------------------------
+// 4. Mouse: drag to turn the flower; hover a coloured square to read it
+// ---------------------------------------------------------------------
+function describe(it) {
+  if (it.kind === 'cell') return `map cell · ${it.c.lat}°, ${it.c.lon}°<br>${it.c.species} invasive species recorded, ${it.c.expected} expected<br>residual ${it.c.residual > 0 ? '+' : ''}${it.c.residual}`;
+  if (it.kind === 'history') return `${it.r.year} · ${it.r.place}<br>${it.r.what}<br><span style="color:#8f9a93">${it.r.source}</span>`;
+  const q = it.s.quote.length > 160 ? it.s.quote.slice(0, 160) + '…' : it.s.quote;
+  return `${it.s.speaker} · ${it.s.year || ''}<br>“${q}”`;
+}
+view.addEventListener('pointerdown', e => {
+  drag = { x: e.clientX, y: e.clientY, yaw: dragYaw, pitch: dragPitch };
+  view.setPointerCapture(e.pointerId); view.classList.add('dragging');
+});
+view.addEventListener('pointermove', e => {
+  if (drag) {
+    dragYaw = drag.yaw + (e.clientX - drag.x) * 0.008;
+    dragPitch = drag.pitch + (e.clientY - drag.y) * 0.008;
+    tip.style.display = 'none';
+    return;
+  }
+  hoverCell = Math.floor(e.clientY / CELL) * gw + Math.floor(e.clientX / CELL);
+  const it = cellItem.get(hoverCell);
+  if (it) {
+    tip.innerHTML = describe(it);
+    tip.style.display = 'block';
+    tip.style.left = Math.min(e.clientX + 14, innerWidth - 320) + 'px';
+    tip.style.top = (e.clientY + 14) + 'px';
+  } else tip.style.display = 'none';
+});
+view.addEventListener('pointerup', () => { drag = null; view.classList.remove('dragging'); });
+</script>
+</body>
+</html>

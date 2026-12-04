@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="60219897-28a6-402a-b98b-40396694b6f4"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/43nvmf</alternateIdentifier>
+        <alternateIdentifier>60219897-28a6-402a-b98b-40396694b6f4</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/iiap/resource?r=florahumedalguineoiiap2016</alternateIdentifier>
+        <title>Flora asociada a la ciénaga de Guineo, Riosucio, Chocó. 2016</title>
+        <creator>
+            <individualName>
+                <givenName>Luis Javier</givenName>
+                <surName>Mosquera Ramos</surName>
+            </individualName>
+            <organizationName>Instituto de Investigaciones Ambientales del Pacifico</organizationName>
+            <positionName>Investigador asociado</positionName>
+            <address>
+                <deliveryPoint>Carrera sexta numero 37-39</deliveryPoint>
+                <city>Quibdó</city>
+                <administrativeArea>Chocó</administrativeArea>
+                <postalCode>+57</postalCode>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+5746709126</phone>
+            <electronicMailAddress>lmosquera@iiap.org.co</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Viky Yency</givenName>
+                <surName>Vega Hurtado</surName>
+            </individualName>
+            <organizationName>Instituto de Investigaciones Ambientales del Pacífico</organizationName>
+            <positionName>Investigadora contratista</positionName>
+            <address>
+                <deliveryPoint>Carrera 6a N° 37 - 39, barrio Huapango</deliveryPoint>
+                <city>Quibdó</city>
+                <administrativeArea>Chocó</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>vikyvega15@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Heidy</givenName>
+                <surName>Marín Mosquera</surName>
+            </individualName>
+            <organizationName>Instituto de Investigaciones Ambientales del Pacífico</organizationName>
+            <positionName>Investigadora contratista</positionName>
+            <address>
+                <deliveryPoint>Carrera 6a N° 37 - 39, barrio Huapango</deliveryPoint>
+                <city>Quibdó</city>
+                <administrativeArea>Chocó</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Robinson Stiwar</givenName>
+                <surName>Mosquera</surName>
+            </individualName>
+            <organizationName>Instituto de Investigaciones Ambientales del Pacífico</organizationName>
+            <positionName>Investigador asociado</positionName>
+            <address>
+                <deliveryPoint>Carrera 6a N° 37 - 39, barrio Huapango</deliveryPoint>
+                <city>Quibdó</city>
+                <administrativeArea>Chocó</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Nelsy Sofia</givenName>
+                <surName>Bonilla Urrutia</surName>
+            </individualName>
+            <organizationName>Instituto de Investigaciones Ambientales del Pacifico</organizationName>
+            <positionName>Investigadora contratista</positionName>
+            <address>
+                <deliveryPoint>Carrera sexta numero 37-39</deliveryPoint>
+                <city>Quibdó</city>
+                <administrativeArea>Chocó</administrativeArea>
+                <postalCode>+57</postalCode>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+5746709126</phone>
+            <electronicMailAddress>sofibon@gmail.com</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Nelsy Sofia</givenName>
+                <surName>Bonilla Urrutia</surName>
+            </individualName>
+            <electronicMailAddress>sofibon@gmail.com</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2023-10-25
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            La vegetación presente en la Ciénaga el guineo integradas por una infinita variedad de especies que son importantes para el establecimiento de diferentes formas de vida especializada con adaptaciones morfológicas o fisiológicas, que les permiten crecer y sobrevivir exitosamente en este tipo de ambientes, y además, poseen estrategias reproductivas únicas para poder desarrollarse. La vegetación presente en este ecosistema favorece el desarrollo de una rica biodiversidad local, constituida por organismos que trabajan de manera interrelacionada, en donde cada integrante es beneficiado por la simbiosis generada dando como resultado un ecosistema altamente productivo, el cual provee de alimento y protección a los organismos que lo integran, y gracias al ambiente que otorga, facilita la reproducción y multiplicación de los mismos. 
+
+De igual forma,  los recursos vegetales como la madera, leña, semillas, frutas, resinas entre otros presentes en esta ciénaga proveen a las comunidades allí asentadas un medio que les facilita satisfacer sus necesidades básicas, el buen uso que las comunidades den a estos recursos garantizará su permanencia en el tiempo y el espacio, sin embargo este importante cuerpo de agua se encuentra amenazado por  las acciones antrópicas,(tala selectiva de madera, expansión de la frontera agrícola y potrerización)  desarrolladas en su área de influencia. 
+
+En este sentido, el presente documento detalla los resultados de la composición, estructura y análisis de la vegetación presente al interior de la ciénaga el Guineo, mostrando además el estado de conservación de la flora aquí establecida, al igual que los datos obtenidos de las poblaciones de especies de interés comercial Prioria copaifera y de otras que presentan un alto potencial de uso como es el caso de Montrichardia arborecens y Pachira aquatica.  Se busca, que la información aquí contenida sirva de insumo para la toma de decisiones, relacionadas con el conocimiento, manejo, recuperación y conservación de éste ecosistema por parte de la comunidad y las autoridades competentes.
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>IIAP</keyword>
+            <keywordThesaurus>SiB Colombia</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/iiap/archive.do?r=florahumedalguineoiiap2016</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El presente estudio se desarrolló en jurisdicción del Consejo de comunidades Afrocolombiana del Río Salaquí, localizado en la parte baja del Río Atrato, entre las coordenadas 7°16’00¨ - 7°30’00 latitud N y 77°06’00” - 77°36’00” de longitud Oeste (INCORA 2000). La ciénaga el Guineo, sitio especifico donde se llevó a cabo la presente investigación, se ubicada sobre la margen izquierda de la cuenca del rio Salaquí, Geográficamente se localiza a los 07°24′ 46,3″ de latitud N y a los 077°10′17,1″ de longitud W y a una altura de 8 msnm.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-77.171</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-77.171</eastBoundingCoordinate>
+                    <northBoundingCoordinate>7.413</northBoundingCoordinate>
+                    <southBoundingCoordinate>7.413</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2016-07-10
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2016-07-14
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>La vegetación presente en los ambientes que integran la ciénaga el guineo estuvo representada por 2127 individuos pertenecientes a 38 familias, 49 géneros y 58 especies</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Montrichardia arborescens</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Pistia stratiotes L.</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Lemna gibba</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Rhodospatha</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Raphia taedigera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Bidens laevis (L.)</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Neurolaena labata (L.) R Br.</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Epiphyllum phyllanthus (L.) Haw</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Bauhinia cumanensis H.B.K.</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Cecropia peltata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Commelinaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Cyperus</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Symphonia globulifera L.f.</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Vismia macrophylla Kunth</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Licania arborea</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Nephrollepys occidentalis Kunze</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Davilla aspera (Aubl.) Benoist.</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Euphorbia hypericifolia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Pedilanthus</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Inga</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Macrolobium</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Pterocarpus rohrii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Pithecellobium hernandezii C. Barbosa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Prioria copaifera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Senna</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Heliconia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Limnobium laevigatum</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Luehea seemannii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Pachira aquatica Aubl.</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Souroubea guianensis Aubl</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Calathea crotalifera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Martynia annua L</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Marsilea strigosa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Guarea guidonia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Ficus maxima</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Ficus</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Ficus insipida Willd.</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Nymphaea alba</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Nuphar</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Cespedesia spathulata</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Zulmary</givenName>
+                <surName>Valoyes</surName>
+            </individualName>
+            <organizationName>Instituto de Investigaciones Ambientales del Pacifico</organizationName>
+            <positionName>Investigador principal componente ecosistémico</positionName>
+            <address>
+                <deliveryPoint>Carrera 6 # 37-39</deliveryPoint>
+                <city>Quibdó</city>
+                <administrativeArea>Chocó</administrativeArea>
+                <postalCode>+57</postalCode>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+5746709126</phone>
+            <electronicMailAddress>zvaloyes@iiap.org.co</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Para caracterizar la vegetación de Ciénega, se realizaron varios recorridos en el área de influencia de la misma, lo que permitió identificar los diferentes ambientes que integran el ecosistema (zona ribereña o marginal, Planicie Inundable – caño y Zona Insular o tierra firme). Para el levantamiento de información primaria de la vegetación acuática presente en la zona se realizaron recorridos en los distintos puntos cardinales del espejo agua, donde se establecieron 10 cuadrantes de 1m2 cada uno. Tanto en la planicie inundable (caño Arenal) como en la zona insular o tierra firme se establecieron tres (3) transectos de 4 x 25m para un área total de (300m2), para cada uno de los ambientes. Los cuales, a su vez, se dividieron en 5 subcuadrantes de 4x5 m.
+
+Tanto en la zona inundable como en la zona insular o tierra firme se tomaron los siguientes datos para cada individuo con un diámetro basal ≥ 2,5 cm a 30 cm del suelo: Altura total del individuo, Altura a la primera ramificación (árboles), Formas de crecimiento (árbol, arbusto, roseta, hierba, epífita.), Estado fenológico y usos. Es de anotar que para el caso de la vegetacion prsente en el espejo de agua, no se tuvo encuenta  el diámetro debido a que esta es dominada por vegetación de porte  herbácea . Se colectaron entre dos y tres ejemplares de cada especie o morfoespecie, en lo posible en estado fértil. Estos materiales fueron preparados de acuerdo a métodos estandarizados, para posteriormente ser depositados, en el herbario de la Universidad Tecnológica del Chocó.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Los muestreos directos para la caracterización faunística de la ciénaga El Guineo comprendió el conjunto de ecosistemas asociados a esta, como son vegetación circundante y sistema hídrico: cuerpo de agua, caños, quebradas y rio. Este cuerpo de agua se caracterizó por poseer un espejo de aguas negro con abundante fango, sedimento y vegetación flotante. Él área se denota por presentar una buena iluminación producida por la radiación solar, que elevaba considerablemente la temperatura del agua. Se identificó una arquitectura y estructura vegetal representada principalmente por vegetación arbustiva y herbacea que puede favorecer la ocurrencia de importante número de especies de vertebrados, aportando sustrato para aquellas especies de vertebrados de comportamientos arborícolas o voladoras.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Para el levantamiento de registros de la flora en campo se aplicó lo siguiente:
+
+Selección y caracterización de los sitios de muestreo
+Conteo y Registro de individuos
+Documentación de testimonios de la población sobre el recurso
+Determinación taxonómica de individuos</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>Caracterización Ecológica y Sociocultural de la Ciénaga el Guineo, Riosucio -  Chocó</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Zulmary</givenName>
+                    <surName>Valoyes</surName>
+                    </individualName>
+                    <role>CUSTODIAN_STEWARD</role>
+                </personnel>
+                <abstract>
+                    <para>Las ciénagas son consideradas ecosistemas altamente productivos, que permiten el flujo de la energía a través de niveles tróficos complejos, que van desde macroinvertebrados acuáticos hasta aves carroñeras eliminadoras de la materia orgánica, que terminan devolviéndola al ecosistema como parte de una dinámica ecológica que incluye dos ambientes totalmente diferentes (acuático y terrestre), los cuales responden a los requerimientos de los organismos existentes. La biota presente en estos ecosistemas hace parte esencial en la funcionalidad del mismo y en la composición del paisaje, recreándolo y ayudando a su mantenimiento en el tiempo y el espacio, y proveyendo a las comunidades humanas de bienes y servicios que ha asegurado su bienestar durante tiempos inmemoriales. En la zona del bajo Atrato los humedales son quizá sin dejar a duda los ecosistemas más importantes en materia ambiental y sociocultural, debido a la gran riqueza de especies que exhiben y a que casi toda la dinámica socio cultural de las comunidades humanas gira alrededor de las ciénagas (lo que hemos determinado como la cultura del agua), consiguiendo en estas todo los recursos necesarios para subsistir. Las anteriores, son razones más que relevante que crean la necesidad de conocer la riqueza y dinámica de las ciénagas y el papel que los diferentes componentes desempeñan en la funcionalidad y mantenimiento de dicho ecosistema. En este documento se presenta la caracterización ecológica y sociocultural de la ciénaga de Guineo, el cual contiene, los resultados de los estudio de los componentes ambientales como la calidad del agua, la caracterización y estado de conservación del componente vegetal, así como el análisis del componente faunístico asociado a este ecosistema, junto con la metodología estandarizada para el desarrollo de cada uno de estos estudios.</para>
+                </abstract>
+                <funding>
+                    <para>IIAP</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Riosucio, se encuentra ubicado en la zona noroccidental del departamento del Chocó, en las coordenadas 7° 26’ 26” de latitud N y 77° 07’ 08” de longitud W, a una altura de 4 msnm, presenta una temperatura promedio de 28°C, con una precipitación media anual de 7.774 mm, hace parte del denominado Darién colombiano, limita por el norte con la Provincia de Darién (Panamá) y el municipio de Unguía; por el oriente con Turbo y Mutatá (ambos en Antioquía), por el sur con los municipios de
+Carmen del Darien y Bahía Solano, y por el oriente con el municipio de Juradó y la Provincia de Darién.
+El municipio de Riosucio según datos estadísticos proyección DANE 2011, tiene una Población de 28.626 Habitantes.
+Hacen parte del municipio los corregimientos de, Cacaricas (Guáguara), La Honda, La Raya, La Teresita, La Travesía, Peronchito, Peye, Salaquí, Sautatá (Perancho), Truandó, Venecia, y Villanueva, y las inspecciones de policía de Isleta y Tamboral. La mayor parte del territorio es plano, bajo, cenagoso y cubierto de selva; al norte y al oeste se encuentra un relieve montañoso que corresponde a las serranías del Darién y Baudó, presentando su mayor elevación en el cerro de Quía. Lo riegan los ríos Atrato, Salaquí, Sucio, Truandó, Cuaadó, Peranchó y Peranchito, además de numerosas corrientes menores; se encuentran las ciénagas, guineo, La Honda, La Rica, Pedeguita y Mansilla.
+Todas sus tierras están comprendidas en el piso térmico cálido húmedo. 
+El presente estudio se desarrolló en jurisdicción del Consejo de comunidades Afrocolombiana del Río
+Salaquí, localizado en la parte baja del Río Atrato, entre las coordenadas 7° 16’ 00¨ -7° 30’ 00 latitud N y 77° 06’ 00” - 77° 36’ 00” de longitud Oeste (INCORA 2000). La ciénaga el Guineo, sitio especifico donde se llevó a cabo la presente investigación, se ubicada sobre la margen izquierda de la cuenca del rio Salaquí, Geográficamente se localiza a los 07°24′ 46,3″ de latitud N y a los 077°10′17,1″ de
+longitud W a una altura de 8 msnm</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>La identificación y caracterización ecológica de la ciénaga de Guineo en el municipio de Río Sucio, se realizó mediante el desarrollo de dos aspectos, el primero estuvo comprendido por la elaboración de la línea base, mientras que el segundo consistió en el levantamiento de la información directa en el
+área de estudio y su posterior análisis, mediante la implementación de distintos muestreo e inventarios, que permitieron determinar el estado fisicoquímico de las fuentes abastecedoras de agua, así como el componente florístico y faunística asociada a estas. La investigación estuvo acompañadas por un proceso de ocialización con la comunidad, donde se les informo sobre los objetivos del estudio y se tuvieron en cuenta sus consideraciones al respecto, y finalmente al concluir las fases de muestreo se procedió a la presentación preliminar de los resultados obtenidos.
+
+Inventarios, estado fisicoquímico del agua, macroinvertebrados, componente florístico y faunística, y carcterizacion sociocultual: Para su desarrollo se trabajó en distintos enfoques: En primer lugar, para determinar los parámetros fisicoquímico del agua de la ciénaga de Guineo, se tomaron muestras directas de los cuerpos de agua para análisis en laboratorio de parámetros fisicoquímicos y mediciones in situ de los mismos, para posterior análisis, para caracterizar la fauna de macro invertebrados, se hicieron capturas de macroinvertebrados en diferentes sustratos identificados en la ciénaga para determinar la calidad ecológica de las aguas; El componentes florísticos se trabajó mediante la realización de transectos y muestreos a la zar de la vegetación presente en el bosque circundante y el espejo de agua, para determinar la estructura y composición
+de la comunidad vegetal y se analizó su de conservación en el ecosistema cenagoso mediante la revisión de libros rojos y categorías de amenaza UICN.
+El componente faunístico se trabajó mediante un inventario rápido en la ciénaga de Guineo para determinar composición, estructura, y estado de conservación, e cual fue acompañado de entrevistas a personas claves de la comunidad, quienes con base en su vivencia permanente, aportaron elementos complementarios para el análisis in situ del equipo técnico. Finalmente el componente sociocultural se desarrollo a traves de entrevistas y encuestas que permitieron identificar la dinámica social de los grupos humanos existentes y analizar el papel que juegan los bienes y servicios que provee la ciénaga a los pobladores de la zona.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:32Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/43nvmf">Mosquera Ramos L J, Vega Hurtado V Y, Marín Mosquera H, Mosquera R S, Bonilla Urrutia N S (2023). Flora asociada a la ciénaga de Guineo, Riosucio, Chocó. 2016. Version 1.3. Instituto de Investigaciones Ambientales del Pacífico John Von Neumann - IIAP. Occurrence dataset https://doi.org/10.15472/43nvmf accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>https://s3.amazonaws.com/sib-resources/images/logos-socios/portal-sib/Logo-iiap.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

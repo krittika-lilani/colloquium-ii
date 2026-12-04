@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="82448a85-e723-4c19-92db-98fe2b1d076e"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/xv4ufh</alternateIdentifier>
+        <alternateIdentifier>82448a85-e723-4c19-92db-98fe2b1d076e</alternateIdentifier>
+        <alternateIdentifier>http://biocase.africamuseum.be/ipt_rmca/resource.do?r=cabin-2015-fodder-plants-upn</alternateIdentifier>
+        <title>Université Pédagogique Nationale de Kinshasa (UPN) - Plantes fourragères de la République démocratique du Congo - Projet CABIN</title>
+        <creator>
+            <individualName>
+                <givenName>Junior Corneille</givenName>
+                <surName>FINGU MABOLA</surName>
+            </individualName>
+            <organizationName>Université Pédagogique Nationale</organizationName>
+            <positionName>Assistant de recherche</positionName>
+            <address>
+                <city>Kinshasa</city>
+                <country>CONGO_DEMOCRATIC_REPUBLIC</country>
+            </address>
+            <electronicMailAddress>juniorcorneille@gmail.com</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Franck</givenName>
+                <surName>Theeten</surName>
+            </individualName>
+            <organizationName>Royal Museum for Central Africa</organizationName>
+            <positionName>Database Manager</positionName>
+            <address>
+                <city>Tervuren</city>
+                <postalCode>3080</postalCode>
+                <country>BELGIUM</country>
+            </address>
+            <electronicMailAddress>franck.theeten@africamuseum.be</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2015-04-10
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            FR: Jeu de données botaniques fournies par l&amp;#39;Université Pédagogique Nationale de Kinshasa (UPN) dans le cadre de l&amp;#39;activité de publication des données CABIN du Musée Royal de l&amp;#39;Afrique centrale de Tervuren.  
+EN: Botanical dataset provided by the &amp;#39;Université Pédagogique Nationale&amp;#39; of Kinshasa (UPN) within the framework of the call for data providers of the CABIN (Central African Biodiversity Information Network) project carried out by the Royal Museum for central Africa, Belgium
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>management</keyword>
+            <keyword>culture</keyword>
+            <keyword>vernacular</keyword>
+            <keyword>typelocality</keyword>
+            <keyword>behaviour</keyword>
+            <keywordThesaurus>http://rs.gbif.org/vocabulary/gbif/descriptionType/</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">http://biocase.africamuseum.be/ipt_rmca/archive.do?r=cabin-2015-fodder-plants-upn</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Coverage: Democratic Republic of the Congo</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>13.06</westBoundingCoordinate>
+                    <eastBoundingCoordinate>15.558</eastBoundingCoordinate>
+                    <northBoundingCoordinate>-3.56</northBoundingCoordinate>
+                    <southBoundingCoordinate>-5.27</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2012-03-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2013-07-25
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Apiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Arecales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Asterales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Brassicales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Caryophyllales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Commelinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fabales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Liliales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malpighiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malvales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Poales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Rosales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sapindales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Solanales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zingiberales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <contact>
+            <individualName>
+                <givenName>Junior Corneille</givenName>
+                <surName>FINGU MABOLA</surName>
+            </individualName>
+            <organizationName>Université Pédagogique Nationale</organizationName>
+            <positionName>Assistant de recherche</positionName>
+            <address>
+                <city>Kinshasa</city>
+                <country>CONGO_DEMOCRATIC_REPUBLIC</country>
+            </address>
+            <electronicMailAddress>juniorcorneille@gmail.com</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:28Z</dateStamp>
+                <citation>FINGU MABOLA J C, Theeten F (2015). Université Pédagogique Nationale de Kinshasa (UPN) - Plantes fourragères de la République démocratique du Congo - Projet CABIN. Université Pédagogique Nationale de Kinshasa. Occurrence dataset https://doi.org/10.15468/xv4ufh accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

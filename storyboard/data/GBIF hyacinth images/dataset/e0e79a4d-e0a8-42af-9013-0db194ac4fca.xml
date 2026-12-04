@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="e0e79a4d-e0a8-42af-9013-0db194ac4fca"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/3v9384</alternateIdentifier>
+        <alternateIdentifier>e0e79a4d-e0a8-42af-9013-0db194ac4fca</alternateIdentifier>
+        <alternateIdentifier>http://ipt.nlbif.nl/resource?r=dutch_caribbean_flora</alternateIdentifier>
+        <alternateIdentifier>d2e5e10e-4afb-477f-9db2-ec7b934bdf84</alternateIdentifier>
+        <title>Flora of the Dutch Caribbean Islands</title>
+        <creator>
+            <individualName>
+                <givenName>John</givenName>
+                <surName>Janssen</surName>
+            </individualName>
+            <organizationName>Wageningen Environmental Research</organizationName>
+            <positionName>Scientific researcher</positionName>
+            <address>
+                <country>NETHERLANDS</country>
+            </address>
+            <electronicMailAddress>john.janssen@wur.nl</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>André</givenName>
+                <surName>van Proosdij</surName>
+            </individualName>
+            <organizationName>Wageningen Environmental Research</organizationName>
+            <positionName>Scientific researcher</positionName>
+            <address>
+                <city>Wageningen</city>
+                <country>NETHERLANDS</country>
+            </address>
+            <electronicMailAddress>andre.vanproosdij@wur.nl</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Stephan</givenName>
+                <surName>Hennekes</surName>
+            </individualName>
+            <organizationName>Wageningen Environmental Research</organizationName>
+            <positionName>Scientific researcher</positionName>
+            <address>
+                <city>Wageningen</city>
+                <country>NETHERLANDS</country>
+            </address>
+            <electronicMailAddress>stephan.hennekens@wur.nl</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Erik</givenName>
+                <surName>Houtepen</surName>
+            </individualName>
+            <organizationName>CARMABI</organizationName>
+            <address>
+                <deliveryPoint>Piscaderabaai</deliveryPoint>
+                <city>Willemstad</city>
+                <country>CURAÇAO</country>
+            </address>
+            <electronicMailAddress>e.houtepen@carmabi.org</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>John</givenName>
+                <surName>Janssen</surName>
+            </individualName>
+            <organizationName>Wageningen Environmental Research</organizationName>
+            <positionName>Scientific researcher</positionName>
+            <address>
+                <city>Wageningen</city>
+                <country>NETHERLANDS</country>
+            </address>
+            <electronicMailAddress>john.janssen@wur.nl</electronicMailAddress>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>André</givenName>
+                <surName>van Proosdij</surName>
+            </individualName>
+            <organizationName>Wageningen Environmental Research</organizationName>
+            <positionName>Scientific researcher</positionName>
+            <address>
+                <city>Wageningen</city>
+                <country>NETHERLANDS</country>
+            </address>
+            <electronicMailAddress>andre.vanproosdij@wur.nl</electronicMailAddress>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Stephan</givenName>
+                <surName>Hennekes</surName>
+            </individualName>
+            <organizationName>Wageningen Environmental Research</organizationName>
+            <address>
+                <city>Wageningen</city>
+                <country>NETHERLANDS</country>
+            </address>
+            <electronicMailAddress>stephan.hennekens@wur.nl</electronicMailAddress>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Erik</givenName>
+                <surName>Houtepen</surName>
+            </individualName>
+            <organizationName>CARMABI</organizationName>
+            <address>
+                <deliveryPoint>Piscaderabaai</deliveryPoint>
+                <city>Willemstad</city>
+                <country>CURAÇAO</country>
+            </address>
+            <electronicMailAddress>e.houtepen@carmabi.org</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Niels</givenName>
+                <surName>Raes</surName>
+            </individualName>
+            <organizationName>NLBIF</organizationName>
+            <positionName>Node manager</positionName>
+            <address>
+                <deliveryPoint>PO Box 9517</deliveryPoint>
+                <city>Leiden</city>
+                <postalCode>NL-2300 RA</postalCode>
+                <country>NETHERLANDS</country>
+            </address>
+            <phone>+31717519362</phone>
+            <electronicMailAddress>nlbif@naturalis.nl</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0002-4329-4892</userId>
+            <role>PROCESSOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Jeroen</givenName>
+                <surName>Creuwels</surName>
+            </individualName>
+            <organizationName>NLBIF</organizationName>
+            <positionName>Data manager</positionName>
+            <address>
+                <deliveryPoint>PO Box 9517</deliveryPoint>
+                <city>Leiden</city>
+                <administrativeArea>Zuid-Holland</administrativeArea>
+                <postalCode>NL-2300 RA</postalCode>
+                <country>NETHERLANDS</country>
+            </address>
+            <phone>+31717519362</phone>
+            <electronicMailAddress>nlbif@naturalis.nl</electronicMailAddress>
+            <onlineUrl>https://www.nlbif.nl/</onlineUrl>
+            <userId directory="http://orcid.org/">0000-0001-6131-7026</userId>
+            <role>PROGRAMMER</role>
+        </associatedParty>
+        <pubDate>
+                2022-05-26
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            The CACTUS database consists of vegetation relevés and individual plant species records of the Dutch Caribbean islands. The database is managed within TURBOVEG software package.
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Flora</keyword>
+            <keyword>Vegetation plots</keyword>
+            <keyword>Vegetation</keyword>
+            <keyword>Dutch Caribbean</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>The data are derived from literature, herbaria, photos and field inventories.</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">http://ipt.nlbif.nl/archive.do?r=dutch_caribbean_flora</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Netherlands Antilles</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-70</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-62</eastBoundingCoordinate>
+                    <northBoundingCoordinate>19</northBoundingCoordinate>
+                    <southBoundingCoordinate>12</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1950-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2021-12-09
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Only vascular plants and one stonewort observation.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                    <commonName>Plants</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>The dataset aims at supporting scientific research and nature management and policy. Applications are vegetation classification, trend and Red List analysis of species, analysis of trends in species composition, and identification of areas of nature interest.</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>John</givenName>
+                <surName>Janssen</surName>
+            </individualName>
+            <organizationName>Wageningen Environmental Research</organizationName>
+            <positionName>Scientific researcher</positionName>
+            <address>
+                <city>Wageningen</city>
+                <country>NETHERLANDS</country>
+            </address>
+            <electronicMailAddress>john.janssen@wur.nl</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Erik</givenName>
+                <surName>Houtepen</surName>
+            </individualName>
+            <organizationName>CARMABI</organizationName>
+            <address>
+                <deliveryPoint>Piscaderabaai</deliveryPoint>
+                <city>Willemstad</city>
+                <country>CURAÇAO</country>
+            </address>
+            <electronicMailAddress>e.houtepen@carmabi.org</electronicMailAddress>
+        </contact>
+
+            <project id="nlbif2020.003">
+                <title>Flora Caribisch Nederland</title>
+                <personnel>
+                    <individualName>
+                    <givenName>John</givenName>
+                    <surName>Janssen</surName>
+                    </individualName>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <abstract>
+                    <para>See NLBIF call.</para>
+                </abstract>
+                <funding>
+                    <para>NLBIF</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Dutch Caribbean islands</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>See proposal NLBIF call</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:42Z</dateStamp>
+                <citation>Janssen J, van Proosdij A, Hennekes S, Houtepen E (2022). Flora of the Dutch Caribbean Islands. Version 1.4. Wageningen Environmental Research. Occurrence dataset https://doi.org/10.15468/3v9384 accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>http://ipt.nlbif.nl/resources/logo_alterra.jpg</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

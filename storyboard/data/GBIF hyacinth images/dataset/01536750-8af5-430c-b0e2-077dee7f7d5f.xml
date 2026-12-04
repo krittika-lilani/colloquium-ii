@@ -1,0 +1,579 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="01536750-8af5-430c-b0e2-077dee7f7d5f"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/8blddo</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=primer_recurso</alternateIdentifier>
+        <alternateIdentifier>10.15468/uvzgpk</alternateIdentifier>
+        <alternateIdentifier>http://ipt.biodiversidad.co/sib/resource?r=primer_recurso</alternateIdentifier>
+        <alternateIdentifier>http://ipt.sibcolombia.net/ambientebogota/resource.do?r=primer_recurso</alternateIdentifier>
+        <alternateIdentifier>01536750-8af5-430c-b0e2-077dee7f7d5f</alternateIdentifier>
+        <title>Registros biológicos del Humedal Santa María del Lago 1999-2013</title>
+        <creator>
+            <individualName>
+                <givenName>Jose Manuel</givenName>
+                <surName>Mayorga</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Ambiente</organizationName>
+            <positionName>Administrador Humedal Santa Maria del Lago</positionName>
+            <address>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3778914</phone>
+            <electronicMailAddress>jose.mayorga@ambientebogota.gov.co</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Jose Manuel</givenName>
+                <surName>Mayorga</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Ambiente</organizationName>
+            <positionName>Administrador Humedal Santa Maria del Lago</positionName>
+            <address>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3778914</phone>
+            <electronicMailAddress>jose.mayorga@ambientebogota.gov.co</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Zohad</givenName>
+                <surName>Beltrán</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital de Ambiente -SDA</organizationName>
+            <positionName>Coord investigacion ambiental y SiB</positionName>
+            <address>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>zohad.beltran@ambientebogota.gov.co</electronicMailAddress>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Wendy Francy</givenName>
+                <surName>López Meneses</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital de Ambiente -SDA</organizationName>
+            <positionName>Monitoreo áreas protegidas y SiB</positionName>
+            <address>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>wendy.lopez@ambientebogota.gov.co</electronicMailAddress>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>José Manuel</givenName>
+                <surName>Mayorga Guzmán</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital de Ambiente -SDA</organizationName>
+            <positionName>Profesional áreas protegidas y SiB</positionName>
+            <address>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>jose.mayorga@ambientebogota.gov.co</electronicMailAddress>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Miguel Angel</givenName>
+                <surName>Rojas Mantilla</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital de Ambiente -SDA</organizationName>
+            <positionName>Asistente investigación y SiB</positionName>
+            <address>
+                <country>COLOMBIA</country>
+            </address>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Edda Lissete</givenName>
+                <surName>Beltrán Roa</surName>
+            </individualName>
+            <organizationName>Secretaría Distrital de Ambiente -SDA</organizationName>
+            <positionName>Profesional áreas protegidas y SiB</positionName>
+            <address>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>edda.beltran@ambientebogota.gov.co</electronicMailAddress>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Asociación Bogotana de Ornitología</givenName>
+                <surName>ABO</surName>
+            </individualName>
+            <organizationName>ABO</organizationName>
+            <positionName>Investigador autor de datos censos aves</positionName>
+            <address>
+                <deliveryPoint>Carrera 47 No. 22A - 65 oficina 202</deliveryPoint>
+                <city>Bogotá D.C.</city>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>avesbogota@gmail.com</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Diana Marcela</givenName>
+                <surName>Villegas</surName>
+            </individualName>
+            <organizationName>Universidad Pedagógica Nacional -UPN</organizationName>
+            <positionName>Estudiante investigadora herpetología</positionName>
+            <address>
+                <city>Bogotá D.C.</city>
+                <country>COLOMBIA</country>
+            </address>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2022-01-21
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            En este recurso la Secretaría Distrital de Ambiente -SDA presenta un consolidado de los registros biológicos de fauna y flora del área protegida Parque Ecológico Distrital de Humedal Santa María del Lago. Se incluye en este recurso información proveniente de los siguientes estudios: Plan de Manejo Ambiental del Humedal Santa María del Lago (SDA 2010); Censos realizados por la Asociación Bogotana de Ornitología -ABO en los períodos 1999-2008 y 2008-2010; Trabajo de grado &amp;#34;Caracterización de la herpetofauna anfibia ubicada en el PED Humedal Santa María del Lago&amp;#34; y “Diseño de terrarios y estudio de las ranas presentes en el parque ecológico Distrital Humedal Santa María del Lago como estrategia pedagógica para el reconocimiento de la biodiversidad e importancia ecológica del grupo para su conservación” Villegas(2013).
+        </abstract>
+        <keywordSet>
+            <keyword>SDA</keyword>
+            <keyword>Santa María del Lago</keyword>
+            <keyword>Secretaría Distrital de Ambiente</keyword>
+            <keyword>Humedal</keyword>
+            <keyword>Bogotá</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=primer_recurso</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Área protegida Parque Ecológico Distrital de Humedal Santa María del Lago, la cual posee una extensión de 10.8 hectáreas, dentro de la cual el espejo de agua ocupa un área de 5.64 hectáreas. Fue declarado Parque Ecológico Distrital de Humedal mediante el Decreto 619 de 2000 (Plan Ordenamiento Territorial -POT, Alcaldía Mayor de Bogotá D.C., 2000).</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-74.1</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-74.09</eastBoundingCoordinate>
+                    <northBoundingCoordinate>4.7</northBoundingCoordinate>
+                    <southBoundingCoordinate>4.69</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1999-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2013-10-02
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Animalia</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Actinopterygii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Amphibia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Aves</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Reptilia</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Plantae</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Adoxaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Altingiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Anacardiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Apiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Araceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Araliaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Araucariaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Arecaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Asparagaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Asteraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Azollaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Betulaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Bignoniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Blechnaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Clusiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cupressaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cyperaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Elaeocarpaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Ericaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Escalloniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Euphorbiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Fabaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Fagaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Hydrocharitaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Juglandaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Juncaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lythraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Magnoliaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Malvaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Melastomataceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Meliaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Moraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Musaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Myricaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Myrtaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Oleaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Onagraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Pinaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Pittosporaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Poaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Podocarpaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Polygonaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Pontederiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Primulaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Rosaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Rubiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Salicaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Solanaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Typhaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Verbenaceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Zohad</givenName>
+                <surName>Beltrán</surName>
+            </individualName>
+            <organizationName>Secretaria Distrital de Ambiente</organizationName>
+            <positionName>Coord investigacion ambiental SDA</positionName>
+            <address>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3778885</phone>
+            <electronicMailAddress>zohad.beltran@ambientebogota.gov.co</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>INVENTARIOS FORESTALES 
+
+Para coberturas arbóreas, subarbóreas y arbustivas se realizaron inventarios al 100% no estratificado para toda el área del parque Santa María del Lago. El diseño de muestreo incluyó la adquisición previa de imágenes y cartografía asociada al área protegida y su posterior fotointerpretación, mapificación y estimación de superficies, así como se diseñó para cada caso el tipo de esquema del cálculo de existencias. 
+
+Para el censo del 2007 se muestreó durante el mes de septiembre realizado por el JBB.
+
+Se registraron las siguientes variables: Número de identificación, Sector de toma de dato., Familia-Especie. (Nombre científico), Nombre común, Altura, DAP, CAP, Proyección de copa, Estado fitosanitario, Estado fenológico, Observaciones.
+Para el inventario del año 2000, se marcaron con una plaqueta metálica los individuos leñosos de la barrera periférica mediante numeración consecutiva del 001 al 2155, asegurada con un aro de alambre dulce a una de las ramas del individuo. Para los inventarios realizados en 2003, 2007 y sus seguimientos anuales (2011-2013) se realizó la marcación con pintura.
+Para individuos de más de 1.30 m de altura se midió altura total, diámetro a la altura del pecho (DAP) y circunferencia a la altura del pecho (CAP). Así mismo su estado fenológico según: estado vegetativo (V), en floración (Fl), fructificación (Ft), prefloración (PreFl), postfloración (PostFl), Prefructificación (PreFt) o potsfructificación (PostFt).
+Se estableció su estado fitosanitario como: buen estado (B.E), presencia de plagas (F.I), afectado por hongos (F.H). Adicionalmente se registró para cada individuo su requerimiento de: fertilizantes (F), estimulantes foliares (E.F) o bien si requirió ser reemplazado por otro individuo (R).
+Para el procesamiento de datos se realiza la clasificación, análisis y sistematización de los datos, se estimaron los valores y cálculos relacionados con las mediciones capturadas para los individuos y coberturas vegetales (alturas dominantes, riqueza de especies, estratificación y estructuras verticales y horizontales de la comunidad vegetal). En esta fase se determinaron ecuaciones y relaciones para el cálculo de especies y riqueza de la comunidad ecológica vegetal.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>INVENTARIO DE VEGETACIÓN ACUÁTICA</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>FAUNA DEL PLAN DE MANEJO AMBIENTAL
+
+AVES - ABO
+
+HERPETOFAUNA
+
+ICTIOFAUNA</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>FAUNA ANFIBIA Tesis Villegas, 2013</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Área Protegida Parque Ecológico Distrital de Humedal Santa María del Lago, la cual posee una extensión de 10.8 hectáreas, dentro de la cual el espejo de agua ocupa un área de 5.64 hectáreas. Fue declarado Parque Ecológico Distrital de Humedal mediante el Decreto 619 de 2000 (Plan Ordenamiento Territorial -POT, Alcaldía Mayor de Bogotá D.C., 2000).
+Para registros biológicos de vegetación el área de muestreo estuvo inscrita a la zona terrestre, litoral y cuerpo de agua del Humedal Santa María del Lago, áreas que en total suman 10.8 hectáreas. 
+Para la vegetación reportada en el PMA (2010) se realizaron inventarios forestales y vegetales tipo censo en los años 2000 segundo semestre, 2003 todo el año y 2007 mes de septiembre.
+Para la fauna reportada en el PMA (2010) herpetofauna (anfibios y reptiles) e ictiofauna (peces)  se utilizó información de estudios y observaciones de campo; y para los registros biológicos de aves se utilizó el conjunto de datos de los censos realizados por la Asociación Bogotana de Ornitología –ABO que fueron validados e incluidos por la SDA en el PMA del humedal Santa María del Lago en el año 2010.
+
+Para la fauna anfibia reportada mediante las investigaciones denominadas &quot;Caracterización de la herpetofauna anfibia ubicada en el PED Humedal Santa María del Lago&quot; y “Diseño de terrarios y estudio de las ranas presentes en el parque ecológico Distrital Humedal Santa María del Lago como estrategia pedagógica para el reconocimiento de la biodiversidad e importancia ecológica del grupo para su conservación” el trabajo se desarrolló durante el periodo comprendido entre febrero y noviembre de 2013.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Una vez realizado el proceso de establecimiento de la cobertura vegetal terrestre y acuática del humedal, se procedió en diferentes periodos de tiempo a levantar los inventarios vegetales y forestales respectivos, con el fin de constituir una base técnica y organizada para el seguimiento y monitoreo de las poblaciones plantadas.
+
+En términos  de protocolo para coberturas arbóreas, subarbóreas, arbustivas se realizaron inventarios totales tipo censo (inventarios al 100%). Por esto los inventarios realizados no implicaron la determinación de estratificaciones ni determinación específica de muestras ni áreas de muestreo.
+
+
+Como protocolo básico los inventarios incluyeron las siguientes fases metodológicas:  
+
+
+
+a)	Determinación de los objetivos del inventario: En la cual se definió el límite y magnitud del área a inventariar (100% del ecosistema) y la escala territorial en este caso de ecosistema. Se definió el fraccionamiento de la superficie y se determinó  la unidad y tipo mínimo de información requerida; a la vez, se proyectó en esta fase la forma de presentar la información (informes, tablas, mapas, gráficas); y, la precisión de los resultados esperados.
+
+
+b)	Diseño del inventario: se planificó para cada inventario la adquisición de imágenes y cartografía asociada al área protegida; se realiza trabajo de fotointerpretación, mapificación y estimación de superficies; y se diseñó para cada caso el tipo de esquema del cálculo de existencias.
+ 
+c)	Recopilación de la información en campo y procedimientos de medición: Para el desarrollo de los inventarios en campo se establecieron las técnicas, instrumentos y formularios adecuados para el cumplimiento de los propósitos del inventario. También se establecen aspectos operativos como la subdivisión y distribución en el terreno para la captura de la información.
+
+En el mismo sentido se establece la organización de los trabajos de campo en aspectos como número de operarios, época de medición, comprobación de las mediciones. Para todos los casos de definió un manual de instrucciones detalladas que explicó claramente las mediciones a realizar, instrumentos e instrucciones de uso.
+
+
+
+d)	Procesamiento de datos: Con la información obtenida en campo se realiza la clasificación, análisis y sistematización para poder generar la información  suficiente para los informes finales. En el procesamiento de los datos se estimaron los valores y cálculos relacionados con las mediciones capturadas para los individuos y coberturas vegetales (alturas dominantes, riqueza de especies, estratificación y estructuras verticales y horizontales de la comunidad vegetal). En esta fase se determinaron ecuaciones y relaciones para el cálculo de existencias.
+
+
+e)	Informes finales: Para cada estudio de inventario forestal y de vegetación se incluyeron productos de análisis conceptual, temático y estadístico en formato de mapas, informes finales, parciales, registros fotográficos, tablas, gráficos. Estos productos fueron entregados en publicaciones de informe final y reposan en el archivo documental de la SDA.
+
+
+
+Los inventarios de vegetación realizados estuvieron integrados a estudios descriptivos de la flora existente en el Humedal Santa María del Lago, en los cuales se aplicó un procedimiento sistemático para el trabajo de campo y la determinación de los datos de campo.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>La calidad de la información fue garantizada mediante la interventoría de contratos para el desarrollo de estudios vegetales, determinación de especies dentro de los procesos de restauración ecológica del ecosistema y la custodia efectiva de los registros de campo obtenidos por los investigadores de universidades e instituciones que realizaron los inventarios vegetales y forestales.
+
+En este sentido se cuenta con información validada instiotucionalmente en informes técnicos, validaciones de campo y control de registros documentales obtenidos para cada uno de los estudios relacionados.
+
+Ajuste de vocabularios controlados en:
+Elementos de registros: type de acuerdo a la naturaleza de los datos;
+Elementos geográficos: country, stateProvince, county, decimalLatitude y decimalLongitude;</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project >
+                <title>PED HUMEDAL SANTA MARÍA DEL LAGO SECRETARÍA DISTRITAL DE AMBIENTE SUBDIRECCIÓN DE ECOSISTERMAS Y RURALIDAD</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Secretaría Distrital de Ambiente</givenName>
+                    <surName>SDA</surName>
+                    </individualName>
+                    <role>AUTHOR</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>El área de estudio se extiende en dirección suroeste - noreste. Limita por el norte con el Conjunto Residencial de San Francisco; hacia el oriente con las Carreras 74 y 73 A y el Conjunto Residencial Sago, por el occidente con la carrera 76 y por el sur con la calle 75. 
+
+Pertenece a la cuenca hidrográfica del río Juan Amarillo o Salitre, este río nace en los cerros orientales con el nombre de quebrada Arzobispo y a partir de la Avenida Circunvalar se transforma en un canal abierto denominado Salitre y posteriormente, a partir de la Avenida 68 hacia el occidente, Juan Amarillo. En su recorrido recibe el aporte de numerosos afluentes como las quebradas Las Delicias, Río Negro, los Molinos y el Chicó. 
+
+Dentro de la cuenca del río Juan Amarillo o Salitre, el Humedal Santa María del Lago, conformaba una pequeña microcuenca cuya función era regular las crecientes de los cauces menores que llegaban al mismo, para posteriormente entregar su aporte hídrico al Río Juan Amarillo (Universidad Nacional de Colombia, 2008). Como consecuencia del urbanismo generado a sus alrededores, actualmente el humedal está aislado del Río Juan Amarillo (Mapa 2).
+
+El área de influencia del humedal tiene como acceso y vías principales la Calle 80, la Avenida Boyacá y la Avenida Calle 68; mientras que como vías secundarias tiene las Carreras 74, 73 A y la 76, así como la Calle 75.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:56Z</dateStamp>
+                <citation identifier="http://doi.org/10.15472/8blddo">Mayorga J M (2022). Registros biológicos del Humedal Santa María del Lago 1999-2013. Version 3.2. Secretaría Distrital de Ambiente. Occurrence dataset https://doi.org/10.15472/8blddo accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Secretaría Distrital de Ambiente -SDA. Plan de Manejo Ambiental del Parque Ecológico Distrital de Humedal Santa María del Lago, 2010.</citation>
+                <citation>Asociación Bogotana de Ornitología ABO. Síntesis de los resultados de Censos realizados por la Asociación Bogotana de Ornitología en el período comprendido entre 1999 y 2008 y observaciones realizadas por Thomas McNish en 2007.</citation>
+                <citation>Ardila, E. R. Base de Datos de los trabajos adelantados por las universidades en el Parque Ecológico Distrital Santa María del Lago. Contrato de Prestación de servicios No. 298 de 2003. SDA. Centro de Documentación, Aula Ambiental Santa María del Lago. Bogotá D. C. 2004.</citation>
+                <citation>Ardila (2004) y ABO (2000) en Plan de Manejo Ambiental del PED Humedal Santa María del Lago elaborado por la Secretaría Distrital de Ambiente –SDA. 2010.</citation>
+                <citation>Arenas. Estudio comparativo de poblaciones aisladas altitudinalmente por 1000 m, con el fin de evidenciar la supervivencia en el desarrollo y crecimiento embrionario ante la variación térmica de la rana sabanera (Hyla labialis) en 11 sitios del departamento de Cundinamarca, ubicados a diferente altitud incluyendo el PED Humedal Santa María del Lago. 2008.</citation>
+                <citation>Villegas M. Caracterización de la herpetofauna anfibia ubicada en el PED Humedal Santa María del Lago&quot; y “Diseño de terrarios y estudio de las ranas presentes en el parque ecológico Distrital Humedal Santa María del Lago como estrategia pedagógica para el reconocimiento de la biodiversidad e importancia ecológica del grupo para su conservación.(2013).</citation>
+                <citation>Empresa de Acueducto y alcantarillado de Bogotá –EAAB. Reporte de fauna ictícola presente en el Humedal Santa María del Lago. 2003.</citation>
+                <citation>Empresa de Acueducto y Alcantarillado –EAAB. Estudio de Síntesis del estado de los Humedales Bogotanos identificando comunidades de plantas acuáticas en el PED Humedal Santa María del Lago. 2003.</citation>
+                <citation>U. T. Recuperaciones Ambientales - DAMA. Inventario forestal al 100%. Línea base: (Arreglos de restauración de 2458 individuos en módulos denominados: La organización general de la revegetalización siguió el patrón de franjas concéntricas de los humedales primarios, representados por arreglos de vegetación denominados juncal, tintal, alisal y cedral). Resultado: Total de 2155 individuos de árboles y arbustos, pertenecientes a 54 géneros, distribuidos en 36 familia.(2001).</citation>
+                <citation>Ramos H. Universidad Distrital Francisco José de Caldas  Facultad de Medio Ambiente y Recursos Naturales proyecto curricular Ingeniería Forestal. Inventario forestal al 100% de las especies de árboles presentes en el Parque Ecológico del Humedal Santa María del Lago. 2003.</citation>
+                <citation>Jardín Botánico de Bogotá “José Celestino Mutis”. Censo de Arboles – Humedal Santa María del Lago. 2007.</citation>
+                </bibliography>
+                <resourceLogoUrl>https://statics.sibcolombia.net/sib-resources/images/logos-socios/500px/sda.jpg</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

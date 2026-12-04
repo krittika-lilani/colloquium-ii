@@ -1,0 +1,833 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="1262f2ec-a82d-4231-a70a-be211d585846"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <title>GBIF Occurrence Download 0028072-261118162104854</title>
+        <creator>
+            <individualName>
+                <surName>GBIF Download Service</surName>
+            </individualName>
+            <electronicMailAddress>support@gbif.org</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>GBIF Download Service</surName>
+            </individualName>
+            <electronicMailAddress>support@gbif.org</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2026-12-02
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            A dataset containing all occurrences available in GBIF matching the query:
+{
+  "TaxonKey" : [
+    "is one of (Pontederia crassipes [Catalogue of Life])"
+  ]
+}
+The dataset includes records from the following constituent datasets. The full metadata for each constituent is also included in this archive:
+1 records from The 2nd and 3rd National Survey on the Natural Environment: Vegetation Survey (common species)
+138 records from Victorian Biodiversity Atlas
+6 records from Registros de biodiversidad asociados a los procesos de ahuyentamiento de fauna del PMAI Casabe y Peñas Blanca
+21 records from ICN - Herbário do Instituto de Ciências Naturais
+17 records from World Plant Specimen from the Herbaria in China
+2 records from Herbario EMMA. Colección principal. Herbario de la Escuela Técnica Superior de Ingeniería de Montes, Forestal y del Medio Natural. UPM
+7 records from Nagoya-Plants
+20 records from Allan Herbarium (CHR)
+1 records from Wikiplantbase Sicilia
+1 records from EVB herbarium - Universidade Federal da Integração Latino-Americana - Herbário Virtual REFLORA
+1 records from PNG Invasive Species
+2 records from Silver Bluff Audubon Center Herbarium
+15 records from Fauna y flora asociada al Plan de Ordenación y Manejo Ambiental de la cuenca del caño Caranal
+22 records from UEC - Herbário da Universidade Estadual de Campinas
+2 records from Brisbane City Council
+1 records from Spermatophyta Specimens of Kawasaki Municipal Science Museum
+15 records from National Herbarium of Victoria (MEL) AVH data
+2 records from Registros biológicos de especies de plantas del Bosque Seco en Colombia presentes en el Herbario JBGP
+1 records from NIEK_NES_2024
+2 records from Plant specimens of Tochigi Prefectural Museum
+1 records from Plantas útiles de Colombia reportadas por las comunidades de tres áreas piloto de estudio: Bahía Solano (Chocó), Becerril (Cesar) y Otanche (Boyacá)
+2 records from Michigan State University
+4 records from Carnet en Ligne
+5 records from UNOP Herbarium - Universidade Estadual do Oeste do Paraná - Herbário Virtual REFLORA
+2 records from MACF - MacFadden Herbarium, California State University Fullerton
+21 records from Conservation Atlas Surveys
+1 records from Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)
+1 records from Plants of Ghana
+9 records from RON herbarium - Universidade Federal de Rondônia - Herbário Virtual REFLORA
+1 records from HFSL - Herbário Dr. Ary Tupinambá Penna Pinheiro
+2 records from Plant specimens in the Museum of Nature and Human Activities, Hyogo
+2 records from Actualización de la base de datos sobre la flora de la Reserva de la Biósfera Sierra de Manantlán, Jalisco-Colima, México
+18 records from Vascular Plant Herbarium (H): Herbarium Generale
+9 records from Biodiversidad asociada a la modificación del Plan de Manejo Ambiental Integral de Mares
+17 records from UESC - Herbário Universidade Estadual de Santa Cruz
+12 records from CEN - Herbário da Embrapa Recursos Genéticos e Biotecnologia
+2 records from Base de Datos de Flora de la Cuenca del Río Orinoco en Colombia
+1 records from Occurrence dataset for plant species in Banabitan Biodiversity Park(Central Park), North 24 Parganas, West Bengal, India
+33 records from Plantae of Costa Rica (INBio)
+3 records from Fauna y flora asociada al Plan de Manejo Ambiental para el Distrito Regional de Manejo Integrado Mata de la Urama
+2 records from SBBG - Clifton Smith Herbarium, Santa Barbara Botanic Garden
+46 records from Azorean Biodiversity Portal
+5 records from Angelo State University Herbarium
+1 records from Northern Rivers Koala Habitat Restoration Project
+4 records from Flora vascular de la Sierra de las Candelas, Municipio Jerez de García Salinas, Zacatecas, México
+1 records from IRAI - Herbário do Parque da Ciência Newton Freire Maia
+13 records from Computarización del Herbario ENCB. Fase I (Base de datos de los ejemplares del Valle de México)
+2 records from UFG - Herbário da Universidade Federal de Goiás
+3 records from Census of the flora of Benin
+2 records from ALA species sightings and OzAtlas
+1 records from Vascular Plant Herbarium, UiB
+8 records from Indiana University Herbarium, Deam Herbarium
+19 records from Flora acuática vascular y de zonas inundables del área de protección de flora y fauna Laguna de Términos, Campeche, México
+2 records from Pacific Northwest Herbarium (Western Washington University, Washington, USA)
+177 records from The vascular plants collection (P) at the Herbarium of the Muséum national d'Histoire Naturelle (MNHN - Paris)
+1 records from Monitoring of invasive alien species by the Province East Flanders, Belgium
+1 records from PLADIAS.SK dataset: Floristic literature
+1 records from Regroupement de données de la Société Botanique du Centre-Ouest (SBCO) et atlas anciens
+12 records from Brigham Young University Herbarium
+125 records from Occurrence (survey) data of invasive alien plants of Nepal
+7 records from Northern Territory Herbarium (DNA) AVH data
+1 records from Ohio State University Herbarium
+1 records from Colección de Tejidos del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (IAvH-CT)
+1 records from New Zealand Department of Conservation Weeds Observation Data 1983 - 2023
+1 records from CardObs : Observations naturalistes issues de l'outil CardObs-Données naturalistes des correspondants d'Olivier ESCUDER
+5 records from Weeds Australia
+1 records from Herbarium Specimens of Bonin and Ryukyu Islands
+34 records from Some Plant Specimens from KUN, IBSC, NAS  Herbarium in China from 1900 to 1950
+45 records from UFP - Herbário UFP - Geraldo Mariz
+1 records from Documentation of Plant Diversity of Santragachi Jheel(significant for migratory ducks), Howrah, West Bengal, India
+6 records from Flora acuática de Querétaro
+1 records from Invasive Species in Vanuatu
+2 records from Actualización y depuración de la base de datos del Herbario del Instituto de Ecología, AC, Centro Regional del Bajío. Fase 2
+1 records from Caracterización de los grupos hidrobiológicos asociados al Estudio de impacto ambiental para la modificación de la licencia ambiental de Campo Estero, Maní, Casanare
+1 records from niek_nes_22
+1 records from Puntos de presencia en Baja California (Botany)
+22 records from University of Arkansas Herbarium
+21 records from IPA - Herbário - IPA Dárdano de Andrade Lima
+22 records from CDA - California Department of Food and Agriculture
+5 records from Herbarium, Biodiversity Research Museum, Academia Sinica (HAST)
+1 records from NMNH Material Samples (USNM)
+3 records from SANT Herbarium vascular plants collection
+98 records from Pl@ntNet observations
+8 records from alien_flora_of_nepal_tuch
+20 records from 500,000 plant Specimens from PE Herbarium in China from 1950 to 1999
+1 records from Jardin botanique de Montréal (JBM)
+3 records from Census of medicinal plants of Benin.
+3 records from HBRA - Herbário do Instituto de Estudos Costeiros da Universidade Federal do Pará
+9 records from FURB herbarium - Universidade Regional de Blumenau - Herbário Virtual REFLORA
+3 records from INC PAS Alien Species in Poland
+12 records from Western Australian Herbarium (PERTH) AVH data
+1 records from Herbario Museo de La Salle Bogotá (BOG)
+3 records from Formación del banco de datos del herbario (UCAM)
+5 records from MHA Herbarium: collections of vascular plants and bryophytes
+1 records from Desert Botanical Garden Herbarium
+1 records from OUPR - Herbário "Professor José Badini"
+1 records from Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022)
+1 records from ACQUISITION_CBNMC - Atlas de la Loire
+1 records from Medicinal plants and associated plant collections at Ghana Herbarium
+2 records from HRCB - Herbário Rioclarense
+1 records from Museo Argentino de Ciencias Naturales "Bernardino Rivadavia" (MACN). Actuopalynology National Collection (BAPa)
+2 records from Monitoreo hidrobiológico asociado al Estudio de Impacto Ambiental (EIA) para la construcción y operación de la línea de flujo Belleza - Casacará
+102 records from Flora-On: occurrence data of the flora of mainland Portugal
+29 records from ALCB herbarium - Universidade Federal da Bahia - Herbário Virtual REFLORA
+1 records from Caracterización de fauna y flora del humedal El Pondaje de Cali, Valle del Cauca
+4 records from Natural History Collections of the Faculty of Biology AMU
+18 records from Phanerogamic Botanical Collections (S)
+6 records from Database for alien invasive plants occurrences in Germany
+5 records from NIEK_NES
+18 records from Botanical Research Institute of Texas, Philecology Herbarium
+1 records from Dutch Vegetation Database
+6 records from UFRN herbarium - Universidade Federal do Rio Grande do Norte - Herbário Virtual REFLORA
+2 records from PHYTOPLANKTON AND FLORA COMPOSITION OF SOUTH WESTERN REGION OF THE NIGERIAN COASTAL ENVIRONMENTS
+1 records from 6 - Inventaire général de la flore vasculaire et de la fonge sur le TAG du CBNMed-Divers jeux de données floristiques produits par le CEN du Languedoc-Roussillon dans les départements du 06, 11, 13, 30, 34, 48, 66, 83, 84
+4 records from Occurrences from the Alien CSI Bioblitz: citizen science to engage society in invasive species monitoring
+1 records from HACAM - Herbário da Universidade Estadual da Paraíba. Jabot - Banco de Dados da Flora Brasileira
+10 records from Centralisation des observations floristiques dans le cadre du SINP - Observations floristiques - plateforme SINP régionale SILENE   PACA
+1 records from Actualización de las bases de datos de colecciones, especies en peligro de extinción, colecta y propagación de germoplasma
+9 records from Herbário João de Carvalho e Vasconcellos, I.S.A./U.L.
+53 records from Wisconsin State Herbarium, Vascular Plants
+10 records from Colección Herbario Federico Medem Bogotá - FMB
+21 records from Biodiversidad asociada al Estudio de Impacto Ambiental del proyecto: Interconexión Cuestecitas - Copey - Fundación 500/220 mil voltios
+1 records from Botanic Garden of the Finnish Museum of Natural History
+6 records from Computarización de las colectas del estado de Morelos depositadas en el Herbario HUMO de la Universidad Autónoma del Estado de Morelos
+8 records from CEPEC - Herbário do Centro de Pesquisas do Cacau
+3 records from Données acquises par le Conservatoire botanique national du Bassin parisien et son réseau (bénévoles, associations, autres structures professionnelles) - Flore du Bassin parisien (CBNBP)
+11 records from Valdosta State University Herbarium - Vascular Plants
+1 records from Cultivated plants of the Central Botanical Garden of the National Academy of Sciences of Belarus
+2 records from Plantas del sistema lagunar y fluvial del bajo río Guayabero y alto río Guaviare - Expedición BIO
+1 records from RBR - Herbário do Departamento de Botânica da Universidade Federal Rural do Rio de Janeiro. Jabot - Banco de Dados da Flora Brasileira
+1 records from jamaica_invasive_alien_species
+1 records from Caracterización de los grupos hidrobiológicos asociados al Estudio de Impacto Ambiental del proyecto: Interconexión Cuestecitas - Copey - Fundación 500/220 mil voltios
+59 records from Database of Aquatic Macrophytes in Japanese lakes
+1 records from FCAB - Herbário Friburguense
+9 records from Angiosperm specimens preserved at NHM, TU, Nepal
+1 records from Natuurmuseum Brabant, Tilburg - Botany
+5 records from Vascular plants collection of Hiratsuka City Museum
+4 records from Miami University Turrell Herbarium - Vascular Plants
+39 records from NY herbarium - The New York Botanical Garden - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA
+10 records from Natural History Museum (London) Collection Specimens
+1 records from Lund University Biological Museum - Botanical collection (LD)
+6 records from United Herbaria of the University and ETH Zurich
+62 records from BRI AVH Data and Images
+7 records from IAC - Herbário do Instituto Agronômico de Campinas
+12 records from DAV - University of California, Davis Center for Plant Diversity - Vascular Plants
+2 records from Herbier du Québec (QUE) - Collection de plantes vasculaires
+12 records from SysTax - Botanical Gardens
+26 records from herbario
+17 records from CSIC-Real Jardín Botánico-Colección de Plantas Vasculares (MA)
+4 records from Caracterización de grupos hidrobiológicos en Área de perforación exploratoria LLANOS 87, departamento de Casanare, Colombia
+1 records from Caracterización biológica de la ventana de biodiversidad del Complejo Cenagoso de Zapatosa, Municipio de Chimichagua, Cesar, Colombia
+25 records from African Plants - a photo guide
+54 records from Edinburgh (E) Herbarium Specimens
+5 records from Colección general del plantas vasculares del Herbario JBB
+1 records from VIC - Herbário da Universidade Federal de Viçosa
+1 records from SPSF - Herbário Dom Bento José Pickel
+1 records from University of Washington Herbarium (WTU) - Vascular Plant Collection
+7 records from Biodiversidad selecta de los humedales de Laguna de Términos - Pantanos de Centla (Plantas)
+25 records from ASE - Herbário da Universidade Federal de Sergipe
+1 records from Washington State University Marion Ownbey Herbarium
+7 records from HURB herbarium - Herbário da Universidade do Recôncavo da Bahia - Herbário Virtual REFLORA
+3 records from HTSA - Herbário do Trópico Semiárido
+1 records from HCF herbarium - Universidade Tecnológica Federal do Paraná - Herbário Virtual REFLORA
+7 records from NCW Beadle Herbarium AVH Data
+1 records from Biodiversidad asociada al gasoducto Loop Mamonal-Paiva
+37 records from General Herbarium – Cryptogamy &amp; Phanerogamy (CJBG-G) of Jardin botanique de Genève
+1 records from HVAT - Herbário do Vale do Taquari
+19 records from UCR - University of California, Riverside Herbarium - Vascular Plants
+192 records from Tropicos Specimens Non-MO
+6 records from UFRN herbarium - Universidade Federal do Rio Grande do Norte - Herbário Virtual REFLORA
+4 records from Herbarium, University Archives and Collections, Fukushima University, Japan (FKSE)
+8 records from Monitoreo hidrobiológico asociado al Estudio de Impacto Ambiental (EIA) para la obtención de la licencia ambiental global para el área de desarrollo VIM-1
+3 records from Herbario TULV - Jardín Botánico "Juan María Céspedes"
+17 records from ASE herbarium - Universidade Federal de Sergipe - Herbário Virtual REFLORA
+10 records from Some Plant Specimens from PE Herbarium in China from 1900 to 1950
+1 records from SAMES herbarium - Universidade Federal do Espírito Santo - Herbário Virtual REFLORA
+10 records from CNMT - Herbário Centro Norte Mato Grossense
+8 records from Herbarium of Taiwan Biodiversity Research Institute, TAIWAN (TAIE)
+2 records from MFS - Herbário Profª. Drª. Marlene Freitas da Silva
+229 records from The New York Botanical Garden Herbarium (NY)
+1 records from FLORUS: miscellaneous records
+1 records from Flora y fauna asociada al hábitat del Manatí antillano en la Ciénaga de Paredes, Magdalena Medio Santandereano
+11 records from MISS_DC_01MAR2006
+13 records from Comunidades hidrobiológicas asociadas al proyecto piloto de investigación integral - PPII Platero, departamento de Santander
+1 records from Dr Mary Gillham Archive Project
+10 records from FURB - Herbário Dr. Roberto Miguel Klein
+14 records from Arizona State University Vascular Plant Herbarium
+7 records from SJRP herbarium - Universidade Estadual Paulista Júlio de Mesquita Filho - Herbário Virtual REFLORA
+12 records from Plant Specimen from Herbarium (LBG) in China, Lushan Botanical Garden, Jiangxi and Chinese Academy of Sciences
+1 records from Digital Florula - Palo Verde Biological Station
+1 records from Catálogo y base de datos preliminar de la flora de Sinaloa
+1 records from Census of invasive alien plant species of Benin (West Africa) by SOS Biodiversity
+2 records from Herbario de la Universidad de Extremadura (UNEX)
+1 records from Merseyside BioBank (unverified)
+3 records from Manchester Museum, University of Manchester, Botany Collection
+53 records from Flora vascular acuática de las áreas naturales protegidas del estado de Morelos, México
+1 records from Seychelles National Herbarium
+18 records from Centre for Australian National Biodiversity Research (CANB) AVH data
+3 records from NATURING_CS_Observation_Dataset
+1 records from Plantas de la Ecoreserva Predio Isla IV (Cantagallo, Bolívar) - Proyecto FIBRAS
+14 records from Vanderbilt University Herbarium
+1 records from Ecological Survey of Beigang River and Puzi River Basin in 2023 to 2024
+4 records from Natural History Museum, Vienna - Herbarium W
+12 records from Mississippi State University
+16 records from MPUC - Herbário do Museu da Pontifícia Universidade Católica do Rio Grande do Sul
+4 records from William &amp; Mary Herbarium
+8 records from Freshwater Pest Plants
+63 records from CABI Africa Invasive and Alien Species data
+2 records from Bhutan: Invasive Plant Species Observations
+18 records from UPCB - Herbário do Departamento de Botânica
+2 records from Caracterización de los grupos hidrobiológicos asociados al Estudio de Impacto Ambiental área de explotación Dionicio
+2 records from Caracterización de Fauna y Flora en ecosistemas de piedemonte, montaña y humedales en el departamento del Casanare
+2 records from CRI Herbarium - Universidade do Extremo Sul Catarinense - Herbário Virtual REFLORA
+2 records from Flora of Lagos Coastal Environment, Lagos, Nigeria
+4 records from HPBR - Herbário Padre Balduino Rambo
+1 records from Rutgers University, Chrysler Herbarium
+1 records from Propuesta de diagnóstico, erradicación y monitoreo post-erradicación, de especies exóticas invasoras en oasis de Baja California Sur, centrándose en las dos más relevantes: rana toro Lithobates catesbeianus y manto de cristo Cryptostegia grandiflora
+2 records from W herbarium - Naturhistorisches Museum Wien - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA
+11 records from Sistematización del Herbario Nacional Forestal Biól Luciano Vela Gálvez
+47 records from INPN - Données flore des CBN agrégées par la FCBN
+1 records from Plants of Papua New Guinea
+1 records from Plant specimens of Horaiji-san Museum of Natural History Kiichi T. collection
+4 records from Occurrence Data of Vascular Plants collected or compiled for the Flora of Bavaria
+68 records from RB - Coleção do Herbário do Jardim Botânico do Rio de Janeiro
+8 records from Référentiel taxonomique national (TAXREF) - Inventaire des Collectivités d'outre-mer et de la métropole (ICOM_14) issu des données biogéographiques de TAXREF v14
+1 records from Checklist of aquatic and marshy Monocotyledons from the Araguaia River basin, Brazilian Cerrado
+8 records from Référentiel taxonomique national (TAXREF) - Inventaire des Collectivités d'outre-mer et de la métropole (ICOM_15) issu des données biogéographiques de TAXREF v15
+4 records from Oklahoma Vascular Plants Database Provider
+37 records from Biodiversity4all Research-Grade Observations
+8 records from Données du Parc national de la Guadeloupe - Données de type contact en Guadeloupe (PNG-obsocc - Observations occasionnelles)
+1 records from BioBlitz Azores: Multitaxa inventories of the biodiversity of “Jardim Duque da Terceira” (Angra do Heroísmo,Terceira Island, Azores, Portugal).
+19 records from Plant specimens deposited in Osaka Museum of Natural History, Japan
+2 records from Herbario Universidad de Antioquia (HUA)
+46 records from Hidrobiológicos del embalse Topocoro, río Sogamoso y ciénaga El Llanito, 2022-2024. Central Hidroeléctrica Sogamoso
+2 records from Herbarium of the University of Coimbra (COI)
+4 records from 2007-2022_nibr_simpl_vp
+1 records from NATURING_CS_Observation_2020
+12 records from Earth Guardians Weekly Feed
+23 records from Alien plant presence dataset from the point-radius plot surveys in 2010-2015 in Taiwan
+1 records from Living plant collection of Meise Botanic Garden
+8 records from 65 - Données flore validées CBNC
+32 records from FloraCAT: Banco de datos de los cormófitos de Cataluña
+198 records from Royal Botanic Gardens, Kew - Herbarium Specimens
+1 records from CardObs : Observations naturalistes issues de l'outil CardObs-Données naturalistes de PIOLAIN Julien
+2 records from WeedScan
+8 records from Référentiel taxonomique national (TAXREF)-Inventaire des Collectivités d'outre-mer et de la métropole issu des données biogéographiques de TAXREF
+19 records from Robert K. Godfrey Herbarium  at Florida State University
+1 records from CBCGDF-Green-Youth
+138 records from Flora de las Reservas Distritales de Humedal de Bogotá, D.C.
+19 records from US herbarium - Smithsonian Institution - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA
+1 records from University of Nevada, Reno (UNR) Herbarium
+226 records from NMNH Extant Specimen Records (USNM, US)
+2 records from University of Central Arkansas Herbarium
+11 records from CEN herbarium -  Embrapa Recursos Genéticos e Biotecnologia - Herbário Virtual REFLORA
+2 records from Royal Ontario Museum - Botany
+25 records from Plant Specimen from Herbarium (IBK) in China, Guangxi Institute of Botany, Chinese Academy of Sciences
+2 records from ACQUISITION_CBNMC - Atlas d'Auvergne
+1 records from University of Puget Sound, Slater Museum Herbarium Vascular Plants
+1 records from MBML-Herbario - Herbário Mello Leitão
+1 records from VIT Herbarium - Vascular Plants (The Natural History Museum of Alava)
+12 records from Ibaraki Nature Museum, Vascular Plants collection
+13 records from The University and Jepson Herbaria -- Vascular Plants
+2 records from New Mexico State University Herbaria
+8 records from OBI - Robert F. Hoover Herbarium, Cal Poly State University
+13 records from Flora acuática vascular del estado de Morelos, México
+18 records from RSA - California Botanic Garden Herbarium
+19 records from Herbarium Specimens of Tokushima Prefectural Museum, Japan
+1 records from E. C. Smith Herbarium (ACAD)
+2 records from CSLA - Cal State LA Herbarium
+9 records from MAC - Herbário do Instituto do Meio Ambiente do Estado de Alagoas
+10 records from Plant Specimen in Yunnan, China from Herbarium (PE),Institute of Botany, Chinese Academy of Sciences
+9626 records from USGS Nonindigenous Aquatic Species database
+1 records from SBT-Living
+5 records from Higher Plant Collections of the Lagos University Herbarium (LUH): Families A - Z
+23 records from University of Alabama Herbarium
+1 records from Plants of Nepal (Gymnosperms and Angiosperms)
+1 records from Photographs of higher plants, mosses, fungi, lichens, and algae
+1 records from Vegetación asociada a la ciénaga de Bete, municipio del Medio Atrato, Chocó 2008
+6 records from Taxon occurrence data for the FungalRoot database
+1 records from MOSS - Herbário Dárdano de Andrade Lima
+1 records from SPFR - Herbário do Departamento de Biologia da FFCLRP-USP
+3 records from Herbarium SUNY Oswego
+17 records from Vascular Plant Collection of Natural History Museum and Institute, Chiba
+1 records from Occurrence Dataset for Plant Species in Pakhibitan, Ecopark, Newtown, North 24 Parganas, West Bengal, India, 2019
+1 records from Leiner-Herbar Konstanz
+17 records from JPB - Herbário Lauro Pires Xavier
+11 records from NU: KwaZulu-Natal Invasive Alien Species (1821-2011)
+1 records from Estudio de Impacto Ambiental (EIA) para la Explotación de Hidrocarburos en el Bloque Bolívar
+7 records from UTEP Plants (Arctos)
+31 records from CSIC-Real Jardín Botánico-Anthos. Sistema de Información de las Plantas de España
+7 records from The AAU Herbarium Database
+6 records from FUEL - Herbário da Universidade Estadual de Londrina
+1 records from Colección del Herbario de la Universidad Tecnológica del Chocó
+3 records from HUFU - Herbarium Uberlandense
+17 records from Herbario Amazónico Colombiano Dairon Cárdenas López
+7 records from Academy of Natural Sciences of Drexel University
+1 records from INNS Data: All Taxa (South East Wales)
+9 records from UB herbarium - Universidade de Brasília - Herbário Virtual REFLORA
+4 records from PEUFR - Herbário Professor Vasconcelos Sobrinho
+16 records from Baylor University Herbarium
+113 records from Texas A&amp;M University, S.M. Tracy Herbarium
+2 records from HUTO - Herbário da Universidade Estadual do Tocantins
+2 records from Herbario CTES Plantas Vasculares
+2 records from Caracterización de fauna y flora para el establecimiento de límites funcionales de humedales en tres ventanas piloto: Ciénaga de la Virgen,  Ciénaga Zapatosa y  Complejo de humedales Paz de Ariporo - Hato Corozal
+3 records from Royal Botanic Gardens, Kew - Economic Botany Collection Specimens
+2 records from FSC - Fresno State Herbarium
+2 records from EEIKO Base de datos sobre plantas invasoras
+1 records from ZOBODAT (Zoological Botanical Database)
+10 records from MAR - Herbário do Maranhão
+3389 records from Qweeds - Queensland
+1 records from George R. Cooley Herbarium
+1 records from Plant (JJHA-PL)
+1 records from Documentation of Plant Diversity of Dumurjala Stadium, Howrah, West Bengal, India
+1 records from Observations.be - Non-native species occurrences in Wallonia, Belgium
+10 records from Flora de la reserva de la biósfera de los Pantanos de Centla, en el estado de Tabasco, México
+2 records from Texas Tech University, E. L. Reed Herbarium
+6 records from CRI - Herbário Pe. Dr. Raulino Reitz
+370 records from MEXU/Colección de Plantas Acuáticas
+4 records from Olga Lakela Herbarium, University of Minnesota Duluth
+14 records from HUEM - Herbário da Universidade Estadual de Maringá
+1 records from Université Pédagogique Nationale de Kinshasa (UPN) - Plantes fourragères de la République démocratique du Congo - Projet CABIN
+3 records from University of Tennessee, Chattanooga Herbarium
+8 records from Digitalización de la colección científica del Herbario de Querétaro "Dr. Jerzy Rzedowski" QMEX
+209 records from Observation.org, Nature data from around the World
+7 records from North Carolina State University Vascular Plant Herbarium
+39 records from MBM herbarium - Museu Botânico Municipal - Herbário Virtual REFLORA
+7 records from Flora del municipio de Culiacán, Sinaloa
+4 records from Vascular Plant Herbarium, Oslo (O) UiO
+1 records from PLADIAS.SK dataset: Matej Dudáš, UPJŠ
+3 records from UFMT - Herbário UFMT
+25 records from EAC - Herbário Prisco Bezerra
+1 records from National vegetation diversity inventory and mapping plan
+7 records from University of Colorado Museum of Natural History Herbarium Vascular Plant Collection
+1 records from Faunistic and floristic records in the Kharkiv and some other regions in 2022-2024 period and some earlier years
+1 records from Centralisation des observations floristiques - Observations floristiques floutées issues de la base de données flore du Conservatoire botanique national alpin
+1 records from SANParks Herbarium Data for the Skukuza Herbarium
+13 records from ChromoDB: chromosome counts database for vascular plants
+20 records from Línea base general de recursos hidrobiológicos para el valle medio del Magdalena - VMM
+1 records from WELT Herbarium at Museum of New Zealand Te Papa Tongarewa
+1 records from Plant of Folklore (KIDR-PL)
+1 records from Fundación Carl Faust: Herbario del Jardí Botànic Marimurtra: HMIM
+2 records from MVSC; The James C. Parks Herbarium at Millersville University
+1 records from Inventario multitaxonómico: PN El Potosí y RB Sierra del Abra Tanchipa (San Luis Potosí)
+2 records from University of Arkansas at Monticello
+4 records from University of South Carolina Upstate Herbarium
+1 records from LERN Records
+3 records from Australian Tropical Herbarium (CNS) AVH data
+10 records from West Virginia University Herbarium
+11 records from Apoyo a las colecciones biológicas de la Facultad de Ciencias de la UNAM: Fase 1 (Plantas vasculares)
+35 records from Las monocotiledóneas mexicanas, una sinopsis florística. Parte II
+5 records from SMDB - Santa Maria Departamento de Biologia
+21 records from Flora acuática vascular del estado de Hidalgo: Cuenca hidrológica del Río Moctezuma, México
+24 records from Waarnemingen.be - Non-native plant occurrences in Flanders and the Brussels Capital Region, Belgium
+1 records from Colección del Herbario PSO de la Universidad de Nariño
+4 records from HUSC - Herbário Unisanta
+13 records from S herbarium - Naturhistoriska Riksmuseet - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA
+4 records from CEPEC herbarium - Centro de Pesquisas do Cacau - Herbário Virtual REFLORA
+5 records from Observations occasionnelles faune et flore dans la RNN Etang de Saint-Paul - Observations opportunistes dans la RNNESP (RNNESP, 2018)
+10 records from VIES herbarium - Universidade Federal do Espírito Santo - Herbário Virtual REFLORA
+5 records from SysTax - Herbaria
+1 records from Herbario virtual bosques secos de Colombia - sección herbario FMB (IAvH)
+1 records from UNIP herbarium - Universidade Paulista - Herbário Virtual REFLORA
+2 records from Biodiversidad asociada al gasoducto Loop San Mateo-Mamonal
+8 records from Fairchild Tropical Botanic Garden (FTG)
+3 records from Registros de fauna y flora tomados en el marco de la actualización del Plan de Ordenación y Manejo de Cuenca del río Alto Suárez
+6 records from Caracterizaciones rápidas de biodiversidad en grupos biológicos de la planicie del valle del río Cauca
+1 records from UFACPZ - Herbário da Universidade Federal do Acre
+50 records from Inventario de la vegetación acuática vascular de cuatro regiones hidrológicas prioritarias del centro de México
+1 records from Moorea Biocode Project
+10 records from Florabank1 - A grid-based database on vascular plant distribution in the northern part of Belgium (Flanders and the Brussels Capital region)
+2 records from Données du Parc national de la Guadeloupe - Données de type Occurrence de taxons
+295 records from Flora asociada a la ciénaga de Guineo, Riosucio, Chocó. 2016
+7 records from OAC-BIO Herbarium
+1 records from Herbario Virtual Bosques Secos de Colombia - Sección Herbario Universidad de Córdoba (HUC)
+1 records from The System-wide Information Network for Genetic Resources (SINGER)
+1 records from HAMAB - Herbário Amapaense
+5 records from Flora y vegetación de la región terrestre prioritaria Tacaná-Boquerón, Chiapas, México
+4 records from The Vascular Plant Collection at the Botanische Staatssammlung München
+1 records from Solomon Islands Invasive Species Database
+9 records from ESA - Herbário da Escola Superior de Agricultura Luiz de Queiroz
+1 records from MCCC - Mendocino College Coast Center Herbarium
+1 records from Howard University Herbarium
+9 records from SD - SD Herbarium, San Diego Natural History Museum
+7 records from Vascular plants database of Atsugi City Museum
+1 records from MEXU/Flora de Oaxaca
+1 records from HEPH - Herbário Ezechias Paulo Heringer
+33 records from University of Tennessee Vascular Herbarium
+42 records from Registros de fauna y flora semestral tomados en la jurisdicción de la Corporación Autónoma Regional de Cundinamarca - CAR en los años 2016 - 2025
+3 records from R - Herbário do Museu Nacional
+3 records from HUESB - Herbário da Universidade Estadual do Sudoeste da Bahia
+1 records from Materials of the project "Open biodiversity data: serving nature conservation in Ukraine"
+2 records from SACT - California State University, Sacramento
+58 records from Plant Resources Center
+6 records from University of Vermont, Pringle Herbarium
+8 records from Specimens from the National Herbarium of Trinidad and Tobago
+1 records from Herbarium Dresdense
+1 records from Floral Diversity in the Wetlands of Ibeju-Lekki Area, Lagos, Nigeria
+88 records from University of Louisiana at Monroe Herbarium, R. Dale Thomas Collection
+23 records from Albion R. Hodgdon Herbarium, University of New Hampshire
+2 records from Western Carolina University Herbarium
+4 records from Universidad de Oviedo. Departamento de Biología de Organismos y Sistemas: FCO
+32 records from Etapa final de la captura y catalogación del Herbario del Instituto de Ecología, A.C., Centro Regional del Bajío
+3 records from Berea College, Ralph L. Thompson Herbarium
+1 records from Colección del Herbario de la Universidad ICESI
+1 records from Biota presente en el humedal Corinto, departamento del Tolima
+1 records from KTU Herbarium - Flora of Cuba
+5 records from CHSC - Ahart Herbarium, CSU Chico - Vascular Plants
+2 records from Base de datos del Herbario CIQR de El Colegio de la Frontera Sur, unidad Chetumal
+2 records from FLOR herbarium - Universidade Federal de Santa Catarina - Herbário Virtual REFLORA
+3 records from Catálogo de Plantas das Unidades de Conservação do Brasil
+2 records from Southern Oregon University Herbarium
+10 records from MO herbarium -  Missouri Botanical Garden - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA
+1 records from Monitoreos en áreas de compensación por pérdida de biodiversidad relacionadas al Gasoducto Mamonal-Paiva
+41 records from MBM - Herbário do Museu Botânico Municipal
+6 records from Newberry College Herbarium
+1 records from JABU - Herbarium Jaboti
+3 records from James Cook University Herbarium (JCT) AVH data
+5 records from Natural History Museum of Utah, Garrett Herbarium
+4 records from Herbarium Senckenbergianum (FR)
+2 records from Central Michigan University Herbarium
+16 records from Auckland Museum Botany Collection
+11 records from BARO Herbarium, The M.S University of Baroda
+3 records from Hope College
+3 records from Gunma Museum of Natural History, Vascular Plant Specimen
+15 records from Herbario HSS Finca La Orden-Valdesequera (CICYTEX). Junta de Extremadura
+1 records from University of Lynchburg, Ramsey-Freer Herbarium
+6 records from Western Illinois University, ​R. M. Myers Herbarium
+2 records from Incremento de los bancos florístico y etnobotánico de la Península de Yucatán
+1 records from Caracterización florística de las ciénagas en Gamarra y Barrancabermeja de 2012
+19 records from University of Mississippi, Thomas M. Pullen Herbarium
+1 records from Fauna y flora en áreas con cultivos de palma de aceite en el norte y oriente de Colombia
+46 records from Field Museum of Natural History (Botany) Seed Plant Collection
+6 records from Herbário da Pontifícia Universidade Católica do Paraná - HUCP
+1 records from Plantas del Jardín Botánico Reinaldo Espinosa de la Universidad Nacional de Loja
+40 records from Herbarium - Instituto Nacional de Pesquisas da Amazônia (INPA)
+9 records from Checklist and distribution of the species of Seychelles for conservationists
+1 records from Plantae collection of Hokkaido Museum
+24 records from SP - Herbário do Estado "Maria Eneyda P. Kaufmann Fidalgo" - Coleção de Fanerógamas
+2 records from Muestreo hidrobiológico asociado al Estudio de Impacto Ambiental (EIA) para la obtención de la licencia ambiental global para el área de desarrollo VIM-43
+1 records from UCSB - University of California Santa Barbara Herbarium
+5 records from Lord Fairfax Community College Herbarium
+2 records from Herbario de la Universidad Pedagógica y Tecnológica de Colombia
+53 records from HUEFS - Herbario da Universidade Estadual de Feira de Santana
+5 records from Intermountain Herbarium (Vasc. &amp; Algae)
+2 records from HUFU herbarium - Universidade Federal de Uberlândia - Herbário Virtual REFLORA
+1 records from 5 - Données flore du CBNMed issues des herbiers-Divers jeux de données issues de la saisie des herbiers par le CBNMED
+21 records from University of South Carolina, A. C. Moore Herbarium Vascular Plant Collection
+2 records from Natural History Museum Rotterdam - Specimens
+5 records from Deaver Herbarium (Northern Arizona University)
+52 records from HUEFS herbarium - Universidade Estadual de Feira de Santana - Herbário Virtual REFLORA
+1 records from Propuesta para sistematizar la colección palinológica de polen reciente y fósil del IGLUNAM
+1 records from Sammmlung Ule Brasilien Herbarium Hamburgense HBG
+1 records from Plantas de los humedales de La Mojana, Colombia
+1 records from B herbarium - Berlin Botanical Garden and Botanical Museum - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA
+35 records from CGMS - Herbário da Fundação Universidade Federal de Mato Grosso do Sul
+2 records from Activité générale du bureau d'étude BIOTOPE (1994 - 2013) - Données acquises dans le cadre de l'activité du bureau d'étude BIOTOPE Océan Indien depuis 2003
+1 records from HUFSJ - Herbário da Universidade Federal de São João del-Rei
+1 records from Registros biológicos  en áreas protegidas obtenidos de documentos impresos
+3 records from PMSP herbarium - Prefeitura do Município de São Paulo - Herbário Virtual REFLORA
+2 records from Colección de plantas vasculares del herbario de la Universitat de València (VAL)
+1 records from Korean Ethnobotany Database
+49 records from Investigation Current Status of River in Taiwan between 2002 to 2022
+12 records from HCF - Herbário da Universidade Tecnológica Federal do Paraná Campus Campo Mourão
+19 records from Vascular Plant Specimens of Kochi Prefectural Makino Botanical Garden
+2 records from Tasmanian Herbarium (HO) AVH data
+5 records from Idaho State University, Ray J. Davis Herbarium Vascular Plants
+47 records from Harvard University Herbaria: All Records
+9 records from Université Lyon 1
+1 records from SPF - Herbário da Universidade de São Paulo
+5 records from Palynological Reference Collection
+1 records from Tarleton State University Herbarium
+1 records from JOI - Herbário Joinvillea
+7 records from Flora of the Dutch Caribbean Islands
+1 records from John T. Waterhouse Herbarium (UNSW) AVH data
+23 records from ALCB - Herbário Alexandre Leal Costa
+2 records from Caracterización de las plantas herbáceas de las microcuencas de Bogotá, D.C.
+1 records from Botany Division, Yale Peabody Museum
+14 records from Delaware State University, Claude E. Phillips Herbarium
+3 records from Appalachian State University, I. W. Carpenter, Jr. Herbarium
+1 records from Vascular plant records verified via iRecord
+30 records from P herbarium - Muséum national d’Histoire naturelle - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA
+2 records from Oregon State University Vascular Plant Collection
+1 records from HPL - Herbário do Jardim Botânico Plantarum
+28 records from Données d’observations floristiques agrégées au sein de Mascarine (CBN-CPIE Mascarin) - Données d’observations floristiques acquises par le CBN-CPIE Mascarin
+20547 records from iNaturalist Research-grade Observations
+10 records from UB herbarium - Universidade de Brasília - Herbário Virtual REFLORA
+1 records from Records of Invasive Non Native Species held on the Cofnod database
+102 records from NABU|naturgucker
+9 records from Biodiversidad acuática del río Amacuzac, Morelos, México (Plantas Acuaticas Río Amacuzac)
+1 records from NATURING_CS_Observation_Dataset_2
+1 records from Communautés de macrophytes sur les étangs de Cazaux-Sanguinet et de Parentis-Biscarrosse par l'INRAE (33,40)-Inventaire des macrophytes sur les secteurs de rives des étangs de Cazaux-Sanguinet et de Parentis-Biscarrosse par l'INRAE (2005, 2006, 2016)
+3 records from Saidabad Water Treatment Plant Project, Phase III
+3 records from Recurso Hidrobiológico del proyecto: Estudio de Impacto Ambiental - EIA para el Área de Desarrollo - AD Golondrina 2023
+2 records from flora&amp;fauna(NIBR)2019
+5 records from Marshall University
+1 records from Colección viva del Jardín Botánico de la Universidad de Caldas (JBUC)
+3 records from Vascular plant specimens of Akita Prefectural Museum
+1 records from Protocole d'inventaire de la flore vasculaire à l'échelle communale-Inventaire de la flore vasculaire par commune
+1 records from Kosrae Invasive Database
+3 records from Atlas Flora Danica
+1 records from The scientific articles of the Falz-Fein readings
+2 records from Col·lecció de plantes de l'herbari de la Universitat de Barcelona
+18 records from Museo Argentino de Ciencias Naturales "Bernardino Rivadavia" (MACN). Vascular Plants National Collection (BAv)
+93 records from Sightings Map of Invasive Plants in Portugal
+2 records from Colorado State University, Charles Maurer Herbarium
+1 records from Census of invasive alien and threatened species plants of Benin
+12 records from FLOR - Herbário do Departamento de Botânica da Universidade Federal de Santa Catarina
+15 records from Freshwater Pest Plants Observations
+1 records from Vascular plants of south-central China
+4 records from Liste de quelques espèces envahissantes de l'herbier du Centre National de Floristique (CNF) en Côte d'Ivoire
+1 records from Tennessee Technological University, Hollister Herbarium
+14 records from SLUI - Herbário Rosa Mochel
+2400 records from Evaluation de la dynamique des espèces envahissantes (Pistia stratioides et Eichhornia crassipes) et de la flore aquatique au Bénin
+1 records from Rapid Assessment Program (RAP) Biodiversity Survey Database
+4 records from Caracterización de grupos hidrobiológicos en Área de perforación exploratoria LLANOS 34, departamento de Casanare, Colombia
+65 records from Botanical Database of Southern Africa (BODATSA): Botanical Collections
+2 records from HCDAL - Herbário Caririense Dárdano de Andrade-Lima
+2 records from Staatliches Museum für Naturkunde Stuttgart, Herbarium
+1 records from Herbario Universidad de Caldas - FAUC
+92 records from Banco de Datos de la Biodiversidad de la Comunitat Valenciana
+141 records from Louisiana State University, Shirley C. Tucker Herbarium - Vascular Plants
+14 records from South Pacific Regional Herbarium_Monocotyledons
+4 records from BOTU - Herbário Irina Delanova Gemtchújnicov
+2 records from Funed-Pol - Coleção de lâminas de grãos de pólen
+10 records from Flora vascular de las llanuras aluviales del bajo río Nechí (Antioquia, Colombia)
+1 records from The flora and fauna at Ram and Mula river confluence, Baner-Aundh link road, Pune, India
+5 records from Wiktrop - What Is the Knowledge on TROpical and mediterranean Plants in agrosystems
+1 records from Inventario nacional de especies vegetales y animales de uso artesanal
+2 records from Herbario Jardín Botánico de Cartagena "Guillermo Piñeres"
+1 records from CardObs : Observations naturalistes issues de l'outil CardObs-Données naturalistes de MICHALKE Friedrich
+28 records from Plant Atlas 2020 - vascular plant and charophyte 10 x 10 km grid square locations, subdivided by survey period, up to 2019
+8 records from Biodiversity of Bayelsa Coastal Communities, Nigeria
+1 records from Nijmegen Natural History Museum (NL) - Herbarium
+4 records from Les spermaphytes de l'Herbier du Centre National de Floristique de Côte d'Ivoire: quatrième partie.
+20 records from G. S. Torrey Herbarium at the University of Connecticut (CONN)
+79 records from FLOTROP, a massive contribution to plant diversity data for open ecosystems in Tropical Africa.
+2 records from Eastern Kentucky University, Ronald L. Jones Herbarium
+6 records from Effets and cartography of exotic and pervasive aboriginale species in benin agro-ecological zones
+3 records from Erskine College Herbarium
+1 records from Plant Systematics Laboratory, Ajou University, Korea
+3 records from Herbarium of the Basel Botanical Society (UNIBAS:HERBARIA-BASBG) of Universität Basel, Herbaria Basel
+47 records from University of North Carolina at Chapel Hill Herbarium: Vascular Plants
+2 records from New records from Poland based on published data
+8 records from Invasive Alien plant species of Malawi
+3 records from Herbario Pontificia Universidad Javeriana
+3 records from Arkansas Natural Heritage Commission Herbarium
+17 records from Plant Specimens of Kurashiki Museum of Natural History
+7 records from Observations occasionnelles faune et flore dans la RNN Etang de Saint-Paul - Observations opportunistes dans la RNNESP (RNNESP, 2019)
+4 records from Coastal Carolina University Herbarium
+20 records from CPAP - Herbário CPAP da Embrapa Pantanal
+11 records from The digitization of plant specimens of NTU
+4 records from CESJ - Herbário Leopoldo Krieger
+6 records from Banco de datos florísticos del Herbario CHAP
+1 records from HSTM herbarium - Universidade Federal do Oeste do Pará - Herbário Virtual REFLORA
+35 records from Bernice P. Bishop Museum
+68 records from University of South Florida Herbarium (USF)
+1 records from Système d’évaluation de l’état des Eaux (SEEE) - Données hydrobiologiques sur l'état des eaux de surface - Système d’évaluation de l’état des Eaux (SEEE) - Macrophytes
+1 records from Herbier Blasco (plantes d'Inde, TL 120)
+4 records from Local floras of Russia: records from literature
+1 records from 16 - Inventaire général de la flore et de la fonge - Inventaires de la flore et de la fonge réalisées par les botanistes du réseau des botanistes du CBNA
+37 records from WildNet - Queensland Wildlife Data
+7 records from Moscow University Herbarium (MW)
+2 records from Colección científica del Museo de Historia Natural Alfredo Dugés
+1 records from Inventario florístico de la Sierra de Huautla, Morelos
+2 records from IICT Herbário LISC
+5 records from Herbario de Plantas Vasculares de la Universidad de Salamanca: SALA
+37 records from NSW AVH feed
+2 records from Occurrences des échantillons de plantes de l'Herbier du Centre Suisse de Recherches Scientifiques (CSRS) en Côte d'Ivoire
+7 records from SJRP - Herbário de São José do Rio Preto
+1827 records from NSW Biosecurity Information System - Weeds
+11 records from Flora vascular acuática de la cuenca del Río Tamesí
+22 records from Instituto de Botánica Darwinion
+2 records from Chadron State College, High Plains Herbarium
+2 records from Vegetation of Lagos Wetland Ecosystems, Lagos, Nigeria
+1 records from University of North Carolina at Pembroke Herbarium
+18 records from UPCB herbarium - Universidade Federal de Paraná - Herbário Virtual REFLORA
+2 records from University of Maryland, Norton-Brown Herbarium
+1 records from Images and observations of mostly edible plants in Stephen Barstow’s Edible Garden in Norway, taken between 2005 and 2014
+4 records from furb_herbarium_database_11-09-2014
+1 records from Herbier National du Gabon
+3 records from Données d'occurrences Espèces issues de l'inventaire des ZNIEFF
+10 records from Asociación Jardín Botánico La Laguna - Herbarium LAGU
+2 records from CardObs : Observations naturalistes issues de l'outil de saisie et gestion CardObs mis en place par le Service du Patrimoine Naturel (MNHN) / UMS PatriNat (OFB - CNRS - MNHN) - Données naturalistes d'Olivier ESCUDER
+54 records from ICMBio | Dados de ocorrência de espécies do Sistema de Autorização e Informações de Biodiversidade (SISBio) do ICMBio
+1 records from Colección del Herbario de la Universidad Católica de Oriente
+1 records from Flora del Nororiente Colombiano: Colecciones del Herbario Regional Catatumbo Sarare
+310 records from Digitalización y Sistematización de las Colecciones Biológicas Nacionales del Instituto de Biología, UNAM (Plantas vasculares)
+5 records from Database of Vascular Plants of Himalaya
+8 records from Morton Arboretum - Vascular Plants
+21 records from International Barcode of Life project (iBOL)
+5 records from Plantas Acuáticas de la Orinoquía Colombiana
+5 records from University of Wisconsin - Green Bay
+1 records from 16 - Inventaire général de la flore et de la fonge - Divers relevés de terrain saisis par le CBNA
+3 records from Records of alien species in Ukraine
+1 records from Herbarium Specimens of The Kagoshima University Museum (KAG)
+3 records from Weeds in Australia
+9 records from Louisiana State University Shreveport, D. T. MacRoberts Herbarium
+4 records from Pittsburg State University, Theodore M. Sperry Herbarium
+9 records from University of Southern Mississippi Herbarium
+15 records from Henderson State University Herbarium
+495 records from Tropicos MO Specimen Data
+1 records from 6 - Inventaire général de la flore vasculaire et de la fonge sur le TAG du CBNMed-Divers jeux de données flore en provenance du bureau d'études ECOMED dans les départements du 06, 11, 13, 30, 34, 48, 66, 83, 84
+1 records from Caracterización de fauna y flora del humedal Isaías Duarte Cancino de Cali, Valle del Cauca
+10 records from Vascular Plant Specimen database of Kanagawa Prefectural Museum of Natural History
+8 records from Dutch Foundation for Applied Water Research (STOWA) - Limnodata Neerlandica
+2 records from Etude floristique de la forêt marécageuse de Lokoli au Bénin
+25 records from HURB - Herbário do Recôncavo da Bahia
+4 records from Royal Botanical Gardens Herbarium (HAM)
+5 records from An updated checklist of aquatic plants of Myanmar and Thailand
+1 records from 2023 pl_observation_nsmk_1070
+1 records from Vascular flora of the Przylasek Rusiecki housing estate area (Kraków, Małopolska Province)
+4 records from Wikiplantbase #Toscana
+86 records from INPA - Observations
+8 records from Base de datos computarizada del herbario CIB, Instituto de Investigaciones Biológicas, Universidad Veracruzana
+15 records from Catálogo electrónico de especímenes depositados en el Herbario de la Universidad de Texas en Austin, Fase IV (Ejemplaresimagenes)
+1 records from Registros biológicos del Humedal Santa María del Lago 1999-2013
+150 records from Naturalis Biodiversity Center (NL) - Botany
+19 records from COR herbarium - Universidade Federal de Mato Grosso do Sul - Herbário Virtual REFLORA
+3 records from UB - Herbário da Universidade de Brasília
+5 records from Mecklenburg County Park and Recreation Herbarium
+8 records from Duke University Vascular Plant Collection
+7 records from Erbario generale del Museo di Storia naturale di Firenze | General Herbarium of the Natural History Museum of Florence
+38 records from EAC herbarium - Universidade Federal do Ceará - Herbário Virtual REFLORA
+4 records from Fauna y flora asociada al Plan de Ordenación y Manejo Ambiental de la cuenca del río Cravo Norte, jurisdicción del departamento de Arauca
+13 records from Herbario Nacional Colombiano (COL)
+75 records from CAS Botany (BOT)
+3 records from Artportalen
+3 records from University of Wisconsin-LaCrosse
+2 records from Floral Diversity of the various wetlands and its associated area of Purba Medinipur, West Bengal, January 2021.
+1 records from Données du Parc amazonien de Guyane - Modernisation 2009-2012 des ZNIEFF de Guyane
+2 records from University of New Mexico Herbarium
+1 records from SJSU - Carl W. Sharsmith Herbarium, San Jose State University
+1 records from A checklist of seed plant of Gaoligongshan National Nature Reserve
+13 records from PACA-AGP - Herbarium Anchieta
+7 records from Herbarium of the French Institute of Pondicherry
+13 records from HUCS - Herbário da Universidade de Caxias do Sul
+68 records from Digitalización y sistematización de las colecciones biológicas del INECOL (Herbario)
+3 records from HISA - Herbário de Ilha Solteira
+5 records from Computarización de colecciones y adquisición de infraestructura (mobiliario) para el herbario CIIDIR-Durango
+2 records from Estudio florístico, ecológico y etnobotánico, en el área natural protegida "Tenancingo-Malinalco-Zumpahuacan", Estado de México
+2 records from 2026_kbif_joint_survey_observation_information_NSMK_PL_548
+5 records from HST - Herbário Sérgio Tavares
+20 records from Carnegie Museum of Natural History Herbarium
+2 records from Anciennes données CBNBP-Anciennes données Flora CBNBP
+2 records from Flora von Deutschland (Phanerogamen)
+1 records from Observations du Conservatoire botanique national du Bassin parisien.
+1 records from Herbario ABH (Universidad de Alicante)
+21 records from INSDC Sequences
+9 records from JRS Wetands data Rwanda, 2019
+13 records from Clemson University Herbarium
+2 records from Downing Herbarium AVH data
+3 records from Florística y biogeografía de algunos bosques mesófilos de la Huasteca Hidalguense: Fase I (Tenango de Doria y Tlanchinol)
+1 records from Plant
+16 records from Mississippi Museum of Natural Science Herbarium
+1 records from Plant specimens of Toyota City Nature Sanctuary (from non-museum circle)
+23 records from Auburn University, John D. Freeman Herbarium
+26 records from Herbarium of Taiwan Forestry Research Institute
+1 records from National Herbarium of Suriname Historical Collection
+2 records from DEMNA-DNE : Early warning system on Introduced Species in Wallonia
+4 records from Lista florística de la Costa Grande del estado de Guerrero
+37 records from Herbarium Pacificum (Bishop Museum)
+12 records from Vascular plant specimens of National Museum of Nature and Science (TNS)
+1 records from EVB - Herbário Evaldo Buttura. Jabot - Banco de Dados da Flora Brasileira
+46 records from Distribution of Alien Invasive Plants in Cuba
+1 records from Spermatophyta collection of Museum of Natural and Environmental History, Shizuoka
+3 records from Rwanda's wetlands biodiversity data from different inventories that were conducted between year 2008 and 2017
+2 records from Fauna y flora asociada al proyecto piloto de investigación integral - PPII Platero, departamento de Santander
+5 records from H.A. Stephens Herbarium
+11 records from University of Nebraska State Museum, C.E. Bessey Herbarium
+1 records from Oskarshamn herbarium (OHN)
+2 records from Vascular plant specimens of Toyama Science Museum
+2 records from Record species dataset covering Cheshire, Halton, Warrington &amp; Wirral
+1 records from Vascular plant herbarium TRH, NTNU University Museum
+2 records from Texas Lutheran University Herbarium
+5 records from MUFAL herbarium - Universidade Federal de Alagoas - Herbário Virtual REFLORA
+1 records from SDSU - Vascular Plants of the San Diego State University Herbarium
+1 records from BHCB - Herbário da Universidade Federal de Minas Gerais
+1 records from UCBG TAPIR Provider
+27 records from IAN herbarium - Embrapa Amazônia Oriental - Herbário Virtual REFLORA
+31 records from Plant Atlas 2020 - vascular plant and charophyte 2 x 2 km grid square locations, subdivided by survey period, up to 2019
+1 records from Registros de la vegetación presente en la Cienaga de Beté, Municipio del Medio Atrato, Chocó - 2018
+7 records from Fauna y flora asociada a 18 humedales del valle geográfico del río Cauca
+54 records from University of Michigan Herbarium
+1 records from SHTC - CSU Stanislaus Herbarium
+11 records from IBGE herbarium - Herbário IBGE - Herbário Virtual REFLORA
+8 records from MIL: Milwaukee Public Museum (MPM) Herbarium
+1 records from MEXU/Colección Histórica
+32 records from Actualización de las bases de datos de las colecciones de plantas vasculares y macromicetos del herbario de la UJAT (Plantas)
+1 records from Herbarium GZU
+1 records from HERBAM - Herbário da Amazônia Meridional
+68 records from Digitalización y sistematización de las colecciones biológicas del INECOL (Herbario)
+5 records from Actualización del banco de datos florístico de la Península de Yucatán (BAFLOPY)
+4 records from Fortalecimiento del herbario SERO
+2 records from Collections of Bioclass, school #179, Moscow
+4 records from HUENF herbarium - Universidade Estadual do Norte Fluminense - Herbário Virtual REFLORA
+6 records from Natural History Museum Rotterdam - Observations 2
+1 records from BHZB - Herbário do Jardim Botânico da Fundação de Parques Municipais e Zoobotânica
+1 records from Flora of Worcestershire
+6 records from Herbarium specimens of Herbiers Universitaires de Clermont-Ferrand (CLF)
+1 records from SHPR - Herbário da Universidade Tecnológica Federal do Paraná (UTFPR), campus Santa Helena
+16 records from HVASF - Herbário Vale do São Francisco
+30 records from Herbarium Berolinense, Berlin (B)
+14 records from HAS - Herbário Alarich Rudolf Holger Schultz
+1 records from Botany (UPS)
+18 records from Museu Paraense Emilio Goeldi Herbarium
+4 records from EFC - Herbário Escola de Florestas Curitiba
+46 records from University of Georgia Herbarium
+1 records from Phytochorologie des départements français
+1 records from Herbier Dulau (Plantes de Guadeloupe, TL 134)
+44 records from India Biodiversity Portal publication grade dataset
+1 records from Whitman College Herbarium Vascular Plants
+1 records from Occurrence data for unidentified species and for species not yet listed in the species checklist of Seychelles
+2 records from Canadian Museum of Nature Palynology Collection
+5 records from HUCP herbarium - Pontífica Universidade Católica do Paraná - Herbário Virtual Reflora
+24 records from K herbarium - Royal Botanic Gardens, Kew - Amostras Brasileiras Repatriadas - Herbário Virtual REFLORA
+1 records from Registros de fauna y flora tomados en el marco de la actualización del Plan de Ordenación y Manejo de Cuenca del río Bogotá
+1 records from Plantas de la Ecoreserva Predio Refinería (Barrancabermeja, Santander) - Proyecto FIBRAS
+3 records from Herbier du Bénin
+3 records from Colección de plantas vasculares del Herbario "Jaime Andrés Rodríguez". LEB
+12 records from HRSN - Herbário de Referência do Sertão Nordestino
+2 records from Buffalo Society of Natural Sciences Clinton Herbarium
+6 records from Caracterización de los grupos hidrobiológicos asociados al Estudio de Impacto Ambiental (EIA) de la Plataforma Flamencos en Puerto Wilches-Santander
+1 records from Trinity College Dublin Herbarium
+2 records from New Zealand National Forestry Herbarium
+15 records from Depuración de la colección y base de datos del Herbario CICY. Fase IV
+10 records from Collections des Herbiers d’Afrique de l'Ouest et d'Afrique Centrale
+4 records from University of North Texas, Benjamin B. Harris Herbarium
+10 records from VIES - Herbário Central da Universidade Federal do Espírito Santo
+8 records from Colección Botánica del Herbario IVIC
+2 records from Biodiversity of "Sahaj Path", Donki Wetlands, Amta (2021-2024)
+1 records from Herbier du CIRAD
+24 records from BSBI data from several English counties, up to 2018
+497 records from NSW BioNet Atlas
+8 records from AD AVH Data
+2 records from Northern Illinois University Herbarium
+15 records from Flora acuática vascular de las regiones hidrológicas R66 (Lagos Cráter del Nevado de Toluca) y R67 (Río Amacuzac-Lagunas de Zempoala), México
+7 records from Herbarium Specimens of Museum of Nature and Human Activities, Hyogo Pref., Japan
+6 records from R. L. McGregor Herbarium Vascular Plants Collection
+135 records from 2023 Contributions of Plant Specimen Data inside China
+1 records from iSpot British Isles observations
+1 records from Tejidos colectados en la ventana de biodiversidad del Complejo Cenagoso de Zapatosa, Municipio de Chimichagua, Cesar, Colombia.
+1 records from MEXU/Plantas Vasculares
+78 records from Meise Botanic Garden Herbarium (BR)
+9 records from Monitoreo de grupos hidrobiológicos asociados al programa de adquisición sísmica Flamencos 3D
+169 records from Invasive Plant Atlas of the MidSouth (IPAMS)
+2 records from Royal Botanic Garden Edinburgh Living Plant Collections (E)
+1 records from Joseph F. Rock Herbarium (Univ. of Hawaiʻi at Mānoa)
+3 records from SA Flora
+1 records from Biodiverskripsi: Biodiversity Theses Database
+1 records from Colección de Plantas Vasculares del Herbario Forestal UDBC "Gilberto Emilio Mahecha Vega"
+2 records from Herbarium areqvipense (HUSA)
+1 records from Canadian Museum of Nature Herbarium
+2 records from University of Warsaw Herbarium (WA): Flora Polonica
+7 records from TEPB - Herbário Graziela Barroso
+2 records from Vascular Plants Collection of Sagamihara City Museum
+2 records from Biodiversidad asociada al Área de perforación exploratoria - VIM46
+68 records from University of Florida Herbarium (FLAS)
+1 records from Welsh BSBI data (ex-VPDB dataset) at hectad resolution
+3 records from IIAPPoa
+1 records from R herbarium - Museu Nacional - Herbário Virtual REFLORA
+3 records from Programme d'observation naturaliste participative avec l'application mobile INPN Espèces - Application INPN Espèces: Observations naturalistes, participatives et opportunistes, fondées sur des photographies
+199 records from Occurrences data of Eichhornia crassipes in Southern Benin, inventoried in the framework of master degree in  Biodiversity Informatics
+4 records from University of Northern Colorado Herbarium
+21 records from Biodiversity of Delta Coastal Environment, Delta State, Nigeria
+1 records from Inventario de la vegetación acuática vascular de la Reserva de la Biosfera Pantanos de Centla, Tabasco
+5 records from Herbario del Museo de Historia Natural C.J. Marinkelle
+6 records from Marie-Victorin Herbarium (MT) - Plantes vasculaires
+7 records from Colección de Celastrales hasta Escalloniales del Museo Botánico CORD - IMBIV
+
+        </abstract>
+        <contact>
+            <individualName>
+                <surName>GBIF Download Service</surName>
+            </individualName>
+            <electronicMailAddress>support@gbif.org</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:22:10Z</dateStamp>
+                <citation identifier="0028072-261118162104854">GBIF Occurrence Download 0028072-261118162104854</citation>
+                <physical>
+                    <objectName>Darwin Core Archive</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Darwin Core Archive</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://api.gbif.org/v1/occurrence/download/request/0028072-261118162104854.zip</url>
+                        </online>
+                    </distribution>
+                </physical>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

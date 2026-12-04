@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="16ed67e5-fd70-4fd4-85c3-70ea2da627fe"  system="http://gbif.org" scope="system"
+xml:lang="pt">
+    <dataset>
+        <alternateIdentifier>10.15468/rw7kke</alternateIdentifier>
+        <alternateIdentifier>https://ipt1.cria.org.br/ipt/resource?r=spsf</alternateIdentifier>
+        <alternateIdentifier>16ed67e5-fd70-4fd4-85c3-70ea2da627fe</alternateIdentifier>
+        <alternateIdentifier>http://ipt1.cria.org.br/ipt/resource?r=spsf</alternateIdentifier>
+        <title>SPSF - Herbário Dom Bento José Pickel</title>
+        <creator>
+            <individualName>
+                <givenName>Geraldo Antônio</givenName>
+                <surName>Daher Correa Franco</surName>
+            </individualName>
+            <organizationName>Instituto Florestal (IF)</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Rua do Horto 931 - Horto Florestal</deliveryPoint>
+                <city>São Paulo</city>
+                <administrativeArea>São Paulo</administrativeArea>
+                <postalCode>02377-000</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>gfranco@sp.gov.br</electronicMailAddress>
+            <onlineUrl>http://www.iflorestal.sp.gov.br/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Geraldo Antônio</givenName>
+                <surName>Daher Correa Franco</surName>
+            </individualName>
+            <organizationName>Instituto Florestal (IF)</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Rua do Horto 931 - Horto Florestal</deliveryPoint>
+                <city>São Paulo</city>
+                <administrativeArea>São Paulo</administrativeArea>
+                <postalCode>02377-000</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>gfranco@sp.gov.br</electronicMailAddress>
+            <onlineUrl>http://www.iflorestal.sp.gov.br/</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>speciesLink Network</surName>
+            </individualName>
+            <organizationName>Centro de Referência em Informação Ambiental, CRIA</organizationName>
+            <positionName>Network</positionName>
+            <address>
+                <deliveryPoint>Rua João Carlos do Amaral, 500, casa 01</deliveryPoint>
+                <city>Campinas</city>
+                <administrativeArea>São Paulo</administrativeArea>
+                <postalCode>13070-111</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>helpdesk@cria.org.br</electronicMailAddress>
+            <onlineUrl>https://specieslink.net</onlineUrl>
+            <role>CUSTODIAN_STEWARD</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-23
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            <para>O Herbário Dom Bento José Pickel (SPSF) tem sua origem no antigo Serviço Florestal do Estado de São Paulo. Idealizado por Alberto Löfgren no fim do século 19 e início do século 20, o Serviço Florestal só foi criado em 1911 com vistas à conservação, manejo, conhecimento e à exploração metódica das florestas paulistas.
+   Após um período de reorganização e melhoria da infraestrutura da instituição, teve início em 1927 uma modesta coleção de exsicatas junto ao Museu Florestal, setor que concentrava as principais pesquisas do órgão. Deram início à coleção os engenheiros silvicultores Mansueto Estanislau Koscinski e Octávio Vecchi, respectivamente encarregado do referido Museu e Diretor Geral do Serviço Florestal. Ambos deram contribuições relevantes à botânica paulista e à silvicultura. Em 1931 a coleção foi indexada no Index Herbariorum.
+   Em 1932, com o falecimento de Octávio Vecchi, Koscinski dá continuidade ao acervo. Em 1942 é contratado o biologista Dom Bento José Pickel, monge beneditino que colabora na ampliação do acervo e desenvolve importantes pesquisas botânicas para a flora brasileira. Em 1951, após o falecimento repentino de Mansueto Estanislau Koscinski, Dom Bento Pickel é nomeado encarregado do Museu Florestal Octavio Vecchi e passa, com sua equipe, a cuidar e a ampliar a coleção botânica até sua aposentadoria, em 1960, deixando um acervo botânico de 5.515 exsicatas. Após a sua aposentadoria o Herbário, esteve inativo por 16 anos, quando, em 1976, o então biologista João Batista Baitello assume a Curadoria. Nesse ínterim, o Serviço Florestal é sucedido, em 1970, pelo Instituto Florestal e o acervos biológico e bibliográfico relacionados ao herbário são retirados do Museu e organizados junto à Divisão de Dasonomia. 
+   De 1992 até agosto de 2012 a Curadoria foi exercida pelo Pesquisador Científico, Biólogo João Aurélio Pastore. Em primeiro de setembro de 2012 o Pesquisador Científico e Biólogo João Batista Baitello retorna à Curadoria do Herbário. Em 2021, o Instituto Florestal é extinto e suas atribuições são incorporadas ao Instituto de Pesquisas Ambientais, atual mantenedor do Herbário SPSF. Em 2022, o Pesquisador Científico Osny Tadeu de Aguiar é nomeado para assumir a curadoria, função que exerce até maio de 2024, ocasião em que é sucedido pelo Pesquisador Científico Geraldo Antônio Daher Correa Franco, atual curador o do Herbário Dom Bento José Pickel.
+   Atualmente, a coleção do SPSF ultrapassou os 55.000 exsicatas, sendo a sexta do Estado, com representatividade maior em Spermatophytae é o herbário em cujo acervo encontra-se o maior número de espécimes coletados em áreas protegidas do estado de São Paulo, que abrigam os diferentes tipos de vegetação no domínio das Florestas Ombrófila Densa e Mista, Estacional Semidecidual e Cerrado sentido amplo. As maiores famílias do acervo são: Lauraceae, Myrtaceae, Fabaceae, Asteraceae, Melastomataceae, Rubiaceae, Solanaceae e Euphorbiaceae.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://specieslink.net/col/13</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt1.cria.org.br/ipt/archive.do?r=spsf</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Predominantemente Brasil</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-74</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-30</eastBoundingCoordinate>
+                    <northBoundingCoordinate>5.27</northBoundingCoordinate>
+                    <southBoundingCoordinate>-33.75</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>monthly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Geraldo Antônio</givenName>
+                <surName>Daher Correa Franco</surName>
+            </individualName>
+            <organizationName>Instituto Florestal (IF)</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Rua do Horto 931 - Horto Florestal</deliveryPoint>
+                <city>São Paulo</city>
+                <administrativeArea>São Paulo</administrativeArea>
+                <postalCode>02377-000</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>gfranco@sp.gov.br</electronicMailAddress>
+            <onlineUrl>http://www.iflorestal.sp.gov.br/</onlineUrl>
+        </contact>
+
+            <project >
+                <title>INCT - Herbário Virtual da Flora e dos Fungos</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Leonor</givenName>
+                    <surName>Costa Maia</surName>
+                    </individualName>
+                    <role>DISTRIBUTOR</role>
+                </personnel>
+                <abstract>
+                    <para>O Instituto Nacional de Ciência e Tecnologia, INCT - Herbário Virtual da Flora e dos Fungos, financiado pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico, CNPq, visa prover à sociedade, ao poder público e à comunidade científica infraestrutura de dados de acesso público e aberto integrando informações de acervos dos herbários do país e repatriando dados sobre coletas realizadas em solo brasileiro depositadas no exterior</para>
+                </abstract>
+                <funding>
+                    <para>Conselho Nacional de Desenvolvimento Científico e Tecnológico, CNPq</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Ocorrência de espécies de plantas e fungos no Brasil</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:14Z</dateStamp>
+                <citation identifier="https://specieslink.net/col/13">Daher Correa Franco G A (2026). SPSF - Herbário Dom Bento José Pickel. Version 1.138. Instituto Florestal. Occurrence dataset https://doi.org/10.15468/rw7kke accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>http://ipt1.cria.org.br/ipt/logo.do?r=spsf</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

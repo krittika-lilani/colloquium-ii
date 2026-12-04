@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="cc9bd573-9c96-4532-a723-52ce1d155b36"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/cfmjjf</alternateIdentifier>
+        <alternateIdentifier>http://arbims.arcosnetwork.org/ipt/resource?r=rwanda-wetlands-biodiversity</alternateIdentifier>
+        <alternateIdentifier>5159e09f-bca7-4b54-be7f-8243c4c91944</alternateIdentifier>
+        <alternateIdentifier>http://ec2-3-125-127-88.eu-central-1.compute.amazonaws.com/ipt/resource?r=rwanda-wetlands-biodiversity</alternateIdentifier>
+        <alternateIdentifier>http://arbmis.arcosnetwork.org/ipt/resource?r=rwanda-wetlands-biodiversity</alternateIdentifier>
+        <title>Rwanda&apos;s wetlands biodiversity data from different inventories that were conducted between year 2008 and 2017</title>
+        <creator>
+            <individualName>
+                <givenName>Yvette</givenName>
+                <surName>Umurungi</surName>
+            </individualName>
+            <organizationName>Centre of Excellence in Biodiversity and Natural Resources Management (CoEB)</organizationName>
+            <positionName>Research Associate</positionName>
+            <address>
+                <deliveryPoint>Butare</deliveryPoint>
+                <city>Huye</city>
+                <country>RWANDA</country>
+            </address>
+            <electronicMailAddress>umurungiyvette@gmail.com</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Faustin</givenName>
+                <surName>Gashakamba</surName>
+            </individualName>
+            <organizationName>ARCOS</organizationName>
+            <positionName>Node Manager</positionName>
+            <address>
+                <deliveryPoint>Gasabo</deliveryPoint>
+                <city>Kigali</city>
+                <postalCode>1735, Kigali, Rwanda</postalCode>
+                <country>RWANDA</country>
+            </address>
+            <phone>+250783023303</phone>
+            <electronicMailAddress>fgashakamba@arcosnetwork.org</electronicMailAddress>
+            <onlineUrl>http://arcosnetwork.org</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Yvette</givenName>
+                <surName>Umurungi</surName>
+            </individualName>
+            <electronicMailAddress>umurungiyvette@gmail.com</electronicMailAddress>
+            <role>POINT_OF_CONTACT</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Faustin</givenName>
+                <surName>Gashakamba</surName>
+            </individualName>
+            <organizationName>ARCOS</organizationName>
+            <positionName>Node Manager</positionName>
+            <address>
+                <deliveryPoint>Gasabo</deliveryPoint>
+                <city>Kigali</city>
+                <postalCode>1735</postalCode>
+                <country>RWANDA</country>
+            </address>
+            <phone>+250783023303</phone>
+            <electronicMailAddress>fgashakamba@arcosnetwork.org</electronicMailAddress>
+            <onlineUrl>http://arcosnetwork.org</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <pubDate>
+                2020-09-17
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This data was compiled from different reports of the biodiversity inventories conducted in wetlands by the Rwanda Environment Management Authority (REMA) and its partners.</para>
+<para>The compilation was facilitated by the Centre of Excellence in Biodiversity and Natural Resources Management (CoEB) with technical support from the Albertine Rift Conservation Society (ARCOS)</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">http://arbmis.arcosnetwork.org/ipt/archive.do?r=rwanda-wetlands-biodiversity</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Rwanda&apos;s wetlands ecosystems</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>29.306</westBoundingCoordinate>
+                    <eastBoundingCoordinate>30.74</eastBoundingCoordinate>
+                    <northBoundingCoordinate>-1.521</northBoundingCoordinate>
+                    <southBoundingCoordinate>-2.285</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2008-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2017-12-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+        </coverage>
+        <purpose><para>The compilation of this data is part of the effort of CoEB to create a repository of Rwanda's biodiversity to fulfill its mandate to guide policy making and planning in environment and natural resources management.</para></purpose>
+        <maintenance>
+            <description>
+                <para>This dataset will continually be updated as the staff from CoEB get access to new reports of additional biodiversity studies in Rwanda&apos;s wetlands.</para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Yvette</givenName>
+                <surName>Umurungi</surName>
+            </individualName>
+            <organizationName>Centre of Excellence in Biodiversity and Natural Resources Management (CoEB)</organizationName>
+            <positionName>Research Associate</positionName>
+            <address>
+                <deliveryPoint>Butare</deliveryPoint>
+                <city>Huye</city>
+                <country>RWANDA</country>
+            </address>
+            <electronicMailAddress>umurungiyvette@gmail.com</electronicMailAddress>
+        </contact>
+
+            <project >
+                <title>Africa Biodiversity Challenge</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Yvette</givenName>
+                    <surName>Umurungi</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para>The Africa Biodiversity Challenge (ABC) is a project funded by the JRS Biodiversity Foundation and coordinated by the South African Institute of Biodiversity (SANBI). The project has the object to enhance the capacity of African countries to develop and sustain national biodiversity informatics networks by building data management skills and communities of practice and to facilitate south-south cooperation to ensure data mobilization efforts address regional sustainable development agendas.
+Rwanda is one of the 3 run-ups in the competition that was initiated as part of this project and as such, the country participant organization (ARCOS and CoEB) and their partners have been mobilizing biodiversity data to facilitate informed decision making around issues related to environment management and development.</para>
+                </abstract>
+                <funding>
+                    <para>The data mobilization component of this project has  been funded by the participant organizations (ARCOS and CoEB in the case of Rwanda). At the closing date of the competition, the winners will be awarded prizes ranging from $30,000 to $10,000 depending on performance.</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Rwanda&apos;s Wetlands ecosystems.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>The data in this dataset has been collected using methods described in the reports of the inventories. To access these reports, please get in touch with the point of contact.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:22:00Z</dateStamp>
+                <citation>Umurungi Y, Gashakamba F (2020). Rwanda&apos;s wetlands biodiversity data from different inventories that were conducted between year 2008 and 2017. Version 1.5. Centre of Excellence in Biodiversity and Natural Resources Management. Occurrence dataset https://doi.org/10.15468/cfmjjf accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>http://arbmis.arcosnetwork.org/ipt/logo.do?r=rwanda-wetlands-biodiversity</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

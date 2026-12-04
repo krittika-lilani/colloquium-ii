@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="99944819-a402-4862-a07b-bcb3dd63b59b"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/m9yjdc</alternateIdentifier>
+        <alternateIdentifier>https://ipt.jbrj.gov.br/reflora/resource?r=unip</alternateIdentifier>
+        <alternateIdentifier>99944819-a402-4862-a07b-bcb3dd63b59b</alternateIdentifier>
+        <alternateIdentifier>http://ipt.jbrj.gov.br/reflora/resource?r=unip</alternateIdentifier>
+        <title>UNIP herbarium - Universidade Paulista - Herbário Virtual REFLORA</title>
+        <creator>
+            <individualName>
+                <givenName>Mateus</givenName>
+                <surName>Paciencia</surName>
+            </individualName>
+            <organizationName>Universidade Paulista</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>Av. Paulista 900, 1o.andar. Bela Vista 01310-100</deliveryPoint>
+                <city>São Paulo</city>
+                <administrativeArea>São Paulo</administrativeArea>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>matinas@unip.br</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Mateus</givenName>
+                <surName>Paciencia</surName>
+            </individualName>
+            <organizationName>Universidade Paulista</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>Av. Paulista 900, 1o.andar. Bela Vista 01310-100</deliveryPoint>
+                <city>São Paulo</city>
+                <administrativeArea>São Paulo</administrativeArea>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>matinas@unip.br</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>João</givenName>
+                <surName>Lanna</surName>
+            </individualName>
+            <electronicMailAddress>joaomlanna@gmail.com</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-01
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            <para>The UNIP Herbarium belongs to the Paulista University of Education and was officially founded in 2003, although it has existed as a reference collection for projects conducted at the institution since 1996. It holds approximately 12,000 records in its collection, comprising angiosperms, gymnosperms, pteridophytes, and bryophytes, including two holotypes and several paratypes (isoparatypes). Most of the herbarium’s specimens come from the Amazon flora, primarily collected through the Rio Negro Project, a long-term study aimed at producing plant extracts and subsequently testing their chemical activity in laboratory settings. This research focuses on the inhibition of human tumor cell growth and the effectiveness of these extracts against antibiotic-resistant bacteria commonly found in hospital environments. Officially, the project is titled &amp;#34;Selection, Extraction, and Identification of New Antitumor and Antibacterial Drugs from Brazilian Plants.&amp;#34; The UNIP Herbarium also houses samples from various Brazilian biomes, including the Atlantic Forest, Cerrado, and Caatinga, as well as duplicate specimens from other botanical collections.
+</para><para>
+#--------------------
+</para><para>
+O Herbário UNIP pertence à Universidade Paulista de Ensino e foi oficialmente fundado em 2003, embora já exista como uma &amp;#39;coleção de referência&amp;#39; de projetos realizados na Instituição desde 1996. Possui aproximadamente 12.000 registros em sua coleção, composta por angiospermas, gimnospermas, pteridófitas e briófitas, contando com dois holótipos e alguns parátipos (isoparátipos). As amostras do acervo são, em sua maioria, provenientes da flora da Amazônia, oriundas do Projeto Rio Negro, um estudo de longa duração que visa à produção de extratos vegetais e posterior teste laboratorial da ação química desses extratos sobre a inibição de crescimento de células tumorais humanas e de bactérias resistentes a antibióticos convencionais de uso hospitalar [oficialmente, o projeto é denominado de &amp;#34;Seleção, extração e identificação de novas drogas antitumorais e antibacterianas de plantas brasileiras&amp;#34;]. O Herbário UNIP possui, ainda, amostras de vários biomas brasileiros, como a Mata Atlântica, o Cerrado e a Caatinga, além de duplicatas de outros acervos botânicos.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.jbrj.gov.br/reflora/archive.do?r=unip</url>
+            </online>
+        </distribution>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>monthly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Mateus</givenName>
+                <surName>Paciencia</surName>
+            </individualName>
+            <organizationName>Universidade Paulista</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>Av. Paulista 900, 1o.andar. Bela Vista 01310-100</deliveryPoint>
+                <city>São Paulo</city>
+                <administrativeArea>São Paulo</administrativeArea>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>matinas@unip.br</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Rafaela</givenName>
+                <surName>Forzza</surName>
+            </individualName>
+            <organizationName>Jardim Botânico do Rio de Janeiro</organizationName>
+            <positionName>Reflora coordinator</positionName>
+            <address>
+                <deliveryPoint>Rua Pacheco Leão 915</deliveryPoint>
+                <city>Rio de Janeiro</city>
+                <administrativeArea>RJ</administrativeArea>
+                <postalCode>22460-030</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>+552132042082</phone>
+            <electronicMailAddress>rafaela@jbrj.gov.br</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:31Z</dateStamp>
+                <citation>Paciencia M (2026). UNIP herbarium - Universidade Paulista - Herbário Virtual REFLORA. Version 1.192. Instituto de Pesquisas Jardim Botanico do Rio de Janeiro. Occurrence dataset https://doi.org/10.15468/m9yjdc accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>http://ipt.jbrj.gov.br/reflora/logo.do?r=unip</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="0924a3b1-a459-401d-898d-e0c5b8584715"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/o1ffno</alternateIdentifier>
+        <alternateIdentifier>0924a3b1-a459-401d-898d-e0c5b8584715</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=geopark_llanos-87_hidrobiologicos</alternateIdentifier>
+        <title>Caracterización de grupos hidrobiológicos en Área de perforación exploratoria LLANOS 87, departamento de Casanare, Colombia</title>
+        <creator>
+            <individualName>
+                <givenName>Esmaragdo</givenName>
+                <surName>Herrera</surName>
+            </individualName>
+            <organizationName>Tellus Ingeniería S.A.S.</organizationName>
+            <positionName>Biólogo - Ecosistemas Acuáticos e Hidrobiológicos</positionName>
+            <address>
+                <deliveryPoint>Calle 84 No. 24 - 77 Barrio El Polo</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6017002808</phone>
+            <electronicMailAddress>admin@tellusingenieria.com</electronicMailAddress>
+            <onlineUrl>https://tellusingenieria.com/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Esmaragdo</givenName>
+                <surName>Herrera</surName>
+            </individualName>
+            <organizationName>Tellus Ingeniería S.A.S.</organizationName>
+            <positionName>Biólogo - Ecosistemas Acuáticos e Hidrobiológicos</positionName>
+            <address>
+                <deliveryPoint>Calle 84 No. 24 - 77 Barrio El Polo</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6017002808</phone>
+            <electronicMailAddress>admin@tellusingenieria.com</electronicMailAddress>
+            <onlineUrl>https://tellusingenieria.com/</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>Geopark Colombia S.A.S.</surName>
+            </individualName>
+            <organizationName>Geopark Colombia S.A.S.</organizationName>
+            <positionName>Organización</positionName>
+            <address>
+                <deliveryPoint>Calle 94 N° 11 - 30. Pisos 8, 9 y 10</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6017432337</phone>
+            <electronicMailAddress>co.info@geo-park.com</electronicMailAddress>
+            <onlineUrl>https://www.geo-park.com/</onlineUrl>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <surName>Tellus Ingeniería S.A.S.</surName>
+            </individualName>
+            <organizationName>Tellus Ingeniería S.A.S.</organizationName>
+            <positionName>Consultora ambiental</positionName>
+            <address>
+                <deliveryPoint>Calle 84 No. 24 - 77 Barrio El Polo</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6017002808</phone>
+            <electronicMailAddress>admin@tellusingenieria.com</electronicMailAddress>
+            <onlineUrl>https://tellusingenieria.com/</onlineUrl>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <pubDate>
+                2024-04-16
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>El presente Estudio de Impacto Ambiental se formula como una herramienta para el licenciamiento ambiental del APE Llanos 87, por medio del cual es posible obtener la caracterización de las condiciones físicas, bióticas, socioeconómicas y culturales actuales del APE y su área de influencia e identificar los impactos potenciales que se pueden presentar sobre los medios abióticos, bióticos y socioeconómicos de esta, como consecuencia del desarrollo de las actividades asociadas a la exploración de hidrocarburos. Adicionalmente, en el Estudio de Impacto Ambiental, se formulan las medidas y estrategias de manejo ambiental que permitan prevenir, corregir, mitigar y/o compensar los posibles impactos ocasionados por la ejecución del proyecto.</para>
+<para>Este recurso representa la caracterización de grupos hidrobiológicos y consta de 1876 registros biológicos observados en Casanare, municipios de Tauramena, Villanueva y Monterrey, Colombia entre octubre del 2020 y febrero del 2021.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>densidad</keyword>
+            <keyword>agua superficial</keyword>
+            <keyword>muestreo</keyword>
+            <keyword>abundancia</keyword>
+            <keyword>muestra</keyword>
+            <keyword>colecta</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Samplingevent</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=geopark_llanos-87_hidrobiologicos</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El Área de Perforación Exploratoria Llanos 87, departamento de Casanare, municipios de Tauramena, Villanueva y Monterrey, Colombia.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-72.86</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-72.578</eastBoundingCoordinate>
+                    <northBoundingCoordinate>4.746</northBoundingCoordinate>
+                    <southBoundingCoordinate>4.476</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2020-10-07
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2021-02-22
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>1876 registros de grupos hidrobiológicos pertenecientes a los reinos: Chromista, Plantae, Protozoa, Animalia y Bacteria. Corresponden a 16 filo, 25 clases, 58 órdenes, 129 familias y de los cuales 181 registros fueron identificados hasta especie (62 especies) y 1280 hasta género.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bacillariophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chlorophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Lobosa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Zygnematophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Actinopterygii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Trebouxiophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Eurotatoria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Euglenoidea</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Clitellata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cyanobacteriia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Filosia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bivalvia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Collembola</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ostracoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Arachnida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Polypodiopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Branchiopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Malacostraca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Hexanauplia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Maxillopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ulvophyceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>Caracterizar grupos hidrobiológicos en el Área de Perforación Exploratoria LLANOS 87.</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>notPlanned</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <surName>Geopark Colombia S.A.S.</surName>
+            </individualName>
+            <organizationName>Geopark Colombia S.A.S.</organizationName>
+            <positionName>Organización</positionName>
+            <address>
+                <deliveryPoint>Calle 94 N° 11 - 30. Pisos 8, 9 y 10</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6017432337</phone>
+            <electronicMailAddress>co.info@geo-park.com</electronicMailAddress>
+            <onlineUrl>https://www.geo-park.com/</onlineUrl>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Cabe resaltar, que los puntos establecidos fueron monitoreados en los dos (2) períodos más representativos de la región de acuerdo con los análisis de precipitación dados por el componente de hidrología del estudio, donde se determina que el Área de influencia se encuentra entre los 2000 y los 3000 mm de lluvia, lo que la categoriza como una zona húmeda, dada la distribución de la lluvia durante el año de tipo monomodal, registrándose los más altos niveles desde abril, especialmente en el trimestre mayo-junio-julio hasta el mes de noviembre y el período de aguas bajas o seca durante los meses de diciembre a marzo, siendo febrero el más representativo de la época.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>De igual forma se hizo una revisión preliminar del estado del arte tanto de las comunidades hidrobiológicas como de calidad del agua (determinante para el establecimiento de éstas), en diversas instituciones de alta injerencia en la región como: Universidad de los Llanos, Fundación Universitaria Internacional del Trópico Americano- UNITRÓPICO, fundación Yoluka, fundación Horizonte Verde, entre otras, en aras de tener la mayor cantidad de información sobre la región y su diversidad, dinámica hidrológica, zonas de interés ecológico (distritos de manejo especial), uso y aprovechamiento de los recursos, servicios ecosistémicos e inventario de especies amenazadas con especial énfasis en la ictiofauna, enmarcados en los criterios de la Unión Internacional para la Conservación de la Naturaleza- UICN.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Una vez validada la información cartográfica  se procedió a iniciar el muestreo de la primera campaña del 02 al 16 de noviembre de 2020 correspondiente al período de aguas altas y la segunda campaña comprendió desde el 15 febrero al 10 de marzo de 2021, correspondiente al período de aguas bajas.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Vale la pena resaltar que durante la primera campaña de muestreo el país estuvo bajo la influencia del fenómeno de la NIÑA con una intensidad moderada alcanzada durante los meses de octubre a diciembre, razón por la cual esta campaña fue considerada bajo este período pluviométrico.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Los procedimientos de muestreo en campo se realizaron teniendo en cuenta el Permiso de Estudio para la Recolección de Especímenes de Especies Silvestres de la Diversidad Biológica con fines de elaboración de Estudios Ambientales otorgado para la empresa Tellus Ingeniería S.A.S., bajo la Resolución 0588 de 2019, tanto para sistemas lóticos (Aguas corrientes) como leníticos o lénticos (Aguas remansadas), fluvio palustres para dos períodos pluviométricos significativos (Aguas altas noviembre 2020 y Aguas bajas febrero – marzo 2021).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>De acuerdo con lo anterior, se debe tener claro algunos conceptos y consideraciones como por ejemplo estación y/o punto de muestreo, y transecto:</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Estación y/o punto de muestreo: este corresponde a un tramo o transecto fluvial representativo de la masa de agua el cual por lo general deberá comprender una longitud aproximada entre 50 y 200 m (Ajustado para la condición física de ríos tropicales). Teniendo en cuenta en la medida de lo posible que todos los posibles hábitats acuáticos queden representados dentro la estación y/o punto de muestreo:</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Tramo o Transecto: Longitud susceptible a caracterizar de un hábitat acuático, el cual abarque la mayor cantidad de macro, meso y microformas fluviales de potencial colonización por diferentes comunidades hidrobiológicas.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Se procedió a tomar las muestras de cada uno de los ensambles hidrobiológicos, teniendo en cuenta obtener una muestra integrada por cada componente, para lo cual se procedió a tomar éstas en diferentes puntos dentro de cada uno de los cuerpos de agua seleccionados procurando abarcar la mayor cantidad de coriotopos o microhábitats acuáticos e integrándola en una sola.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Con base en lo anterior, el muestreo en cada uno de los puntos fue multihábitat, es decir, tomando muestras en la mayor cantidad de coriotopos (zona de acumulación de hojarasca, rivera derecha, centro, rivera derecha, bajo cobertura vegetal, rápidos, remansos, zonas de sedimentos fino y/o gruesos) que representaran la heterogeneidad de los sistemas y con ello obtener la mayor diversidad y riqueza de especies que colonizan dichos ambientes.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Componente planctónico (Fitoplancton – Zooplancton):
+Para los sistemas monitoreados se empleó el método de filtración a través de redes cónicas de 23 µm para el caso del fitoplancton y de 63 µm para el zooplancton. Dicha filtración se hizo tomando la muestra directamente del cuerpo de agua con la ayuda de un recipiente aforado de 10 L.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Las muestras fueron preservadas con solución de acetato de lugol (1 - 2,5 mL) o solución de Transeau (agua, alcohol y formol relación 6:3:1), el primero de ellos para el fitoplancton y el segundo para el zooplancton. Cada muestra fue depositada en frascos de 125 mL., etiquetada con información correspondiente a estación de muestreo, fecha, colector y método de colecta y transportadas en neveras de icopor hacia el laboratorio.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Componente Perifiton:
+Las muestras fueron colectadas de manera integral, identificándose diferentes coriotopos o microhábitats para tomar submuestras que posteriormente fueron integraron en una sola. Los raspados se llevaron a cabo sobre sustratos duros que se hallaron en las orillas, centro, zona de remansos y/o corrientes sobre troncos sumergidos de fácil extracción, piedras o material vegetal (ramas flotantes, raíces expuestas a la interfase tierra agua).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>El esfuerzo de muestreo correspondió a 5 raspados, uno por cada cuadrante establecido sobre los sustratos encontrados, empleando un área determinada por un marco de diapositiva o slide, con dimensiones de 3,0 cm de lado, lo cual delimita un área de 9.0 cm2 para un área total de 45 cm2.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>El raspado se hizo por remoción mecánica de la biopelícula adherida al sustrato con la ayuda de un cepillo de cerdas gruesas (un cepillo por estación de muestreo), en tramos que oscilaron entre 50 y 100 m, distancias en las cuales se lograba hallar el mayor número de coriotopos y/o microhábitats.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>El material obtenido se homogenizó y se depositó en un frasco de volumen (entre 100 y 125 mL.) preservado con solución de Lugol (1 – 2,5 mL) y transportado en neveras de icopor para su traslado al laboratorio para su posterior análisis.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Componente Macroinvertebrados acuáticos:
+
+Para la colecta de macroinvertebrados se deben contemplar distintos dispositivos, dada la heterogeneidad de hábitats fluviales, sus características y tipos de sustratos, razón por la cual, dentro de la elaboración de estudios ambientales se consideran diversas técnicas de colecta para macroinvertebrados acuáticos. Es así que a la hora de presentar el permiso de colecta ante la Autoridad Nacional de Licencias Ambientales – ANLA, se plantean las técnicas de muestreo apropiadas para este componente, teniendo la posibilidad de utilizar el o los dispositivos que mejor se ajusten a las condiciones físicas de los puntos a caracterizar en un estudio ambiental.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>En desarrollo del presente estudio se emplearon las siguientes técnicas:</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Red Surber de 30*30 cm (sistemas someros &lt;50cm); con este dispositivo empleado sobre corrientes menores se colocó contracorriente en diversos puntos representativos del sistema (rivera derecha, centro, rivera izquierda, remansos, rápidos, zonas de acumulación de hojarasca).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Corazonador (capacidad 1.216cm3): Este dispositivo se empleó sobre sustratos relacionados con fondos blandos y en sistemas con profundidades mayores a 1,0 m.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Esfuerzo de muestreo correspondiente a 6 lances o sacabocados en diversos puntos del cuerpo de agua por punto de muestreo, en transectos que oscilaron entre 50 y 200 m., para sistemas lóticos y entre 15 y 50 m. Para sistemas lénticos, se extrajeron submuestras en 6 puntos diferentes dentro del diámetro formado por el sistema (ajustado del permiso dada las características físicas imperantes). La muestra fue filtrada a través de tamices de 250 y 500 µm donde se logran la colecta de invertebrados representantes de la epifauna y meiofauna</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Draga (capacidad 2 litros): Este dispositivo se empleó en sistemas lóticos de profundidades mayores a 1,0 m con corriente moderada y/o de difícil acceso.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Esfuerzo de muestreo correspondiente a 6 lances o sacabocados en diversos puntos del cuerpo de agua por punto de muestreo, en transectos que oscilaron entre 50 y 200 m., para sistemas lóticos y entre 15 y 50 m., para sistemas lénticos, donde se extrajeron submuestras en 6 puntos diferentes dentro del diámetro formado por el sistema (ajustado del permiso dada las características físicas imperantes). La muestra fue filtrada a través de tamices de 250 y 500 µm donde se logran la colecta de invertebrados representantes de la epifauna y meiofauna.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>En todos los casos las muestras fueron integradas y depositadas en tarros de boca ancha de capacidad de 500mL debidamente rotulados y preservados con solución de Rosa de Bengala (preparada con alcohol al 70%) empleado mayormente en sustratos correspondientes a sedimentos y/o alcohol al 70% para el caso de sustratos distintos al anterior y transportadas en neveras de icopor para su posterior análisis en laboratorio.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Componente Macrófitas acuáticas:
+En cada punto de muestreo se llevó a cabo la inspección tanto aguas arriba como aguas abajo del cuerpo de agua para establecer su presencia y/o ausencia. 
+
+Una vez identificado el parche de macrófitas se establecieron dos transectos de 10 metros de longitud perpendicular a la línea de costa u orilla (abarcando la zona acuático-terrestre), sobre dichos transectos se ubicaron 5 cuadrantes (10 cuadrantes en total- transecto 1 y transecto 2) de 1,0 m2 (Subdivididos en cuadrantes de 10*10 cm) de manera alternada (uno sobre el costado derecho y uno sobre el costado izquierdo hasta abarcar la longitud del transecto) cubriendo la longitud del transecto; esto con el fin de establecer cobertura, frecuencia y densidad de cada taxón que aparece en el interior de los subcuadrantes. Los organismos que no pudieron ser determinados In situ fueron enviados al laboratorio, procurando tomar ejemplares con floración y/o fruto para facilitar su determinación.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Cada ejemplar colectado fue debidamente prensado, debidamente rotulado y preservado con alcohol al 70%, aplicado por aspersión y transportado en neveras de icopor para su posterior análisis.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Componente Ictiofauna:
+Para la caracterización de la fauna íctica se hace necesario el empleo de diferentes artes de pesca, tanto por el comportamiento de ésta como lo relacionado con las particularidades del cuerpo de agua, por tal razón se hace necesario el uso de técnicas combinadas con el objeto de obtener la mayor representatividad y riqueza máxima posible, obteniéndose como resultado un listado representativo de especies y sus abundancias relativas. Cabe resaltar, que durante los muestreos efectuados en el período de aguas altas, se registraron tormentas eléctricas y crecientes de los sistemas hídricos principales como lo son los ríos Tua y Upia, condiciones que no son óptimas para la ictiofauna y para llevar a cabo pescas efectivas, aunado a que las crecientes dificultaron la aplicación óptima de los artes (presencia de empalizadas, arrastres de troncos); asimismo, en la zona no se estaba permitiendo ni la caza ni la pesca, y menos con métodos no selectivos y de alto impacto como el trasmallo, por ende se optó por técnicas menos impactantes y que se ajustaran a las condiciones imperantes. Para el período de aguas, se emplearon las mismas técnicas (se describen a continuación) desarrolladas en la época climática de lluvias.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>El dispositivo empleado correspondió a una red de nylon de ojo de malla de 2,5 cm (1 pulgada), de 6 metros de diámetro y la cual posee plomadas a lo largo de su diámetro para facilitar su rápida inmersión y captura de organismos.
+
+El esfuerzo de muestreo 5 lances por punto de muestreos distribuidos a lo largo de un transecto de 100 m y/o acorde con la extensión que permita el cuerpo de agua.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>El dispositivo empleado consistió en una red de ocho (8) metros de largo por dos (2) metros de alto con un ojo de malla de 0,5 cm con plomada en su parte inferior que entra en contacto con el lecho del sistema evitando la fuga de especies ícticas; Esta red fue manipulada en cuerpos de agua someros tomándose la red por los extremos de sus listones, haciendo con ella un barrido que va desde el centro del sistema a contra corriente a lo largo de un transecto que comprendió entre los 50 y 100 metros (acorde con la extensión que permitía el sistema, en algunos casos teniéndose que fraccionar las longitudes en 4 partes de 25 metros)  y cerrándose hacia la orilla a manera de cerco, haciéndose la extracción sobre una de éstas (rivera izquierda o derecha). La acción se repite a lo largo del tramo señalado. El número de arrastres fueron 8 por punto de muestreo (tratando de homologarlo con los dos arrastres por cada 100 metros, acorde con el permiso de colecta). Vale la pena resaltar, que en el permiso se establece el máximo de colecta, es decir, el esfuerzo máximo permitido, por debajo de este, es válido.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>El esfuerzo de muestreo correspondió a dos arrastres que oscilaron entre 50 y 100 metros con una duración aproximada de 60 a 90 minutos.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Los organismos colectados eran depositados en baldes con agua del sistema hasta la culminación de las faenas para su posterior medición y registro fotográfico, las especies que no fueron determinadas en campo se narcotizaron con sal de Epson.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Las especies que no pudieron ser determinadas por encontrarse en estadios de desarrollo temprano se narcotizaron con sal de Epson y posteriormente preservados con formaldehído al 10% e inyectados al nivel de vientre con la misma solución y depositados en frascos de vidrio de boca ancha de 500 y 1000 mL y/o bolsas plásticas dependiendo del tamaño para ser transportados en neveras de icopor.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Vale la pena destacar que antes de iniciar la colecta de organismos en cada uno de los puntos de monitoreo para el componente hidrobiológico, se revisaron los equipos multiparámetros para la medición de las variables In situ (oxígeno disuelto, conductividad eléctrica, pH, temperatura y sólidos disueltos) que sirven de referencia para establecer la condición del cuerpo de agua donde se establece la hidrobiota; posteriormente, se tomaron las demás muestras de agua que se analizan en el laboratorio.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Para complementar la información fisicoquímica, se hace necesario acompañarla de una descripción del ambiente físico como, por ejemplo: Cobertura vegetal, datos morfométricos de los sistemas acuáticos (Ancho del canal y/o espejo de agua, profundidad promedio, tipo de sustrato, color, olor, turbidez), identificación de viviendas cercanas, presencia o ausencia de semovientes o animales silvestres, vertimientos de aguas residuales domésticas y/o industriales, actividades predominantes cerca de los puntos de caracterización que permitan explicar las condiciones imperantes durante el levantamiento de la información dada la puntualidad del muestreo. Cabe recordar que se establecieron diecinueve (19) puntos en sistemas lénticos y treinta y cuatro (34) puntos sobre sistemas lóticos monitoreados para caracterización.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El Área de Perforación Exploratoria Llanos 87, departamento de Casanare, municipios de Tauramena, Villanueva y Monterrey, Colombia. El Área de influencia del APE Llanos 87, se ubica en el área hidrográfica de Orinoco, la zona hidrográfica del río Meta y las subzonas hidrográficas de los ríos Upía y río Túa, dentro de las cuales se destacan ecosistemas acuáticos característicos de la región como: ríos, madres viejas (paleocauces), esteros, lagunas de rebalse, sabanas inundables, estanques artificiales (piscícolas y jagüeyes) los cuales tienen un comportamiento limnológico particular acorde con los períodos pluviométricos registrados en la región (períodos de aguas altas, aguas en transición y aguas bajas).</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>La toma de muestras para el análisis de los parámetros microbiológicos, se realizaron llenando los recipientes directamente en el punto de muestreo evitando el ingreso de sólidos o agentes ajenos a los sistemas. Se establecieron cincuenta y dos (52) puntos de monitoreo para caracterización fisicoquímica e hidrobiológica, de acuerdo con los parámetros solicitados en los términos de referencia, que comprenden tanto sistemas lóticos (34) y lénticos (19) dada la pertinencia establecida por las características observadas tanto en la cartografía base como en campo, y teniendo en cuenta criterios como: Accesibilidad, espacialidad, ocupación potencial del cauce, captación de agua, caracterización físico – biótica y permisos de ingreso por parte de los dueños y/o propietarios de los predios.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project id="CESP2022-010">
+                <title>Estudio de Impacto Ambiental, Área de perforación exploratoria LLANOS 87</title>
+                <personnel>
+                    <individualName>
+                    <surName>Geopark Colombia S.A.S.</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para>El presente proyecto corresponde al Estudio de Impacto Ambiental (EIA) que tiene por objeto solicitar ante la Autoridad Nacional de Licencias Ambientales (ANLA) la Licencia Ambiental para el Área de Perforación Exploratoria Llanos 87 (en adelante APE Llanos 87).
+
+Con la autorización de las actividades solicitadas en el presente EIA se dará cumplimiento a los compromisos del Contrato suscrito con la Agencia Nacional de Hidrocarburos (ANH) y cuya Licencia Ambiental sería de carácter exploratorio, incluyendo todos los permisos o autorizaciones necesarios para la ejecución del proyecto. La licencia ambiental está orientada a la descripción de actividades, caracterización ambiental del área, evaluación de actividades, impactos y medidas de manejo.</para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>El Área de Perforación Exploratoria Llanos 87, se localiza en el departamento de Casanare, en jurisdicción del municipio de Villanueva, veredas Las Mercedes, La Comarca, Puerto Rosales, La Camarga – Leche Miel, Flor Amarillo, LA Libertad, Buenos Aires Alto y La Comarca, municipio de Tauramena, en las veredas Corocito, La Esmeralda, La Urama, Vigía Trompillos, El Güira y el municipio de Monterrey en las veredas Palonegro y Palmira, dentro de la cuenca del río Túa, cauce que cruza el APE de norte a sur.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>Se realizó una revisión de fuentes secundarias de información, así como una planificación de actividades para su posterior ejecución en fase de campo y la elaboración del estudio. Sumado a esto, se generó un plano de coberturas previo el cual se basó en la clasificación de la metodología CORINE Land Cover adaptada para Colombia.
+
+Se consultó bases de datos y shapes (capas) de información en las cuales se reporta lo relacionado a biomas, ecosistemas, zonas de vida, alertas tempranas de biodiversidad Tremarctos 3.0, Sistema de Información Ambiental para Colombia (SIAC), estas bases de datos fueron contrastadas respecto al área de influencia del Área de Perforación Exploratoria Llanos 87, con lo cual se evidencian situaciones claves, alertas tempranas, determinantes a la hora de realizar el estudio en su fase de campo.
+
+Estas acciones se realizaron con la finalidad de poseer un acercamiento a la situación actual del área de influencia en lo que respecta a coberturas vegetales, zonas de conservación, áreas de protección, actividades que puedan estar afectando el medio biótico, accesos y poblaciones.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:13Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/o1ffno">Herrera E (2024). Caracterización de grupos hidrobiológicos en Área de perforación exploratoria LLANOS 87, departamento de Casanare, Colombia. Version 1.4. GeoPark Colombia S.A.S. Sampling event dataset https://doi.org/10.15472/o1ffno accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>https://raw.githubusercontent.com/SIB-Colombia/logos/main/socio-SiB-geopark.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

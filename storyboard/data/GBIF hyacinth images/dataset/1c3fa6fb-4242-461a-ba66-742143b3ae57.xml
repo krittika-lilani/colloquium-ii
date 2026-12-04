@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="1c3fa6fb-4242-461a-ba66-742143b3ae57"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/eqc6n5</alternateIdentifier>
+        <alternateIdentifier>http://ipt.gbif.pt/ipt/resource?r=bioblitz_terceira</alternateIdentifier>
+        <alternateIdentifier>1c3fa6fb-4242-461a-ba66-742143b3ae57</alternateIdentifier>
+        <shortName>BioBlitz Azores</shortName>
+        <title>BioBlitz Azores: Multitaxa inventories of the biodiversity of “Jardim Duque da Terceira” (Angra do Heroísmo,Terceira Island, Azores, Portugal).</title>
+        <creator>
+            <individualName>
+                <givenName>Paulo A. V.</givenName>
+                <surName>Borges</surName>
+            </individualName>
+            <organizationName>Centre for Ecology, Evolution and Environmental Changes (cE3c)/Azorean Biodiversity Group, CHANGE – Global Change and Sustainability Institute</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>School of Agricultural and Environmental Sciences, University of the Azores, Rua Capitão João d´Ávila, Pico da Urze</deliveryPoint>
+                <city>Angra do Heroísmo</city>
+                <administrativeArea>Azores</administrativeArea>
+                <postalCode>9700-042</postalCode>
+                <country>PORTUGAL</country>
+            </address>
+            <phone>+351968933212</phone>
+            <electronicMailAddress>paulo.av.borges@uac.pt</electronicMailAddress>
+            <onlineUrl>https://www.cienciavitae.pt/en/FA1A-C9CB-9C29</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-8448-7623</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Rosalina</givenName>
+                <surName>Gabriel</surName>
+            </individualName>
+            <organizationName>Centre for Ecology, Evolution and Environmental Changes (cE3c)/Azorean Biodiversity Group, CHANGE – Global Change and Sustainability Institute</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>School of Agricultural and Environmental Sciences, University of the Azores, Rua Capitão João d´Ávila, Pico da Urze</deliveryPoint>
+                <city>Angra do Heroísmo</city>
+                <administrativeArea>Azores</administrativeArea>
+                <postalCode>9700-042</postalCode>
+                <country>PORTUGAL</country>
+            </address>
+            <electronicMailAddress>rosalina.ma.gabriel@uac.pt</electronicMailAddress>
+            <onlineUrl>https://www.cienciavitae.pt/pt/F212-6D82-7BA9</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-3550-8010</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sébastien</givenName>
+                <surName>Lhoumeau</surName>
+            </individualName>
+            <organizationName>Centre for Ecology, Evolution and Environmental Changes (cE3c)/Azorean Biodiversity Group, CHANGE – Global Change and Sustainability Institute</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>School of Agricultural and Environmental Sciences, University of the Azores, Rua Capitão João d´Ávila, Pico da Urze</deliveryPoint>
+                <city>Angra do Heroismo</city>
+                <administrativeArea>Azores</administrativeArea>
+                <postalCode>9700-042</postalCode>
+                <country>PORTUGAL</country>
+            </address>
+            <electronicMailAddress>seb.lhoumeau@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sandra</givenName>
+                <surName>Videira</surName>
+            </individualName>
+            <organizationName>Fundação Gaspar Fructuoso</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>School of Agricultural and Environmental Sciences, University of the Azores, Rua Capitão João d´Ávila, Pico da Urze</deliveryPoint>
+                <city>Angra do Heroísmo</city>
+                <administrativeArea>Azores</administrativeArea>
+                <postalCode>9700-042</postalCode>
+                <country>PORTUGAL</country>
+            </address>
+            <electronicMailAddress>sir.videira@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Isabel R.</givenName>
+                <surName>Amorim</surName>
+            </individualName>
+            <organizationName>Centre for Ecology, Evolution and Environmental Changes (cE3c)/Azorean Biodiversity Group, CHANGE – Global Change and Sustainability Institute</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>School of Agricultural and Environmental Sciences, University of the Azores, Rua Capitão João d´Ávila, Pico da Urze</deliveryPoint>
+                <city>Angra do Heroísmo</city>
+                <administrativeArea>Azores</administrativeArea>
+                <postalCode>9700-042</postalCode>
+                <country>PORTUGAL</country>
+            </address>
+            <phone>+351968933212</phone>
+            <electronicMailAddress>isabel.ma.rosario@uac.pt</electronicMailAddress>
+            <onlineUrl>https://www.scopus.com/authid/detail.uri?authorId=36092499800</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-6847-3320</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Paulo A. V.</givenName>
+                <surName>Borges</surName>
+            </individualName>
+            <organizationName>Centre for Ecology, Evolution and Environmental Changes (cE3c)/Azorean Biodiversity Group, CHANGE – Global Change and Sustainability Institute</organizationName>
+            <address>
+                <city>Angra do Heroísmo</city>
+                <administrativeArea>Azores</administrativeArea>
+                <postalCode>9700-042</postalCode>
+                <country>PORTUGAL</country>
+            </address>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Paulo A. V.</givenName>
+                <surName>Borges</surName>
+            </individualName>
+            <organizationName>Centre for Ecology, Evolution and Environmental Changes (cE3c)/Azorean Biodiversity Group, CHANGE – Global Change and Sustainability Institute</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>School of Agricultural and Environmental Sciences, University of the Azores, Rua Capitão João d´Ávila, Pico da Urze</deliveryPoint>
+                <city>Angra do Heroísmo</city>
+                <administrativeArea>Azores</administrativeArea>
+                <postalCode>9700-042</postalCode>
+                <country>PORTUGAL</country>
+            </address>
+            <phone>+351968933212</phone>
+            <electronicMailAddress>paulo.av.borges@uac.pt</electronicMailAddress>
+            <onlineUrl>https://www.cienciavitae.pt/en/FA1A-C9CB-9C29</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-8448-7623</userId>
+        </metadataProvider>
+        <pubDate>
+                2025-04-14
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset represents the inaugural output from the &amp;#34;BioBlitz Azores&amp;#34; initiative, launched in 2019 with the objective of enhancing understanding of the Azorean biota and fostering community engagement. This initiative draws participation from volunteers, amateur naturalists, students, and families, aiming to cultivate community bonds and heighten awareness of biodiversity and conservation efforts in the Azores. The project commenced with its first session in the Public Garden &amp;#34;Jardim Duque da Terceira&amp;#34; (Angra do Heroísmo, Terceira Island) and held its second session in the same location in 2023.</para><para>In our study of lichens, we identified 72 taxa. For vascular plants, our research identified 54 taxa, which included one endemic, one native, three of indeterminate status, and 49 that were introduced.</para><para>Our arthropod survey produced an inventory of 96 taxa, with 76 classified to the species or subspecies level. This group included three endemic taxa, 32 native taxa, and 42 introduced taxa. A significant finding was the rare endemic spider, Savigniorrhipis acoreensis Wunderlich, 1992, which inhabits the canopies of endemic trees in native forests at mid to high elevations, demonstrating its specific habitat needs and the unique ecology of the region.</para><para>In terms of birds, we recorded 14 taxa, consisting of seven endemic Azorean subspecies, two native species, and four introduced taxa.</para><para>Three freshwater vertebrates were recorded during the survey, all of which are exotic species that have been introduced to the local ecosystem.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Public Garden</keyword>
+            <keyword>Lichens</keyword>
+            <keyword>Arthropods</keyword>
+            <keyword>Birds</keyword>
+            <keyword>Vascular Plants</keyword>
+            <keyword>Biodiversity</keyword>
+            <keyword>Citizen Science</keyword>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">http://ipt.gbif.pt/ipt/archive.do?r=bioblitz_terceira</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>This study was conducted in a city public garden: &quot;Jardim Duque da Terceira&quot; at Angra do Heroísmo on Terceira Island (Azores, Portugal). Terceira Island (total area: 400.2 km²; maximum elevation: 1021 meters above sea level)</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-27.223</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-27.213</eastBoundingCoordinate>
+                    <northBoundingCoordinate>38.661</northBoundingCoordinate>
+                    <southBoundingCoordinate>38.655</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2019-07-27
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2019-07-27
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2023-06-17
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2023-06-17
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>The dataset is a comprehensive multitaxonomic collection that includes a range of taxa from various phyla and classes, such as Ascomycota (lichens), Rhodophyta (red algae), Ginkgophyta (ginkgo), Pteridophyta (ferns), Pinophyta (conifers), Magnoliophyta (flowering plants), and Arthropoda (arthropods). Additionally, it encompasses representatives from the classes Actinopterygii (fish), Amphibia (frogs), and Aves (birds).</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Ascomycota</taxonRankValue>
+                    <commonName>Lichens</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Ginkgophyta</taxonRankValue>
+                    <commonName>Ginkgo</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Pteridophyta</taxonRankValue>
+                    <commonName>Ferns</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Pinophyta</taxonRankValue>
+                    <commonName>Conifers</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Magnoliophyta</taxonRankValue>
+                    <commonName>Flowering plants</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Arthropoda</taxonRankValue>
+                    <commonName>Arthropods</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Actinopterygii</taxonRankValue>
+                    <commonName>Fish</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Amphibia</taxonRankValue>
+                    <commonName>Frogs</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Aves</taxonRankValue>
+                    <commonName>Birds</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose>The primary goal of this dataset is to disseminate the findings from the BioBlitzes multi-taxa inventories conducted in the "Jardim Duque da Terceira" in Angra do Heroísmo, Terceira Island, Azores, Portugal. It not only documents the diverse species found in this distinctive sites but also aims to inspire both local and global communities to participate in citizen science and biodiversity monitoring projects. Additionally, this publication encourages policymakers, researchers, and conservationists to focus on preserving urban and semi-natural habitats, serves as an educational tool demonstrating the benefits of collaborative scientific endeavors, and underscores the cultural and scientific significance of incorporating historical gardens like "Jardim Duque da Terceira" into conservation efforts. Through these efforts, it seeks to advance environmental education, biodiversity research, and the sustainable management of urban green spaces</purpose>
+        <introduction><para>BioBlitz events, first initiated in 1996 by the National Park Service in the United States, are intense 24-hour biodiversity surveys that combine scientific inquiry with public participation, setting a standard for future events. These events are now a global phenomenon, recognized for their significant contributions to biodiversity assessment, public engagement, and conservation action, as noted by Parker et al. (2018). They not only facilitate a deeper public understanding of biodiversity but also serve as vital tools for monitoring ecological changes and shaping conservation strategies, according to Palma et al. (2024).</para><para>In Portugal, since 2013, the Serralves Foundation has organized annual BioBlitz events, collaborating with various educational and environmental organizations to raise awareness of urban and peri-urban biodiversity through activities like species identification workshops and guided tours, as described by de Vasconcelos Monteiro (2015) and Tiago et al. (2024).</para><para>The Azores Archipelago, a biodiversity hotspot noted for its unique geographic isolation, varied habitats, and endemic species, serves as an ideal setting for BioBlitzes. These events can yield important data on both endemic and exotic species, particularly in disturbed habitats at lower elevations where recent introductions are noted by Barreiros et al. (2010) and Borges et al. (2013). Moreover, there's evidence that some endemic arthropods persist in isolated low elevation forest patches, as found by Tsafack et al. (2021), highlighting the potential of BioBlitzes to uncover rare species and contribute to global biodiversity databases like iNaturalist, as discussed by Aristeidou et al. (2021).</para></introduction>
+        <gettingStarted><para>During the BioBlitz Açores events in 2019 and 2023 at Jardim Duque da Terceira, specialized sampling protocols were used to study different taxa, each tailored to the specific needs of the group being studied. For lichens, participants examined tree bark and rocks, occasionally collecting samples for closer analysis under magnification tools. In studying plants, features such as size, leaf details, flowers, and fruits were observed, sometimes utilizing smell for identification. Arthropod sampling involved techniques like sweep netting—sweeping nets through vegetation to capture insects—and beat sampling, where arthropods were dislodged onto a sheet by shaking branches. Birdwatching sessions required quiet observation, using binoculars and listening for calls to identify birds in various habitats. Each session lasted about two hours, starting with a briefing on goals and processes. A mini-laboratory provided further examination opportunities with binocular microscopes and hand lenses, enhancing participant engagement and educational outcomes while fostering a deeper connection with nature.</para></gettingStarted>
+        <acknowledgements><para>We are grateful to the Mayor of Angra do Heroísmo for Field Work authorizaton.</para></acknowledgements>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unknown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Paulo A. V.</givenName>
+                <surName>Borges</surName>
+            </individualName>
+            <organizationName>Centre for Ecology, Evolution and Environmental Changes (cE3c)/Azorean Biodiversity Group, CHANGE – Global Change and Sustainability Institute</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>School of Agricultural and Environmental Sciences, University of the Azores, Rua Capitão João d´Ávila, Pico da Urze</deliveryPoint>
+                <city>Angra do Heroísmo</city>
+                <administrativeArea>Azores</administrativeArea>
+                <postalCode>9700-042</postalCode>
+                <country>PORTUGAL</country>
+            </address>
+            <phone>+351968933212</phone>
+            <electronicMailAddress>paulo.av.borges@uac.pt</electronicMailAddress>
+            <onlineUrl>https://www.cienciavitae.pt/en/FA1A-C9CB-9C29</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-8448-7623</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Arthropod Curation: Voucher specimen management was mainly undertaken by Alejandra Ros-Prieto, Abrão Leite, Ricardo Costa,  Paulo A. V. Borges.
+
+Darwin Core Databases: Paulo A.V. Borges, Sébastien Lhoumeau, Sandra Videira, Rosalina Gabriel.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>This research was conducted in the &quot;Jardim Duque da Terceira,&quot; a city public garden located in Angra do Heroísmo on Terceira Island, within the Azores, Portugal. Terceira Island, with a total area of 400.2 square kilometers and a peak elevation of 1021 meters above sea level, is strategically situated in the central group of the Azores Archipelago in the North Atlantic Ocean, at approximately 38°43′40″N latitude and 27°12′48″W longitude.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Lichens: The search for lichens mainly involved examining tree bark and rocks. Participants occasionally collected samples for closer examination under magnification tools to accurately determine the species.
+Plants: Participants examined various plant features such as size, leaf details, flowers, and fruits, and in some cases utilized smell to aid in species identification.
+Arthropods: Different capture and observation techniques were applied depending on the habitat and the type of arthropods being studied. These techniques were explained in detail to participants before the start of the session. Two main methods were used: a) Sweep Netting - Participants used sweep nets to collect arthropods from vegetation. This involves sweeping a net through the foliage where arthropods might be resting or feeding, which is effective for catching flying or jumping insects; b) Beat Sampling - This technique was used to dislodge arthropods from trees and bushes. Participants held a sheet or tray under a branch and then shook or beat the branch, causing arthropods to fall onto the sheet for collection and identification.
+Birds: Birdwatching required participants to be quiet and observant, using binoculars and listening for bird calls to locate and identify species both in the tree canopy and on the ground.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Taxonomists: António Felix Rodriques and Rosalina Gabriel (lichens); Paulo A. V. Borges (arthropods); Lucas Lamelas-Lopez (freshwater organisms); Susana Gonçalves and Paulo J.M. Barcelos (vascular plants); Cecília Melo and Rúben Coelho (birds).</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project id="BioBlitz Azores">
+                <title>BioBlitz Azores: Multitaxa inventories of the biodiversity of “Jardim Duque da Terceira” (Angra do Heroísmo,Terceira Island, Azores, Portugal).</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Paulo A. V.</givenName>
+                    <surName>Borges</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-8448-7623</userId>
+                    <role>CONTENT_PROVIDER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Isabel R.</givenName>
+                    <surName>Amorim</surName>
+                    </individualName>
+                    <role>AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Jagoba</givenName>
+                    <surName>Malumbres-Olarte</surName>
+                    </individualName>
+                    <role>AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>António Felix</givenName>
+                    <surName>Rodriques</surName>
+                    </individualName>
+                    <role>METADATA_AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Cecília</givenName>
+                    <surName>Melo</surName>
+                    </individualName>
+                    <role>METADATA_AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Susana</givenName>
+                    <surName>Gonçalves</surName>
+                    </individualName>
+                    <role>METADATA_AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Paulo J.M.</givenName>
+                    <surName>Barcelos</surName>
+                    </individualName>
+                    <role>METADATA_AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Rúben</givenName>
+                    <surName>Coelho</surName>
+                    </individualName>
+                    <role>METADATA_AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Lucas</givenName>
+                    <surName>Lamelas-López</surName>
+                    </individualName>
+                    <role>METADATA_AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Sébastien</givenName>
+                    <surName>Lhoumeau</surName>
+                    </individualName>
+                    <role>AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Sandra</givenName>
+                    <surName>Videira</surName>
+                    </individualName>
+                    <role>AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Rosalina</givenName>
+                    <surName>Gabriel</surName>
+                    </individualName>
+                    <role>AUTHOR</role>
+                </personnel>
+                <abstract>
+                    <para>This dataset represents the inaugural output from the &quot;BioBlitz Azores&quot; initiative, launched in 2019 with the objective of enhancing understanding of the Azorean biota and fostering community engagement. This initiative draws participation from volunteers, amateur naturalists, students, and families, aiming to cultivate community bonds and heighten awareness of biodiversity and conservation efforts in the Azores. The project commenced with its first session in the Public Garden &quot;Jardim Duque da Terceira&quot; (Angra do Heroísmo, Terceira Island) and held its second session in the same location in 2023.</para>
+                </abstract>
+                <funding>
+                    <para>-Azorean Regional Secretariat for the Sea, Science and Technology; Azorean Regional Directorate of Science and Technology - BioBLitz Azores (DRCT M3.4.B/CIÊNCIA CIDADÃ/004/2019/RTF/033
+-Science and Technology Foundation (FCT) - MACRISK-Trait-based prediction of extinction risk and invasiveness for Northern Macaronesian arthropods (FCT-PTDC/BIA-CBI/0625/2021).
+-Portal da Biodiversidade dos Açores (2022-2023) - PO Azores Project - M1.1.A/INFRAEST CIENT/001/2022 (2022).
+-FCT-UIDB/00329/2020-2024, DOI 10.54499/UIDB/00329/2020 (Thematic Line 1–integrated ecological assessment of environmental change on biodiversity).
+-FCT-UID/00329/2025 - Centre for Ecology, Evolution and Environmental Changes (CE3C).
+-Azores DRCT Pluriannual Funding (M1.1.A/FUNC.UI&amp;D/010/2021-2024).
+-IRA was funded by Portuguese national funds through FCT – Fundação para a Ciência e a Tecnologia, I.P., under the Norma Transitória https://doi.org/10.54499/DL57/2016/CP1375/CT0003.</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>This research was conducted in the &quot;Jardim Duque da Terceira,&quot; a city public garden located in Angra do Heroísmo on Terceira Island, within the Azores, Portugal. Terceira Island, with a total area of 400.2 square kilometers and a peak elevation of 1021 meters above sea level, is strategically situated in the central group of the Azores Archipelago in the North Atlantic Ocean, at approximately 38°43′40″N latitude and 27°12′48″W longitude. The Azores Archipelago experiences a temperate oceanic climate, marked by consistent and plentiful rainfall, high relative humidity, and frequent winds, which contribute to its lush, verdant landscapes. The island&apos;s terrain is varied, featuring urban and agricultural areas at lower elevations, which transition to pasturelands interspersed with exotic tree plantations towards the inland areas. The higher elevations preserve remnants of native forests, which are critical habitats for local biodiversity and play a vital role in maintaining the ecological balance of the region. This unique setting provides an excellent backdrop for studying urban and semi-natural ecosystems within island environments.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>Each session was about two hours long, and participants could choose their area of interest beforehand. The sessions began with a briefing to explain the process and goals of the BioBlitz, setting expectations for what participants would learn and accomplish. In addition to field observations, a mini-laboratory was set up in the garden where participants could use binocular microscopes and hand lenses to examine finer details of specimens, which are crucial for the identification of smaller species like insects and lichens</para>
+                    </description>
+                </designDescription>
+                <relatedProject id="FCT - PTDC/BIA-CBI/0625/2021">
+                    <title>MACRISK - Functional attributes predicting the risk of extinction and invasion for the arthropods of Northern Macaronesia</title>
+                    <personnel>
+                        <individualName>
+                            <givenName>Paulo A. V.</givenName>
+                            <surName>Borges</surName>
+                        </individualName>
+            <userId directory="https://orcid.org/">0000-0002-8448-7623</userId>
+                        <role>CURATOR</role>
+                    </personnel>
+                </relatedProject>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T03:52:22Z</dateStamp>
+                <citation>Borges P A V, Gabriel R, Lhoumeau S, Videira S, Amorim I R (2025). BioBlitz Azores: Multitaxa inventories of the biodiversity of “Jardim Duque da Terceira” (Angra do Heroísmo,Terceira Island, Azores, Portugal).. Version 1.5. Universidade dos Açores. Sampling event dataset https://doi.org/10.15468/eqc6n5 accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation identifier="https://doi.org/10.3390/ d13070318">Aristeidou M, Herodotou C, Ballard HL, Higgins L, Johnson RF, et al. (2021) How do young community and citizen science volunteers support scientific research on biodiversity? The case of iNaturalist. Diversity 13 (7): 318</citation>
+                <citation identifier="http://hdl.handle.net/10400.3/673">Barreiros JP, Elias RB, Lourenço J, Dias E, Borges PAV (2010) First record of Tarentola mauritanica (Linnaeus, 1758) (Reptilia; Gekkonidae) in the Azores. Arquipelago Life and Marine Sciences 27: 73‑75</citation>
+                <citation identifier="http://hdl.handle.net/10400.3/2079">Borges PAV, Reut M, Ponte NB, Quartau JA, Fletcher M, Sousa AB, Pollet M, Soares AO, Marcelino J, Rego C, Cardoso P (2013) New records of exotic spiders and insects to the Azores, and new data on recently introduced species. Arquipelago Life and Marine
+Sciences 30: 57‑70.</citation>
+                <citation identifier="https://cibio.up.pt/en/sciencesociety/ monitoring-plant-phenology-between-citizens-and-science-serralves-em-flora-acase- study-from-portugal/.">de Vasconcelos Monteiro EC (2015) Monitoring plant phenology between citizens and science:&quot; Serralves em Flora&quot;, a case study from Portugal.</citation>
+                <citation identifier="https://doi.org/10.1093/biosci/ biae012">Palma E, Mata L, Cohen K, Evans D, Gandy B, et al. (2024) The city nature challenge: A global citizen science phenomenon contributing to biodiversity knowledge and informing local government practices. BioScience 74 (4): 290‑299.</citation>
+                <citation identifier="https://doi.org/10.1111/cobi.13103">Parker SS, Pauly GB, Moore J, Fraga NS, Knapp JJ, Principe Z, Brown BV, Randall JM, Cohen BS, Wake TA (2018) Adapting the bioblitz to meet conservation needs. Conservation biology 32 (5): 1007‑1019.</citation>
+                <citation identifier="https://www.frontiersin.org/articles/10.3389/fenvs.2024.1347428/full">Tiago P, Evaristo I, Pinto B (2024) The role of BioBlitzes in citizen science: insights from participants and experts. Frontiers in Environmental Science 12: 1347428.</citation>
+                <citation identifier="https://doi.org/10.3390/d13090443">Tsafack N, Fattorini S, Boieiro M, Rigal F, Ros-Prieto A, Ferreira MT, Borges PAV (2021) The role of small lowland patches of exotic forests as refuges of rare endemic Azorean arthropods. Diversity 13 (9): 443.</citation>
+                </bibliography>
+                <collection>
+                    
+                    <collectionIdentifier>DTP</collectionIdentifier>
+                    <collectionName>Entomoteca Dalberto Teixeira Pombo (DTP)</collectionName>
+                </collection>
+                <specimenPreservationMethod>ALCOHOL</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

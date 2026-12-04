@@ -1,0 +1,721 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="28992ba5-585e-4648-ae8a-847cc2cab490"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/td1mtg</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=mcs_eia_bloque_bolivar</alternateIdentifier>
+        <title>Estudio de Impacto Ambiental (EIA) para la Explotación de Hidrocarburos en el Bloque Bolívar</title>
+        <creator>
+            <individualName>
+                <givenName>María Claudia</givenName>
+                <surName>Sánchez Sánchez</surName>
+            </individualName>
+            <organizationName>MCS CONSULTORÍA Y MONITOREO AMBIENTAL S.A.S.</organizationName>
+            <positionName>Gerente General</positionName>
+            <address>
+                <deliveryPoint>Carrera 17 No. 166-72</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6797855</phone>
+            <electronicMailAddress>gerencia@mcsconsultoria.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Julián</givenName>
+                <surName>Vargas</surName>
+            </individualName>
+            <organizationName>MCS CONSULTORÍA Y MONITOREO AMBIENTAL S.A.S.</organizationName>
+            <positionName>Director de Consultoría</positionName>
+            <address>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>j.vargas@mcsconsultoria.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jefferson</givenName>
+                <surName>Peña</surName>
+            </individualName>
+            <organizationName>MCS CONSULTORÍA Y MONITOREO AMBIENTAL S.A.S.</organizationName>
+            <positionName>Líder de Fauna</positionName>
+            <address>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>jeffersonpena@mcsconsultoria.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Francisco</givenName>
+                <surName>Perea</surName>
+            </individualName>
+            <organizationName>MCS CONSULTORÍA Y MONITOREO AMBIENTAL S.A.S.</organizationName>
+            <positionName>Coordinador de Hidrobiología</positionName>
+            <address>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>lab.hidrobiologia@mcsconsultoria.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Brenda Natasha</givenName>
+                <surName>Mejía Guarnizo</surName>
+            </individualName>
+            <organizationName>MCS CONSULTORÍA Y MONITOREO AMBIENTAL S.A.S.</organizationName>
+            <positionName>Profesional de Proyectos</positionName>
+            <address>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>brendamejia@mcsconsultoria.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-0132-8206</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Brenda Natasha</givenName>
+                <surName>Mejía Guarnizo</surName>
+            </individualName>
+            <organizationName>MCS CONSULTORÍA Y MONITOREO AMBIENTAL S.A.S.</organizationName>
+            <positionName>Profesional de Proyectos</positionName>
+            <address>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>brendamejia@mcsconsultoria.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-0132-8206</userId>
+        </metadataProvider>
+        <pubDate>
+                2025-08-11
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>Estudio de Impacto Ambiental (EIA) para la Explotación de Hidrocarburos en el Bloque Bolívar donde se muestrearon los grupos biológicos de fitoplancton, zooplancton,
+ bentos, macrófitas, macrooinvertebrados asociados a macrofitas, 
+ictiofauna (peces) y perifiton en el departamento del Cesar durante el 2022. Adicionalmente, se añade Información Complementaria realizado en un punto de muestreo adicional en el municipio de Aguachica - Cesar durante el 2024.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=mcs_eia_bloque_bolivar</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Municipios Aguachica y Gamarra, departamento del Cesar (Colombia)</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-73.740658</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-73.611759</eastBoundingCoordinate>
+                    <northBoundingCoordinate>8.321208</northBoundingCoordinate>
+                    <southBoundingCoordinate>8.223293</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2022-11-12
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2024-01-29
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>El presente conjunto de datos cuenta con 711 registros biológicos, distribuídos en los reinos Animalia, Bacteria, Chromista, Plantae y Protozoa. El 73.69% se encuentra clasificado a nivel de género, un 8.29% a nivel de especie y otro 18.02% a categorías superiores.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Arthropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bryopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Chromista</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Hemiptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Tabellariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Coscinodiscophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Clitellata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cymbellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Protozoa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Poales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Coscinodiscales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Basommatophora</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fragilariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chondrichthyes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Filosia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Eunotiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Bdelloidea</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Gastrotricha</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Commelinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sapindales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gentianales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Heterokontophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Maxillopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cyanophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cichliformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Mollusca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Diptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Synechococcales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chaetonotida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Tracheophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Trichoptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Naviculales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Architaenioglossa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Eurotatoria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Bacillariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Animalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chlamydomonadales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Alismatales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chroococcales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zygnematales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Protozoa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Lobosa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Littorinimorpha</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chlorophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cyprinodontiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Siluriformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Copepoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Aulacoseirales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Conjugatophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fabales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Bacillariophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Diplostraca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bacillariophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Malacostraca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Acari</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Bacteria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Arcellinida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Licmophorales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Bryophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ostracoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Decapoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Rotifera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Cyanobacteria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Annelida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Polypodiopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Arachnida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Chordata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Oscillatoriales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Amoebozoa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Charophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bivalvia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Caryophyllales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Thalassiophysales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Aconchulinida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Euglenales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Zygnematophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Surirellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Chlorophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ephemeroptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Tubificida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Euglenophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Myliobatiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ploima</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sphaeriida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Hirudinida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Perciformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Desmidiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Characiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Anaulales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Nematoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Bryales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Coleoptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Odonata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Actinopteri</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Nymphaeales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Euglenozoa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Vitales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Flosculariaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cyclopoida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Branchiopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Mediophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sphaeropleales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Salviniales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>María Claudia</givenName>
+                <surName>Sánchez Sánchez</surName>
+            </individualName>
+            <organizationName>MCS CONSULTORÍA Y MONITOREO AMBIENTAL S.A.S.</organizationName>
+            <positionName>Gerente General</positionName>
+            <address>
+                <deliveryPoint>Carrera 17 No. 166-72</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6797855</phone>
+            <electronicMailAddress>gerencia@mcsconsultoria.com</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Perifíton 
+La colecta de las muestras se efectuó raspando los sustratos naturales presentes en las estaciones monitoreadas (troncos, piedras y hojas), en un área conocida (cuadrante de perifíton de 7,82 cm2) con un cepillo en 10 ocasiones. Posteriormente, el material acumulado se disolvió en un frasco de vidrio ámbar que contenía alcohol al 70% y se le agregaron unas gotas de Lugol para facilitar su identificación en el laboratorio. Las muestras fueron marcadas, registradas en las planillas de campo y almacenadas en una nevera de icopor para su posterior traslado al laboratorio.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Comunidad Bentónica 
+Las muestras fueron colectadas con una red Surber de diámetro de ojo de malla de 300 µm. La red fue depositada en 10 ocasiones sobre el sustrato con la abertura en dirección contraria a la corriente, para así barrer el fondo desplazando los sedimentos dentro del cono, este procedimiento se realizó 10 veces. El material colectado fue depositado en bolsas de seguridad, alcohol al 70 %, teñido con el colorante Rosa de Bengala. Una vez colectadas las muestras, se rotularon y almacenaron en una nevera de icopor, una vez se realizó su respectivo registro, cumpliendo con los requisitos expuestos en las planillas de campo.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Fitoplancton 
+Las muestras fueron tomadas con la ayuda de una red de plancton, con diámetro de ojo de malla de 23 µm, que permite la colecta de organismos mayores a este diámetro, además de la concentración de la muestra. Se utilizó un recipiente de volumen de agua conocido (balde de 10 L) para efectuar la filtración de la muestra por la red (100L). Esta consta de un cono o colector ubicado en la parte inferior, en el cual se concentran los organismos colectados. Posterior a la filtración, se prosiguió con el almacenamiento de las muestras en frascos ámbar, las cuales fueron fijadas utilizando alcohol al 70%; adicionalmente se agregaron unas gotas de Lugol para facilitar la identificación en el laboratorio. Por último, se procedió con la marcación y almacenamiento en las neveras de icopor.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Zooplancton 
+La colecta de las muestras se efectuó de forma similar al fitoplancton, con la ayuda de una red de plancton de mayor micraje (55 µm), ya que el tamaño de estos organismos es superior al del fitoplancton, filtrando un total de 100L. Una vez tomadas las muestras se procedió a depositarlas en los frascos debidamente etiquetados. Posteriormente, se agregó un agente narcótico (soda), adicionando a la muestra trazas de bórax que evita o reduce la contracción o distorsión de los organismos. Una vez narcotizados y luego de 30 minutos, se añadió la solución conservante o fijadora (Etanol 70%) para su posterior traslado al laboratorio.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Ictiofauna 
+Para el muestreo de ictiofauna, se usaron las artes de pesca que permiten muestrear especies de talla pequeña de bajo o nulo interés pesquero. Se utilizó una atarraya y red de arrastre. Se realizaron varios lances y barridos con cada arte con un esfuerzo de muestreo de 60 minutos por cada uno, en una franja de 100 m sobre la fuente hídrica evaluada.
+
+La longitud del transecto (100 m) propuesta para la metodología de fauna íctica anteriormente mencionada puede variar según las condiciones longitudinales de los cuerpos de agua (acceso, homogeneidad de los sustratos y tamaño del cuerpo de agua). Las especies obtenidas, fueron fotografiadas en vista lateral, superior e inferior. Adicionalmente se tomaron fotografías detalladas de las aletas pélvicas, pectorales, anal, dorsal y caudal, así como de la cabeza en vista lateral, superior, inferior y frontal. Posteriormente, dichas especies serán liberadas nuevamente al medio. Para especies pequeñas de difícil identificación, además del registro fotográfico, posteriormente se colectarán los especímenes en frascos de vidrio transparentes preservados con formol al 10%. Los ejemplares colectados y preservados fueron transportados en neveras de poliestireno.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Macrófitas acuáticas 
+Para la caracterización de esta comunidad se realizó un transecto de 10 m paralelo a la orilla del sistema, dividiendo éste entre el área terrestre y el área acuática (zona litoral), dependiendo la longitud de los parches de macrófitas (Esteves, 1998), en cada cuerpo de agua. Por medio de un cuadrante de dimensiones conocidas (1m x 1m), se estimaron las coberturas (en porcentaje) de las diferentes plantas que quedaban ubicadas dentro del cuadrante, realizando tres réplicas en la interfase agua – tierra y tres réplicas en la fase acuática. Luego de obtener las coberturas, se tomará un ejemplar de cada una de las morfoespecies existentes en la estación, para lo cual se extraerán ejemplares que presenten sus estructuras reproductivas (flores y frutos), raíces y hojas completas. El material colectado se limpiará previamente con abundante agua, con el fin de eliminar los excesos de materia orgánica o sedimento adherido a las raíces u hojas y se prensará en papel periódico. Cada espécimen envuelto en periódico se humedecerá con alcohol al 70% (por medio de un atomizador) para su preservación y transporte al laboratorio. Se tomará el registro fotográfico de todas las especies registradas en campo, al igual que a cada uno de los cuadrantes estimados durante el monitoreo.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El trabajo de campo se efectuó del 12 al 19 de noviembre de 2022 y  los días 18, 19, 24, 25, 26, 27 y 29 de diciembre de 2022 en los cuerpos de agua superficial de interés ubicados en el área de influencia para el Estudio de Impacto Ambiental - EIA modificación de Licencia para la Explotación de Hidrocarburos en el Bloque Bolívar; localizado en jurisdicción de los municipios de Aguachia y Garrama, en el departamento del Cesar.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Los procedimientos de muestreo de aguas como los de laboratorio se realizan teniendo en cuenta la metodología propuesta en los textos de la APHA-AWWAWPCF; APHA (American Public Health Association), AWWA (American Water Works Association) y WPCF (Water Pollution Control Federation), en el Standard Methods Edición 23rd Edition, 2017 (SM 1060 - A). Después de identificar el punto de monitoreo, se desarrolló la toma de muestras dependiendo de la comunidad específica a monitorear. Una vez tomadas, éstas fueron rotuladas y registradas correctamente en formatos de campo incluyendo fecha y hora de muestreo, responsable de la toma, origen y estado de estas, tipo de comunidad, tipo de fijación y otras observaciones pertinentes.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>Estudio de Impacto Ambiental (EIA) para la Explotación de Hidrocarburos en el Bloque Bolívar</title>
+                <personnel>
+                    <individualName>
+                    <givenName>María Claudia</givenName>
+                    <surName>Sánchez Sánchez</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>El trabajo de campo del 2024 se realizó el día 29 de enero en el cuerpo de agua superficial de interés ubicado en el área de influencia para el Estudio de Impacto Ambiental - EIA modificación de Licencia para la Explotación de Hidrocarburos en el Bloque Bolívar; localizado en jurisdicción del municipio de Aguachica, en el departamento del Cesar.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:25Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/td1mtg">Sánchez Sánchez M C, Vargas J, Peña J, Perea F, Mejía Guarnizo B N (2025). Estudio de Impacto Ambiental (EIA) para la Explotación de Hidrocarburos en el Bloque Bolívar. MCS CONSULTORÍA Y MONITOREO AMBIENTAL S.A.S.. Occurrence dataset https://doi.org/10.15472/td1mtg accessed via GBIF.org on 2026-12-02.</citation>
+                <physical>
+                    <objectName>Estudio de Impacto Ambiental (EIA) para la Explotación de Hidrocarburos en el Bloque Bolívar</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>DwC-A</formatName>
+                            <formatVersion>1</formatVersion>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://ipt.biodiversidad.co/permisos/resource?r=eia_hidrocarburos_bloque_bolivar</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>Estudio de Impacto Ambiental (EIA) para la Explotación de Hidrocarburos en el Bloque Bolívar-Información Complementaria</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>DwC-A</formatName>
+                            <formatVersion>1</formatVersion>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://ipt.biodiversidad.co/permisos/resource?r=eia_bloque_bolivar_inf_complementaria</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>https://gitlab.com/sib-colombia/logos/-/raw/main/socio-SiB-mcs.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

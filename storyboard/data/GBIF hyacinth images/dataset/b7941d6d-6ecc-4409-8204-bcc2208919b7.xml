@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="b7941d6d-6ecc-4409-8204-bcc2208919b7"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/w3dit6</alternateIdentifier>
+        <alternateIdentifier>b7941d6d-6ecc-4409-8204-bcc2208919b7</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/iavh/resource?r=plantas_refineria-fibras_2022</alternateIdentifier>
+        <title>Plantas de la Ecoreserva Predio Refinería (Barrancabermeja, Santander) - Proyecto FIBRAS</title>
+        <creator>
+            <individualName>
+                <surName>Ecopetrol. S.A.</surName>
+            </individualName>
+            <organizationName>Ecopetrol. S.A.</organizationName>
+            <positionName>Gerencia de Sostenibilidad y Descarbonización</positionName>
+            <address>
+                <deliveryPoint>Carrera 7 # 32 – 42. Edificio San Martín Piso 32</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>60 (1) 2340000 Ext 54510</phone>
+            <electronicMailAddress>xiomara.sanclemente@ecopetrol.com.co</electronicMailAddress>
+            <onlineUrl>https://www.ecopetrol.com.co/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <onlineUrl>https://www.humboldt.org.co/es/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <onlineUrl>https://www.humboldt.org.co/es/</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>Infraestructura Institucional de Datos</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>i2d@humboldt.org.co</electronicMailAddress>
+            <onlineUrl>http://www.humboldt.org.co</onlineUrl>
+            <role>CUSTODIAN_STEWARD</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>José</givenName>
+                <surName>Aguilar Cano</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigador</positionName>
+            <address>
+                <deliveryPoint>Carrera 8 # 15-08</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <role>CURATOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <surName>Ecopetrol. S.A.</surName>
+            </individualName>
+            <organizationName>Ecopetrol. S.A.</organizationName>
+            <positionName>Gerencia de Sostenibilidad y Descarbonización</positionName>
+            <address>
+                <deliveryPoint>Carrera 7 # 32–42. Edificio San Martín Piso 32</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>60 (1) 2340000 Ext 54510</phone>
+            <electronicMailAddress>xiomara.sanclemente@ecopetrol.com.co</electronicMailAddress>
+            <onlineUrl>https://www.ecopetrol.com.co/</onlineUrl>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>David</givenName>
+                <surName>Sanín Robayo</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigador</positionName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>dsanin@humboldt.org.co</electronicMailAddress>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <pubDate>
+                2022-05-13
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            Bajo el convenio de cooperación No. 19-155 entre ECOPETROL y el Instituto de Investigación de Recursos Biológicos Alexander von Humboldt, se llevó a cabo el levantamiento de la Línea Base de Biodiversidad y Servicios Ecosistémicos para seis predios piloto de Ecoreservas en predios de ECOPETROL, ubicados en cuatro regiones del país. Este levantamiento incluyó el desarrollo de muestreos rápidos de biodiversidad para siete grupos biológicos y la recolección de sonidos en predios ubicados en los departamentos del Huila, Casanare, Meta y la región del Magdalena Medio.  
+
+El presente conjunto de datos contiene 133 registros de plantas vasculares.
+        </abstract>
+        <keywordSet>
+            <keyword>servicios ecosistémicos</keyword>
+            <keyword>plantas vasculares</keyword>
+            <keyword>bosque húmedo tropical</keyword>
+            <keyword>flora Magdalena medio</keyword>
+            <keywordThesaurus>N/A</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://ipt.biodiversidad.co/iavh/resource.do?r=plantas_refineria-fibras_2022</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/iavh/archive.do?r=plantas_refineria-fibras_2022</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Colombia, Departamento Santander, Municipio Barrancabermeja, veredas Campo Gala, Campo Galán</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-73.881</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-73.865</eastBoundingCoordinate>
+                    <northBoundingCoordinate>7.109</northBoundingCoordinate>
+                    <southBoundingCoordinate>7.086</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2021-11-09
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2021-12-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>El presente conjunto de datos contiene 133 registros biológicos  de plantas vasculares distribuidos en 36 órdenes, 56 familias, 98 géneros y 117 morfoespecies. Del total de morfoespecies, 1 se identificó hasta familia, 19 a género y 97 hasta especie. La taxonomía propuesta sigue APG IV (2016) para angiospermas y helechos PPG I (2016). Para cada grupo a nivel genérico se emplearon claves, artículos científicos de Referencia y revisión de ejemplares en diferentes herbarios virtuales y en el Herbario FMB.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Myrtales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Poales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fabales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Santalales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Solanales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gentianales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Rhamnales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Caryophyllales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zingiberales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malpighiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Commelinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Laurales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Liliales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Bromeliales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ranunculales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cucurbitales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Alismatales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Piperales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Urticales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Capparales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Selaginellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Polypodiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Dilleniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malvales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Pinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Schizaeales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Scrophulariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Asparagales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Rosales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sapindales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Arecales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Boraginales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Asterales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Polygalales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Violales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Magnoliales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>Este conjunto de datos hace parte de la Línea Base de Biodiversidad y Servicios Ecosistémicos generada para seis Ecoreservas, identificadas como áreas de propiedad de Ecopetrol destinadas en parte o completamente a la conservación de la biodiversidad y oferta de servicios ecosistémicos, sin limitar su vocación productiva.</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Sandra P.</givenName>
+                <surName>Galeano</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigadora</positionName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>sgaleano@humboldt.org.co</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>David</givenName>
+                <surName>Sanín Robayo</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigador</positionName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>dsanin@humboldt.org.co</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Durante los recorridos, se recolectaron individuos que se observaron en estado reproductivo (flores y/o frutos, hojas con soros para helechos) de todas las especies de plantas vasculares.
+Adicionalmente, se tomaron fotografías de algunas especies y hábitats. Para cada localidad muestreada se recopiló la siguiente información: altitud, coordenadas geográficas, nombre de la localidad lo mejor documentada posible (municipio, vereda, cuenca etc.). Este método de muestreo permite desarrollar, en poco tiempo, una lista preliminar de la flora vascular del área estudiada, la cual será empleada como insumo base con información representativa de la riqueza y composición de especies, para posteriormente identificar especies con algún interés de estudio y conservación (Villarreal et al. 2004).
+La totalidad de las muestras fueron herborizadas y numeradas de acuerdo con técnicas de preservación de muestras botánicas del herbario en campo (Mori et al. 2011). En la libreta de campo se registraron por cada individuo colectado: la fecha, nombres de colectores, localidad, coordenadas geográficas, altitud, familia, género o especie, nombre común y usos (cuando los tengan), número de campo, número de duplicados, descripción de las formas de vida (árbol, hierba, liana o arbusto), tipo de hábitat (terrestre, acuática o epifita), la altura y otras características que se pierden después del secado. Se tomaron muestras de tejido de cada una de las muestras previamente herborizadas.
+El material botánico recolectado se procesó y determinó en el herbario FMB del Instituto Humboldt. Para la determinación del material se utilizaron bases de datos de flora como el Catálogo de plantas y líquenes de Colombia (Bernal et al. 2019), el Herbario virtual de la Universidad Nacional de Colombia, Tropicos (Tropicos 2021) y la colección de especímenes tipo de Global Plants (Jstor, 2021). Finalmente, se realizó comparación directa con los ejemplares que se encuentran en el herbario FMB. Los ejemplares fueron depositados en el herbario FMB del Instituto Humboldt. La lista final de especies de plantas se homologó con el Catálogo de plantas y líquenes de Colombia (Bernal et al. 2019).</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>La Ecoreserva Refinería se encuentra ubicada en el municipio de Barrancabermeja, en el departamento de Santander y está constituida por tres predios que se conocen como Lote Rural, Lote La Esperanza y Granja La Esperanza ubicados en inmediaciones de la ciénaga y el caño San Silvestre, los predios están ubicados en las veredas Campo Gala y Campo Galán, y estan cubiertos por agua casi en un 70%. La Ecoreserva comprende un total de 390 ha, con una elevación que varía entre los 50 y 100 m s.n.m. La fisionomía de sus ecosistémas son vegetación de crecimiento secundario , espejo de agua y vegetación flotante, así como también algunas plantaciones y cultivos transitorios y algunos pastizales de pastoreo.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>El muestreo de colecciones generales de plantas vasculares se llevó a cabo por medio de recorridos libres en áreas preseleccionadas de la Ecoreserva Refinería, cubriendo las principales coberturas de la vegetación.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Las determinaciones taxonómicas fueron llevadas a cabo por personal con experiencia en trabajo botánico de campo y curaduría de grupos específicos de plantas vasculares. Utilización de bibliografía botánica, revisión de ejemplares de herbarios virtuales, revisión de ejemplares tipo dispuestos en plataformas web.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project id="proyecto_FIBRAS">
+                <title>Proyecto FIBRAS</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Sandra P.</givenName>
+                    <surName>Galeano</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>Convenio de cooperación No. 19-155 entre ECOPETROL y el Instituto de Investigación de Recursos Biológicos Alexader von Humboldt</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Este proyecto se llevó a cabo en áreas correspondientes a los departamentos del Huila, Casanare, Meta y la región del Magdalena Medio. En particular el componente de la Línea Base de Biodiversidad y Servicios Ecosistémicos de Ecoreservas, se enfocó en seis predios ubicados en los municipios de Neiva (Huila), Aguazul (Casanare), Puerto Gaitán (Meta),  Acacías y Castilla la Nueva (Meta) , Barrancabermeja (Santander)  y Cantagallo (Bolívar).</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>El proyecto FIBRAS es un acuerdo de cooperación para la planificación y gestión de la biodiversidad y sus contribuciones al bienestar para cinco áreas del territorio colombiano, bajo criterios de conservación y desarrollo sostenible basados en información científica. Como parte de este convenio surge la conformación de seis Ecoreservas, identificadas como áreas de propiedad de Ecopetrol destinadas en parte o completamente a la conservación de la biodiversidad y oferta de servicios ecosistémicos, sin limitar su vocación productiva.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:22:05Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/w3dit6">Ecopetrol. S.A., Instituto de Investigación de Recursos Biológicos Alexander von Humboldt (2022). Plantas de la Ecoreserva Predio Refinería (Barrancabermeja, Santander) - Proyecto FIBRAS. Version 1.2. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt. Occurrence dataset https://doi.org/10.15472/w3dit6 accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation identifier="https://doi.org/10.1111/boj.12385">APG IV. (2016). An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants. Botanical Journal of the Linnean Society, Volume 181(1): 1–20</citation>
+                <citation identifier="https://doi.org/10.1111/jse.12229">PPG I (2016). A community-derived classification for extant lycophytes and ferns. Journal of Systematics and Evolution. Volume 54(6): 563–603</citation>
+                <citation identifier="https://doi.org/10.1093/biosci/bix014">Dinerstein, E. et al. (2017). An Ecoregion-Based Approach  to Protecting Half the  Terrestrial Realm. BioScience, Volume 67(6): 534–545</citation>
+                <citation identifier="http://catalogoplantasdecolombia.unal.edu.co/es/">Bernal, R., S.R. Gradstein &amp; M. Celis (eds.). 2019. Catálogo de plantas y líquenes de Colombia. Instituto de Ciencias Naturales, Universidad Nacional de Colombia, Bogotá. http://catalogoplantasdecolombia.unal.edu.co</citation>
+                <citation identifier="https://plants.jstor.org/">Global Plants. Jstor. 1 Feb 2021 &lt;https://plants.jstor.org/&gt;</citation>
+                <citation identifier="http://sweetgum.nybg.org/images3/356/219/Tropical_Plan_Collecting_color_book_revised.pdf">Mori, S.A., Berkov, A., Gracie, C.A. &amp; E. F. Hecklau. (2011). Tropical plant collecting—from the field to the internet. Florianopolis:TECC Editora.</citation>
+                <citation identifier="https://www.tropicos.org/home">Tropicos.org. Missouri Botanical Garden. 1 Feb 2021 &lt;https://tropicos.org&gt;</citation>
+                <citation identifier="http://repository.humboldt.org.co/bitstream/handle/20.500.11761/31419/63.pdf">Villarreal, H., Álvarez, M., Córdoba, S., Escobar, F., Fagua, F., Gast, F., Mendoza, H., Ospina, M. &amp; Umaña, A.M. (2004). Manual de métodos para el desarrollo de inventarios de Biodiversidad. Programa de inventario de biodiversidad. Instituto Alexander von Humboldt. Bogotá, Colombia.</citation>
+                </bibliography>
+                <physical>
+                    <objectName>Plantas de la Ecoreserva Predio Refinería (Barrancabermeja, Santander) - Proyecto FIBRAS</objectName>
+                    <characterEncoding>utf-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>txt</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://i2d.humboldt.org.co/ceiba/resource.do?r=plantas_refineria-fibras_2022</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>https://statics.sibcolombia.net/sib-resources/images/logos-socios/500px/iavh.jpg</resourceLogoUrl>
+                <collection>
+                    <parentCollectionIdentifier>IAvH</parentCollectionIdentifier>
+                    <collectionIdentifier>FMB</collectionIdentifier>
+                    <collectionName>Herbario Federico Meden Bogotá del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</collectionName>
+                </collection>
+                <specimenPreservationMethod>DRIED_AND_PRESSED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

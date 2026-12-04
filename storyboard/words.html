@@ -81,6 +81,7 @@
   button, .back { font-family: inherit; font-size: 11px; letter-spacing: .08em; color: var(--ink); text-decoration: none;
                   background: rgba(9, 23, 16, .6); border: 1px solid var(--line); border-radius: 999px;
                   padding: 8px 14px; cursor: pointer; white-space: nowrap; }
+  button:disabled { opacity: .25; cursor: default; }
   button:hover, .back:hover { border-color: rgba(236, 230, 246, .45); }
   .back { position: fixed; left: 32px; bottom: 28px; }
 
@@ -110,14 +111,14 @@
 
 <div class="caption">
   <h1>Who defines it?</h1>
-  <p>Collected statements about water hyacinth from papers, news articles and videos.</p>
   <div class="legend" id="legend"></div>
 </div>
 
 <div class="story" id="story"></div>
 <div class="controls">
+  <button id="prevBtn" aria-label="previous">←</button>
   <span id="stepNo"></span>
-  <button id="nextBtn">next →</button>
+  <button id="nextBtn" aria-label="next">→</button>
 </div>
 
 <div class="tip" id="tip"></div>
@@ -163,7 +164,7 @@ const columnOf = f => f === 'Harmful' ? 0 : f === 'Beneficial' ? 2 : 1;
 const SPEAKER_ORDER = ['Scientist', 'International body', 'Science communicator', 'Journalist',
                        'Industry', 'Fisher', 'Community / craft', 'NGO', 'Other'];
 
-const SQ = 14;                       // a statement's square, in pixels
+const SQ = 22;                       // a statement's small square flower, in pixels
 const canvas = document.getElementById('c');
 const ctx = canvas.getContext('2d');
 const tip = document.getElementById('tip');
@@ -185,70 +186,75 @@ document.getElementById('legend').innerHTML =
   '<div class="head">who said it</div>' +
   SPEAKERS.map(sp =>
     `<div class="row"><span class="sw" style="background:${SPEAKER_COLORS[sp] || '#999'}"></span>${sp.toLowerCase()}` +
-    `<span class="n">${S.filter(s => s.speaker === sp).length}</span></div>`).join('') +
+    `</div>`).join('') +
   GHOSTS.map(g => `<div class="row"><span class="sw" style="border:1px dashed var(--ink-dim)"></span>${g.toLowerCase()} (named, never speaks)</div>`).join('');
 
 
 /* =====================================================================
-   3. THE LAYOUT
+   3. THE LAYOUT: a bouquet
    ---------------------------------------------------------------------
-   A table you can read across:
-     - the area is split into a name column (left) and three framing
-       columns (harmful | both | beneficial);
-     - every speaker has a row; its statements sit side by side in the
-       column that matches how they describe the plant;
-     - the words go along the bottom, each under the average position of
-       the statements that use it, then nudged sideways so none overlap;
-     - a ghost (named, never speaking) gets an empty dashed row last.
+   (Reference: a bouquet chart of stems rising from one base into round
+   heads of dots.) Here:
+     - every STATEMENT is a stem, rising from one base at the bottom;
+       its colour = who said it, and its square at the top = the statement;
+     - the stems end in three round HEADS, one for each way of describing
+       the plant: harmful | both | beneficial. The head is a soft light
+       behind the squares, its size by how many statements are in it;
+     - inside a head, the squares sit in a sunflower spiral, grouped by who
+       said it (so colours gather like seeds);
+     - a GHOST (named in a quote, never speaking) is a dashed stem with no
+       square: it never got to say anything.
    ===================================================================== */
-let area, colX = [], colW = 0, rowY = {}, ghostY = {}, wordY = 0;
-let stmtNode = [], termNode = {};
+const HEADS = [
+  { key: 'Harmful',    label: 'harmful',    color: '#e0533f', angle: -128 },
+  { key: 'Both',       label: 'both',       color: '#d9a23a', angle: -90 },
+  { key: 'Beneficial', label: 'beneficial', color: '#5cc27a', angle: -52 },
+];
+let area, base, heads = [], stmtNode = [], ghostStem = {};
+const speakerRank = sp => SPEAKERS.indexOf(sp);
+const CORE = 20;                                               // half the size of a head's core
 
 function layout() {
   const left = innerWidth > 900 ? 340 : 20;
-  area = { x: left + 30, y: 110, w: innerWidth - left - 70, h: innerHeight - 110 - 150 };
-  const nameW = 190;                                          // room for the speaker names
-  colW = (area.w - nameW) / 3;
-  colX = [0, 1, 2].map(k => area.x + nameW + k * colW);       // left edge of each column
-
-  // rows: the speakers, then the ghost row(s); the words get the bottom band
-  wordY = area.y + area.h - 30;
-  const nRows = SPEAKERS.length + GHOSTS.length;
-  const rowH = Math.min(60, (wordY - 70 - area.y) / nRows);
-  rowY = {}; ghostY = {};
-  SPEAKERS.forEach((sp, k) => { rowY[sp] = area.y + 20 + rowH * (k + 0.5); });
-  GHOSTS.forEach((g, k) => { ghostY[g] = area.y + 20 + rowH * (SPEAKERS.length + k + 0.5); });
-
-  // statements: side by side inside their cell (speaker row × framing column)
-  stmtNode = [];
-  SPEAKERS.forEach(sp => [0, 1, 2].forEach(c => {
-    const here = S.map((s, i) => ({ s, i })).filter(o => o.s.speaker === sp && columnOf(o.s.framing) === c);
-    const gap = SQ + 8;
-    here.forEach((o, k) => {
-      stmtNode[o.i] = { kind: 's', i: o.i, s: o.s,
-                        x: colX[c] + colW / 2 + (k - (here.length - 1) / 2) * gap, y: rowY[sp] };
-    });
-  }));
-
-  // words: under their users, then pushed apart (two staggered lines)
-  ctx.font = `11px ${FONT}`;
-  const words = TERMS.map(t => {
-    const users = stmtNode.filter(n => n.s.terms.includes(t));
-    const x = users.reduce((a, n) => a + n.x, 0) / users.length;
-    return { kind: 't', t, users, x, w: ctx.measureText(`“${t}”`).width + 14 };
-  }).sort((p, q) => p.x - q.x);
-  for (let it = 0; it < 200; it++) {                          // push neighbours apart on each line
-    [0, 1].forEach(line => {
-      const row = words.filter((_, k) => k % 2 === line);
-      for (let k = 1; k < row.length; k++) {
-        const a = row[k - 1], b = row[k], min = (a.w + b.w) / 2 + 6;
-        if (b.x - a.x < min) { const d = (min - (b.x - a.x)) / 2; a.x -= d; b.x += d; }
+  area = { x: left + 20, y: 50, w: innerWidth - left - 60, h: innerHeight - 50 - 130 };
+  base = { x: area.x + area.w / 2, y: area.y + area.h };
+  const reach = Math.min(area.h * 0.74, area.w * 0.42);           // how far the heads are from the base
+  heads = HEADS.map((h, c) => {
+    const items = S.map((s, i) => ({ s, i })).filter(o => columnOf(o.s.framing) === c)
+      .sort((a, b) => speakerRank(a.s.speaker) - speakerRank(b.s.speaker) || (parseInt(a.s.year) || 0) - (parseInt(b.s.year) || 0));
+    // the statements sit in rings round the core, close together, like petals
+    const pos = [];
+    let ring = 0, k = 0;
+    while (k < items.length) {
+      const rr = CORE + 8 + SQ * (0.8 + 1.15 * ring);
+      const fit = Math.max(4, Math.floor(2 * Math.PI * rr / (SQ + 6)));
+      const here = Math.min(fit, items.length - k);
+      for (let j = 0; j < here; j++) {
+        const th = -Math.PI / 2 + (j / here) * 2 * Math.PI + ring * 0.4;
+        pos.push([rr * Math.cos(th), rr * Math.sin(th)]);
       }
-    });
-    words.forEach(w => { w.x = Math.max(colX[0] + w.w / 2, Math.min(colX[2] + colW - w.w / 2, w.x)); });
-  }
-  termNode = {};
-  words.forEach((w, k) => { w.y = wordY + (k % 2) * 20 - 10; termNode[w.t] = w; });
+      k += here; ring++;
+    }
+    const r = CORE + 8 + SQ * (0.8 + 1.15 * (ring - 1)) + SQ * 1.1;
+    const a = h.angle * Math.PI / 180;
+    return { ...h, c, items, pos, r, x: base.x + Math.cos(a) * reach * 1.2, y: base.y + Math.sin(a) * reach };
+  });
+  stmtNode = [];
+  for (const h of heads) h.items.forEach((o, k) => {
+    stmtNode[o.i] = { kind: 's', i: o.i, s: o.s, c: h.c, h, x: h.x + h.pos[k][0], y: h.y + h.pos[k][1] };
+  });
+  // where each stem leaves the base: bundled by who said it (like ribbons in a bouquet)
+  const nS = SPEAKERS.length;
+  stmtNode.forEach(n => { n.bx = base.x + (speakerRank(n.s.speaker) - (nS - 1) / 2) * 5; });
+  // the ghost: a dashed stem that rises, but ends in nothing
+  ghostStem = {};
+  GHOSTS.forEach((g, k) => {
+    const a = (-28 - k * 8) * Math.PI / 180;
+    ghostStem[g] = { x: Math.min(area.x + area.w - 170, base.x + Math.cos(a) * reach * 1.15), y: base.y + Math.sin(a) * reach * 0.62 };
+  });
+  // not embedded: the squares float in from scattered places (the same every time)
+  const rnd = i => { const v = Math.sin(i * 91.7 + 7.3) * 43758.5453; return v - Math.floor(v); };
+  stmtNode.forEach((n, i) => { n.x0 = area.x + rnd(i) * area.w; n.y0 = area.y + rnd(i + 50) * area.h; });
 }
 
 
@@ -256,27 +262,31 @@ function layout() {
    4. THE STORY, IN STEPS
    Each step sets "targets"; the drawing eases toward them, so changes fade.
    ===================================================================== */
-const invasiveBy = [...new Set(S.filter(s => s.terms.includes('invasive')).map(s => s.speaker.toLowerCase() + 's'))];
+// (all numbers are counted from the data, so the text stays true when the sheet grows)
+const uses = S.filter(s => s.terms.includes('invasive'));
+const usesBy = SPEAKERS.map(sp => [sp, uses.filter(s => s.speaker === sp).length]).filter(([, n]) => n);
+const aboutFishers = uses.filter(s => /fisher/i.test(s.quote)).length;
+const fisherN = S.filter(s => s.speaker === 'Fisher').length;
 const ghostStmt = GHOSTS.length ? S.find(s => s.names.includes(GHOSTS[0])) : null;
+const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 
 const STEPS = [
-  { text: `${S.length} statements about water hyacinth, one row for each kind of speaker. ` +
-          `Left to right: does the statement describe the plant as <em>harmful</em>, <em>both</em>, or <em>beneficial</em>?`,
-    lines: 0, spot: 0, ghost: 0 },
-  { text: 'Along the bottom: words found in the statements. Each line joins a word to a statement that uses it.',
-    lines: 1, spot: 0, ghost: 0 },
-  { text: `Fishers describe the harm: smaller catches, snakes, a plant that grows back. ` +
-          `But in this sample <em>no fisher calls it “invasive”</em>. That word comes from ${invasiveBy.join(' and ')}.`,
-    lines: 1, spot: 1, ghost: 0 },
-  { text: ghostStmt ? `The government <em>never speaks</em> in these sources. It appears once, in a fisher’s words: ` +
-          `a biogas plant built for the hyacinth that “has never been operational”.` : '',
-    lines: 1, spot: 0, ghost: 1 },
-  { text: `hover a square · click it for its source · ${S.length} statements so far`,
-    lines: 1, spot: 0, ghost: 1 },
+  { text: `${S.length} statements about water hyacinth. Colour: <em>who said it</em>. ` +
+          `Light: how it describes the plant, <em>harmful</em>, <em>both</em> or <em>beneficial</em>.`,
+    spot: 0, ghost: 0 },
+  { text: `<em>“Invasive”</em> appears in ${plural(uses.length, 'statement')}: ` +
+          usesBy.map(([sp, n]) => `${n} by ${sp.toLowerCase()}s`).join(', ') +
+          (aboutFishers ? `, ${aboutFishers} of them about fishermen` : '') + `. ` +
+          `The ${fisherN} fishers’ own statements never use it.`,
+    spot: 1, ghost: 0 },
+  { text: ghostStmt ? `The government <em>never speaks</em> here: a stem with nothing at the end. ` +
+          `It is named once, by a fisher: a biogas plant that “has never been operational”.` : '',
+    spot: 0, ghost: 1 },
+  { text: `hover a flower for its quote · click it for the source`, spot: 0, ghost: 0 },
 ].filter(st => st.text);
 
 let step = -1, stepAt = 0;
-const vis = { glow: 0, lines: 0, spot: 0, ghost: 0 };    // what is shown right now (eases to the targets)
+const vis = { glow: 0, spot: 0, ghost: 0 };              // what is shown right now (eases to the targets)
 const storyEl = document.getElementById('story'), stepNo = document.getElementById('stepNo');
 const nextBtn = document.getElementById('nextBtn');
 
@@ -285,34 +295,59 @@ function goStep(k) {
   storyEl.style.opacity = 0;
   setTimeout(() => { storyEl.innerHTML = STEPS[step].text; storyEl.style.opacity = 1; }, 250);
   stepNo.textContent = `${step + 1} / ${STEPS.length}`;
-  nextBtn.textContent = step === STEPS.length - 1 ? 'replay' : 'next →';
+  prevBtn.disabled = step === 0; nextBtn.disabled = step === STEPS.length - 1;
 }
-nextBtn.addEventListener('click', () => {
-  if (step === STEPS.length - 1) { vis.lines = 0; vis.spot = 0; vis.ghost = 0; goStep(0); }
-  else goStep(step + 1);
-});
+const prevBtn = document.getElementById('prevBtn');
+nextBtn.addEventListener('click', () => { if (step < STEPS.length - 1) goStep(step + 1); });
+prevBtn.addEventListener('click', () => { if (step > 0) goStep(step - 1); });
 
 
 /* =====================================================================
    5. DRAWING
    ===================================================================== */
-// Opening / closing: each square flies between its petal slot and its place here
+// Opening / closing: each square flies from its exact place on the plant to its place
+// here (and back). Slow, one after another, on a curve, with a fading trail: you see
+// the data travel. The stems grow up to each square once it has landed.
 let slots = null, empties = [], petalSize = 6;       // given by the flower page (embedded)
 let openStart = EMBED ? Infinity : performance.now(), closing = false;
-const FLY_MS = 1300, STAGGER_MS = 600;
+const FLY_MS = 1700, STAGGER_MS = 1400, GROW_MS = 900;
 const ease = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
 
-function progressOf(i, now) {                         // 0 = in the petal, 1 = in place here
-  const k = Math.min(1, Math.max(0, (now - openStart - (i / S.length) * STAGGER_MS) / FLY_MS));
-  return closing ? 1 - ease(k) : ease(k);
+function rawOf(i, now) { return Math.min(1, Math.max(0, (now - openStart - (i / S.length) * STAGGER_MS) / FLY_MS)); }
+function progressOf(i, now) { const k = rawOf(i, now); return closing ? 1 - ease(k) : ease(k); }
+function stemOf(i, now) {                                  // 0 → 1: the stem grows after the square lands
+  if (closing) return 1 - Math.min(1, (now - openStart) / 300);
+  return Math.min(1, Math.max(0, (now - openStart - (i / S.length) * STAGGER_MS - FLY_MS) / GROW_MS));
 }
 
-let hover = null;                                      // the statement or word under the cursor
-function hexA(hex, a) {                                // '#rrggbb' + alpha → 'rgba(…)'
+let hover = null;
+function hexA(hex, a) {
   const v = parseInt(hex.slice(1), 16);
   return `rgba(${v >> 16},${(v >> 8) & 255},${v & 255},${a})`;
 }
-// A small dark label with text on it (so text stays readable over lines)
+// a statement as a tiny square flower: 3 x 3 cells, 4 petals + a centre
+function pixelFlower(x, y, size, centre, petal, a = 1) {
+  const c = size / 3;
+  ctx.globalAlpha = a;
+  ctx.fillStyle = petal;
+  ctx.fillRect(x - c / 2, y - 1.5 * c, c, c); ctx.fillRect(x - c / 2, y + 0.5 * c, c, c);
+  ctx.fillRect(x - 1.5 * c, y - c / 2, c, c); ctx.fillRect(x + 0.5 * c, y - c / 2, c, c);
+  ctx.fillStyle = centre;
+  ctx.fillRect(x - c / 2, y - c / 2, c, c);
+  ctx.globalAlpha = 1;
+}
+// a head's core: a square ring of squares, dark in the middle
+function pixelCore(x, y, r, color, a) {
+  const n = 5, c = (2 * r) / n;
+  ctx.globalAlpha = a;
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+    const edge = i === 0 || j === 0 || i === n - 1 || j === n - 1;
+    if ((i === 0 || i === n - 1) && (j === 0 || j === n - 1)) continue;
+    ctx.fillStyle = edge ? color : (i === 2 && j === 2 ? color : '#0d1f17');
+    ctx.fillRect(x - r + i * c + 0.6, y - r + j * c + 0.6, c - 1.2, c - 1.2);
+  }
+  ctx.globalAlpha = 1;
+}
 function pill(text, x, y, color, alpha, size = 10) {
   ctx.font = `${size}px ${FONT}`;
   const w = ctx.measureText(text).width + 12, h = size + 8;
@@ -322,6 +357,14 @@ function pill(text, x, y, color, alpha, size = 10) {
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.fillText(text, x, y + 0.5);
 }
+// a stem: from the base, up, then bending into the square (drawn up to k)
+function stemPoint(n, tx, ty, u) {     // (n.bx: where it leaves the base)
+  const x0 = n.bx, y0 = base.y, c1y = base.y - (base.y - ty) * 0.55, c2y = ty + (base.y - ty) * 0.25;
+  const v = 1 - u;
+  return [v * v * v * x0 + 3 * v * v * u * x0 + 3 * v * u * u * tx + u * u * u * tx,
+          v * v * v * y0 + 3 * v * v * u * c1y + 3 * v * u * u * c2y + u * u * u * ty];
+}
+const trails = new Map();                                  // recent positions of each flying square
 
 function draw(now) {
   const dpr = window.devicePixelRatio || 1;
@@ -333,10 +376,10 @@ function draw(now) {
   for (const el of document.querySelectorAll('.caption, .controls, .back')) el.style.opacity = opened;
   storyEl.style.visibility = opened > 0.95 ? 'visible' : 'hidden';
 
-  // the story: start once everything has arrived. It only moves on when "next" is pressed.
-  if (!closing && opened > 0.99 && step < 0) goStep(0);
-  const target = step >= 0 ? { glow: 1, ...STEPS[step] } : { glow: 0, lines: 0, spot: 0, ghost: 0 };
-  for (const k in vis) vis[k] += ((closing ? 0 : target[k]) - vis[k]) * (k === 'lines' ? 0.03 : 0.06);
+  const grown = S.map((_, i) => stemOf(i, now));
+  if (!closing && grown.every(g => g >= 1) && step < 0) goStep(0);
+  const target = step >= 0 ? { glow: 1, ...STEPS[step] } : { glow: opened, spot: 0, ghost: 0 };
+  for (const k in vis) vis[k] += ((closing ? 0 : target[k]) - vis[k]) * 0.06;
 
   // a) background (embedded: fades in under the flying squares)
   ctx.globalAlpha = EMBED ? opened : 1;
@@ -352,134 +395,117 @@ function draw(now) {
     ctx.globalAlpha = 1;
   }
 
-  // everything below fades with the opening (so it leaves as the squares fly home)
-  const show = Math.pow(opened, 3);
-  ctx.globalAlpha = show;
-  const top = area.y - 10, bottom = wordY - 34;
-
-  // c) the three columns: a soft glow band each, and a heading
+  // c) the three heads: a soft light, and a quiet label
   ctx.globalCompositeOperation = 'lighter';
-  COLUMNS.forEach((c, k) => {
-    const cx = colX[k] + colW / 2;
-    const g = ctx.createLinearGradient(colX[k], 0, colX[k] + colW, 0);
-    g.addColorStop(0, hexA(c.color, 0));
-    g.addColorStop(0.5, hexA(c.color, 0.13 * vis.glow));
-    g.addColorStop(1, hexA(c.color, 0));
+  for (const h of heads) {
+    const g = ctx.createRadialGradient(h.x, h.y, 0, h.x, h.y, h.r * 1.35);
+    g.addColorStop(0, hexA(h.color, 0.30 * vis.glow));
+    g.addColorStop(0.6, hexA(h.color, 0.12 * vis.glow));
+    g.addColorStop(1, hexA(h.color, 0));
     ctx.fillStyle = g;
-    ctx.fillRect(colX[k], top, colW, bottom - top);
-    ctx.fillStyle = hexA(c.color, 0.85 * vis.glow);
-    ctx.font = `11px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-    ctx.globalCompositeOperation = 'source-over';
-    ctx.fillText(c.label.toUpperCase().split('').join(' '), cx, top - 10);
-    ctx.globalCompositeOperation = 'lighter';
-  });
+    ctx.beginPath(); ctx.arc(h.x, h.y, h.r * 1.35, 0, Math.PI * 2); ctx.fill();
+  }
   ctx.globalCompositeOperation = 'source-over';
+  for (const h of heads) {
+    ctx.strokeStyle = hexA(h.color, 0.35 * vis.glow); ctx.lineWidth = 0.8;
+    ctx.beginPath(); ctx.arc(h.x, h.y, h.r, 0, Math.PI * 2); ctx.stroke();
+    ctx.font = `11px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
+    ctx.fillStyle = hexA(h.color, 0.95 * vis.glow);
+    ctx.fillText(`${h.label} · ${h.items.length}`, h.x, h.y - h.r - 8);
+  }
+  const headsCore = () => { for (const h of heads) pixelCore(h.x, h.y, CORE, h.color, vis.glow); };
 
-  // d) the rows: a faint line and the speaker's name on the left
-  ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
-  SPEAKERS.forEach(sp => {
-    const y = rowY[sp];
-    let a = vis.glow;
-    if (vis.spot > 0.01 && sp !== 'Fisher') a *= 1 - 0.5 * vis.spot;
-    ctx.strokeStyle = hexA('#ece6f6', 0.07 * a);
-    ctx.beginPath(); ctx.moveTo(area.x, y); ctx.lineTo(colX[2] + colW, y); ctx.stroke();
-    ctx.font = `11px ${FONT}`;
-    ctx.fillStyle = hexA(SPEAKER_COLORS[sp] || '#999999', a);
-    ctx.fillText(sp.toLowerCase(), area.x, y);
-  });
-
-  // e) the ghost row: dashed, empty, "never speaks"
+  // d) the ghost: a dashed stem that ends in nothing
   for (const g of GHOSTS) {
-    const y = ghostY[g], a = Math.max(0.25 * vis.glow, vis.ghost);
-    ctx.setLineDash([3, 5]);
-    ctx.strokeStyle = hexA('#ece6f6', 0.35 * a);
-    ctx.beginPath(); ctx.moveTo(area.x, y); ctx.lineTo(colX[2] + colW, y); ctx.stroke();
-    ctx.setLineDash([]);
-    ctx.font = `11px ${FONT}`; ctx.textAlign = 'left';
-    ctx.fillStyle = hexA('#ece6f6', 0.8 * a);
-    ctx.fillText(g.toLowerCase(), area.x, y - 7);
-    ctx.font = `9px ${FONT}`;
-    ctx.fillStyle = hexA('#ece6f6', 0.5 * a);
-    ctx.fillText('never speaks', area.x, y + 8);
+    const e = ghostStem[g], a = Math.max(0.3 * vis.glow, vis.ghost);
+    const fake = { bx: base.x + (SPEAKERS.length / 2 + 1) * 5 };
+    ctx.setLineDash([3, 4]); ctx.strokeStyle = hexA('#ece6f6', 0.6 * a); ctx.lineWidth = 1;
+    ctx.beginPath();
+    for (let j = 0; j <= 40; j++) { const [x, y] = stemPoint(fake, e.x, e.y, j / 40); j ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }
+    ctx.stroke(); ctx.setLineDash([]);
+    ctx.font = `11px ${FONT}`; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+    ctx.fillStyle = hexA('#ece6f6', 0.85 * a); ctx.fillText(g.toLowerCase(), e.x + 10, e.y - 7);
+    ctx.font = `10px ${FONT}`; ctx.fillStyle = hexA('#ece6f6', 0.5 * a); ctx.fillText('named, never speaks', e.x + 10, e.y + 8);
   }
 
-  // f) lines: word (bottom) → statement. They draw in one after another.
-  let li = 0;
-  const totalLines = stmtNode.reduce((a, n) => a + n.s.terms.length, 0);
+  // e) the stems: from the base up to each square, once it has landed
+  const keep = n => n.s.terms.includes('invasive') || n.s.speaker === 'Fisher';
+  const dimOf = n => vis.spot > 0.01 && !keep(n) ? 1 - 0.75 * vis.spot : 1;
   stmtNode.forEach((n, i) => {
-    n.s.terms.forEach(t => {
-      const w = termNode[t];
-      const k = Math.min(1, Math.max(0, vis.lines * (totalLines + 6) - li)); li++;
-      if (k <= 0 || ps[i] < 1) return;
-      const isSpot = t === 'invasive';
-      let a = 0.28;
-      if (vis.spot > 0.01) a = isSpot ? 0.28 + 0.62 * vis.spot : 0.28 * (1 - 0.85 * vis.spot);
-      if (hover && (hover === n || hover === w)) a = 0.95;
-      ctx.strokeStyle = hexA(SPEAKER_COLORS[n.s.speaker] || '#999999', a);
-      ctx.lineWidth = isSpot && vis.spot > 0.5 ? 1.5 : 1;
-      // a gentle curve from the word up to the statement, drawn up to k
-      const x0 = w.x, y0 = w.y - 9, x1 = n.x, y1 = n.y + SQ / 2;
-      ctx.beginPath(); ctx.moveTo(x0, y0);
-      const steps = 24;
-      for (let j = 1; j <= steps * k; j++) {
-        const u = j / steps, cy = (y0 + y1) / 2;
-        const bx = (1 - u) * (1 - u) * x0 + 2 * (1 - u) * u * x0 + u * u * x1;     // leaves the word straight up,
-        const by = (1 - u) * (1 - u) * y0 + 2 * (1 - u) * u * cy + u * u * y1;     // then bends to the statement
-        ctx.lineTo(bx, by);
-      }
-      ctx.stroke();
-    });
+    const k = grown[i]; if (k <= 0) return;
+    const on = hover === n;
+    ctx.strokeStyle = hexA(SPEAKER_COLORS[n.s.speaker] || '#999999', (on ? 1 : 0.7) * dimOf(n));
+    ctx.lineWidth = on ? 2 : 1.3;
+    ctx.beginPath();
+    const steps = 48;
+    for (let j = 0; j <= steps * k; j++) { const [x, y] = stemPoint(n, n.h.x, n.h.y + CORE, j / steps); j ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }
+    ctx.stroke();
   });
   ctx.lineWidth = 1;
+  headsCore();
+  // the base: where every statement starts (the plant itself)
+  if (vis.glow > 0.01) {
+    ctx.fillStyle = hexA('#ece6f6', 0.8 * vis.glow);
+    ctx.beginPath(); ctx.arc(base.x, base.y + 4, 3, 0, Math.PI * 2); ctx.fill();
+  }
 
-  // g) the broken promise: a dashed line from the fisher's statement to the ghost row, broken in the middle
+  // f) the broken promise: from the fisher's statement to the ghost's empty end
   for (const g of GHOSTS) {
     if (vis.ghost < 0.01) continue;
-    const y = ghostY[g];
+    const e = ghostStem[g];
     stmtNode.filter(n => n.s.names.includes(g)).forEach(n => {
-      const yA = n.y + SQ / 2 + 2, yB = y, mid = (yA + yB) / 2;
-      ctx.setLineDash([3, 4]);
-      ctx.strokeStyle = hexA('#ece6f6', 0.8 * vis.ghost);
+      const mx = (n.x + e.x) / 2, my = (n.y + e.y) / 2, L = Math.hypot(e.x - n.x, e.y - n.y) || 1;
+      const ux = (e.x - n.x) / L, uy = (e.y - n.y) / L, gap = 20;
+      ctx.setLineDash([3, 4]); ctx.strokeStyle = hexA('#ece6f6', 0.8 * vis.ghost);
       ctx.beginPath();
-      ctx.moveTo(n.x, yA); ctx.lineTo(n.x, mid - 16);
-      ctx.moveTo(n.x, mid + 16); ctx.lineTo(n.x, yB);
-      ctx.stroke();
-      ctx.setLineDash([]);
-      ctx.beginPath(); ctx.arc(n.x, yB, 3, 0, Math.PI * 2); ctx.fillStyle = hexA('#ece6f6', 0.8 * vis.ghost); ctx.fill();
-      pill('biogas plant · “never operational”', n.x, mid, '#ece6f6', vis.ghost, 10);
+      ctx.moveTo(n.x, n.y); ctx.lineTo(mx - ux * gap, my - uy * gap);
+      ctx.moveTo(mx + ux * gap, my + uy * gap); ctx.lineTo(e.x, e.y);
+      ctx.stroke(); ctx.setLineDash([]);
+      ctx.beginPath(); ctx.arc(e.x, e.y, 3, 0, Math.PI * 2); ctx.fillStyle = hexA('#ece6f6', 0.8 * vis.ghost); ctx.fill();
+      pill('biogas plant · “never operational”', mx, my, '#ece6f6', vis.ghost, 10);
     });
   }
 
-  // h) the words, in quotes, small
-  TERMS.forEach(t => {
-    const w = termNode[t];
-    let a = 0.85 * Math.min(1, vis.lines * 2);
-    if (vis.spot > 0.01) a *= t === 'invasive' ? 1 / 0.85 : 1 - 0.65 * vis.spot;
-    if (hover === w) a = 1;
-    pill(`“${t}”`, w.x, w.y, '#ffffff', a, t === 'invasive' && vis.spot > 0.5 ? 12 : 11);
-  });
-
-  ctx.globalAlpha = 1;
-
-  // i) the statements: fly from the petal, then sit in place
+  // g) the statements: they fly from the plant (or float in), with a trail, then sit in their head
   stmtNode.forEach((n, i) => {
     const p = ps[i];
-    const [sx, sy] = slots ? slots[i] : [area.x + area.w / 2, area.y + area.h / 2];
-    const x = sx + (n.x - sx) * p, y = sy + (n.y - sy) * p;
-    const s = petalSize + (SQ - petalSize) * p;
-    ctx.globalAlpha = slots ? 1 : p;
-    ctx.fillStyle = hover === n ? '#ffffff' : (SPEAKER_COLORS[n.s.speaker] || '#999999');
-    ctx.fillRect(x - s / 2, y - s / 2, s, s);
-    ctx.globalAlpha = 1;
+    const [sx, sy] = slots ? slots[i] : [n.x0, n.y0];
+    const bend = Math.sin(p * Math.PI) * 60 * (i % 2 ? 1 : -1);          // a visible arc on the way
+    const x = sx + (n.x - sx) * p + bend * 0.5, y = sy + (n.y - sy) * p - Math.abs(bend);
+    const size = petalSize + (SQ - petalSize) * p;
+    const col = hover === n ? '#ffffff' : (SPEAKER_COLORS[n.s.speaker] || '#999999');
+    // the trail: where it was a moment ago
+    const tr = trails.get(i) || [];
+    const flying = p > 0.001 && p < 0.999;
+    if (flying) { tr.push([x, y]); if (tr.length > 14) tr.shift(); } else tr.length = 0;
+    trails.set(i, tr);
+    tr.forEach(([tx, ty], j) => {
+      const s2 = size * (j + 1) / tr.length * 0.7;
+      ctx.globalAlpha = 0.35 * (j + 1) / tr.length;
+      ctx.fillStyle = col; ctx.fillRect(tx - s2 / 2, ty - s2 / 2, s2, s2);
+    });
+    const a = (slots ? 1 : Math.min(1, p * 3)) * dimOf(n);
+    if (p < 0.8) {                                     // flying: a plain square, as on the plant
+      ctx.globalAlpha = a; ctx.fillStyle = col; ctx.fillRect(x - size / 2, y - size / 2, size, size); ctx.globalAlpha = 1;
+    } else {                                           // landed: a small square flower
+      // petals = who said it; centre = how it describes the plant (as its head)
+      pixelFlower(x, y, size, hover === n ? '#ffffff' : HEADS[n.c].color, col, a);
+    }
   });
 
-  // j) the fisher row, outlined, in the "invasive" step
-  if (vis.spot > 0.01 && rowY.Fisher) {
-    const y = rowY.Fisher, a = 0.8 * vis.spot * show * (0.75 + 0.25 * Math.sin(now / 300));
-    ctx.strokeStyle = hexA(SPEAKER_COLORS.Fisher, a);
-    ctx.lineWidth = 1.2;
-    ctx.strokeRect(area.x - 10, y - 18, colX[2] + colW - area.x + 20, 36);
-    ctx.lineWidth = 1;
+  // h) the "invasive" step: the word beside the statements that use it
+  // (a white ring round each square that uses the word, and one label per head)
+  if (vis.spot > 0.01) {
+    const users = stmtNode.filter(n => n.s.terms.includes('invasive'));
+    ctx.strokeStyle = hexA('#ffffff', vis.spot); ctx.lineWidth = 1.5;
+    users.forEach(n => ctx.strokeRect(n.x - SQ / 2 - 3, n.y - SQ / 2 - 3, SQ + 6, SQ + 6));
+    ctx.setLineDash([2, 3]); ctx.strokeStyle = hexA(SPEAKER_COLORS.Fisher, vis.spot);
+    stmtNode.filter(n => n.s.speaker === 'Fisher').forEach(n => ctx.strokeRect(n.x - SQ / 2 - 3, n.y - SQ / 2 - 3, SQ + 6, SQ + 6));
+    ctx.setLineDash([]); ctx.lineWidth = 1;
+    for (const h of heads) {
+      const k = users.filter(n => n.c === h.c).length;
+      if (k) pill(`“invasive” · ${k}`, h.x, h.y + h.r + 14, '#ffffff', vis.spot, 11);
+    }
   }
 
   // keep animating while open, and until the squares are back in the petal
@@ -495,11 +521,7 @@ function start() { if (!running) { running = true; requestAnimationFrame(draw); 
    6. HOVER AND CLICK
    ===================================================================== */
 function itemAt(x, y) {
-  for (const n of stmtNode) if (Math.abs(x - n.x) < SQ * 0.75 && Math.abs(y - n.y) < SQ * 0.75) return n;
-  if (vis.lines > 0.5) for (const t of TERMS) {
-    const w = termNode[t];
-    if (Math.abs(x - w.x) < w.w / 2 && Math.abs(y - w.y) < 9) return w;
-  }
+  for (const n of stmtNode) if (Math.abs(x - n.x) < SQ * 0.6 && Math.abs(y - n.y) < SQ * 0.6) return n;
   return null;
 }
 canvas.addEventListener('pointermove', e => {

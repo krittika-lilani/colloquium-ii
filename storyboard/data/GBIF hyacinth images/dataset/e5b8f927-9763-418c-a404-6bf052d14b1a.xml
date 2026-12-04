@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="e5b8f927-9763-418c-a404-6bf052d14b1a"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/yvnv66</alternateIdentifier>
+        <alternateIdentifier>https://intermountainbiota.org/portal/collections/misc/collprofiles.php?collid=106</alternateIdentifier>
+        <alternateIdentifier>https://www.intermountainbiota.org/portal/collections/misc/collprofiles.php?collid=106</alternateIdentifier>
+        <title>Brigham Young University Herbarium</title>
+        <creator>
+            <organizationName>Intermountain Region Herbarium Network Portal</organizationName>
+            <electronicMailAddress>kristian.valles@usu.edu</electronicMailAddress>
+            <onlineUrl>https://intermountainbiota.org/portal/index.php</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <organizationName>Intermountain Region Herbarium Network Portal</organizationName>
+            <electronicMailAddress>kristian.valles@usu.edu</electronicMailAddress>
+            <onlineUrl>https://intermountainbiota.org/portal/index.php</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Leigh</givenName>
+                <surName>Johnson</surName>
+            </individualName>
+            <positionName>Curator</positionName>
+            <electronicMailAddress>leigh_johnson@byu.edu</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-1026-0944</userId>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Jared</givenName>
+                <surName>Meek</surName>
+            </individualName>
+            <positionName>Collections Manager</positionName>
+            <electronicMailAddress>jared_meek@byu.edu</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-8191-4266</userId>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-17
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>Vascular Plants. Collections Manager: Jared Meek; curator: Leigh Johnson. The herbarium has completed databasing the non-seed vascular plants, gymnosperms, and monocots with the exception of grasses. We are working though the dicots alphabetically by family, and have a scattering of other material completed. Some records that are incomplete, duplicate sheets, or that otherwise need additional attention may not be uploaded for searching here.
+As of Fall 2025, we are accelerating web-access to specimens by prioritizing and uploading base-line data (taxon, collector &amp;amp; number, date, and primary geographic political units) linked to images from which complete label data can be viewed. Complete transcript will proceed over time.The herbarium at BYU is recognized by the Index Herbariorum acronym &amp;#39;BRY&amp;#39;. &amp;#39;V&amp;#39; indicates the vascular plant portion of BRY. The vascular plant herbarium also houses a smaller collection gifted to Brigham Young University from the Ogden Forest Service, which maintains its Index Herbariorum acronym &amp;#39;OGDF&amp;#39;. BRY additionally encompasses the Herbarium of Non-Vascular Cryptogams (including lichenized fungi), which is administered independently with its own database, catalog numbers, and portal. The non-vascular cryptograms &amp;amp; lichens are curated by Steven Leavitt. Information made available here electronically, including specimen data and images, has been produced by support from Brigham Young University, NSF grants DBI&amp;ndash;1203616 &amp;amp; 2448892, the Grand Canyon Trust, and a Utah-BLM Challenge Cost-Share agreement. Any opinions, findings, and conclusions or recommendations expressed in this material are those of our herbarium and do not necessarily reflect the views of the National Science Foundation or other supporting agencies. Please acknowledge BRY in publications or products that have benefitted from the use of these data.
+</para>
+        </abstract>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://intermountainbiota.org/portal/content/dwca/BRY-V_DwC-A.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <organizationName>Brigham Young University Herbarium</organizationName>
+            <phone>801/ 422-5241</phone>
+            <electronicMailAddress>leigh_johnson@byu.edu</electronicMailAddress>
+            <onlineUrl>https://lsm.byu.edu/research-collections</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-1026-0944</userId>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T03:52:21Z</dateStamp>
+                <citation>Brigham Young University Vascular Plant Herbarium (2026). Brigham Young University Herbarium. Occurrence dataset https://doi.org/10.15468/yvnv66 accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

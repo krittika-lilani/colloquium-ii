@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="0888a0e6-25fc-46e8-a8c7-d5a0fc591ed5"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/7jub7t</alternateIdentifier>
+        <alternateIdentifier>https://ipt-nigeria.gbif.fr/resource?r=checklist_of_phyplankton_in_epe_lagoon</alternateIdentifier>
+        <alternateIdentifier>0888a0e6-25fc-46e8-a8c7-d5a0fc591ed5</alternateIdentifier>
+        <alternateIdentifier>http://ipt-nigeria.gbif.fr/resource?r=checklist_of_phyplankton_in_epe_lagoon</alternateIdentifier>
+        <title>PHYTOPLANKTON AND FLORA COMPOSITION OF SOUTH WESTERN REGION OF THE NIGERIAN COASTAL ENVIRONMENTS</title>
+        <creator>
+            <individualName>
+                <givenName>Temitope</givenName>
+                <surName>Onuminya</surName>
+            </individualName>
+            <organizationName>University of Lagos</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>Department of Botany University of Lagos</deliveryPoint>
+                <city>Akoka</city>
+                <administrativeArea>Lagos</administrativeArea>
+                <postalCode>23401</postalCode>
+                <country>NIGERIA</country>
+            </address>
+            <phone>+2347030241452</phone>
+            <electronicMailAddress>tadeyemi@unilag.edu.ng</electronicMailAddress>
+            <onlineUrl>http://www.unilag.edu.ng/botany</onlineUrl>
+            <userId directory="https://scholar.google.com/citations?user=">RXZrUZIAAAAJ&amp;hl=en</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Oluwatoyin</givenName>
+                <surName>Ogundipe</surName>
+            </individualName>
+            <organizationName>University of Lagos</organizationName>
+            <positionName>Professor</positionName>
+            <address>
+                <deliveryPoint>Department of Botany, University of Lagos</deliveryPoint>
+                <city>Akoka</city>
+                <administrativeArea>Lagos</administrativeArea>
+                <postalCode>23401</postalCode>
+                <country>NIGERIA</country>
+            </address>
+            <phone>+2348023201618</phone>
+            <electronicMailAddress>oogundipe@unilag.edu.ng</electronicMailAddress>
+            <onlineUrl>http://cebcem.unilag.edu.ng</onlineUrl>
+            <userId directory="https://scholar.google.com/citations?user=">VWQwLZgAAAAJ&amp;hl=en</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Temitope</givenName>
+                <surName>Onuminya</surName>
+            </individualName>
+            <organizationName>University of Lagos</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>Department of Botany University of Lagos</deliveryPoint>
+                <city>Akoka</city>
+                <administrativeArea>Lagos</administrativeArea>
+                <postalCode>23401</postalCode>
+                <country>NIGERIA</country>
+            </address>
+            <electronicMailAddress>tadeyemi@unilag.edu.ng</electronicMailAddress>
+            <onlineUrl>http://www.unilag.edu.ng/botany</onlineUrl>
+            <userId directory="https://scholar.google.com/citations?user=">RXZrUZIAAAAJ&amp;hl=en</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Olakunbi</givenName>
+                <surName>Kunrunmi</surName>
+            </individualName>
+            <organizationName>University of Lagos</organizationName>
+            <positionName>Lecturer</positionName>
+            <address>
+                <deliveryPoint>Department of Botany University of Lagos</deliveryPoint>
+                <city>Akoka</city>
+                <administrativeArea>Lagos</administrativeArea>
+                <postalCode>23401</postalCode>
+                <country>NIGERIA</country>
+            </address>
+            <electronicMailAddress>okunrunmi@unilag.edu.ng</electronicMailAddress>
+            <onlineUrl>http://www.unilag.edu.ng/botany</onlineUrl>
+            <userId directory="http://scholar.google.com/citations?user=">https://scholar.google.com/citations?hl=en&amp;user=_gBnyKoAAAAJ</userId>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Temitope</givenName>
+                <surName>Onuminya</surName>
+            </individualName>
+            <organizationName>University of Lagos</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>DEPARTMENT OF BOTANY</deliveryPoint>
+                <city>AKOKA</city>
+                <administrativeArea>LAGOS</administrativeArea>
+                <postalCode>23401</postalCode>
+                <country>NIGERIA</country>
+            </address>
+            <phone>+2347030241452</phone>
+            <electronicMailAddress>tadeyemi@unilag.edu.ng</electronicMailAddress>
+            <onlineUrl>http://www.unilag.edu.ng/botany</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>George</givenName>
+                <surName>Nodza</surName>
+            </individualName>
+            <organizationName>University of Lagos</organizationName>
+            <positionName>Dr</positionName>
+            <address>
+                <deliveryPoint>Department of Botany</deliveryPoint>
+                <city>Akoka</city>
+                <administrativeArea>Lagos</administrativeArea>
+                <postalCode>23401</postalCode>
+                <country>NIGERIA</country>
+            </address>
+            <electronicMailAddress>gnodza@unilag.edu.ng</electronicMailAddress>
+            <role>CURATOR</role>
+        </associatedParty>
+        <pubDate>
+                2022-10-14
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            This is a checklist of Pyhtoplanktons in Lagos, Epe and Lekki lagoon as observed through sampling of the environment from November 2012 to April 2014
+        </abstract>
+        <keywordSet>
+            <keyword>Yewa lagoon</keyword>
+            <keyword>Lekki Lagoon</keyword>
+            <keyword>Epe Lagoon</keyword>
+            <keyword>Badagry lagoon</keyword>
+            <keyword>Lagos Lagoon</keyword>
+            <keyword>Apese lagoon</keyword>
+            <keyword>Lagos flora</keyword>
+            <keyword>Ondo waters</keyword>
+            <keyword>Checklist</keyword>
+            <keyword>Phytoplankton</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt-nigeria.gbif.fr/archive.do?r=checklist_of_phyplankton_in_epe_lagoon</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The record covers Ijede, Itokin, Imope, Imoru, Ejirin jetty, Epe jetty, Abomiti, Imu, Saga river and Oshun river</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>2.763</westBoundingCoordinate>
+                    <eastBoundingCoordinate>5.389</eastBoundingCoordinate>
+                    <northBoundingCoordinate>8.331</northBoundingCoordinate>
+                    <southBoundingCoordinate>6.392</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1958-01-06
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2016-03-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>The data comprises of phytoplanktons and other floral diversity of the South Western Region of the Nigerian Coastal Environments.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Baccilariophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Euglenophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cyanophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chlorophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Trebouxiophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Zynematophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Dinophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Tracheophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Ochrophyta</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para>Dates and Locations of the collections as well as number of individuals collected per location has been provided.</para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Olakunbi</givenName>
+                <surName>Kunrunmi</surName>
+            </individualName>
+            <organizationName>University of Lagos</organizationName>
+            <positionName>Lecturer</positionName>
+            <address>
+                <deliveryPoint>Department of Botany University of Lagos</deliveryPoint>
+                <city>Akoka</city>
+                <administrativeArea>Lagos</administrativeArea>
+                <postalCode>23401</postalCode>
+                <country>NIGERIA</country>
+            </address>
+            <electronicMailAddress>okunrunmi@unilag.edu.ng</electronicMailAddress>
+            <onlineUrl>http://www.unilag.edu.ng/botany</onlineUrl>
+            <userId directory="http://scholar.google.com/citations?user=">https://scholar.google.com/citations?hl=en&amp;user=_gBnyKoAAAAJ</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Twelve locations were identified for collection on a monthly basis throughout the study period.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Epe lagoon and its environs, Ondo, Oyo and Ogun states</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Random sampling was used</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Replication was done per site to ensure quality control</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project id="BID-AF2020-022-NAC">
+                <title>Implementation of the Biodiversity Information and data System for Coastal Ecosystems in Nigeria - BID-AF2020-022-NAC</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Olakunbi</givenName>
+                    <surName>Kunrunmi</surName>
+                    </individualName>
+            <userId directory="http://scholar.google.com/citations?user=">https://scholar.google.com/citations?hl=en&amp;user=_gBnyKoAAAAJ</userId>
+                    <role>AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Oluwatoyin</givenName>
+                    <surName>Ogundipe</surName>
+                    </individualName>
+            <userId directory="https://scholar.google.com/citations?user=">VWQwLZgAAAAJ&amp;hl=en</userId>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Temitope</givenName>
+                    <surName>Onuminya</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para>Mobilization of Nigerian Coastal Biodiversity Data for Publication to GBIF</para>
+                </abstract>
+                <funding>
+                    <para>GBIF-BID Grant</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:10Z</dateStamp>
+                <citation>Onuminya T, Ogundipe O (2022): PHYTOPLANKTON AND FLORA COMPOSITION OF SOUTH WESTERN REGION OF THE NIGERIAN COASTAL ENVIRONMENTS. v1.7. University of Lagos. Dataset/Occurrence. https://ipt-nigeria.gbif.fr/resource?r=checklist_of_phyplankton_in_epe_lagoon&amp;v=1.7 https://doi.org/10.15468/7jub7t accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>OA KUNRUNMI AND TA ADESALU (2019). SEASONAL AND SUCCESSIONAL PATTERNS OF PHYTOPLANKTON IN EPE LAGOON, LAGOS, NIGERIA. AFRICAN JOURNAL OF AQUATIC SCIENCE, 44 (4): 349 -360.
+
+Doore, MPO, 2022. 
+
+Ajibare, A.O | Olawusi-Peters, O.O | Bello-Olusoji, O.A. (2019). Plankton Dynamics as Pollution Indicator in the Coastal Waters of Ondo State, Nigeria. International Journal of Fisheries and Aquaculture Research. 5(1): 22-31.
+
+Akin-Oriola, G.A. (2003). Onteh Phytoplankton of Awba reservoir, Ibadan, Nigeria. Rev. Biol. Trop. 51(1): 99-114
+
+Onyema, I.C | Nwabuzor, E.J | Igwe, C.O. (2014). The water Quality Phytoplankton and Zooplankton of the Lower Ogun River Lagos. International Journal of Life Sciences, 3(2): 16-25.
+
+Adesalu, T.A | Nwankwo, D.I (2009). A Checklist of Lekki Lagoon Diatoms. International Journal of Botany, 5(2): 126-134.
+
+Onyema, I.C., | Nwankwo, D.I., | Oduleye, T.
+
+Onyema, I.C (2009). The water Chemistry, Phytoplankton Biomass (Chlorophyii a), Episammic and Periphytic Algae of the Apese Lagoon, Lagos. Report and Opinion, 2009;1(5), 31 - 40.
+
+Adesalu, T.A | Nwankwo, D.I (2009). A Checklist of Lekki Lagoon Diatoms. International Journal of Botany, 5(2): 126-134.
+
+Onyema, I.C (2013). The Water Quality Conditions and Phytoplankton of Two Mamgroove Creeks and an Adjoining Lagoon. Research Journal of Pharmaceutical, Biological and Chemical Sciences. 4(3): 627- 638.
+
+&quot;Onuoha, P.C | Nwankwo, D.I. | Vyverman, W. (2010). A checklist of phytoplankton species of Ologe Lagon, Lagos south-western Nigeria. Journal of American Science, 
+6(9):297-400&quot;
+
+Effiong, K.S | Inyang, A.I (2016). Diversity of Phytoplankton in Iragbo Part of Yewa Lagoon SouthWest, Nigeria. American Journal of Bioscience, 4(4): 41-48.
+
+Adejumobi, K.O | Nwankwo, D.I | Adedipe, J. (2019). Environmental characteristics, plankton diversity and seasonal variation at the Makoko creek. International Journal of Fisheries and Aquatic Studies, 7(3): 203-212.
+
+Ajuzie, C.C. | Houvenaghel, G.T. (2009). Preliminary survey of potentially harmful dinoflagellates in Nigeria&apos;s coastal waters. Fottea 9(1): 107–120
+
+Emmanuel, B.E | Onyema, I.C. (2007). The Plankton and Fishes of a Tropical Creek in South-Western Nigeria. Turkish Journal of Fisheries and Aquatic Sciences 7: 105-113.</citation>
+                </bibliography>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

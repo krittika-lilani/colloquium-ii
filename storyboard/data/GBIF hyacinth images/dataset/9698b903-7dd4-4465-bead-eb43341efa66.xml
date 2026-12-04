@@ -1,0 +1,1110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="9698b903-7dd4-4465-bead-eb43341efa66"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/9qirxx</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/iavh/resource?r=hidrob_anh_2021</alternateIdentifier>
+        <alternateIdentifier>9698b903-7dd4-4465-bead-eb43341efa66</alternateIdentifier>
+        <title>Línea base general de recursos hidrobiológicos para el valle medio del Magdalena - VMM</title>
+        <creator>
+            <individualName>
+                <surName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <onlineUrl>http://www.humboldt.org.co</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>Agencia Nacional de Hidrocarburos</surName>
+            </individualName>
+            <organizationName>Agencia Nacional de Hidrocarburos</organizationName>
+            <address>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <onlineUrl>http://www.humboldt.org.co</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>Infraestructura Institucional de Datos</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>i2d@humboldt.org.co</electronicMailAddress>
+            <onlineUrl>http://www.humboldt.org.co</onlineUrl>
+            <role>CUSTODIAN_STEWARD</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Camilo</givenName>
+                <surName>Castillo</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Contratista</positionName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>sccastilloa@gmail.com</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Nédiker Stiven</givenName>
+                <surName>González Castillo</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Contratista</positionName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>nedikers.gc@gmail.com</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Alejandro</givenName>
+                <surName>Villarreal</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander Von Humboldt</organizationName>
+            <positionName>Contratista</positionName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>alejovillarreal@gmail.com</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Juan Carlos</givenName>
+                <surName>Quijano-Tristancho</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigador</positionName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>jquijano@humboldt.org.co</electronicMailAddress>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <pubDate>
+                2022-08-17
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            Bajo los Convenios No. 21-095 y 21-450 suscritos con la Agencia Nacional de Hidrocarburos - ANH, se llevó a cabo el levantamiento de la línea base general de la biodiversidad y ecosistemas para el área de interés del Valle Medio del Magdalena. Se realizaron muestreos de biodiversidad de diferentes grupos biológicos, en este recurso se presentan los resultados de las comunidades de macroinvertebrados acuáticos, fitoplancton, zooplancton, fitoperifiton y macrófitas acuáticas. El recurso suma un total de 11543 registros biológicos entre aguas altas y aguas bajas, de los cuales para aguas altas se obtuvieron 2069 registros y en aguas bajas 2406 para los Macroinvertebrados acuáticos. La densidad total para este grupo en ambas épocas fue de 84666 ind/m2, de las cuales para aguas altas correspondió a 47510,34 Ind/m2 y para bajas fue de 37155,80 ind/m2 con un total de 286 morfoespecies reportadas para ambas épocas, de las cuales en aguas altas se encontró un total de 206, mientras que en aguas bajas 242 morfoespecies.   Para Fitoplancton se obtuvo un total de 2383 registros biológicos para ambas épocas climáticas de las cuales se reportaron 1227 y 1156 para aguas altas y bajas respectivamente. La densidad total para el estudio fue de 43842154,75 Ind/L con una densidad total de 2709986,75 y 41132167,99 Ind/L  para aguas altas y bajas respectivamente; el número de morfoespecies totales para esta comunidad fue de 306 para ambas epocas climáticas, de las cuales se registraron 225 para aguas altas y 216 para aguas bajas. Para zooplancton se obtuvo un total de 842 registros biológicos con 357 para aguas altas y 485 para aguas bajas; la densidad total fue de 5577,23 Ind/L correspondientes a 1869,42 Ind/L y 3707,82 ind/L para aguas altas y bajas respectivamente; distribuidos en  54 y  53 morfoespecies para aguas altas y bajas respectivamente correspondientes a 69 morfoespecies para ambas épocas climáticas en total. Para Fitoperifiton el total de registros biológicos para ambas épocas climáticas fue de 3310 con  1575  y 1735 registros biológicos para aguas altas y bajas respectivamente; la densidad total para ambas épocas fue de 49521008,63 células/cm2 , con 11626237,89 células/cm2 y 37894770,74 células/cm2 para aguas altas y bajas respectivamente; de los cuales se obtuvieron un total de 368 morfoespecies para ambas épocas, mientras que para aguas altas se obtuvieron 216 morfoespecies y 303 para aguas bajas. Y para macrófitas acuáticas se obtuvo un total de 533 registros biológicos correspondientes a 245 y 288 registros para aguas altas y bajas respectivamente. La cobertura total para aguas altas fue de 439,20 m2 y con un total de 172 morfoespecies para todo el estudio con 104 morfoespecies en aguas altas y 122 en aguas bajas.
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Magdalena Medio</keyword>
+            <keyword>PPII</keyword>
+            <keyword>fitoperifiton</keyword>
+            <keyword>fitoplancton</keyword>
+            <keyword>línea base general</keyword>
+            <keyword>registro biológico</keyword>
+            <keyword>zooplancton</keyword>
+            <keyword>Santander</keyword>
+            <keyword>perifiton</keyword>
+            <keyword>macroinvertebrados acuáticos</keyword>
+            <keyword>macrófitas acuáticas</keyword>
+            <keywordThesaurus>N/A</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://ipt.biodiversidad.co/iavh/resource.do?r=hidrob_anh_2021</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/iavh/archive.do?r=hidrob_anh_2021</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El área de estudio propuesta para Guane-Kalypso y Platero, se encuentra ubicada principalmente en el departamento de Santander en los municipios de Puerto Wilches, Barrancabermeja, Sabana de Torres. Con influencia también en el departamento de Bolívar en los municipios de Cantagallo y San Pablo, así como en el departamento de Antioquia en el municipio de Yondó. Esta área de estudio es de aproximadamente 178.958 ha</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-74.039</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-73.659</eastBoundingCoordinate>
+                    <northBoundingCoordinate>7.698</northBoundingCoordinate>
+                    <southBoundingCoordinate>7.061</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2021-07-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2021-10-18
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2022-03-17
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2022-07-11
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>MACROINVERTEBRADOS ACUÁTICOS
+Para Aguas altas el total de individuos fue de  22831 individuos representados en 2069 registros biológicos con una densidad total de 47535,82 Ind/m2 de macroinvertebrados acuáticos distribuidos en 80 familias, 160 géneros y 212 morfoespecies. Para aguas bajas el total de individuos fue de 29736 individuos representados en 2406 registros biológicos con una densidad de 37155,79 Ind/m2 distribuidos en 82 familias, 164 géneros  243 morfoespecies y   La taxonomía propuesta sigue Hamada et al., 2018; y para cada grupo a nivel genérico se emplearon claves o artículos científicos de Referencia.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Hirudinida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Hemiptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Diptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Odonata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ephemeroptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Trombidiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Trichoptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Rhynchobdellida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Veneroida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Plecoptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Architaenioglossa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Tubificida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Lepidoptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Diplostraca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Basommatophora</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Hemiptetra</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Collembola</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Neuroptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Araneae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Decapoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Neotaenioglossa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Mesogastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sarcoptiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Lumbriculida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cyclestherida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Haplotaxida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Megaloptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Coleoptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Oribatida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Neoophora</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>FITOPLANCTON
+Para Fitoplancton se obtuvo un total de 53741 individuos representados en 1227 registros biológicos con una densidad total de 2709986,75 células/L distribuidos en 56 familias, 77 géneros y 231 morfoespecies. Mientras que en aguas bajas se obtuvo un total de 108315 individuos representados en 1156 registros con una densidad total de 41132167,99 células/L distribuidos en 53 familias, 89 géneros y 222 morfoespecies La taxonomía propuesta sigue Algabase.org; y para cada grupo a nivel genérico se emplearon claves o artículos científicos de Referencia.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Eunotiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fragilariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Aulacoseirales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Naviculales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gonyaulacales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Euglenida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sphaeropleales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Surirellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Melosirales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Desmidiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Oedogoniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cymbellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Oscillatoriales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Bacillariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cryptomonadales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Nostocales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Pseudanabaenales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Mastogloiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zygnematales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Spiirulinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Synechococcales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Acrochaetiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Tabellariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Licmophorales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chlamydomonadales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chlorococcales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Goniochloridales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Synurales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Trebouxiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Pyrenomonadales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Peridiniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chroococcales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Surirellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zygnematales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chlorellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gymnodiniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Mischococcales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chromulinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Achnanthales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cocconeidales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Trebouxiophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ulotrichales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>ZOOPLANCTON 
+Para zooplancton se obtuvo en aguas altas un total de 3409 individuos representados en 357 registros biológicos con una densidad total de 1869,42 Ind/L distribuidos en 24 familias, 27 géneros y 54 morfoespecies.  Mientras que para aguas bajas se obtuvo un total de 4915 individuos representados en 485 registros biológicos con una densidad total de 3707,82 Ind/L distribuidos en 21 familias, 24 géneros y 53 morfoespecies La taxonomía propuesta sigue GBIF.org; y para cada grupo a nivel genérico se emplearon claves o artículos científicos de Referencia.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Moinidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Arcellidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Testudinellidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Brachionidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Euchlanidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lecanidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Proalidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Trichocercidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Dicranophoridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Notommatidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cyclopidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cyprididae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Asplanchnidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Filiniidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Synchaetidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Trichotriidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Diaptomidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Bosminidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Daphniidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Epiphanidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Sididae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Mytilinidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Macrothricidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lepadellida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Chydoridae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>FITOPERIFITON 
+Para fitoperifiton en aguas altas se obtuvo un total de 55366 individuos representados en 1575 registros biológicos, con una densidad total de 11626237,89 Células/cm2, distribuidos en 49 familias, 67 géneros y 224 morfoespecies. Mientras que en aguas bajas se obtuvo un total de 79497 individuos representados en 1735 registros biológicos, con una densidad total de 37894770,73 Células/cm2, distribuidos en 63 familias, 98 géneros y 303 morfoespecies La taxonomía propuesta sigue Algabase.org; y para cada grupo a nivel genérico se emplearon claves o artículos científicos de Referencia.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Eunotiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Naviculales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Oedogoniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Mastogloiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zygnematales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Desmidiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Nostocales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sphaeropleales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Aulacoseirales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cryptomonadales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cymbellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Bacillariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Oscillatoriales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Synechococcales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chaetophorales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Surirellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Acrochaetiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cocconeidales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Euglenida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Spiirulinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Eunotiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zygnematales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chlamydomonadales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chlorellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ulvales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Mischococcales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chaetophorales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Balliales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Surirellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fragilariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Odeogoniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gymnodiniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chlorococcales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Trebouxiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Klebsormidiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cladophorales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Achnanthales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Melosirales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Microthamniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Synurales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Thalassiosirales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Trebouxiophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ulotrichales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>MACRÓFITAS ACUÁTICAS 
+Para macrófitas acuáticas para aguas altas se obtuvo una cobertura total de 439,20 m2, representados por 245 registros biológicos en con la presencia de 34 familias, 62 géneros y 104 morfoespecies. Mientras que en aguas bajas se obtuvo una cobertura total de 574,75 m2  representados por 288 registros biológicos en con la presencia de 38 familias, 85 géneros y 122 morfoespecies La taxonomía propuesta sigue Fernández et al., 2015 y Velázquez, 1994; y para cada grupo a nivel genérico se emplearon claves o artículos científicos de Referencia</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Nymphaeales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Alismatales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Commelinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Poales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Salviniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Lamiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Asterales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Myrtales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Caryophyllales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fabales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zingiberales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Polypodiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sapindales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malpighiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malpighiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Hookeriales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Selaginellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Pandanales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Liliales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Porellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Blechnales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Brassicales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gentianales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Hymenophyllales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malvales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Metzgeriales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Saxifragales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Solanales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>La Línea Base Ambiental General de Ecosistemas y Biodiversidad hace referencia a las condiciones previas, en materia biodiversidad, a las intervenciones que se originen de los Proyectos Piloto de Investigación Integral (PPII) en el territorio (Decreto 328 del 2020). 
+
+El objetivo de la Línea Base General de Ecosistemas y Biodiversidad es caracterizar la composición y abundancia de anfibios, reptiles, aves, mamíferos, himenópteros terrestres, lepidópteros diurnos, coleópteros, colémbolos, plantas , microorganismos (bacterias y hongos), peces, plancton, macrófitas, macroinvertebrados acuáticos, fitoperifiton y sonidos, durante dos temporadas climáticas (aguas altas y aguas bajas), en las coberturas vegetales, cuerpos de agua y tipos de suelo más representativos del área, durante la etapa de condiciones previas de los PPII. Esta información permitirá definir las variables e indicadores en biodiversidad para ser monitoreados durante la etapa concomitante de los PPII.</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Diana Lucia</givenName>
+                <surName>Díaz Gómez</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Profesional Senior</positionName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>ddiaz@humboldt.org.co</electronicMailAddress>
+            <onlineUrl>http://www.humboldt.org.co</onlineUrl>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Juan Carlos</givenName>
+                <surName>Quijano</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Investigador</positionName>
+            <address>
+                <deliveryPoint>Avenida Paseo Bolívar # 16-20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>jquijano@humboldt.org.co</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>MACROINVERTEBRADOS ACUÁTICOS
+Para esta comunidad dependiendo de las características intrínsecas de cada una de las estaciones se usaron diferentes técnicas de muestreo. 
+
+Toma de muestras cuantitativas con red tipo D o multihabitat
+Luego que identificados los diferentes microhábitats dentro del tramo de cada una de las diferentes estaciones y la forma como se distribuían dentro de este,  se repartió el esfuerzo de muestreo (kicks o pateos) dentro de los diferentes hábitats. El esfuerzo total fue de total de 20 kicks  para cada muestra. La distribución de estos dentro de los hábitats definidos se efectuó de manera proporcional al área ocupada por cada uno dentro de la estación. El área total muestreada con esta técnica para cada uno de los puntos fue de tres metros cuadrados. 
+
+En todos los cuerpos lóticos el muestreo se realizó en la dirección contraria al flujo de agua, de aguas abajo a aguas arriba. En los ríos no vadeables, el muestreo lo efectuamos teniendo en cuenta todos los ecotonos existentes por una de sus orillas a lo largo del tramo, hasta una profundidad segura para efectuar el muestreo, siempre que no pudiéramos hacer uso de un bote. Una vez se completaban los kicks, tomamos todo el material atrapado en el copo de la red y la tamizamos con ayuda de un tamiz de 350 micrómetros para eliminar el exceso de material particulado. Adicionalmente en este lavado retiramos todo el material de gran tamaño como palos, rocas y hojas, para evitar el deterioro de los individuos dentro de la muestra.
+
+Toma de muestras cuantitativas asociadas a macrófitas con red tipo D
+Para este tipo de muestreo utilizamos la misma red tipo D o multihabitat definida dentro del método anterior.  Para este tipo de toma de muestras sumergimos la red por debajo del tapete de macrófitas, aproximadamente un metro, tratando de generar la menor turbulencia posible, una vez allí, subimos rápidamente la red para evitar la pérdida de organismos. Las macrófitas que quedaron dentro del área del marco de la red se enjuagaron dentro de esta, para que los organismos que se encontraban sujetos a las raíces y demás estructuras de la planta se soltaran y quedaran dentro de esta.  
+
+La mayor parte del material vegetativo se desechó, previa revisión visual para evitar la perdida de organismos. Este proceso se realizó cinco (5) veces por sitio de muestreo para integrar la muestra por cada punto, cada una de las cuales tuvo un área total de 0.45 m2. En algunas estaciones debido a la profundidad del cuerpo de agua el muestreo lo efectuamos desde un bote. En cada estación tomamos muestras por triplicado. 
+
+Toma de muestras con draga
+Para la toma de muestra con draga se ancló previamente el bote y se midió la profundidad con ayuda de la sonda. La draga se aseguró con una cuerda y se lanzó verticalmente hasta el fondo del cuerpo de agua, después de haber llegado al fondo, se envió el mensajero por el cabo para accionar el cierre de la draga. Posteriormente se subió la draga, para recibir el material béntico. En cada punto se efectuaron tres dragados; el sedimento se depositó en un tamiz con ojo de malla de 350 μm, donde se lavó para evitar el exceso de sedimento en la muestra. El área total muestreada con esta técnica fue de 0.067 m2.
+
+La preservación se efectuó con etanol al 90%, adicionando el material bentónico en bolsas resellables. Una vez en el laboratorio, las muestras fueron lavadas nuevamente con un tamiz y se separaron todos los individuos bajo estereoscopio. Posteriormente se identificaron al nivel taxonómico más bajo posible haciendo uso de claves especializadas como Hamada et al, 2018.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>COMUNIDADES PLANCTÓNICAS (FITOPLANCTON Y ZOOPLANCTON)
+
+Una vez se definía la estación, se tomó una muestra integrada a profundidad y hacia el ancho del cuerpo de agua. Esta integración se efectuó a partir de nueve submuestras de tres puntos sobre un mismo transecto perpendicular a la costa. La distancia entre cada punto fue equidistante, tratando de cubrir el ancho del cuerpo de agua para zonas vadeable y hasta el punto medio o zona de mayor profundidad para grandes ríos. En cada punto se tomaron tres muestras para la comunidad fitoplanctónica y tres para la zooplanctónica. 
+
+Previamente, se estableció la profundidad de disco Secchi, para lo cual se uso el disco Secchi. Este se sumergió verticalmente desde uno de los costados del bote o en la mitad del cuerpo de agua en las estaciones en las que no hicimos uso este. Para establecer la zona fótica efectuamos una primera medición a la profundidad en la que el observador, que mira el plato verticalmente desde la superficie, dejó de verlo y una segunda medición cuando el mismo observador volvió a verlo al arrastrar el disco hacia la superficie. El promedio de estas dos mediciones es llamado profundidad de transparencia de Secchi. El valor promedio obtenido (profundidad de transparencia de Secchi) lo multiplicamos por 2,7 para obtener la profundidad de la zona fótica.
+
+Cuando la estación presentó una profundidad menor a dos metros, la muestra se recolectó entre 0,5 a 1 m por debajo de la superficie, de igual forma en cuerpos vadeables con ayuda de la botella de Van Dorn. En cuerpos con profundidades mayores a dos metros efectuamos la integración de las submuestras de agua tomando una de superficie (aproximadamente a 30 cm), otra a la mitad de la profundidad de capa fótica y la última unos centímetros por encima de la profundidad de la capa fótica (2,7 * la profundidad de transparencia de Secchi (DS)). Estas las vaciamos en un balde; para posteriormente filtrar el contenido con la red de fitoplancton (23 µm) o zooplancton (63 µm), según fuera el caso. Este proceso lo repetimos hasta completar las nueve submuestras definidas en el transecto perpendicular a la orilla a las diferentes profundidades, el cual correspondió a un volumen de 27 litros con una botella de 3 litros. Una vez se realizó la integración con el volumen definido, tomamos el colector y adicionamos el contenido en el frasco plástico de color ámbar, previa concentración en este.  
+
+Para las muestras de fitoplancton se adicionó un mililitro de Lugol por cada 100 ml de muestra y posteriormente se adicionó la solución fijadora (formalina al 4% bufferada) en relación 1:1. Mientras que para la comunidad zooplanctónica adicionamos agua carbonatada o soda para relajar los individuos y posteriormente el fijador en relación 1:1 (formalina al 4% bufferada). 
+
+Los análisis se efectuaron en microscopio convencional a 40X, con la ayuda de cámaras Sedgwick Rafter (SR) para ambas comunidades. El conteo para la comunidad fitoplanctónica se efectuó hasta alcanzar 400 células, posteriormente si este número se alcanzó antes de terminar toda la placa SR, se efectuó un barrido para revisar e identificar las demás morfoespecies presentes. Si Por el contrarió no se alcanzaba a obtener el conteo de células definido se contaron hasta cinco cámaras SR. Mientras para la comunidad zooplanctónicas, se contaban 10 alícuotas de cada muestra y se registraron las abundancias en individuos/L .</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>COMUNIDAD FITOPERIFÍTICA
+Debido a las variaciones típicas entre los humedales lóticos y lénticos en la zona de estudio y dependiendo de la disponibilidad de sustratos en cada una de las estaciones o por la profundidad en estas se efectuaron dos diferentes metodologías para la obtención de las muestras fitoperifíticas, las cuales explicamos a continuación. 
+
+Toma de muestras en sustratos duros naturales o artificiales
+Para la toma de este tipo de muestras, extrajimos el sustrato seleccionado del agua, que podía ser una roca, tronco, o sustrato artificial, para evitar la pérdida de algas por efecto de la corriente. Posteriormente ubicamos el marco con área definida (3 x 3 cm) sobre la estructura para raspar dentro de este el biofilm presente con cepillo de dientes y posteriormente este lo lavamos en aproximadamente 50 ml de agua filtrada para desprender las algas adheridas. Este proceso lo repetimos varias veces para abarcar un área aproximada de 100 cm2 (12 cuadrantes de 3x3 cm). Una vez habíamos efectuado todos los raspados correspondientes para el área en mención, adicionamos 0,5 ml de Lugol y fijamos con solución de formalina al 4% bufferada en proporción 1:1.
+
+Toma de muestras sobre plantas acuáticas o partes sumergidas de helófitas (Epifiton)
+Para este tipo de toma de muestra fitoperifítica tomamos tallos cortados de aproximadamente 5 cm longitud de macrófitas sumergidas que presentaban incidencia lumínica, en general cortamos 10 fragmentos de macrófitas de forma cilíndrica para cada una de las muestras. Este material lo dispusimos en el frasco de muestra con agua filtrada y fijamos con formalina la 4% buferada en relación 1;1. Posteriormente cada fragmento lo raspamos en el laboratorio con un cepillo y lavamos cuidadosamente dentro de la muestra las cerdas de este, para desprender las algas adheridas. 
+
+El análisis de las muestras se efectuó en microscopio invertido, con celdas de sedimentación de 10 ml. Para el análisis las muestras se homogenizaron previamente y se pusieron a sedimentar durante 24 horas. Posteriormente se contaron hasta un máximo de 400 células. Identificando cada morfoespecie con la ayuda de guías regionales especializadas.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>COMUNIDAD DE MACRÓFITAS ACUÁTICAS
+La composición de especies presentes para las comunidades de macrófitas (hidrófitos y helófitas) la obtuvimos a partir de cuadrantes de 1 metro x 1 metro, que dispusimos en transectos de 10 metros en cada tramo de 100 metros; mientras que su la determinamos por medio del porcentaje de cobertura definida en el total del área muestreada para cada punto, asociada a los cuadrantes trabajados para los hidrófitos y helofitos respectivamente.
+
+Toma de muestra de macrófitas en humedales de carácter lótico vadeables y no vadeables
+En cada uno de los tramos definimos dos transectos sobre el cuerpo del agua (perpendiculares a la orilla) y dos transectos paralelos al cauce, estos últimos intercalados en cada una de sus orillas. 
+
+En los transectos que definimos sobre el cuerpo de agua, ubicamos 10 cuadrantes consecutivos de 1 x 1 metro de forma perpendicular a este, cinco aguas arriba y cinco aguas abajo de este. Dicho proceso lo realizamos en ambas orillas y en el centro del cuerpo de agua, distanciándolos equitativamente. En cada cuadrante que dispusimos sobre el cuerpo de agua, definimos el porcentaje de cobertura de cada una de las especies presentes. En algunos casos, cuando el cuerpo de agua no era muy ancho solo se pudo colocar uno de los tres. Cada uno de los transectos que trabajamos los referenciamos al inicio y final, tanto para la franja de hidrófitos como de helófitas.   
+
+En el caso de los humedales lóticos no vadeables, como el río Magdalena, la idea era efectuar dos transectos paralelos a la orilla para helófitas e hidrofitos, pero debido a la alta carga de sedimento del río, el establecimiento de la comunidad de macrófitas de tipo hidrofitos era nula en la franja de orilla. A pesar de esto se efectuó la caracterización de los hidrofitos en las zonas donde se pudo caminar. 
+
+Una vez terminábamos de medir las coberturas en las tres zonas del cuerpo de agua con los cuadrantes, seleccionamos una de las orillas para efectuar la medición de coberturas para la franja de helófitas. Los cuadrantes se ubicaron sobre el transecto de 10 metros de longitud, uno seguido del otro. 
+
+Toma de muestra de macrófitas en humedales de carácter léntico
+Para cada estación definimos entre dos y tres transectos cada uno compuesto por diez cuadrantes de 1 x 1 m, ubicados desde la orilla hacia la parte interior del cuerpo de agua en puntos diferentes, siempre que el parche de macrófitas fuera lo suficientemente extenso, con el fin de abarcar todos los organismos que pudieran estar presentes desde la zona orilla hacia el interior, abarcando las plantas helófitas e hidrófitas. En caso contrario, ubicamos dos transectos de forma paralela a la orilla en el borde exterior del parte del parche de macrófitas y dos en la franja de helófitas. En cada uno de los cuales tomamos 10 cuadrantes de1 x 1 metro de manera continua. 
+
+Preservación y prensado de las muestras
+Adicionalmente, para cada una de las especies que encontramos dentro de las estaciones, colectamos una muestra para su posterior identificación en laboratorio, la cual preservamos con etanol al 96% y prensamos. Cada uno de los morfotipos los rotulamos en cinta de enmascarar y en el pliego de papel periódico, Previamente eliminamos los excesos de material vegetal que pudieran deteriorar la muestra, así como el sedimento que pudiera tener. Para cada uno de estos intentamos que tuvieran todas las estructuras presentes, incluidas flor y fruto, siempre que las encontramos maduras. 
+
+La identificación se realizó posteriormente a que las plantas fueron alistadas y secadas para el montaje para entrega de colecciones. La identificación se realizó con claves regionales.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El área priorizada de proyectos de hidrocarburos en la cuenca del Valle Medio del Magdalena denominada Guane-Kalypso y Platero, tiene una extensión total aproximada de 178.958 ha, se encuentra entre los 0 y los 216 m s. n. m., en los departamentos de Santander (municipios de Puerto Wilches, Barrancabermeja y Sabana Torres), Bolívar (municipios de Cantagallo y San Pablo) y Antioquia (municipio de Yondó). Los principales biomas son el Zonobioma Húmedo Tropical, el Helobioma, Hidrobioma y Peinobioma de la unidad biogeográfica del Magdalena Medio y Depresión Momposina. 
+
+Los monitores de aguas superficiales para esta primera fase los desarrollamos y dividimos en tres sectores principales para facilitar su análisis posteriormente. Los cuales enmarcamos para la parte norte del área priorizada en la zona de estudio de Guane-Kalypso; al sur de este, se ubicó la zona de estudio de Platero y hacia el oriente la zona de caracterización. Todos estos los encontramos ubicados dentro del municipio de Puerto Wilches, Santander. 
+
+Dentro de esta zona se establecieron estaciones en diferentes humedales de carácter Lótico, clasificados según su orden (1,2,3,4), incluidos algunos puntos en el río Magdalena  y otros se ubicaron en humedales lénticos dentro del área de estudio.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Antes de iniciar con la recolección de muestras de las diferentes comunidades hidrobiológicas realizamos un recorrido de hasta 500 m en el punto de muestreo con el fin de reconocer diferentes microhábitats o coriotopos, que permitieran la obtención de muestras representativas. Se seleccionó un tramo para las comunidades hidrobiológicas de 100 metros. Una vez , definimos  los tramos tomamos la profundidad dentro de cada uno de los puntos del transecto con una ecosonda. 
+
+Adicionalmente en cada punto tomamos los datos de los parámetros in situ de temperatura, conductividad, solidos disueltos totales (TDS), oxígeno disuelto, porcentaje de saturación de oxígeno y pH, previo al inicio de actividades de muestreo con ayuda de un equipo multiparamétrico marca Hanna HI98194. Y posteriormente efectuamos la toma de muestras fisicoquímicas de agua para que posteriormente fueran analizadas en el laboratorio Químico de Consultas Industriales de la Universidad Industrial de Santander. 
+Los parámetros que van a ser analizados para las muestras de agua son carbono orgánico, fosforo disponible, magnesio, calcio, sodio, total de solidos disueltos, sólidos totales, sólidos en suspensión, sólidos solubles, fosfatos, nitratos, silicatos, grasas y aceites, sustancias activas al azul de metileno (SAAM), carbonatos, dureza cálcica, dureza total y alcalinidad.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>- Para las muestras se efectuaron muestras por triplicado. 
+- Se efectuó revisión de cada uno de los resultados para las diferentes comunidades. 
+-Asociado con el análisis de las muestras, se tomó registro fotográfico de cada morfoespecie por punto, para poder verificar la identificación realizada para las diferentes comunidades hidrobiológicas.
+-Se efectuó la identificación de organismos de las diferentes comunidades con claves regionales actualizadas, y se verificó la taxonomía con bases especializadas.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project >
+                <title>Segunda y Tercera Fase de la línea base general de ecosistemas y biodiversidad para el valle medio del Magdalena - VMM</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Diana Lucía</givenName>
+                    <surName>Díaz Gómez</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>Convenio No. 21-095 suscrito con la Agencia Nacional de Hidrocarburos -ANH
+Convenio No. 21-450 suscrito con la Agencia Nacional de Hidrocarburos -ANH
+Convenio Marco No. 467 de 2020 (ANH)</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>El área de estudio propuesta para Guane-Kalypso y Platero, se encuentra ubicada principalmente en el departamento de Santander en los municipios de Puerto Wilches, Barrancabermeja, Sabana de Torres. Con influencia también en el departamento de Bolívar en los municipios de Cantagallo y San Pablo, así como en el departamento de Antioquia en el municipio de Yondó. Esta área de estudio es de aproximadamente 178.958 ha</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>Aunar esfuerzos técnicos, financieros, jurídicos y administrativos para realizar la segunda fase del levantamiento de la línea base general de los ecosistemas y la biodiversidad para las áreas priorizadas de proyectos de hidrocarburos en la cuenca Valle Medio del Magdalena.
+1. Definir los métodos y protocolos para el levantamiento de información de flora, mamíferos, anfibios, reptiles, aves, colémbolos, himenópteros terrestres, lepidópteros diurnos, coleópteros escarabeidos y melolóntidos, e insectos estridulantes, microorganismos, ictiofauna, macrófitas, macroinvertebrados, fitoperifiton, fitoplancton y zooplancton y los análisis a realizar en el área priorizada de Proyectos de hidrocarburos en la cuenca del Valle Medio del Magdalena denominada Guane-Kalypso y Platero.
+2. Llevar a cabo el evento de muestreo de aguas altas-medias: mamíferos, anfibios, reptiles, aves, colémbolos, himenópteros terrestres, lepidópteros diurnos, coleópteros escarabeidos y melolóntidos, microorganismos, ictiofauna, macrófitas, macroinvertebrados, fitoperifiton, fitoplancton y zooplancton en el área priorizada de Proyectos de hidrocarburos en la cuenca del Valle Medio del Magdalena denominada Guane-Kalypso y Platero.
+3. Llevar a cabo el muestreo de plantas del área priorizada denominada Guane-Kalypso y Platero
+4. Procesar y analizar la información obtenida en el evento de muestreo de aguas altas-medias de: mamíferos, anfibios, reptiles,  aves, colémbolos, himenópteros terrestres, lepidópteros diurnos, coleópteros escarabeidos y melolóntidos, microorganismos, ictiofauna, macrófitas, macroinvertebrados, fitoperifiton, fitoplancton y zooplancton en el área priorizada de proyectos de hidrocarburos en la cuenca del Valle Medio del Magdalena denominada Guane-Kalypso y Platero, que incluya un análisis específico asociado al proyecto Kalé, un análisis específico asociado al  proyecto Platero, y un análisis integrado para toda el área priorizada. 
+5. Llevar a cabo dos capacitaciones, una enfocada en paisaje sonoro y otra en análisis de microorganismos usando metabarcoding dirigidas a entidades del sector público y privado involucradas en el licenciamiento ambiental. Las entidades a capacitar y la modalidad (presencial o virtual) serán acordadas por el comité coordinador y operativo del convenio.
+6. Implementar la primera fase del módulo de capacitación para la apropiación social de la biodiversidad y los ecosistemas.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:29Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/9qirxx">Instituto de Investigación de Recursos Biológicos Alexander von Humboldt, Agencia Nacional de Hidrocarburos (2022). Línea base general de recursos hidrobiológicos para el valle medio del Magdalena - VMM. Version 1.2. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt. Sampling event dataset https://doi.org/10.15472/9qirxx accessed via GBIF.org on 2026-12-02.</citation>
+                <physical>
+                    <objectName>Línea base general de recursos hidrobiológicos para el valle medio del Magdalena - VMM</objectName>
+                    <characterEncoding>utf-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>txt</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://i2d.humboldt.org.co/ceiba/resource.do?r=hidrob_anh_2021</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>https://statics.sibcolombia.net/sib-resources/images/logos-socios/500px/iavh.jpg</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

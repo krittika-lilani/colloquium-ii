@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="094a2c57-dd57-4dd2-9b0c-8cd9eb4bf70e"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/dfk5mh</alternateIdentifier>
+        <alternateIdentifier>https://ipt-nigeria.gbif.fr/resource?r=ibejuflora</alternateIdentifier>
+        <title>Floral Diversity in the Wetlands of Ibeju-Lekki Area, Lagos, Nigeria</title>
+        <creator>
+            <individualName>
+                <givenName>Temitope</givenName>
+                <surName>Onuminya</surName>
+            </individualName>
+            <organizationName>University of Lagos</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>Department Of Botany</deliveryPoint>
+                <city>Akoka</city>
+                <administrativeArea>Lagos</administrativeArea>
+                <postalCode>23401</postalCode>
+                <country>NIGERIA</country>
+            </address>
+            <phone>+2347030241452</phone>
+            <electronicMailAddress>tadeyemi@unilag.edu.ng</electronicMailAddress>
+            <onlineUrl>http://www.unilag.edu.ng/botany</onlineUrl>
+            <userId directory="https://scholar.google.com/citations?user=">RXZrUZIAAAAJ&amp;hl=en</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Temitope</givenName>
+                <surName>Onuminya</surName>
+            </individualName>
+            <organizationName>University of Lagos</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>Department Of Botany</deliveryPoint>
+                <city>Akoka</city>
+                <administrativeArea>Lagos</administrativeArea>
+                <postalCode>23401</postalCode>
+                <country>NIGERIA</country>
+            </address>
+            <phone>+2347030241452</phone>
+            <electronicMailAddress>tadeyemi@unilag.edu.ng</electronicMailAddress>
+            <onlineUrl>http://www.unilag.edu.ng/botany</onlineUrl>
+            <userId directory="https://scholar.google.com/citations?user=">RXZrUZIAAAAJ&amp;hl=en</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Victor</givenName>
+                <surName>Oroleke</surName>
+            </individualName>
+            <organizationName>University of Lagos</organizationName>
+            <positionName>Technical assistant</positionName>
+            <address>
+                <deliveryPoint>DEPARTMENT OF BOTANY, Faculty of Science</deliveryPoint>
+                <city>AKOKA</city>
+                <administrativeArea>LAGOS</administrativeArea>
+                <postalCode>23401</postalCode>
+                <country>NIGERIA</country>
+            </address>
+            <electronicMailAddress>orolekevictor@gmail.com</electronicMailAddress>
+            <role>PROCESSOR</role>
+        </associatedParty>
+        <pubDate>
+                2022-12-21
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            This is a record of a survey of Floral Diversity in the Wetlands of Ibeju-Lekki Area in Lagos State, Nigeria.
+        </abstract>
+        <keywordSet>
+            <keyword>flora</keyword>
+            <keyword>Lagos</keyword>
+            <keyword>Occurrence</keyword>
+            <keyword>Wetlands</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt-nigeria.gbif.fr/archive.do?r=ibejuflora</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The survey was done in Ibeju Lekki Local government area of Lagos state.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <singleDateTime>
+                    <calendarDate>                2015
+</calendarDate>
+                </singleDateTime>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Representative members include class Liliopsida, Polypodiopsida and Magnoliopsida</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Tracheophyta</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Temitope</givenName>
+                <surName>Onuminya</surName>
+            </individualName>
+            <organizationName>University of Lagos</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>Department Of Botany</deliveryPoint>
+                <city>Akoka</city>
+                <administrativeArea>Lagos</administrativeArea>
+                <postalCode>23401</postalCode>
+                <country>NIGERIA</country>
+            </address>
+            <phone>+2347030241452</phone>
+            <electronicMailAddress>tadeyemi@unilag.edu.ng</electronicMailAddress>
+            <onlineUrl>http://www.unilag.edu.ng/botany</onlineUrl>
+            <userId directory="https://scholar.google.com/citations?user=">RXZrUZIAAAAJ&amp;hl=en</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Temitope</givenName>
+                <surName>Onuminya</surName>
+            </individualName>
+            <organizationName>University of Lagos</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>Department Of Botany</deliveryPoint>
+                <city>Akoka</city>
+                <administrativeArea>Lagos</administrativeArea>
+                <postalCode>23401</postalCode>
+                <country>NIGERIA</country>
+            </address>
+            <phone>+2347030241452</phone>
+            <electronicMailAddress>tadeyemi@unilag.edu.ng</electronicMailAddress>
+            <onlineUrl>http://www.unilag.edu.ng/botany</onlineUrl>
+            <userId directory="https://scholar.google.com/citations?user=">RXZrUZIAAAAJ&amp;hl=en</userId>
+        </contact>
+
+            <project id="BID-AF2020-009-INS">
+                <title>Expanding the visibility of the Lagos Herbarium through Digitization and Mobilization of Plant Specimen Data</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Temitope</givenName>
+                    <surName>Onuminya</surName>
+                    </individualName>
+            <userId directory="https://scholar.google.com/citations?user=">RXZrUZIAAAAJ&amp;hl=en</userId>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Victor</givenName>
+                    <surName>Oroleke</surName>
+                    </individualName>
+                    <role>PROCESSOR</role>
+                </personnel>
+                <abstract>
+                    <para>Mobilization of Plants in the Lagos Herbarium</para>
+                </abstract>
+                <funding>
+                    <para>GBIF-BID Grant</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>The project is domiciled in Lagos, Nigeria</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:34Z</dateStamp>
+                <citation>Onuminya T (2022). Floral Diversity in the Wetlands of Ibeju-Lekki Area, Lagos, Nigeria. University of Lagos. Occurrence dataset https://doi.org/10.15468/dfk5mh accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Adeniyi, T.A., | Oyebanji, O.O. | Adeonipekun, P.A. (2016). Floral Diversity in the Wetlands of Ibeju-Lekki Area, Lagos, Nigeria. Ife Journal of Science. 18(3): 729-737.</citation>
+                </bibliography>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

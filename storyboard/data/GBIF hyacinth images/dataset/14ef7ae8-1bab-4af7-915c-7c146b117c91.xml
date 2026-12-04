@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="14ef7ae8-1bab-4af7-915c-7c146b117c91"  system="http://gbif.org" scope="system"
+xml:lang="pt">
+    <dataset>
+        <alternateIdentifier>10.15468/x6pmvz</alternateIdentifier>
+        <alternateIdentifier>https://ipt.jbrj.gov.br/reflora/resource?r=ubh</alternateIdentifier>
+        <alternateIdentifier>14ef7ae8-1bab-4af7-915c-7c146b117c91</alternateIdentifier>
+        <alternateIdentifier>http://ipt.jbrj.gov.br/reflora/resource?r=ubh</alternateIdentifier>
+        <title>UB herbarium - Universidade de Brasília - Herbário Virtual REFLORA</title>
+        <creator>
+            <individualName>
+                <givenName>Regina Célia de</givenName>
+                <surName>Oliveira</surName>
+            </individualName>
+            <organizationName>Universidade de Brasília</organizationName>
+            <positionName>Curadora</positionName>
+            <address>
+                <deliveryPoint>Herbário Departamento de Botânica Universidade de Brasília ICB, Bloco D, Térreo</deliveryPoint>
+                <city>Brasília</city>
+                <administrativeArea>DF</administrativeArea>
+                <postalCode>70910-900</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>(51)3714-7000</phone>
+            <electronicMailAddress>curadoriaub@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Daniela</givenName>
+                <surName>Cemin</surName>
+            </individualName>
+            <organizationName>Universidade de Brasília</organizationName>
+            <positionName>Técnica de Herbário</positionName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Regina Célia de</givenName>
+                <surName>Oliveira</surName>
+            </individualName>
+            <organizationName>Universidade de Brasília</organizationName>
+            <positionName>Curadora</positionName>
+            <address>
+                <deliveryPoint>Herbário Departamento de Botânica Universidade de Brasília ICB, Bloco D, Térreo</deliveryPoint>
+                <city>Brasília</city>
+                <administrativeArea>DF</administrativeArea>
+                <postalCode>70910-900</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>(51)3714-7000</phone>
+            <electronicMailAddress>curadoriaub@gmail.com</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>João</givenName>
+                <surName>Lanna</surName>
+            </individualName>
+            <electronicMailAddress>joaomlanna@gmail.com</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2023-09-18
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            O herbário UB foi fundado em 1963 junto com o Departamento de Botânica da Universidade de Brasília (UnB). É o maior herbário da região Centro-Oeste. Trata-se de uma rica coleção de espécimes vegetais desidratados e montados em cartolina na forma de exsicatas, preservadas sob baixa temperatura, em ambiente controlado. Dentro da coleção, as amostras são organizadas em famílias, gêneros e espécies ordenadas alfabeticamente. Segundo os dados do CRIA (Centro de Referência em Informação Ambiental) a coleção conta com aproximadamente 241.741 registros informatizados, sendo 1.818 Tipos (ilustração ou exsicata ao qual um nome está permanentemente ligado). Porém o herbário ainda se encontra em processo de digitalização de suas amostras e estima-se que, pelo menos mais 200.000 amostras ainda não foram digitalizadas.
+
+Eminentes botânicos já foram curadores da coleção, como a Dra. Graziela Maciel Barroso, cedida pelo Jardim Botânico do Rio de Janeiro em 1960, tendo permanecido até 1968. Dra. Graziela foi substituída pelo famoso botânico amazônico João Murça Pires. O americano Dr. George Eiten, importante pelas publicações pioneiras no estudo da Vegetação do Cerrado, veio para a UnB em 1971 tendo contribuído com o Departamento até quase sua morte, em 2012. De 1993 a 2008 a 2019 a curadoria do UB foi exercida majoritariamente pela Drª Carolyn Proença, que contribuiu com a coleta de inúmeros espécimes botânicos para o acervo e, pelo trabalho hercúleo de identificação de mais de 9000 plantas! 
+
+Atualmente o herbário tem como curadores a Drª Regina Célia de Oliveira, curadora de Fanerógama, Drª Maria da Graça de Souza Machado, Curadora de Criptógamas e Dr. Paulo Eduardo Aguiar Saraiva Câmara, Curador Briófitas.
+
+Além da coleção de Fanerógamas, o Acervo conta com uma de Criptógamas, Xiloteca e Carpoteca (coleção de frutos).
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://orphans.gbif.org/BR/14ef7ae8-1bab-4af7-915c-7c146b117c91.167.zip</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Bioma Cerrado</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-53.525</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-44.121</eastBoundingCoordinate>
+                    <northBoundingCoordinate>-9.752</northBoundingCoordinate>
+                    <southBoundingCoordinate>-19.684</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>monthly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Regina Célia de</givenName>
+                <surName>Oliveira</surName>
+            </individualName>
+            <organizationName>Universidade de Brasília</organizationName>
+            <positionName>Curadora</positionName>
+            <address>
+                <deliveryPoint>Herbário Departamento de Botânica Universidade de Brasília ICB, Bloco D, Térreo</deliveryPoint>
+                <city>Brasília</city>
+                <administrativeArea>DF</administrativeArea>
+                <postalCode>70910-900</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>(51)3714-7000</phone>
+            <electronicMailAddress>curadoriaub@gmail.com</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Rafaela</givenName>
+                <surName>Forzza</surName>
+            </individualName>
+            <organizationName>Jardim Botânico do Rio de Janeiro</organizationName>
+            <positionName>Reflora coordinator</positionName>
+            <address>
+                <deliveryPoint>Rua Pacheco Leão 915</deliveryPoint>
+                <city>Rio de Janeiro</city>
+                <administrativeArea>RJ</administrativeArea>
+                <postalCode>22460-030</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>+552132042082</phone>
+            <electronicMailAddress>reflora@jbrj.gov.br</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:26Z</dateStamp>
+                <citation>Oliveira R C D, Cemin D (2023). UB herbarium - Universidade de Brasília - Herbário Virtual REFLORA. Version 1.206. Instituto de Pesquisas Jardim Botanico do Rio de Janeiro. Occurrence dataset https://doi.org/10.15468/x6pmvz accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>http://ipt.jbrj.gov.br/reflora/logo.do?r=ubh</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

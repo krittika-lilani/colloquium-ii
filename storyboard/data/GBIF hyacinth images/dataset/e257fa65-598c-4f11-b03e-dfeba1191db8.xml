@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="e257fa65-598c-4f11-b03e-dfeba1191db8"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/kasze8</alternateIdentifier>
+        <alternateIdentifier>https://ipt.jbrj.gov.br/reflora/resource?r=vies_herbarium</alternateIdentifier>
+        <alternateIdentifier>e257fa65-598c-4f11-b03e-dfeba1191db8</alternateIdentifier>
+        <alternateIdentifier>http://ipt.jbrj.gov.br/reflora/resource?r=vies_herbarium</alternateIdentifier>
+        <title>VIES herbarium - Universidade Federal do Espírito Santo - Herbário Virtual REFLORA</title>
+        <creator>
+            <individualName>
+                <givenName>Valquiria</givenName>
+                <surName>Dutra</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Espírito Santo</organizationName>
+            <positionName>Curadora</positionName>
+            <address>
+                <deliveryPoint>DCBio/CCHN/UFES, Av. Fernando Ferrari 514, Goiabeiras</deliveryPoint>
+                <city>Vitória</city>
+                <administrativeArea>ES</administrativeArea>
+                <postalCode>29075-910</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>(27)4009-7610</phone>
+            <electronicMailAddress>valquiria.dutra@ufes.br</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Luciana</givenName>
+                <surName>Thomaz</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Espírito Santo</organizationName>
+            <positionName>Subcuradora</positionName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Luana</givenName>
+                <surName>Calazans</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Espírito Santo</organizationName>
+            <positionName>Técnica de herbário</positionName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Valquiria</givenName>
+                <surName>Dutra</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Espírito Santo</organizationName>
+            <positionName>Curadora</positionName>
+            <address>
+                <deliveryPoint>DCBio/CCHN/UFES, Av. Fernando Ferrari 514, Goiabeiras</deliveryPoint>
+                <city>Vitória</city>
+                <administrativeArea>ES</administrativeArea>
+                <postalCode>29075-910</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>(27)4009-7610</phone>
+            <electronicMailAddress>valquiria.dutra@ufes.br</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Vitor</givenName>
+                <surName>Monteiro</surName>
+            </individualName>
+            <organizationName>Rio de Janeiro Botanic Garden</organizationName>
+            <positionName>REFLORA Felow</positionName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <role>PROGRAMMER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Eduardo</givenName>
+                <surName>Dalcin</surName>
+            </individualName>
+            <organizationName>Rio de Janeiro Botanic Garden</organizationName>
+            <positionName>Núcleo de Computação Científica</positionName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <role>EDITOR</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-01
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            <para>The VIES Herbarium of the Federal University of Espírito Santo (UFES), its coverage area, type specimens, and contributions to the Atlantic Forest flora are presented here. The VIES herbarium holds records of vascular plants, fungi, bryophytes, and algae, mainly collected in the state of Espírito Santo. The entire collection is computerized and available online. Among the cataloged specimens, there are nomenclatural types. VIES supports various projectsdeveloped by students and researchers from UFES and other institutions, as well as exchanging specimens with numerous herbaria.
+</para><para>
+#--------------------
+</para><para>
+O Herbário VIES da Universidade Federal do Espírito Santo (UFES), sua área de abrangência, espécimes-tipo e contribuições para a flora da Mata Atlântica são apresentados aqui. O herbário VIES possui registros de plantas vasculares, além de fungos, briófitas e algas, coletados principalmente no estado do Espírito Santo. Toda a coleção está informatizada e disponível online. Entre os espécimes catalogados, há tipos nomenclaturais. O VIES oferece suporte a diversos projetos desenvolvidos por estudantes e pesquisadores da UFES e de outras instituições, além de realizar intercâmbio de material com inúmeros herbários.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.jbrj.gov.br/reflora/archive.do?r=vies_herbarium</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Espírito Santo (Espírito Santo State)</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-42.144</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-39.551</eastBoundingCoordinate>
+                    <northBoundingCoordinate>-17.853</northBoundingCoordinate>
+                    <southBoundingCoordinate>-21.371</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>monthly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Valquiria</givenName>
+                <surName>Dutra</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Espírito Santo</organizationName>
+            <positionName>Curadora</positionName>
+            <address>
+                <deliveryPoint>DCBio/CCHN/UFES, Av. Fernando Ferrari 514, Goiabeiras</deliveryPoint>
+                <city>Vitória</city>
+                <administrativeArea>ES</administrativeArea>
+                <postalCode>29075-910</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>(27)4009-7610</phone>
+            <electronicMailAddress>valquiria.dutra@ufes.br</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Rafaela</givenName>
+                <surName>Forzza</surName>
+            </individualName>
+            <organizationName>Rio de Janeiro Botanic Garden</organizationName>
+            <positionName>REFLORA - coordinator</positionName>
+            <address>
+                <deliveryPoint>Rua Pacheco Leão 915</deliveryPoint>
+                <city>Rio de Janeiro</city>
+                <administrativeArea>RJ</administrativeArea>
+                <postalCode>22460-030</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>+552132042082</phone>
+            <electronicMailAddress>rafaela@jbrj.gov.br</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:31Z</dateStamp>
+                <citation>Dutra V, Thomaz L, Calazans L (2026). VIES herbarium - Universidade Federal do Espírito Santo - Herbário Virtual REFLORA. Version 1.300. Instituto de Pesquisas Jardim Botanico do Rio de Janeiro. Occurrence dataset https://doi.org/10.15468/kasze8 accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>http://ipt.jbrj.gov.br/reflora/logo.do?r=vies_herbarium</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

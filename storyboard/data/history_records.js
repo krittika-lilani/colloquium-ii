@@ -1731,4 +1731,4 @@ window.HISTORY_SOURCES = {
 "Wikipedia": "Wikipedia article 'Water hyacinth in Lake Victoria', citing UN News and Marine Pollution Bulletin.",
 "ThinkLandscape": "Global Landscapes Forum news article, citing Gueerena et al. 2015."
 };
-window.HISTORY_STATS = {"records": 91, "sources": 20};
+window.HISTORY_STATS = {"records": 92, "sources": 20};

@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="8675fa1d-3102-4572-a36f-9b117e184f66"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/zwwvsb</alternateIdentifier>
+        <alternateIdentifier>http://rds.icimod.org:8080/hkh-bif/resource?r=bhutan_invasive</alternateIdentifier>
+        <alternateIdentifier>https://cloud.gbif.org/asia/resource?r=bt_iaps_observations</alternateIdentifier>
+        <alternateIdentifier>8675fa1d-3102-4572-a36f-9b117e184f66</alternateIdentifier>
+        <title>Bhutan: Invasive Plant Species Observations</title>
+        <creator>
+            <individualName>
+                <givenName>Phuentsho</givenName>
+                <surName>Phuentsho</surName>
+            </individualName>
+            <organizationName>National Biodiversity Centre</organizationName>
+            <address>
+                <city>Thimphu</city>
+                <administrativeArea>Thimphu</administrativeArea>
+                <postalCode>11001</postalCode>
+                <country>BHUTAN</country>
+            </address>
+            <onlineUrl>https://nbc.gov.bt</onlineUrl>
+            <onlineUrl>https://nbc.gov.bt</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-5373-2585</userId>
+            <userId directory="http://scholar.google.com/citations?user=">6wWFFroAAAAJ&amp;hl=en</userId>
+            <userId directory="https://www.linkedin.com/profile/view?id=">phuentsho</userId>
+            <userId directory="https://orcid.org/">0000-0002-5373-2585</userId>
+            <userId directory="http://scholar.google.com/citations?user=">6wWFFroAAAAJ&amp;hl=en</userId>
+            <userId directory="https://www.linkedin.com/profile/view?id=">phuentsho</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Phuentsho</givenName>
+                <surName>Phuentsho</surName>
+            </individualName>
+            <organizationName>National Biodiversity Centre</organizationName>
+            <address>
+                <city>Thimphu</city>
+                <administrativeArea>Thimphu</administrativeArea>
+                <postalCode>11001</postalCode>
+                <country>BHUTAN</country>
+            </address>
+            <onlineUrl>https://nbc.gov.bt</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-5373-2585</userId>
+            <userId directory="http://scholar.google.com/citations?user=">6wWFFroAAAAJ&amp;hl=en</userId>
+            <userId directory="https://www.linkedin.com/profile/view?id=">phuentsho</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Cheku</givenName>
+                <surName>Cheku</surName>
+            </individualName>
+            <organizationName>Department of Forests and Park Services</organizationName>
+            <address>
+                <city>Zhemgang</city>
+                <administrativeArea>Trong</administrativeArea>
+                <country>BHUTAN</country>
+            </address>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Choki</givenName>
+                <surName>Wangmo</surName>
+            </individualName>
+            <organizationName>National Biodiversity Centre</organizationName>
+            <address>
+                <city>Thimphu</city>
+                <administrativeArea>Thimphu</administrativeArea>
+                <postalCode>11001</postalCode>
+                <country>BHUTAN</country>
+            </address>
+            <electronicMailAddress>yangtsepzam@gmail.com</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Kencho</givenName>
+                <surName>Dorji</surName>
+            </individualName>
+            <electronicMailAddress>kencho.185@gmail.com</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Rinchen</givenName>
+                <surName>Dorji</surName>
+            </individualName>
+            <electronicMailAddress>rinchendoje@gmail.com</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Rinchen</givenName>
+                <surName>Yangzom</surName>
+            </individualName>
+            <electronicMailAddress>rinzom.nbc@gmail.com</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Tashi</givenName>
+                <surName>Phuntsho</surName>
+            </individualName>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Sanjit</givenName>
+                <surName>Rai</surName>
+            </individualName>
+            <organizationName>Department of Forests and Park Service</organizationName>
+            <address>
+                <city>Trongsa</city>
+                <administrativeArea>Korphu</administrativeArea>
+                <country>BHUTAN</country>
+            </address>
+            <electronicMailAddress>sanjitk131687@gmail.com</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Tashi</givenName>
+                <surName>Phuntsho</surName>
+            </individualName>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Dorji</givenName>
+                <surName>Dema</surName>
+            </individualName>
+            <address>
+                <country>BHUTAN</country>
+            </address>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2026-02-25
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            With the ratification of the Convention on Biological Diversity (CBD) in 1995 by the 73rd session of the National Assembly, the National Biodiversity Centre became the implementing agency for the CBD and the National Focal Point for the Nagoya Protocol on access to genetic resources and the fair and equitable sharing of benefits arising from their utilization, as designated during the 44th Commission meeting of the National Environment Commission. The Biodiversity Act of Bhutan 2022 mandates the National Biodiversity Centre, in consultation with relevant agencies, to serve as the National Focal Point, coordinate and develop national management strategies, and furnish a list of invasive alien species to regulatory authorities for import regulation. In line with this mandate, the National Biodiversity Centre, with funding support from Bhutan for Life, has conducted various field trips to record invasive plant species across the country.
+        </abstract>
+        <keywordSet>
+            <keyword>alien plant species</keyword>
+            <keyword>Bhutan</keyword>
+            <keyword>Invasive plants</keyword>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">http://rds.icimod.org:8080/hkh-bif/archive.do?r=bhutan_invasive</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>This dataset covers whole of Bhutan</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>88.748</westBoundingCoordinate>
+                    <eastBoundingCoordinate>92.153</eastBoundingCoordinate>
+                    <northBoundingCoordinate>28.343</northBoundingCoordinate>
+                    <southBoundingCoordinate>26.706</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2018-02-14
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2022-12-06
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Commelinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Poaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Fabales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lamiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Malvaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Fabaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Brassicales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Solanales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Tracheophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gentianales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cleomaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Verbenaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cactaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cyperaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Malvales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Convolvulaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Asterales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Apocynaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Caryophyllales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Lamiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Pontederiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Amaranthaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Asteraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Poales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Polygonaceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <acknowledgements>The contributions of all individuals and organizations involved in the data collection process are gratefully acknowledged. Their support and cooperation were instrumental to the successful completion of this work. Appreciation is also extended to Bhutan for Life for providing the financial support that made this work possible.</acknowledgements>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Phuentsho</givenName>
+                <surName>Phuentsho</surName>
+            </individualName>
+            <organizationName>National Biodiversity Centre</organizationName>
+            <address>
+                <city>Thimphu</city>
+                <administrativeArea>Thimphu</administrativeArea>
+                <postalCode>11001</postalCode>
+                <country>BHUTAN</country>
+            </address>
+            <electronicMailAddress>phuentsho@moal.gov.bt</electronicMailAddress>
+            <onlineUrl>https://nbc.gov.bt</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-5373-2585</userId>
+            <userId directory="http://scholar.google.com/citations?user=">6wWFFroAAAAJ&amp;hl=en</userId>
+            <userId directory="https://www.linkedin.com/profile/view?id=">phuentsho</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>No additional quality control measures were employed during data collection. However, to minimize errors and ensure consistency, pre-developed survey forms in Epicollect5 were used for recording observations.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>The study was conducted across the entire geographical extent of Bhutan, encompassing all 20 districts. This nationwide coverage ensures representation of the country&apos;s varied climatic zones, topography, and biodiversity.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>No formal sampling design was employed for this study. Plant records were collected opportunistically, with observations made and documented whenever target plant species were sighted during field visits.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project id="CESP2024-006">
+                <title>GBIF CESP Project</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Phuentsho</givenName>
+                    <surName>Phuentsho</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-5373-25</userId>
+                    <role>PUBLISHER</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+                <award>
+                    <funderName>Bhutan for Life</funderName>
+                    <title>Bhutan for Life</title>
+                </award>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:18Z</dateStamp>
+                <citation>Phuentsho P (2026). Bhutan: Invasive Plant Species Observations. National Biodiversity Centre. Occurrence dataset https://doi.org/10.15468/zwwvsb accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

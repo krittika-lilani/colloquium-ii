@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="92dc731f-b456-4646-a3b6-26e9c42d84b7"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/4655s8</alternateIdentifier>
+        <alternateIdentifier>https://ipt.gbif.pl/resource?r=imbio-us-cuba</alternateIdentifier>
+        <alternateIdentifier>92dc731f-b456-4646-a3b6-26e9c42d84b7</alternateIdentifier>
+        <alternateIdentifier>http://ipt.gbif.pl:8080/resource?r=imbio-us-cuba</alternateIdentifier>
+        <title>KTU Herbarium - Flora of Cuba</title>
+        <creator>
+            <individualName>
+                <givenName>Krzysztof</givenName>
+                <surName>Rostański  †</surName>
+            </individualName>
+            <organizationName>University of Silesia, Laboratory of Botanical Documentation - Herbarium KTU</organizationName>
+            <address>
+                <deliveryPoint>75-go Pułku Piechoty 1</deliveryPoint>
+                <city>Chorzów</city>
+                <administrativeArea>Śląskie</administrativeArea>
+                <postalCode>41-500</postalCode>
+                <country>POLAND</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Adam</givenName>
+                <surName>Rostański</surName>
+            </individualName>
+            <organizationName>University of Silesia, Laboratory of Botanical Documentation - Herbarium KTU</organizationName>
+            <positionName>Head of Herbarium KTU</positionName>
+            <address>
+                <deliveryPoint>75-go Pułku Piechoty 1</deliveryPoint>
+                <city>Chorzów</city>
+                <administrativeArea>śląskie</administrativeArea>
+                <postalCode>41-500</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>adam.rostanski@us.edu.pl</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Izabela</givenName>
+                <surName>Gerold-Śmietańska</surName>
+            </individualName>
+            <organizationName>University of Silesia, Laboratory of Botanical Documentation - Herbarium KTU</organizationName>
+            <positionName>Curator of Herbarium KTU</positionName>
+            <address>
+                <deliveryPoint>75-go Pułku Piechoty 1</deliveryPoint>
+                <city>Chorzów</city>
+                <administrativeArea>śląskie</administrativeArea>
+                <postalCode>41-500</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>izabela.gerold-smietanska@us.edu.pl</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Izabela</givenName>
+                <surName>Gerold-Śmietańska</surName>
+            </individualName>
+            <organizationName>University of Silesia, Laboratory of Botanical Documentation - Herbarium KTU</organizationName>
+            <positionName>Curator of Herbarium KTU</positionName>
+            <address>
+                <deliveryPoint>75-go Pułku Piechoty 1</deliveryPoint>
+                <city>Chorzów</city>
+                <administrativeArea>Śląskie</administrativeArea>
+                <postalCode>41-500</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>izabela.gerold-smietanska@us.edu.pl</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Piotr</givenName>
+                <surName>Tykarski</surName>
+            </individualName>
+            <organizationName>Faculty of Biology, University of Warsaw</organizationName>
+            <positionName>assistant professor</positionName>
+            <address>
+                <deliveryPoint>Żwirki i Wigury 101</deliveryPoint>
+                <city>Warszawa</city>
+                <administrativeArea>Mazowieckie</administrativeArea>
+                <postalCode>02-089</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>p.tykarski@uw.edu.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-3259-8273</userId>
+            <role>EDITOR</role>
+        </associatedParty>
+        <pubDate>
+                2026-06-07
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>The Collection of Cuba was created during Professor Krzysztof Rostański stays in Cuba, 1981-82 and in 1989, where he investigated the taxonomic differentiation and geographic distribution of the Ludwigia L. species in this country. Taking a part in some expeditions organized by the Botanical Garden of the University of Havana (Jardin Botanico Nacional), he collected herbarium specimens in various provinces; in the Westem and Middle Cuba (Pinar del Rfo, lsla de la Juventud, La Habana, Matanzas), as well as in the Eastern ones (Guantanamo, Santiago de Cuba, Granma, Camagiiey).</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>KSIB</keyword>
+            <keyword>Polish Biodiversity Information Network</keyword>
+            <keyword>Digital Poland: IMBIO Project</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.pl/archive.do?r=imbio-us-cuba</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Cuba</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-84.184</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-74.156</eastBoundingCoordinate>
+                    <northBoundingCoordinate>23.18</northBoundingCoordinate>
+                    <southBoundingCoordinate>19.892</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1981-09-21
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                1989-06-08
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Spermatophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Celastrales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Arales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Geraniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cucurbitales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Dioscoreales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Asterales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Papaverales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ericales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Aristolochiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Solanales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Poales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malpighiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Scrophulariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Boraginales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Lamiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Caryophyllales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Buxales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cyperales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Rosales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Piperales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Commelinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Brassicales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Polemoniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sapindales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gentianales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Magnoliales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Orchidales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Santalales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Arecales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Alismatales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fagales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ranunculales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Laurales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Asparagales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Myrtales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Eudicotyledons</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zingiberales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Campanulales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malvales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Oleales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Monocotyledons</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Liliales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Vitales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Picramniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fabales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Saxifragales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cornales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Apiales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Adam</givenName>
+                <surName>Rostański</surName>
+            </individualName>
+            <organizationName>University of Silesia, Laboratory of Botanical Documentation - Herbarium KTU</organizationName>
+            <positionName>Head of Herbarium KTU</positionName>
+            <address>
+                <deliveryPoint>75-go Pułku Piechoty 1</deliveryPoint>
+                <city>Chorzów</city>
+                <administrativeArea>Śląskie</administrativeArea>
+                <postalCode>41-500</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>adam.rostanski@us.edu.pl</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Izabela</givenName>
+                <surName>Gerold-Śmietańska</surName>
+            </individualName>
+            <organizationName>University of Silesia, Laboratory of Botanical Documentation - Herbarium KTU</organizationName>
+            <positionName>Head of Herbarium KTU</positionName>
+            <address>
+                <deliveryPoint>75-go Pułku Piechoty 1</deliveryPoint>
+                <city>Chorzów</city>
+                <administrativeArea>śląskie</administrativeArea>
+                <postalCode>41-500</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>izabela.gerold-smietanska@us.edu.pl</electronicMailAddress>
+        </contact>
+
+            <project id="IMBIO">
+                <title>Integration and Mobilization of Data about Biotic Diversity of Eukaryota in Resources of Polish Scientific Institutions (IMBIO)</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Piotr</givenName>
+                    <surName>Tykarski</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0003-3259-8273</userId>
+                    <role>ORIGINATOR</role>
+                </personnel>
+                <abstract>
+                    <para>The dataset resulted from the digitization project IMBIO, supported by the Operational Programme Digital Poland in 2020-2023. The IMBIO project is the most extensive Polish enterprise of natural data digitization, with respect to its range, complexity and volume of the processed content. There is 18 participant institutions with the University of Warsaw as a leader. The project delivered 9.5 million of occurrence records, c.a. 2 million of which are based on specimens deposited in collections, and the remaining data derived from other types of scientific sources: card files, legacy materials and bibliography, publicly unavailable older databases. Integration of these resources has made them accessible and searchable. The access platform is the new version of the Biodiversity Map portal (BioMap, https://portal.biomap.pl), while externally the resources are published via the Global Biodiversity Information Facility (GBIF).</para>
+                </abstract>
+                <funding>
+                    <para>Project ID: POPC.02.03.01-00-0081/19. The funding source: the Operational Programme Digital Poland 2014-2020, category: 2.3.1 Digital access to public sector information from administrative sources and scientific resources (type II: Digital access to scientific resources).</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:36Z</dateStamp>
+                <citation>Rostański  † K, Rostański A, Gerold-Śmietańska I (2026). KTU Herbarium - Flora of Cuba. Version 1.5. University of Silesia in Katowice. Occurrence dataset https://doi.org/10.15468/4655s8 accessed via GBIF.org on 2026-12-02.</citation>
+                <collection>
+                    
+                    <collectionIdentifier>https://scientific-collections.gbif.org/collection/d4e5064c-c3dc-48cc-80f8-5c2913f35700</collectionIdentifier>
+                    <collectionName>Herbarium - University of Silesia in Katowice</collectionName>
+                </collection>
+                <specimenPreservationMethod>DRIED_AND_PRESSED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

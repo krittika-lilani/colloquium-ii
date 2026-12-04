@@ -1,0 +1,577 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="1e2a7898-3a4c-4abb-b504-e70919d88654"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/hfluk0</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=car_pomca_rio-bogota</alternateIdentifier>
+        <title>Registros de fauna y flora tomados en el marco de la actualización del Plan de Ordenación y Manejo de Cuenca del río Bogotá</title>
+        <creator>
+            <individualName>
+                <surName>Corporación Autónoma Regional de Cundinamarca - CAR</surName>
+            </individualName>
+            <organizationName>Autoridad Ambiental</organizationName>
+            <address>
+                <deliveryPoint>Avenida Calle 24 (Esperanza) # 60 - 50, Centro Empresarial Gran Estación, costado Esfera - Pisos 6 y 7</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>jlemuss@car.gov.co</electronicMailAddress>
+            <onlineUrl>https://www.car.gov.co/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>Consorcio HUITACA</surName>
+            </individualName>
+            <address>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>Corporación Autónoma Regional de Cundinamarca - CAR</surName>
+            </individualName>
+            <organizationName>Autoridad Ambiental</organizationName>
+            <address>
+                <deliveryPoint>Avenida Calle 24 (Esperanza) # 60 - 50, Centro Empresarial Gran Estación, costado Esfera - Pisos 6 y 7</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>jlemuss@car.gov.co</electronicMailAddress>
+            <onlineUrl>https://www.car.gov.co/</onlineUrl>
+        </metadataProvider>
+        <pubDate>
+                2026-06-11
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>Este conjunto de datos contiene la información asociada a la caracterización del componente biótico para la fase de diagnóstico del contrato de consultoría No. 1412 de 2014 suscrito entre suscrito entre la Corporación Autónoma Regional de Cundinamarca - CAR y el Consorcio HUITACA, que tiene por objeto “Ajustar (Actualizar) el Plan de Ordenación y Manejo de la Cuenca Hidrográfica del Río Bogotá (Código 2120), en el marco del proyecto: Incorporación del Componente de Gestión del Riesgo como Determinante Ambiental del Ordenamiento Territorial en los procesos de Formulación y/o Actualización de Planes de Ordenación y Manejo de Cuencas Hidrográficas afectadas por el Fenómeno de La Niña 2010-2011”.</para><para>Se realizó una caracterización de flora con la metodología de evaluaciones ecológicas rápidas (EER), TNC 2002, sobre las diferentes coberturas vegetales presentes en la cuenca, realizando cuatro repeticiones al azar por cada cobertura, siendo evaluadas un total de 68 parcelas; Y una caracterización de fauna que se llevó a cabo siguiendo la Guía Técnica para la Formulación de los Planes de Ordenación y Manejo de Cuencas Hidrográficas – POMCAS (MADS, 2014).</para><para>El presente conjunto de datos consta de 1.800 registros biológicos de fauna (798) y flora (1.002), tomados a lo largo de la cuenca del río Bogotá en el segundo semestre del 2016. </para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>POMCA</keyword>
+            <keyword>Componente biótico</keyword>
+            <keyword>Fauna</keyword>
+            <keyword>Flora</keyword>
+            <keyword>Caracterización</keyword>
+            <keyword>río Bogotá.</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=car_pomca_rio-bogota</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El área de estudio está comprendida a lo largo de la cuenca del río Bogotá, incluyendo los siguientes municipios: Agua de Dios, Anapoima, Apulo, Bogotá, D.C., Bojacá, Cachipay, Chocontá, Cota, El Colegio, Facatativá, Girardot, Guatavita, La Mesa, Nemocón, San Antonio del Tequendama, Sesquilé, Sibaté, Soacha, Subachoque, Tena, Tocaima, Villapinzón, Viotá y Zipacón.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-74.817611</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-73.567613</eastBoundingCoordinate>
+                    <northBoundingCoordinate>5.188413</northBoundingCoordinate>
+                    <southBoundingCoordinate>4.344863</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2016-07-28
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2016-09-23
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>El presente conjunto de datos consta de 1.800 registros biológicos pertenecientes a los reinos Animalia (798) y Plantae (1.002). Se identificaron 8 clases, 67 órdenes, 128 familias, 256 géneros y 287 especies, siendo Ramphocelus dimidiatus y Thraupis episcopus, las más frecuentemente observadas.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Testudines</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Geraniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Urticales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Dipsacales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Squamata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Asterales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Anseriformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Papaverales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ciconiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Galliformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ericales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Solanales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Passeriformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Pelecaniformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Poales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chiroptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malpighiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Chordata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gruiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Scrophulariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Aves</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Apodiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Reptilia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Lamiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Carnivora</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Caryophyllales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cyperales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Mammalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zygophyllales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Rosales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Piperales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Commelinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sapindales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gentianales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Pinales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Magnoliales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Theales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Escalloniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Amphibia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Santalales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Canellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chloranthales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Tracheophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Pinopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Myricales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cuculiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Euphorbiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Animalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Dilleniales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Arecales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Marsupialia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Alismatales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Anura</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fagales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Laurales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Falconiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Myrtales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Asparagales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Actinopterygii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Accipitriformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Zingiberales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Siluriformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Columbiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Malvales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Charadriiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Psittaciformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fabales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cingulata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Rodentia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Primulales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Strigiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Piciformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Coraciiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Oxalidales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cocodrilia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Apiales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>John Eduard</givenName>
+                <surName>Rojas Rojas</surName>
+            </individualName>
+            <organizationName>Corporación Autónoma Regional de Cundinamarca - CAR</organizationName>
+            <address>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>jerojasr@car.gov.co</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Jorge Armando</givenName>
+                <surName>Lemus Sandoval</surName>
+            </individualName>
+            <organizationName>Corporación Autónoma Regional de Cundinamarca - CAR</organizationName>
+            <address>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>jlemuss@car.gov.co</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>FLORA: Una vez ubicada la zona a muestrear, se señaló uno de los individuos arbóreos, plasmando las iniciales de la cobertura en él con el fin de identificar espacialmente la cobertura a la que se le realizó la evaluación ecológica rápida. Se realizaron otras actividades como la identificación florística, que es la identificación in situ de nombres vernáculos de las especies vegetales, su uso e importancia; Y la estructura dasométrica, en la que se tomaron los datos en cada parcela o transecto de acuerdo con el número de coberturas vegetales de tipo arbóreo existente en el área de estudio de la cuenca.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>FLORA ACUÁTICA: Se realizó el levantamiento de la información de la zona donde se encontraban los humedales a evaluar, es decir el nombre del departamento, municipio y vereda, Coordenadas, Altitud, número de parcela y encargado de toma de datos, se utilizó el mismo formato que para vegetación terrestre.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Los puntos de muestreo de hidrófitos se situaron únicamente en zonas colonizables, esto es, hasta una profundidad de 2 m. Se tomaron fotografías de cada una de las especies encontradas y se escribió en la hoja de apuntes con conteo y porcentaje de cobertura aproximada, por especie.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Se organizó y analizo la información colectada en las parcelas en las cuales se aplicó tanto el método florístico como el método estructural o fisonómico. Dentro del método florístico, se asignaron grados de abundancia a cada especie, Braun Blanquet (1965). Los biotipos establecidos para los humedales de la Cuenca del Río Bogotá (Schmidt-Mumm, 1998), la estratificación (arbustivo alto, arbustivo medio, arbustivo bajo, pastizal o herbáceo) y la altura de cada especie.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>FAUNA: Anfibios y reptiles: Se empleó la técnica de muestreo libre, conocida como inventario completo de especies, consistente en una búsqueda libre y sin restricciones (Angulo et al., 2006) dentro del área de la cuenca hidrográfica del río Bogotá, en el cual se realizó recorridos en busca de individuos, pero sin que exista mayor regla para su búsqueda, excepto el registro minucioso de todos los microhábitats disponibles tratando de cubrir la mayor área posible de las subcuencas. Para esto se realizó una búsqueda exhaustiva en todos los microhábitats presentes, como cuevas, bajo rocas, hojarasca, troncos en descomposición, dosel, tronco de árboles, troncos secos, cuerpos de agua. Adicionalmente, cada individuó fue respectivamente fotografiado; también se tomaron datos descriptivos del
+hábitat donde se realizó la observación y/o captura.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Aves: Para realizar la identificación de las comunidades se acudió a la propuesta metodológica del Grupo de Exploración y Monitoreo Ambiental (IAvH), modificándola de acuerdo a las necesidades del presente trabajo, quedando de la siguiente manera: recopilación de información secundaria, y registros visuales y auditivos.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Los senderos a ser escogidos para la observación de las aves, fueron determinados según el área estratégica circundante a los puntos de muestreos escogidos, que pudiera ofrecer recursos a este grupo de vertebrados, así como los sitios previos escogidos antes de la
+salida de campo.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Mamíferos: La caracterización de las especies de mamíferos presentes en el área de estudio se realizó a partir de dos componentes básicos: a) métodos directos y b) métodos indirectos, con el fin de ampliar el registro de información, ya que, la mastofauna presenta hábitos variados, diversidad de tamaños y diferentes formas de locomoción (terrestres, arborícolas, nadadores).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Recorridos de observación directa: Se realizó recorridos de observación directa, los cuales fueron recorridos libres por caminos, senderos y trochas disponibles en los diferentes tipos de cobertura de la cuenca hidrográfica, la metodología que se empleó fue una caminata lenta (con una velocidad aproximada de 0,7 a 1 km/hora), (Sánchez, F; Sánchez; P y Cadena. A., 2004). Durante el recorrido se buscó hallazgos directos (individuos). Todos las observaciones de ejemplares se georeferenciaron utilizando el Sistema de Posicionamiento Global (GPS).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Método indirecto: Consistió en la consecución de rastros encontrados durante los recorridos como: huellas, heces, madrigueras, refugios, marcas o rasguños, partes del cuerpo (pelo, púas, espinas), olores y evidencias de predación y restos dejados por un depredador (Tirira, D. 2007), (Sánchez, F; Sánchez; P y Cadena. A. 2004) y (Rodríguez, C. 2005).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Peces: El muestreo de las especies de fauna íctica se realizó mediante charlas y encuestas con pescadores de la cuenca hidrográfica del Río Bogotá, donde se preguntó por las especies que capturaban durante las faenas de pesca, esto con el fin de facilitar y contrastar la
+identificación de los individuos según las bases de datos utilizadas. Adicionalmente, se preguntó por las artes de pesca utilizadas en el área.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>En campo se efectuó una identificación preliminar de los ejemplares capturados por los pescadores durante sus jornadas de pesca y luego con ayuda de los registros fotográficos, se corroboró dicha identificación hasta el nivel taxonómico posible. Las claves taxonómicas utilizadas fueron las de Peces del Norte de Colombia (Dahl, 1971) y la de Peces de los Andes de Colombia. Guía de Campo (Maldonado-Ocampo et al., 2005)</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Entrevistas: Para los cuatro grupos de fauna silvestre como para la ictiofauna se realizaron entrevistas a las personas de la comunidad que habitan en el área de la cuenca hidrográfica del Río Bogotá, preferiblemente a mayores de 18 años y, especialmente a aquellas que llevan viviendo más de 10 años en la zona y a aquellas personas que practican la caza y la pesca. La identificación de las especies de los grupos faunísticos anteriores, durante las encuestas se hicieron con láminas de las especies neotropicales (Emmons, L. 1999; Sánchez. F, Sánchez. P y Cadena. A. 2004). Asimismo, se preguntó la frecuencia o probabilidad de encuentro de cada especie, el hábitat
+y la importancia económica que representa cada una, junto con sus nombres comunes.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El área de estudio está comprendida a lo largo de la cuenca del río Bogotá, incluyendo los siguientes municipios: Agua de Dios, Anapoima, Apulo, Bogotá, D.C., Bojacá, Cachipay, Chocontá, Cota, El Colegio, Facatativá, Girardot, Guatavita, La Mesa, Nemocón, San Antonio del Tequendama, Sesquilé, Sibaté, Soacha, Subachoque, Tena, Tocaima, Villapinzón, Viotá y Zipacón.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Para FLORA se establecieron 68 puntos de muestreo, con cuatro repeticiones para cada cobertura evaluadas, las parcelas tienen un área de 400 m2 (40m x 10m), en el establecimiento de los puntos se tomaron en cuenta las siguientes características para su selección: (1) Accesibilidad a los puntos de muestreo, se buscó tener acceso rápido a las diferentes coberturas arrojando como resultado un ahorro significativo en tiempo y mejorando el rendimiento. (2) Representatividad florística y biológica, los sitios muestreados contaron con características de exclusividad a nivel especie, con lo cual se obtuvo una muy buena riqueza florística. (3) Importancia en la conectividad ecosistémica en el área de la cuenca hidrográfica del río Bogotá, dada por el nivel de conservación de las diferentes coberturas vegetales y su importancia como corredores biológicos. (4) Sitios de muestreos aleatorios con referencia a las áreas de las cuales se tiene poca o nada de información a nivel florística.
+
+Para FAUNA, se seleccionaron también 68 puntos de muestreo que corresponden a coberturas vegetales principalmente de origen natural (p. ej. bosques, arbustales) y también de origen antrópico (p. ej. Pastos arbolados), teniendo en cuenta las mismas consideraciones que para el componente de flora.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>Incorporación del Componente de Gestión del Riesgo como Determinante Ambiental del Ordenamiento Territorial en los procesos de Formulación y/o Actualización de Planes de Ordenación y Manejo de Cuencas Hidrográficas afectadas por el Fenómeno de La Niña 2010-2011</title>
+                <personnel>
+                    <individualName>
+                    <givenName>John Eduard</givenName>
+                    <surName>Rojas Rojas</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:22:05Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/hfluk0">Corporación Autónoma Regional de Cundinamarca - CAR, Consorcio HUITACA (2026). Registros de fauna y flora tomados en el marco de la actualización del Plan de Ordenación y Manejo de Cuenca del río Bogotá. CAR - Corporación Autónoma Regional de Cundinamarca. Occurrence dataset https://doi.org/10.15472/hfluk0 accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Angulo, A. R.-A.-M. 2006. Técnicas de Inventario y Monitoreo para los anfibios de la Región Tropical Andina. Bogotá: Conservación Internacional. Colombia.</citation>
+                <citation>Dahl, G. 1971. Los peces del norte de Colombia. Ministerio de Agricultura, Instituto de Desarrollo de los Recursos Naturales Renovables–INDERENA. Bogotá, Colombia, 390 p. Ecological Assessment.</citation>
+                <citation>Emmons, L., &amp; Feer, F. 1997. Neotropical rainforest mammals: a field guide. Chicago: The University of Chicago Press. los Andes Centrales de Colombia. Caldasia, 291-309.</citation>
+                <citation>Ministerio de Ambiente y Desarrollo Sostenible MADS. (2013). Guía Técnica para la formulación de Planes de manejo de las Cuencas Hidrografícas POMCAS. Bogotá D.C, Cundinamarca</citation>
+                <citation>Sánchez, F., Sánchez-Palomino, P., &amp; Cadena, A. 2004. Inventario de Mamíferos en un bosque de The Nature Conservancy TNC. 2002. Evaluaciones Ecológicas Rápidas. Nature in Focus. Rapid Ecological Assessment.</citation>
+                </bibliography>
+                <resourceLogoUrl>https://gitlab.com/sib-colombia/logos/-/raw/main/socio-SiB-car.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

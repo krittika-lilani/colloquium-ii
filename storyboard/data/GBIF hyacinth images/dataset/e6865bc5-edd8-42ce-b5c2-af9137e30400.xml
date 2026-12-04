@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="e6865bc5-edd8-42ce-b5c2-af9137e30400"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/ab5keg</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=ecopetrol_sismica_flamencos3d_hidrobiologicos</alternateIdentifier>
+        <title>Monitoreo de grupos hidrobiológicos asociados al programa de adquisición sísmica Flamencos 3D</title>
+        <creator>
+            <individualName>
+                <surName>Ecopetrol S.A.</surName>
+            </individualName>
+            <organizationName>Ecopetrol S.A. - Gerencia de Gestión Ambiental y Relacionamiento</organizationName>
+            <positionName>Departamento de Cumplimiento Legal y Relacionamiento</positionName>
+            <address>
+                <deliveryPoint>Cr. 13 No. 36 - 24</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>gerenciaambientalecopetrol@ecopetrol.com.co</electronicMailAddress>
+            <onlineUrl>https://www.ecopetrol.com.co/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>Health Safety &amp; Environment S.A.S.</surName>
+            </individualName>
+            <organizationName>Health Safety &amp; Environment S.A.S.</organizationName>
+            <positionName>Consultora ambiental</positionName>
+            <address>
+                <deliveryPoint>Cl. 52b #74A-32</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>directorecp@hse-colombia.com</electronicMailAddress>
+            <onlineUrl>https://www.hse-colombia.com/</onlineUrl>
+            <userId directory="https://www.linkedin.com/profile/view?id=">health-safety-and-environment-sas/?originalSubdomain=co</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>Ambienciq Ingenieros S.A.S.</surName>
+            </individualName>
+            <organizationName>Ambienciq Ingenieros S.A.S.</organizationName>
+            <positionName>Laboratorio hidrobiológicos</positionName>
+            <address>
+                <deliveryPoint>Carrera 28 # 75 - 37</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>(57 1) 2310500</phone>
+            <electronicMailAddress>contactenos@ambienciq.com</electronicMailAddress>
+            <onlineUrl>https://ambienciq.com/</onlineUrl>
+            <userId directory="https://www.linkedin.com/profile/view?id=">laboratorio-ambienciq-ingenieros-sas/?originalSubdomain=co</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>Ecopetrol S.A.</surName>
+            </individualName>
+            <organizationName>Ecopetrol S.A. - Gerencia de Gestión Ambiental y Relacionamiento</organizationName>
+            <positionName>Departamento de Cumplimiento Legal y Relacionamiento</positionName>
+            <address>
+                <deliveryPoint>Cr. 13 No. 36 - 24</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>gerenciaambientalecopetrol@ecopetrol.com.co</electronicMailAddress>
+            <onlineUrl>https://www.ecopetrol.com.co/</onlineUrl>
+        </metadataProvider>
+        <pubDate>
+                2023-12-28
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>Las ciénagas y complejos de humedal del Magdalena medio colombiano, se caracterizan por ser sistemas complejos adaptativos, es decir, formados por elementos interdependientes, que en este caso resultan ser aspectos biológicos, sociales y físicos (Vilardy &amp; Cortés-Duque, 2014). Es así, como las ciénagas pueden ser consideradas como sistemas socioecológicos, en donde confluyen e interactúan gran diversidad de organismos de flora y fauna junto a las comunidades humanas que se encuentran asociadas a ella.</para>
+<para>Ecopetrol S.A, dentro de su jurisdicción, priorizó la caracterización de algunos cuerpos de agua (ciénagas de Colorado, Montecristo, Paredes, Parirí, Santa Helena y Yarirí) para definir las medidas de manejo ambiental a implementar en el programa sísmico Flamencos 3D. El monitoreo fue ejecutado del 7 al 16 de junio de 2022, en 25 puntos ubicados en el área de estudio del programa en los municipios de Puerto Wilches y Sabana de Torres del departamento de Santander. Este monitoreo se realizó con el fin de determinar las características fisicoquímicas de las aguas superficiales verificando el cumplimiento de la normatividad.</para>
+<para>El presente conjunto de datos consta de 814 registros biológicos de grupos hidrobiológicos que se distribuyen taxonómicamente en 15 filos, 24 clases, 48 órdenes, 88 familias, 121 géneros y 19 especies. Las especies que cuentan con mayor representatividad son Nitzschia longissima (19 registros), Astyanax magdalenae (16 registros) y Roeboides dayi (11 registros).</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Samplingevent</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Temporada lluviosa.</keyword>
+            <keyword>Ciénaga</keyword>
+            <keyword>Punto de muestreo</keyword>
+            <keyword>Programa sísmico</keyword>
+            <keyword>Comunidades hidrobiológicas</keyword>
+            <keyword>Monitoreo</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=ecopetrol_sismica_flamencos3d_hidrobiologicos</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Ciénagas de Paredes, Santa Helena, Yarirí, Colorados, Monte Cristo y Parirí, ubicadas en los municipios de Puerto Wilches y Sabana de Torres en el departamento de Santander.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-73.896</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-73.745</eastBoundingCoordinate>
+                    <northBoundingCoordinate>7.518</northBoundingCoordinate>
+                    <southBoundingCoordinate>7.305</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2022-06-07
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2022-06-16
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>377 registros biológicos pertenecientes al reino Animalia y distribuidos en 10 clases, 21 órdenes, 50 familias, 64 géneros y 9 especies. Del total, un 63.6% se identificó a nivel de género, un 11.9% a nivel de especie, un 7.9% a nivel de clase y el 16.6% restante, a otras categorías taxonómicas.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Actinopterygii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bivalvia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Branchiopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Clitellata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Eurotatoria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Maxillopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Monogonta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ostracoda</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>186 registros biológicos pertenecientes al reino Protozoa y distribuidos en 2 clases, 2 órdenes, 5 familias y 8 géneros. La totalidad de los registros se identificó a nivel de género.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Euglenophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Lobosa</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>157 registros biológicos pertenecientes al reino Plantae y distribuidos en 5 clases, 13 órdenes, 20 familias, 33 géneros y 9 especies. Del total, un 76.4% se identificó a nivel de género, un 22.9% a nivel de especie y un 0.7% a nivel de familia.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chlorophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Polypodiopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Trebouxiophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Zygnematophyceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>62 registros biológicos pertenecientes al reino Chromista y distribuidos en 6 clases, 8 órdenes, 8 familias, 8 géneros y una especie. Del total, un 69.3% se identificó a nivel de género, un 30.7% a nivel de especie.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bacillariophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ciliatea</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Coscinodiscophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Dinophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Synurophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Xanthophyceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>32 registros biológicos pertenecientes al reino Chromista y distribuidos en 4 órdenes, 5 familias y 8 géneros. La totalidad de los registros se identificó a nivel de género.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chroococcales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Nostocales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Oscillatoriales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Synechococcales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <surName>Gerencia de Gestión Ambiental y Relacionamiento</surName>
+            </individualName>
+            <organizationName>Ecopetrol S.A.</organizationName>
+            <positionName>Departamento de Cumplimiento Legal y Relacionamiento</positionName>
+            <address>
+                <deliveryPoint>Cr. 13 No. 36 - 24</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>gerenciaambientalecopetrol@ecopetrol.com.co</electronicMailAddress>
+            <onlineUrl>https://www.ecopetrol.com.co/</onlineUrl>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Las determinaciones fisicoquímicas de campo y de laboratorio se efectuaron siguiendo estrictamente las metodologías y técnicas aprobadas y estandarizadas por el Standard Methods for the Examination of Water and Wastewater 23rd Edition 2017, las normas de la American Society for Testing and Materials (ASTM), “Environmental Protection Agency - EPA” y Normalización española (UNE). En esta etapa se realizó una recepción de muestras por parte del laboratorio Ambienciq, donde se verificó que las muestras cumplieran con las condiciones ideales de ingreso para la asignación de identificación, después se procedió a la realización de ensayos.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>La toma de muestras se desarrolló siguiendo los protocolos de muestreo establecidos para este fin por el laboratorio Ambienciq Ingenieros S.A.S dentro de su sistema de calidad según lo establecido en la Guía para el muestreo de agua superficial. Posteriormente se procedió a desarrollar la recolección de muestras, haciendo parte de la identificación de la muestra como de la preservación de esta.  Las muestras fueron tomadas y preservadas de acuerdo a la metodología expuesta por el Standard Methods for The Examination of Water and Wastewater de la AWWA.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Los recipientes se rotularon una vez obtenidas las muestras, incluyendo en la etiqueta información como fecha de la toma de muestra, número y nombre del punto, preservación realizada y nombre del técnico de muestreo, entre otros, lo que también fue consignado en la papelería del muestreo como las cadenas de custodia y actas de muestreo.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El área de estudio del proyecto está conformada por las ciénagas de Paredes, Santa Helena, Yarirí, Montecristo, Colorado y Parirí. Allí se ubicaron diferentes puntos de monitoreo, con el fin de abarcar la mayor área de influencia posible y caracterizar de manera óptima el estado de calidad del agua y las comunidades hidrobiológicas presentes.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>El muestreo se realizó teniendo en cuenta lo establecido en Protocolo de monitoreo de agua del año 2018 del IDEAM y como lo establece el Decreto 3930 de 2010 del Ministerio de Ambiente, Vivienda y Desarrollo Territorial, compilado en el decreto 1076 de 2015. También se contemplaron los procedimientos internos del laboratorio Ambienciq Ingenieros S.A.S, como: Guía para el muestreo de agua Superficial; Cadena de custodia, entre otros, teniendo en cuenta la toma de dos muestras puntuales a una profundidad de 50 cm y superficial, para integrar dicha muestra en cada punto de monitoreo y hacer el llenado de los envases correspondientes.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>CARACTERIZACIÓN DE CALIDAD DEL AGUA, FAUNA SILVESTRE DE IMPORTANCIA ECOLÓGICA Y MONITOREOS EN CIENAGAS - PROGRAMA DE ADQUISICIÓN SÍSMICA FLAMENCOS 3D</title>
+                <personnel>
+                    <individualName>
+                    <surName>Gerencia de Gestión Ambiental y Relacionamiento</surName>
+                    </individualName>
+                    <role>CONTENT_PROVIDER</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:22:08Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/ab5keg">Ecopetrol S.A., Health Safety &amp; Environment S.A.S., Ambienciq Ingenieros S.A.S. (2023). Monitoreo de grupos hidrobiológicos asociados al programa de adquisición sísmica Flamencos 3D. Ecopetrol S.A.. Sampling event dataset https://doi.org/10.15472/ab5keg accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>Protocolo de monitoreo de agua del año 2018 del IDEAM</citation>
+                <citation>Standard Methods for the Examination of Water and Wastewater 23rd Edition 2017</citation>
+                <citation>Standard Methods for The Examination of Water and Wastewater de la AWWA</citation>
+                <citation>Vilardy, S., &amp; Cortés-Duque, J. (2014). Los humedales de Cantagallo, San Pablo y Simití: una propuesta para su delimitación desde el enfoque de los sistemas socioecológicos. Bogotá: Instituto de Investigacion de Recusos Biológicos Alexander von Humboltd.</citation>
+                </bibliography>
+                <resourceLogoUrl>https://raw.githubusercontent.com/SIB-Colombia/logos/main/socio-SiB-ecopetrol.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

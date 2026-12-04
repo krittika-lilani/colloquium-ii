@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="29c85705-b5b6-42e4-8d9a-7f40493e2b2f"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/rtrnfb</alternateIdentifier>
+        <alternateIdentifier>29c85705-b5b6-42e4-8d9a-7f40493e2b2f</alternateIdentifier>
+        <alternateIdentifier>https://collections.ala.org.au/public/show/dr29794</alternateIdentifier>
+        <alternateIdentifier>00fd5d6d-805f-332b-9347-6d96a13e2f45</alternateIdentifier>
+        <title>WeedScan</title>
+        <creator>
+            <organizationName>WeedScan</organizationName>
+        </creator>
+        <metadataProvider>
+            <organizationName>WeedScan</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Atlas of Living Australia</organizationName>
+            <address>
+                <deliveryPoint>CSIRO Ecosystems Services</deliveryPoint>
+                <city>Canberra</city>
+                <administrativeArea>ACT</administrativeArea>
+                <postalCode>2601</postalCode>
+                <country>AUSTRALIA</country>
+            </address>
+            <electronicMailAddress>info@ala.org.au</electronicMailAddress>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2025-11-19
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            WeedScan is a free community priority weed identification, alert, recording and communication system that supports cooperative weeds action Australia-wide. WeedScan uses artificial intelligence to identify priority weeds. Users can create, view and share records through groups to improve weed control. WeedScan links users to weed biology and management information relevant to their location and allows them to notify state and local government of new weed incursions.
+
+WeedScan is managed through the Centre for Invasive Species Solutions https://invasives.com.au/) and received funding for its development from the Australian Government?s National Landcare Program.
+        </abstract>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://dwca-exports.ala.org.au/dr29794.zip</url>
+            </online>
+        </distribution>
+        <purpose><para/></purpose>
+        <contact>
+            <individualName>
+                <givenName>Matthew</givenName>
+                <surName>Shillam</surName>
+            </individualName>
+            <positionName>editor</positionName>
+            <electronicMailAddress>matthew.shillam@dpi.nsw.gov.au</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:22Z</dateStamp>
+                <citation>Atlas of Living Australia (2025). WeedScan. Occurrence dataset https://doi.org/10.15468/rtrnfb accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>https://collections.ala.org.au/data/dataResource/weedscan-logo.jpg</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="3640e52d-1189-49c6-8d66-595a61d60e77"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/lvoym8</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=isa-intercolombia_proyectococu_hidrobiologicos</alternateIdentifier>
+        <title>Caracterización de los grupos hidrobiológicos asociados al Estudio de Impacto Ambiental del proyecto: Interconexión Cuestecitas - Copey - Fundación 500/220 mil voltios</title>
+        <creator>
+            <individualName>
+                <surName>ISA INTERCOLOMBIA E.S.P. S.A.</surName>
+            </individualName>
+            <organizationName>ISA INTERCOLOMBIA E.S.P. S.A.</organizationName>
+            <positionName>Empresa</positionName>
+            <address>
+                <deliveryPoint>Calle 12sur # 18 - 168</deliveryPoint>
+                <city>Medellín</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+576043252400</phone>
+            <electronicMailAddress>direccionsostenibilidad@intercolombia.com</electronicMailAddress>
+            <onlineUrl>https://www.isaintercolombia.com/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>Andina de Energía SAS</surName>
+            </individualName>
+            <organizationName>Andina de Energía SAS</organizationName>
+            <positionName>Consultora</positionName>
+            <address>
+                <deliveryPoint>Calle 105 # 18A - 20</deliveryPoint>
+                <city>Bogotá, D.C.</city>
+                <administrativeArea>Bogotá, D.C.</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+57 (601) 2140351</phone>
+            <onlineUrl>https://andienergia.com.co/inicio</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>ISA INTERCOLOMBIA E.S.P. S.A.</surName>
+            </individualName>
+            <organizationName>ISA INTERCOLOMBIA E.S.P. S.A.</organizationName>
+            <positionName>Empresa</positionName>
+            <address>
+                <deliveryPoint>Calle 12sur # 18 - 168</deliveryPoint>
+                <city>Medellín</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+576043252400</phone>
+            <electronicMailAddress>direccionsostenibilidad@intercolombia.com</electronicMailAddress>
+            <onlineUrl>https://www.isaintercolombia.com/</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>PSL Proanálisis LTDA</surName>
+            </individualName>
+            <organizationName>PSL Proanálisis LTDA</organizationName>
+            <positionName>Laboratorio</positionName>
+            <address>
+                <deliveryPoint>Calle 200 #10-77, Vía Río Frio</deliveryPoint>
+                <city>Floridablanca</city>
+                <administrativeArea>Santander</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6415176</phone>
+            <electronicMailAddress>info@pslproanalisis.com</electronicMailAddress>
+            <onlineUrl>https://www.pslproanalisis.com/</onlineUrl>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2024-03-14
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>El proyecto “Interconexión Cuestecitas – Copey – Fundación 500/220 mil voltios”, tiene como objetivo fortalecer la confiabilidad del Sistema Interconectado Nacional – SIN-, y asegurar el correcto abastecimiento de la demanda de energía eléctrica en el país, en especial para los departamentos de La Guajira, Cesar y Magdalena, el cual está contemplado en el marco del “Plan de Expansión de Referencia Generación Transmisión 2014 – 2028” de la Unidad de Planeación Minero Energética – UPME- adoptado mediante la Resolución No. 40029 del 9 de enero de 2015 del Ministerio de Minas y Energía – MME. El proyecto se realizó de acuerdo con los requerimientos de los Términos de Referencia para la Elaboración del Estudio de Impacto Ambiental – EIA, Proyectos de Sistemas de Transmisión de Energía Eléctrica TdR-17 de 2018, así como lo dispuesto en el Auto No. 03594 del 29 de junio de 2018 y el Auto No. 06496 del 24 de octubre de 2018 de la Autoridad Nacional de Licencias Ambientales – ANLA; y, la  Metodología General para la Presentación de Estudios Ambientales emitida por el MAVDT, hoy MADS.</para>
+<para>Este recurso contiene los datos biológicos recopilados en el Estudio de Impacto Ambiental (EIA) asociados a la caracterizaron de las comunidades hidrobiológicas del área de servidumbre, en sus diferentes parámetros: plancton, perifiton, bentos, macrófitas e ictiofauna, en dos periodos climáticos (época de lluvias y época seca). En total, el presente recurso consta de 727 registros biológicos (24 eventos de muestreo), tomados en los departamentos del Cesar, La Guajira y Magdalena, desde el año 2018 hasta el 2021.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Samplingevent</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>PERMISO_COLECTA</keyword>
+            <keywordThesaurus>SiB Colombia</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Zooplancton</keyword>
+            <keyword>Quebrada</keyword>
+            <keyword>Arroyo</keyword>
+            <keyword>Río</keyword>
+            <keyword>Macroinvertrebados bentónicos</keyword>
+            <keyword>Peces</keyword>
+            <keyword>Macrófitas</keyword>
+            <keyword>Fitoplancton</keyword>
+            <keyword>Perifiton</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=isa-intercolombia_proyectococu_hidrobiologicos</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>El Proyecto “Interconexión Cuestecitas – Copey – Fundación 500/220 mil voltios” se localiza en jurisdicción de las Corporaciones Autónomas Regionales de La Guajira – CORPOGUAJIRA-, del Cesar – CORPOCESAR-, y del Magdalena – CORMAGDALENA-, en el territorio de los municipios Fonseca, San Juan del Cesar y Villanueva en el departamento de La Guajira; Bosconia, El Copey y Valledupar, en el departamento del Cesar; Algarrobo y Fundación en el departamento de Magdalena.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-74.174</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-72.852</eastBoundingCoordinate>
+                    <northBoundingCoordinate>10.855</northBoundingCoordinate>
+                    <southBoundingCoordinate>10.072</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2018-10-23
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2021-09-22
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Este recurso consta de 727 registros que se distribuyen en 5 reinos: Animalia (214), Bacteria (55), Chromista (277), Plantae (84) y Protozoa (97) y cuenta con 13 filos, 23 clases, 51 órdenes, 99 familias, 87 géneros y 6 especies. Del total, un 76% se identificó a nivel de género, un 19.6% a nivel de familia y el 4.4% restante, a categorías taxonómicas superiores.
+
+En cuanto al reino Animalia, los registros se distribuyen en 6 filos, 12 clases, 23 órdenes, 52 familias, 21 géneros y 3 especies. Del total, un 65.4% se identificó a nivel de familia, un 22% a nivel de género y el 12.6% restante a otras categorías taxonómicas.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Actinopterygii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bdelloidea</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bivalvia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Branchiopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Clitellata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Collembola</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Malacostraca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Maxillopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Monogonta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Trepaxonemata</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>En cuanto al reino Bacteria, los registros se distribuyen en 2 órdenes, 4 familias y 8 géneros. La totalidad de los registros se identificó a nivel de género.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Chroococcaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Nostocaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Oscillatoriaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Rivulariaceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>En cuanto al reino Chromista, los registros se distribuyen en 11 órdenes, 18 familias, 22 géneros y 1 especie. Del total, un 99.2% se identificó a nivel de género y un 0.8% a nivel de especie.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Achnanthales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Bacillariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cymbellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Eunotiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Fragilariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Melosirales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Mischococcales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Naviculales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Rhopalodiales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Surirellales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Thalassiosirales</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>En cuanto al reino Plantae, los registros se distribuyen en 6 clases, 13 órdenes, 21 familias, 27 géneros y 2 especies. Del total, un 99.2% se identificó a nivel de género y un 0.8% a nivel de especie.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chlorophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Conjugatophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Polypodiopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Trebouxiophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ulvophyceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>En cuanto al reino Protozoa, los registros se distribuyen en 3 clases, 3 órdenes, 5 familias y 9 géneros. Del total, un 99.5% se identificó a nivel de género y el 0.5% restante a nivel de familia.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Arcellidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Centropyxidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Difflugiidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Euglenaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Oscillatoriaceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <surName>Equipo Biodiversidad y Cambio Climático</surName>
+            </individualName>
+            <organizationName>ISA INTERCOLOMBIA E.S.P. S.A.</organizationName>
+            <positionName>Dirección Sostenibilidad</positionName>
+            <address>
+                <deliveryPoint>Calle 12sur # 18 - 168</deliveryPoint>
+                <city>Medellín</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+576043252400</phone>
+            <electronicMailAddress>direccionsostenibilidad@intercolombia.com</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <surName>Dirección Ambiental y Social</surName>
+            </individualName>
+            <organizationName>ISA INTERCOLOMBIA E.S.P. S.A.</organizationName>
+            <positionName>Dirección Ambiental y Social</positionName>
+            <address>
+                <deliveryPoint>Calle 12sur # 18 - 168</deliveryPoint>
+                <city>Medellín</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+576043252400</phone>
+            <electronicMailAddress>direccionsostenibilidad@intercolombia.com</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <surName>Dirección Sostenibilidad</surName>
+            </individualName>
+            <organizationName>ISA INTERCOLOMBIA E.S.P. S.A.</organizationName>
+            <positionName>Dirección Sostenibilidad</positionName>
+            <address>
+                <deliveryPoint>Calle 12sur # 18 - 168</deliveryPoint>
+                <city>Medellín</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>+576043252400</phone>
+            <electronicMailAddress>direccionsostenibilidad@intercolombia.com</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>PERIFITON: La toma de muestra de perifiton se realizó mediante el raspado de un área conocida correspondiente a 250 cm2 empleando un cuadrante plástico de 25 cm2, un cepillo de cerdas suaves y un esfuerzo de muestreo de 10 cuadrantes. Los sustratos idóneos para realizar el raspado corresponden a rocas o troncos que presenten biopelículas. Las muestras recolectadas se depositaron en frascos boca ancha de 250 mL rotulados in situ y se fijaron con formol al 5% neutralizado con tetraborato de sodio en una proporción 1:1 para posterior transporte y análisis en el laboratorio.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>PLANCTON: La recolecta de plancton se realizó mediante un recipiente de volumen conocido y una red de plancton. Se recolectaron 60 L de agua para fitoplancton que se filtró con una red de fitoplancton cuyo ojo de malla es de 23 μm. El volumen a filtrar de zooplancton corresponde a 80 L, tanto en lénticos como en lóticos y la malla de la red debe ser de 55 μm El líquido colectado en el copo de las redes corresponde a la muestra recolectada y se depositó en frascos boca ancha de 250 mL y se fijó con formol al 5% neutralizado con tetraborato de Sodio en una proporción 1:1 para posterior transporte y análisis en el laboratorio.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>MACROINVERTEBRADOS BENTÓNICOS: La toma de muestras de macroinvertebrados bentónicos está dividida en tres fases que corresponden a la captura activa en sí o fase de recolecta, al lavado de la muestra y al proceso de preservación de la muestra.
+La captura activa en sí se realizó con una red Surber. El muestreo se distribuyó proporcionalmente en los diferentes hábitats a lo largo del transecto, donde cada cuadrante de la red Surber se considera como una muestrea discreta, que componen en total una muestra integrada por 10 cuadrantes de 0,3 X 0,3 m de la red Surber. Las muestras recolectadas se pasaron por un juego de tamices de 450 µm y de 2 mm para retirar el exceso de sedimento, detritos y rocas y luego se depositaron en una bolsa plástica rotulada con el código del punto, fecha y hora de recolecta. Las muestras de macroinvertebrados se fijaron con una solución de formol al 5% neutralizada con tetraborato de Sodio en suficiente cantidad para cubrir toda la muestra.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>MACRÓFITAS: En los diferentes puntos de muestreo, se verificó la presencia de tapetes de macrófitas. En el caso de ubicar un tapete de macrófitas se procede a trazar un transecto de 10 m paralelo a la orilla en sistemas lóticos donde se ubican una serie de 10 cuadrantes de PVC con dimensiones correspondientes a 0,5 m X 0,5 m cada 1 m a lo largo del transecto para registrar el porcentaje de cobertura de cada morfotipo encontrado (Tabla 2.3.27). Se realizó un registro fotográfico de cada morfotipo, resaltando los caracteres principales y en la medida de lo posible, se procuró realizar la identificación in situ.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>PECES: En cada punto seleccionado se siguieron los lineamientos del protocolo de muestreo propuesto por Maldonado-Ocampo et al. (2005) , que sugiere realizar el muestreo de acuerdo con las características de cada cuerpo de agua, se escogió la metodología de la atarraya, esta se empleó realizando lanzamientos en los diferentes hábitats. Las capturas se realizaron empleando un esfuerzo por unidad de muestreo de 20 lanzamientos de la atarraya en un transecto de 100 m. Los principales hábitats seleccionados según está metodología corresponden a remansos y zonas inundadas.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>El área de estudio abarca el territorio de los municipios Fonseca, Hatonuevo, San Juan del Cesar y Villanueva en el departamento de La Guajira; Bosconia, El Copey, Bosconia y Valledupar, en el departamento del Cesar; Algarrobo y Fundación en el departamento de Magdalena. En esta zona se observan los cambios y transformaciones que ha sufrido el ecosistema dadas las actividades antrópicas asociadas a la expansión de la frontera agrícola y ganadera (ganadería extensiva), la deforestación, el uso en el cambio del suelo, y además de factores ambientales en menor proporción. Las coberturas de la tierra identificadas están asociadas a territorios artificializados, territorios agrícolas, bosques y áreas seminaturales, áreas húmedas y superficies de agua.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Para este monitoreo se tomaron muestras puntuales en cada uno de los sitios de muestreo asignados y se siguió la metodología propuesta al IDEAM, compuesta de 2 fases: Fase I. Previa al monitoreo: realización del plan de trabajo y preparación del material de muestreo, Fase II. Monitoreo en campo: ubicación de los puntos de muestreo, toma de muestras y envío al laboratorio.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>PROYECTO  “INTERCONEXIÓN CUESTECITAS – COPEY – FUNDACIÓN 500/220 MIL VOLTIOS”</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Cristian Alexander</givenName>
+                    <surName>Vega Marín</surName>
+                    </individualName>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para>El Proyecto “Interconexión Cuestecitas – Copey – Fundación 500/220 mil voltios”, tiene como objetivo fortalecer la confiabilidad del Sistema Interconectado Nacional – SIN-, y asegurar el correcto abastecimiento de la demanda de energía eléctrica en el país, en especial para los departamentos de La Guajira, Cesar y Magdalena, el cual está contemplado en el marco del “Plan de Expansión de Referencia Generación Transmisión 2014 – 2028” de la Unidad de Planeación Minero Energética – UPME- adoptado mediante la Resolución No. 40029 del 9 de enero de 2015 del Ministerio de Minas y Energía – MME.</para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:12Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/lvoym8">ISA INTERCOLOMBIA E.S.P. S.A., Andina de Energía SAS (2024). Caracterización de los grupos hidrobiológicos asociados al Estudio de Impacto Ambiental del proyecto: Interconexión Cuestecitas - Copey - Fundación 500/220 mil voltios. ISA INTERCOLOMBIA S.A E.S.P. Sampling event dataset https://doi.org/10.15472/lvoym8 accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>MALDONADO-OCAMPO, J.A., VARI, R.P. &amp; USMA, J.S., 2008. Op. Cit.</citation>
+                <citation>Ministerio de Ambiente y Desarrollo Sostenible  (2018) Términos de Referencia para la elaboración del Estudio de Impacto Ambiental - EIA Proyectos de Sistemas de de transmisión de energía eléctrica. TDR-17.</citation>
+                <citation>Ministerio de Ambiente y Desarrollo Sostenible. (2018). Metodología General Para La Elaboración y Presentación de Estudios Ambientales</citation>
+                </bibliography>
+                <resourceLogoUrl>https://raw.githubusercontent.com/SIB-Colombia/logos/main/socio-SiB-isa-intercolombia.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

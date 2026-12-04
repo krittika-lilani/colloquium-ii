@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!--
-  history.html — "History of the Hyacinth migration"
+  history.html — "Where it was carried"
   ======================================
   The historical layer of the storyboard. Opens from the top petal on index.html.
 
@@ -139,6 +139,37 @@
   /* Embedded in the flower page: transparent until the map fades in */
   html.embed, html.embed body { background: transparent; }
 
+  /* The back of the map (routes) */
+  .routebox { display: none; }
+  .caption.flipped .routebox { display: flex; }
+  .caption.flipped .gbifbox, .caption.flipped .hist { display: none !important; }
+  .routebox .line { display: inline-block; width: 22px; height: 2px; margin-right: 8px; vertical-align: middle; }
+  .routebox .line.dash { background: repeating-linear-gradient(90deg, #e9ddff 0 5px, transparent 5px 9px); }
+  #flipBtn.on { border-color: #e9ddff; color: #fbf6ff; }
+  /* The route controls (after "The Unwelcomed", alhadaqa.com): round options; the chosen
+     one gets a white ring, and a thin white line joins the chosen options */
+  [hidden] { display: none !important; }
+  .ctl { position: relative; display: flex; flex-direction: column; gap: 12px; pointer-events: auto; }
+  .ctl svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+  .ctl polyline { fill: none; stroke: #fbf6ff; stroke-width: .5; }
+  .crow { display: flex; align-items: center; gap: 8px; }
+  .crow .clab { width: 54px; color: var(--ink); }
+  .opt { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; margin-right: 10px; user-select: none; }
+  .dot { position: relative; z-index: 1; width: 13px; height: 13px; border-radius: 50%; box-sizing: border-box;
+         border: 1px solid #a98fe0; background: #091710; transition: border .3s, background .3s; }
+  .opt.on .dot { border: 2px solid #fbf6ff; box-shadow: inset 0 0 0 2px #091710, inset 0 0 0 6px #fbf6ff; }
+  .opt:hover .dot { border-color: #fbf6ff; }
+  .groups { display: flex; flex-direction: column; gap: 7px; padding-left: 2px; }
+  .groups .opt .dot { border: 1.5px solid #fbf6ff; }
+  .groups .opt.off .dot { background: #091710 !important; border-color: var(--gc); }
+  .groups .opt.off { opacity: .55; }
+  .raynote { font-size: 10px; line-height: 1.5; margin-top: 6px; }
+  /* Spilhaus: how far it travelled */
+  .distbox { display: none; margin-top: 18px; pointer-events: none; }
+  .caption.spil .distbox { display: block; }
+  .distbox .big { font-size: 20px; letter-spacing: .02em; color: var(--ink); line-height: 1.2; }
+  .distbox .sub { font-size: 11px; margin-top: 6px; }
+  #spilBtn.on { border-color: #e9ddff; color: #fbf6ff; }
   /* GBIF layer controls (in the legend) */
   .gbifbox { display: none; margin-top: 4px; pointer-events: auto; }
   .gbifbox.on { display: flex; }
@@ -175,6 +206,20 @@
     <div class="timeline"><canvas id="timeline" width="580" height="92"></canvas></div>
     <div class="stats" id="stats"></div>
   </div>
+  <div class="legend routebox" id="routeBox">
+    <div class="ctl" id="ctl">
+      <svg><polyline id="joinLine" points=""/></svg>
+      <div class="crow"><span class="clab">routes</span>
+        <span class="opt" data-k="routes" data-v="on"><span class="dot"></span>on</span>
+        <span class="opt" data-k="routes" data-v="off"><span class="dot"></span>off</span></div>
+      <div class="crow"><span class="clab">colour</span>
+        <span class="opt" data-k="colour" data-v="brought"><span class="dot"></span>who brought it</span>
+        <span class="opt" data-k="colour" data-v="kind"><span class="dot"></span>kind</span></div>
+      <div class="groups" id="groups"></div>
+    </div>
+    <div class="stats" id="routeStats"></div>
+    <div class="distbox" id="distBox"><div class="big" id="distBig"></div><div class="sub" id="distSub"></div></div>
+  </div>
   <div class="legend gbifbox" id="gbifBox">
     <div class="yearrow"><span class="year" id="gbifYear">1950</span>
       <input type="range" id="gbifSlider" min="1837" max="2026" value="1950" aria-label="year">
@@ -204,6 +249,8 @@
   <span id="hint">scroll · drag · click a square</span>
   <button id="resetBtn">reset view</button>
   <button id="gbifBtn">today's records</button>
+  <button id="flipBtn" hidden>flip to routes</button>
+  <button id="spilBtn" hidden>unfold to Spilhaus</button>
   <button id="foldBtn" hidden>fold into solid</button>
 </div>
 
@@ -220,6 +267,7 @@
 <script src="data/globe_cells.js"></script>
 <script src="data/gbif_fuller.js"></script>
 <script src="data/land1_fuller.js"></script>
+<script src="data/history_routes.js"></script>
 
 <script>
 // Embedded in index.html? (see the note at the top)
@@ -420,6 +468,27 @@ function draw(now = performance.now()) {
       el.style.opacity = opened;
   }
 
+  // THE FLIP (section 6d): the sheet turns over about its vertical middle.
+  // cos > 0: we see the front; cos < 0: the back, mirrored like real paper.
+  flipTick(now);
+  const flipCos = Math.cos(Math.PI * ease(flip.P));
+  ctx.save();
+  if (flip.P > 0) {
+    const [fcx, fcy] = toScreen(MAP_W / 2, MAP_H / 2);
+    const lift = 1 - 0.06 * Math.sin(Math.PI * ease(flip.P));    // a little smaller mid-turn, as if lifted
+    ctx.translate(fcx, fcy); ctx.scale(flipCos * lift, lift); ctx.translate(-fcx, -fcy);
+  }
+  if (flipCos < 0) {
+    spilTick(now);
+    const sp = ease(spil.P);
+    if (sp < 1) drawBack(mapAlpha * (1 - sp), spil.P === 0);       // the back fades as Spilhaus comes in
+    ctx.restore();
+    if (spil.P > 0) drawSpil(mapAlpha, sp);                       // (section 6f) routes move to Spilhaus
+    const raysGrowing = spil.P === 0 && drawRays(now, mapAlpha);  // the timeline + its rays (not mirrored)
+    if (flip.P !== flip.target || spil.P !== spil.target || raysGrowing || distCounting) requestAnimationFrame(t => draw(t));
+    return;
+  }
+
   // a) Fuller's triangles
   ctx.globalAlpha = mapAlpha;
   ctx.strokeStyle = COLOR.triangle;
@@ -477,6 +546,9 @@ function draw(now = performance.now()) {
     ctx.restore();
   }
 
+  ctx.restore();                                                  // (end of the flip transform)
+  if (flip.P !== flip.target) requestAnimationFrame(t => draw(t));
+
   // d) the rest of the petal: native-range lavender (as on the flower page), fading as it opens
   if (opened < 1) {
     ctx.globalAlpha = 0.85 * (1 - opened);
@@ -519,7 +591,7 @@ function requestDraw() {
    ===================================================================== */
 const tip = document.getElementById('tip');
 function regionAt(px, py) {
-  if (fold.P > 0) return null;                                  // no regions while folded
+  if (fold.P > 0 || flip.P > 0) return null;                    // no regions while folded or flipped
   // smallest square under the cursor wins (so overlapping ones stay clickable)
   return REGIONS.map(g => [g, regionBox(g)])
     .filter(([, [x, y, s]]) => px >= x && px <= x + s && py >= y && py <= y + s)
@@ -527,7 +599,7 @@ function regionAt(px, py) {
 }
 canvas.addEventListener('mousemove', e => {
   if (dragging) return;
-  const cell = gbif.on && fold.P === 0 ? gbifCellAt(e.clientX, e.clientY) : null;
+  const cell = gbif.on && fold.P === 0 && flip.P === 0 ? gbifCellAt(e.clientX, e.clientY) : null;
   if (cell !== gbif.hover) { gbif.hover = cell; requestDraw(); }
   if (cell) {
     canvas.classList.add('over-region');
@@ -589,7 +661,7 @@ document.getElementById('closeBtn').addEventListener('click', closePanel);
 let downAt = null;
 canvas.addEventListener('pointerup', e => {
   if (downAt && Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) < 5) {
-    const cell = gbif.on && fold.P === 0 ? gbifCellAt(e.clientX, e.clientY) : null;
+    const cell = gbif.on && fold.P === 0 && flip.P === 0 ? gbifCellAt(e.clientX, e.clientY) : null;
     if (cell) { openCell(cell); return; }
     const g = regionAt(e.clientX, e.clientY);
     g ? openRegion(g) : closePanel();
@@ -757,15 +829,19 @@ function foldCamera(net) {
   const k = ease(fold.P);
   const mid = netMiddle(net), R = netRadius(net, mid);
   // start: exactly the flat map as you see it now (your zoom), so nothing jumps
-  const [c0x, c0y] = toScreen(mid[0], mid[1]);
+  let [c0x, c0y] = toScreen(mid[0], mid[1]);
+  if (fold.snow) c0x = 2 * toScreen(MAP_W / 2, MAP_H / 2)[0] - c0x;   // from the back: the sheet is seen mirrored
   const D0 = FLAT_R * scale * view.z;                         // its size on screen, in pixels
   // end: the solid fills the height of the map area, in its middle
   const D1 = 0.46 * (innerHeight - 2 * MARGIN);
   const c1x = offX + MAP_W * scale / 2, c1y = innerHeight / 2;
+  const s = (D0 + (D1 - D0) * k) / R * fold.zoom;              // pixels per map unit right now
+  // (from the back, the solid starts turned half way round: that turn is about the
+  //  solid's middle, not the sheet's, so put back the sideways shift it causes)
+  const shift = fold.snow && fold.P < 1 ? 2 * (mid[0] - SOLID_MID[0]) * s : 0;
   return {
-    mid,
-    s: (D0 + (D1 - D0) * k) / R * fold.zoom,                  // pixels per map unit right now
-    cx: c0x + (c1x - c0x) * k + fold.panX,
+    mid, s,
+    cx: c0x + (c1x - c0x) * k + fold.panX + shift,
     cy: c0y + (c1y - c0y) * k + fold.panY,
   };
 }
@@ -800,7 +876,7 @@ function toScreen3(v, cam) {
 }
 
 // Draw one piece: stretch the texture so its 3 corners land on the 3 screen points
-function texPiece(pc, P, shade) {
+function texPiece(pc, P, shade, img = tex, alpha = 1) {
   const [A, B, C] = pc.flat.map(([x, y]) => [x * TEXS, y * TEXS]);
   const [a, b, c] = P;
   const den = (B[0] - A[0]) * (C[1] - A[1]) - (C[0] - A[0]) * (B[1] - A[1]);
@@ -817,7 +893,8 @@ function texPiece(pc, P, shade) {
   pc.outline.forEach(([x, y], i) => i ? ctx.lineTo(x * TEXS, y * TEXS) : ctx.moveTo(x * TEXS, y * TEXS));
   ctx.closePath();
   ctx.clip();
-  ctx.drawImage(tex, 0, 0);
+  ctx.globalAlpha = alpha;
+  ctx.drawImage(img, 0, 0);
   if (shade > 0) { ctx.fillStyle = `rgba(4,10,7,${shade})`; ctx.fill(); }
   ctx.strokeStyle = 'rgba(236,230,246,0.15)'; ctx.lineWidth = 1 / Math.max(0.05, Math.hypot(m11, m21)); ctx.stroke();
   ctx.restore();
@@ -826,15 +903,17 @@ function texPiece(pc, P, shade) {
 function drawFold(now) {
   const dt = Math.min(50, Math.max(0, now - (fold.last || now))); fold.last = now;
   const dir = Math.sign(fold.target - fold.P);
-  const turned = 1 - Math.abs(fold.q[0]) > 1e-5 ||
+  const Q0 = fold.snow ? SNOW_Q0 : [1, 0, 0, 0];
+  const turned = 1 - Math.abs(fold.q[0] * Q0[0] + dot3(fold.q.slice(1), Q0.slice(1))) > 1e-5 ||
                  Math.abs(fold.zoom - 1) > 0.002 || Math.abs(fold.panX) + Math.abs(fold.panY) > 0.5;
   if (dir < 0 && turned) {                             // before unfolding: undo your turning and zooming
-    const I = fold.q[0] < 0 ? [-1, 0, 0, 0] : [1, 0, 0, 0];               // (the shorter way back)
+    const Q0 = fold.snow ? SNOW_Q0 : [1, 0, 0, 0];
+    const I = dot3(fold.q.slice(1), Q0.slice(1)) + fold.q[0] * Q0[0] < 0 ? Q0.map(v => -v) : Q0;   // (the shorter way back)
     fold.q = qNorm(fold.q.map((v, i) => I[i] + (v - I[i]) * 0.82));
     fold.zoom = 1 + (fold.zoom - 1) * 0.82; fold.panX *= 0.82; fold.panY *= 0.82;
   } else if (dir) {
     fold.P = dir > 0 ? Math.min(1, fold.P + dt / FOLD_MS) : Math.max(0, fold.P - dt / FOLD_MS);
-    if (dir < 0) { fold.q = [1, 0, 0, 0]; fold.zoom = 1; fold.panX = 0; fold.panY = 0; }
+    if (dir < 0) { fold.q = fold.snow ? SNOW_Q0.slice() : [1, 0, 0, 0]; fold.zoom = 1; fold.panX = 0; fold.panY = 0; }
   }
 
   ctx.clearRect(0, 0, innerWidth, innerHeight);
@@ -842,6 +921,12 @@ function drawFold(now) {
   ctx.fillRect(0, 0, innerWidth, innerHeight);
 
   const net = foldNet(fold.P), cam = foldCamera(net);
+  if (fold.snow) {                                     // folded from the back: section 6g
+    drawSnow(now, net, cam);
+    if (fold.P === 0 && fold.target === 0) { fold.snow = false; snowDone(); draw(now); return; }
+    requestAnimationFrame(t => drawFold(t));
+    return;
+  }
   const items = FOLD.map((pc, j) => {
     const P = net[j].map(v => toScreen3(v, cam));
     const area = (P[1][0] - P[0][0]) * (P[2][1] - P[0][1]) - (P[2][0] - P[0][0]) * (P[1][1] - P[0][1]);
@@ -860,6 +945,7 @@ function drawFold(now) {
 
 const foldBtn = document.getElementById('foldBtn'), hint = document.getElementById('hint');
 foldBtn.addEventListener('click', () => {
+  if (flip.P === 1 || fold.snow) { setSnow(fold.target === 0); return; }   // on the back: section 6g
   if (fold.target === 0) {
     closePanel();                                        // (your zoom is kept: it folds from where you are)
     buildTexture();
@@ -974,6 +1060,8 @@ gbifBtn.addEventListener('click', () => {
   gbifBtn.textContent = gbif.on ? 'back to history' : "today's records";
   if (!gbif.on && fold.P > 0) { fold.P = 0; fold.target = 0; foldBtn.textContent = 'fold into solid'; }
   foldBtn.hidden = !gbif.on;                             // the fold belongs to today's map
+  flipBtn.hidden = !gbif.on;                             // so does the flip
+  if (!gbif.on && flip.P > 0) { flip.P = 0; flip.target = 0; flipBtn.textContent = 'flip to routes'; flipBtn.classList.remove('on'); document.querySelector('.caption').classList.remove('flipped'); document.getElementById('capText').hidden = false; }
   closePanel();
   setYear(gbif.year);
 });
@@ -989,11 +1077,765 @@ document.getElementById('playBtn').addEventListener('click', () => {
 });
 
 /* =====================================================================
+   6d. THE FLIP: the back of the map shows the routes
+   ---------------------------------------------------------------------
+   In today's-records mode, "flip to routes" turns the sheet over like a real
+   piece of paper. On the back, seen mirrored as through the paper, are the
+   routes (data/history_routes.js, made by data/make_history_routes.py):
+     primary   from Amazonia (the approximate centre of origin) to each
+               arrival region: ONE arc per place, ending on the place's square
+     secondary carried on from there, only where a source says so
+     dashed    every account of that route is a claim or legend, or the source
+               names its start or end only vaguely (placed approximately)
+   Every arc has a small dot where it starts and where it ends (Amazonia is
+   the big one). Hover a line to read it: place, distance, records, sources.
+   Where a line reaches a cut in the sheet it does not stop: it hangs over the
+   edge into empty space, fading (an "overhang"). Both sides of a cut get one,
+   so when the sheet folds into Fuller's solid they meet and the globe "laps
+   them up". Each arc is drawn exactly behind its places on the front, so
+   folded, the routes are INSIDE and the records of today OUTSIDE.
+   ===================================================================== */
+const ROUTES = window.HISTORY_ROUTES || { routes: [], origin: null, distance: {} };
+const flip = { P: 0, target: 0, t0: 0, from: 0 };
+const FLIP_MS = 1400;
+const ROUTE_COLOR = { primary: '#e9ddff', secondary: '#ffb35c' };
+function flipTick(now) {
+  if (flip.P === flip.target) return;
+  const k = Math.min(1, Math.max(0, (now - flip.t0) / FLIP_MS));
+  flip.P = flip.from + (flip.target - flip.from) * k;
+  if (k >= 1) flip.P = flip.target;
+}
+// The back of the sheet: paper, the land showing through, and the routes.
+// Look: very thin rays of light (after the reference image), added on top of each
+// other ('lighter') so where they cross they get brighter, plus glowing dots.
+const RAY = {                     // colour at the start → colour at the end of a route
+  primary:   ['#9d8cff', '#fff4dc'],
+  secondary: ['#ff9f43', '#ffe2a8'],
+};
+// The paper + the faint land never change while you hover, so they are drawn
+// once into a hidden canvas and reused (this keeps the hover smooth).
+const backCache = { canvas: document.createElement('canvas'), key: '' };
+function drawPaper(c, alpha) {
+  c.globalAlpha = alpha;
+  c.fillStyle = '#132a20';
+  c.strokeStyle = 'rgba(236,230,246,0.18)';
+  c.lineWidth = 0.7;
+  for (const pc of FOLD) {
+    c.beginPath();
+    pc.outline.forEach(([x, y], i) => { const [sx, sy] = toScreen(x, y); i ? c.lineTo(sx, sy) : c.moveTo(sx, sy); });
+    c.closePath(); c.fill(); c.stroke();
+  }
+  c.globalAlpha = 0.22 * alpha;                                  // the land, as if seen through the paper
+  c.fillStyle = '#5c6e64';
+  for (const q of LAND1) {
+    const pts = screenQuad(q);
+    c.beginPath(); pts.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.closePath(); c.fill();
+  }
+  c.globalAlpha = 1;
+}
+// a glowing dot: a soft halo and a bright core
+function glowDot(x, y, r, color, a) {
+  const g = ctx.createRadialGradient(x, y, 0, x, y, r * 4);
+  g.addColorStop(0, color); g.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.globalAlpha = a * 0.5; ctx.fillStyle = g;
+  ctx.beginPath(); ctx.arc(x, y, r * 4, 0, Math.PI * 2); ctx.fill();
+  ctx.globalAlpha = a; ctx.fillStyle = '#ffffff';
+  ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+}
+function drawBack(alpha, withRoutes = true) {
+  // 1. paper + land: from the hidden canvas when nothing has moved
+  if (flip.P === 1 && !dragging) {
+    const key = [offX, offY, scale, view.z, view.panX, view.panY, innerWidth, innerHeight, alpha].join(',');
+    const bc = backCache.canvas;
+    if (backCache.key !== key) {
+      const dpr = window.devicePixelRatio || 1;
+      bc.width = canvas.width; bc.height = canvas.height;
+      const c = bc.getContext('2d');
+      const [fcx] = toScreen(MAP_W / 2, MAP_H / 2);
+      c.setTransform(-dpr, 0, 0, dpr, 2 * fcx * dpr, 0);         // the mirror of the back, built in
+      drawPaper(c, alpha);
+      backCache.key = key;
+    }
+    ctx.save();
+    ctx.setTransform(1, 0, 0, 1, 0, 0);                          // paste it as is, pixel for pixel
+    ctx.drawImage(bc, 0, 0);
+    ctx.restore();
+  } else drawPaper(ctx, alpha);
+
+  // 2. the routes: thin rays that grow out once the sheet has turned
+  const shown = clamp01((flip.P - 0.5) * 2);                     // 0 → 1 over the second half of the turn
+  const n = ROUTES.routes.length;
+  ctx.save();
+  ctx.globalCompositeOperation = 'lighter';                      // crossing rays add up to brighter light
+  ctx.lineCap = 'round';
+  ROUTES.routes.forEach((rt, i) => {
+    const grow = clamp01(shown * 1.6 - (i / n) * 0.6);           // a little stagger
+    if (grow <= 0 || !routeVisible(rt) || !withRoutes) return;
+    const on = hoverRoute === rt, lit = !hoverRoute || on;       // hovering one line dims the others
+    const [c0, c1] = routeColors(rt);
+    // the colour runs from the start of the route to its end
+    const [ax, ay] = toScreen(...rt.fromXY), [bx, by] = toScreen(...rt.toXY);
+    const grad = ctx.createLinearGradient(ax, ay, bx, by);
+    grad.addColorStop(0, c0); grad.addColorStop(1, c1);
+    const base = alpha * (lit ? 1 : 0.18);
+    ctx.setLineDash(rt.dashed ? [3, 4] : []);
+    // the shortest path over the globe, as Fuller's map draws it: broken at the cuts,
+    // with the overhangs hanging past the edge (the map is incomplete: the routes
+    // don't fit on it). Thin and see-through; a hovered route lights up.
+    const total = rt.segs.reduce((a, sg) => a + sg.p.length, 0);
+    let left = Math.round(total * grow);
+    const a1 = base * (on ? 1 : 0.45);
+    for (const seg of rt.segs) {
+      if (left <= 1) break;
+      const m = Math.min(seg.p.length, left);
+      const pts = seg.p.slice(0, m).map(([x, y]) => toScreen(x, y));
+      const path = new Path2D();
+      pts.forEach(([x, y], j) => j ? path.lineTo(x, y) : path.moveTo(x, y));
+      let style = grad;
+      if (seg.ext) {                                             // overhang: fades toward its end
+        const [ex, ey] = toScreen(...seg.p[seg.p.length - 1]);
+        style = ctx.createLinearGradient(pts[0][0], pts[0][1], ex, ey);
+        style.addColorStop(0, c1); style.addColorStop(1, 'rgba(0,0,0,0)');
+      }
+      ctx.strokeStyle = style;
+      ctx.globalAlpha = a1 * (on ? 0.18 : 0.05); ctx.lineWidth = on ? 2.5 : 2;   ctx.stroke(path);
+      ctx.globalAlpha = a1;                       ctx.lineWidth = on ? 0.8 : 0.4; ctx.stroke(path);
+      left -= seg.p.length;
+    }
+    // the start and end points (smaller than Amazonia's); the end shows once the line arrives
+    const dots = rt.kind === 'secondary' ? [[ax, ay, c0]] : [];  // primary routes start at the Amazonia dot
+    if (grow >= 1) dots.push([bx, by, c1]);
+    for (const [x, y, c] of dots) glowDot(x, y, on ? 2 : 1.4, c, base);
+  });
+  // 3. the origin: the Amazon mouth
+  if (ROUTES.origin && withRoutes) {
+    const [ox, oy] = toScreen(ROUTES.origin.x, ROUTES.origin.y);
+    glowDot(ox, oy, 3, RAY.primary[0], alpha * shown);
+  }
+  ctx.restore();
+  ctx.globalAlpha = 1;
+}
+// Which route line is under the mouse? Only when the sheet is fully turned over.
+let hoverRoute = null;
+function routeAt(px, py) {
+  if (spil.P === 1) return spilRouteAt(px, py);
+  if (fold.snow && fold.P === 1 && spil.P === 0) return stringAt(px, py);
+  if (flip.P !== 1 || fold.P > 0 || spil.P > 0) return null;
+  const [fcx] = toScreen(MAP_W / 2, MAP_H / 2);
+  const shownRoutes = ROUTES.routes.filter(routeVisible);
+  const mx = 2 * fcx - px;                                       // undo the mirror of the back
+  let best = null, bd = 7;                                       // within 7 pixels
+  for (const rt of shownRoutes) for (const seg of rt.segs) {
+    for (let j = 1; j < seg.p.length; j++) {
+      const [ax, ay] = toScreen(...seg.p[j - 1]), [bx, by] = toScreen(...seg.p[j]);
+      const dx = bx - ax, dy = by - ay, L = dx * dx + dy * dy || 1;
+      const k = clamp01(((mx - ax) * dx + (py - ay) * dy) / L);
+      const d = Math.hypot(mx - ax - k * dx, py - ay - k * dy);
+      if (d < bd) { bd = d; best = rt; }
+    }
+  }
+  return best;
+}
+function routeTip(rt) {
+  // just the route: from → to, and how far ('at least': the shortest possible way)
+  const extra = rt.approx ? ' · places approximate' : rt.dashed ? ' · claim' : '';
+  if (spil.P === 1) {
+    const via = rt.via && rt.via.length ? ` · via ${rt.via.join(', ')}` : '';
+    return `<b>${rt.from} → ${rt.to}</b><br><span class="dim">${rt.kind}${extra} · ${rt.tripKm.toLocaleString()} km${via}</span>`;
+  }
+  return `<b>${rt.from} → ${rt.to}</b><br><span class="dim">${rt.kind}${extra} · at least ${rt.km.toLocaleString()} km</span>`;
+}
+canvas.addEventListener('mousemove', e => {
+  if (dragging) return;
+  const rt = routeAt(e.clientX, e.clientY);
+  if (rt !== hoverRoute) { hoverRoute = rt; requestDraw(); }
+  if (flip.P !== 1 && spil.P !== 1 && !fold.snow) return;      // the front has its own hover (section 6)
+  if (rt) {
+    tip.innerHTML = routeTip(rt);
+    tip.style.display = 'block';
+    tip.style.left = Math.min(e.clientX + 14, innerWidth - 340) + 'px';
+    tip.style.top = (e.clientY + 14) + 'px';
+  } else tip.style.display = 'none';
+});
+const flipBtn = document.getElementById('flipBtn');
+function setFlip(on) {
+  flip.from = flip.P; flip.target = on ? 1 : 0; flip.t0 = performance.now();
+  hoverRoute = null; tip.style.display = 'none';
+  rays.t0 = performance.now() + FLIP_MS;                         // the rays grow once the sheet has turned
+  flipBtn.classList.toggle('on', on);
+  flipBtn.textContent = on ? 'flip back' : 'flip to routes';
+  foldBtn.hidden = !gbif.on;                                     // front: fold into solid · back: fold into globe
+  foldBtn.textContent = on ? 'fold into globe' : 'fold into solid';
+  document.querySelector('.caption').classList.toggle('flipped', on);
+  document.getElementById('capTitle').textContent = on ? 'Where it was carried' : 'Where it is recorded today';
+  document.getElementById('capText').hidden = on;
+  document.getElementById('capText').textContent = on
+    ? ''
+    : 'Each square is 1° of land where someone has recorded water hyacinth, shown from the year of its first record.';
+  closePanel();
+  requestAnimationFrame(t => draw(t));
+}
+flipBtn.addEventListener('click', () => setFlip(flip.target === 0));
+
+/* =====================================================================
+   6e. RAYS + THE ROUTE CONTROLS
+   ---------------------------------------------------------------------
+   After "The Unwelcomed" (Mohamad Waked, alhadaqa.com, 2019): each record is a
+   hair-thin straight line from its date on a timeline up to its place on the
+   map. One line alone is almost invisible; thousands together make beams of light.
+   Here: one ray per 1° square of today's GBIF records (2,125 squares), from the
+   year of its FIRST record on the timeline to the square on the map. Brighter and
+   whiter = more records in that square (log scale, as on the front).
+   The timeline is not part of the paper, so it is not mirrored; the rays end on
+   the squares as seen through the back of the sheet.
+   ===================================================================== */
+const rays = { on: false, t0: 0 };              // switched off for now (too busy); kept for later
+const RAY_YEARS = [1837, 2026];
+const RAY_GROW_MS = 3500;
+// a fixed random height for each square on the timeline (same every time: seeded by its number)
+const jitter = i => { const v = Math.sin(i * 12.9898) * 43758.5453; return v - Math.floor(v); };
+function stripBox() {
+  // under the map, as wide as the map (it stays put when you zoom)
+  const x0 = offX, x1 = offX + MAP_W * scale;
+  const y1 = innerHeight - 92, y0 = y1 - 56;
+  return { x0, x1, y0, y1, yx: y => x0 + (x1 - x0) * (y - RAY_YEARS[0]) / (RAY_YEARS[1] - RAY_YEARS[0]) };
+}
+function drawRays(now, alpha) {
+  if (!rays.on || flip.P !== 1 || fold.P > 0) return false;
+  const k = clamp01((now - rays.t0) / RAY_GROW_MS);              // 0 → 1: the years play forward
+  const yearNow = RAY_YEARS[0] + (RAY_YEARS[1] - RAY_YEARS[0]) * k;
+  const B = stripBox(), [fcx] = toScreen(MAP_W / 2, MAP_H / 2);
+  ctx.save();
+  // the year axis
+  ctx.globalAlpha = 0.35 * alpha; ctx.strokeStyle = '#a98fe0'; ctx.lineWidth = 0.5;
+  ctx.beginPath(); ctx.moveTo(B.x0, B.y1 + 10); ctx.lineTo(B.x1, B.y1 + 10); ctx.stroke();
+  ctx.font = '9px "IBM Plex Mono", monospace'; ctx.textAlign = 'center'; ctx.fillStyle = '#a98fe0';
+  for (let y = 1850; y <= 2025; y += 25) {
+    const x = B.yx(y);
+    ctx.globalAlpha = 0.8 * alpha;
+    ctx.beginPath(); ctx.moveTo(x, B.y1 + 7); ctx.lineTo(x, B.y1 + 13); ctx.stroke();
+    ctx.fillText(y, x, B.y1 + 25);
+  }
+  // the rays: grouped by brightness so each group is ONE stroke (fast)
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.lineWidth = 0.3;
+  const groups = Array.from({ length: 8 }, () => new Path2D());
+  const dots = [];
+  GCELLS.forEach((c, i) => {
+    if (c.first == null || c.first > yearNow) return;
+    const t = Math.log(c.records) / Math.log(REC_MAX);
+    const sx = B.yx(c.first), sy = B.y0 + jitter(i) * (B.y1 - B.y0);
+    const [mx, my] = toScreen(c.x, c.y);
+    const g = groups[Math.min(7, Math.floor(t * 8))];
+    g.moveTo(sx, sy); g.lineTo(2 * fcx - mx, my);                // (mirrored: the back of the sheet)
+    dots.push([sx, sy, t]);
+  });
+  groups.forEach((g, b) => {
+    const t = (b + 0.5) / 8;
+    const v = Math.round(140 + 115 * t);                         // grey → white
+    ctx.strokeStyle = `rgb(${v},${v},${Math.min(255, v + 10)})`;
+    ctx.globalAlpha = alpha * (0.06 + 0.55 * t);
+    ctx.stroke(g);
+  });
+  // the dots on the timeline
+  ctx.globalCompositeOperation = 'source-over';
+  for (const [x, y, t] of dots) {
+    ctx.globalAlpha = alpha * (0.4 + 0.5 * t);
+    ctx.fillStyle = rampHex(GLOBE_STOPS, t);
+    ctx.beginPath(); ctx.arc(x, y, 0.6 + 2.2 * t, 0, Math.PI * 2); ctx.fill();
+  }
+  ctx.restore();
+  return k < 1;
+}
+
+// ---- what is shown, and how routes are coloured
+const ui = { colour: 'brought', hidden: new Set() };             // hidden = groups switched off
+const KIND = { primary: { color: '#d6c6f5', label: 'primary · from Amazonia' },
+               secondary: { color: '#ffb35c', label: 'secondary · carried on' } };
+let routesOn = true;
+const groupOf = rt => ui.colour === 'brought' ? rt.brought : rt.kind;
+const routeVisible = rt => routesOn && !ui.hidden.has(groupOf(rt));
+function routeColors(rt) {
+  if (ui.colour === 'kind') return RAY[rt.kind];
+  const c = (BROUGHT[rt.brought] || BROUGHT.unknown).color;
+  return [c, '#fbf6ff'];                                         // its colour, warming to white where it arrives
+}
+
+// ---- the controls
+const ctlEl = document.getElementById('ctl'), groupsEl = document.getElementById('groups');
+const joinLine = document.getElementById('joinLine');
+function buildGroups() {
+  const table = ui.colour === 'brought' ? BROUGHT : KIND;
+  const used = new Set(ROUTES.routes.map(groupOf));
+  groupsEl.innerHTML = Object.entries(table).filter(([k]) => used.has(k)).map(([k, g]) => {
+    const n = ROUTES.routes.filter(r => groupOf(r) === k).length;
+    return `<span class="opt${ui.hidden.has(k) ? ' off' : ''}" data-g="${k}" style="--gc:${g.color}">` +
+           `<span class="dot" style="background:${g.color}"></span>${g.label} (${n})</span>`;
+  }).join('');
+}
+function refreshControls() {
+  const state = { rays: rays.on ? 'on' : 'off', routes: routesOn ? 'on' : 'off', colour: ui.colour };
+  ctlEl.querySelectorAll('.opt[data-k]').forEach(o => o.classList.toggle('on', state[o.dataset.k] === o.dataset.v));
+  groupsEl.hidden = !routesOn;
+  moveJoinLine();
+  requestDraw();
+}
+// the thin white line: through the chosen option of each row, then down the list
+let joinFrom = null, joinAnim = 0;
+function joinTargets() {
+  const box = ctlEl.getBoundingClientRect();
+  const centre = el => { const r = el.getBoundingClientRect(); return [r.left + r.width / 2 - box.left, r.top + r.height / 2 - box.top]; };
+  const pts = [...ctlEl.querySelectorAll('.opt[data-k].on .dot')].map(centre);
+  const g = [...groupsEl.querySelectorAll('.dot')];
+  if (routesOn && g.length) pts.push(centre(g[0]), centre(g[g.length - 1]));
+  return pts;
+}
+function moveJoinLine() {
+  const to = joinTargets();
+  const from = joinFrom && joinFrom.length === to.length ? joinFrom : to;
+  const t0 = performance.now(), id = ++joinAnim;
+  (function step(now) {
+    if (id !== joinAnim) return;
+    const k = ease(clamp01((now - t0) / 500));
+    const pts = to.map(([x, y], i) => [from[i][0] + (x - from[i][0]) * k, from[i][1] + (y - from[i][1]) * k]);
+    joinLine.setAttribute('points', pts.map(p => p.join(',')).join(' '));
+    joinFrom = pts;
+    if (k < 1) requestAnimationFrame(step);
+  })(t0);
+}
+ctlEl.addEventListener('click', e => {
+  const o = e.target.closest('.opt'); if (!o) return;
+  if (o.dataset.k === 'rays') { rays.on = o.dataset.v === 'on'; rays.t0 = performance.now(); }
+  else if (o.dataset.k === 'routes') routesOn = o.dataset.v === 'on';
+  else if (o.dataset.k === 'colour' && ui.colour !== o.dataset.v) { ui.colour = o.dataset.v; ui.hidden.clear(); buildGroups(); }
+  else if (o.dataset.g) { ui.hidden.has(o.dataset.g) ? ui.hidden.delete(o.dataset.g) : ui.hidden.add(o.dataset.g); buildGroups(); }
+  hoverRoute = null;
+  refreshControls();
+});
+buildGroups();
+
+/* =====================================================================
+   6f. SPILHAUS: the routes as voyages, on the World Ocean
+   ---------------------------------------------------------------------
+   Athelstan Spilhaus's map (1942) shows the oceans as ONE body of water, with
+   the land at the edges: the right map for a plant that crossed oceans.
+   Projection: data/spilhaus_proj.py (github.com/rtlemos/spilhaus + PROJ's
+   Adams World in a Square II). Base map: data/spilhaus_ocean.png.
+   Routes: the MODEL sea path of each route (data/sea_routes.py): the shortest
+   way by sea in that year (Suez from 1869, Panama from 1914), with short inland
+   legs (drawn fainter). Not the recorded voyage: the sources rarely say how.
+   The change of map: each route is sampled at the same number of points on
+   the back of the sheet and on Spilhaus, and every point slides from one to the
+   other (the idea of d3's projection transitions, done by hand).
+   (In the story the sheet will FOLD into the globe first; that comes next.)
+   ===================================================================== */
+const SPL = { half: 1.1 };                     // the map spans -1.1 .. 1.1 (half the square's side = 1)
+const spil = { P: 0, target: 0, t0: 0, from: 0 };
+const SPIL_MS = 2200;
+function spilTick(now) {
+  if (spil.P === spil.target) return;
+  const k = clamp01((now - spil.t0) / SPIL_MS);
+  spil.P = spil.from + (spil.target - spil.from) * k;
+  if (k >= 1) spil.P = spil.target;
+}
+// map units (-1.1..1.1, y down) → screen, in the space left of the legend
+function spilFrame() {
+  const LEFT = innerWidth > 900 ? 370 : MARGIN;
+  const s = Math.min(innerWidth - LEFT - MARGIN, innerHeight - 2 * MARGIN) / (2 * SPL.half);
+  return { s: s * view.z, cx: LEFT + (innerWidth - LEFT - MARGIN) / 2 + view.panX, cy: innerHeight / 2 + view.panY };
+}
+const toSpil = (u, v, F = spilFrame()) => [F.cx + u * F.s, F.cy + v * F.s];
+
+// each route on Spilhaus: its legs as lines, and N samples for the change of map
+const N_SAMPLES = 90;
+for (const rt of ROUTES.routes) {
+  rt.spLines = [];
+  for (const leg of rt.path || []) for (const ln of leg.sp) rt.spLines.push({ kind: leg.kind, pts: ln });
+  // samples spaced evenly along all the lines; "gap" marks a jump from one line to the next
+  const lens = rt.spLines.map(l => l.pts.slice(1).reduce((a, p, i) => a + Math.hypot(p[0] - l.pts[i][0], p[1] - l.pts[i][1]), 0));
+  const total = lens.reduce((a, b) => a + b, 0) || 1;
+  rt.spSamples = [];
+  if (!rt.spLines.length) continue;                              // (not on the map at all)
+  for (let k = 0; k < N_SAMPLES; k++) {
+    let d = total * k / (N_SAMPLES - 1), li = 0;
+    while (li < lens.length - 1 && d > lens[li]) { d -= lens[li]; li++; }
+    const P = rt.spLines[li].pts;
+    let j = 1;
+    for (; j < P.length; j++) { const seg = Math.hypot(P[j][0] - P[j - 1][0], P[j][1] - P[j - 1][1]); if (d <= seg || j === P.length - 1) { const t = seg ? Math.min(1, d / seg) : 0; rt.spSamples.push([P[j - 1][0] + (P[j][0] - P[j - 1][0]) * t, P[j - 1][1] + (P[j][1] - P[j - 1][1]) * t, li]); break; } d -= seg; }
+  }
+}
+
+// The base map: the World Ocean as one smooth shape (data/spilhaus_ocean.png,
+// made by data/make_spilhaus_ocean.py). As in Spilhaus's own map the ocean is the
+// figure; the land is simply the page background, so the map has no frame.
+const OCEAN_COLOR = '#1d3b3f';
+const oceanImg = new Image();
+const oceanTint = document.createElement('canvas');
+oceanImg.onload = () => {
+  // colour the white picture once: keep its shape, paint it the ocean colour
+  oceanTint.width = oceanImg.width; oceanTint.height = oceanImg.height;
+  const c = oceanTint.getContext('2d');
+  c.drawImage(oceanImg, 0, 0);
+  c.globalCompositeOperation = 'source-in';
+  c.fillStyle = OCEAN_COLOR; c.fillRect(0, 0, oceanTint.width, oceanTint.height);
+  requestDraw();
+};
+oceanImg.src = 'data/spilhaus_ocean.png';
+function drawSpilBase(alpha) {
+  if (!oceanTint.width) return;
+  const F = spilFrame();
+  const [x0, y0] = toSpil(-SPL.half, -SPL.half, F), [x1, y1] = toSpil(SPL.half, SPL.half, F);
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+  ctx.drawImage(oceanTint, x0, y0, x1 - x0, y1 - y0);
+  ctx.restore();
+}
+
+function drawSpil(alpha, p, fromAt = null) {
+  drawSpilBase(alpha * p);
+  const F = spilFrame(), [fcx] = toScreen(MAP_W / 2, MAP_H / 2);
+  ctx.save();
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.lineCap = 'round';
+  for (const rt of ROUTES.routes) {
+    if (!routeVisible(rt) || !rt.spSamples || !rt.spSamples.length) continue;
+    const on = hoverRoute === rt, lit = !hoverRoute || on;
+    const [c0, c1] = routeColors(rt);
+    const base = alpha * (lit ? 1 : 0.18);
+    ctx.strokeStyle = c0;
+    ctx.setLineDash(rt.dashed ? [3, 4] : []);
+    if (p < 1) {
+      // on the way: every sample slides from the globe (or the back of the sheet) to Spilhaus
+      const [ax, ay] = toScreen(...rt.fromXY), [bx, by] = toScreen(...rt.toXY);
+      ctx.globalAlpha = base * 0.85; ctx.lineWidth = 0.6;
+      ctx.beginPath();
+      rt.spSamples.forEach(([u, v, li], k) => {
+        const t = k / (N_SAMPLES - 1);
+        let fx = 2 * fcx - (ax + (bx - ax) * t), fy = ay + (by - ay) * t;      // (mirrored: the back)
+        if (fromAt) [fx, fy] = fromAt(rt, t);
+        const [sx, sy] = toSpil(u, v, F);
+        const x = fx + (sx - fx) * p, y = fy + (sy - fy) * p;
+        if (k && rt.spSamples[k - 1][2] === li) ctx.lineTo(x, y); else ctx.moveTo(x, y);
+      });
+      ctx.stroke();
+      continue;
+    }
+    // arrived: the true lines; inland legs fainter
+    for (const ln of rt.spLines) {
+      const path = new Path2D();
+      ln.pts.forEach(([u, v], k) => { const [x, y] = toSpil(u, v, F); k ? path.lineTo(x, y) : path.moveTo(x, y); });
+      const f = ln.kind === 'sea' ? 1 : 0.45;
+      ctx.globalAlpha = base * f * (on ? 0.18 : 0.05); ctx.lineWidth = on ? 2.5 : 2;    ctx.stroke(path);
+      ctx.globalAlpha = base * f * (on ? 1 : 0.85);    ctx.lineWidth = on ? 0.9 : 0.5;  ctx.stroke(path);
+    }
+    // start and end dots
+    ctx.setLineDash([]);
+    const first = rt.spLines[0].pts[0], lastL = rt.spLines[rt.spLines.length - 1].pts, last = lastL[lastL.length - 1];
+    if (rt.kind === 'secondary') glowDot(...toSpil(...first, F), on ? 2 : 1.4, c0, base);
+    glowDot(...toSpil(...last, F), on ? 2 : 1.4, c0, base);
+  }
+  // the origin: the Amazon mouth
+  const o = ROUTES.routes.find(r => r.kind === 'primary');
+  if (o && o.spLines.length && p === 1) glowDot(...toSpil(...o.spLines[0].pts[0], F), 3, RAY.primary[0], alpha);
+  ctx.restore();
+  ctx.globalAlpha = 1;
+  drawDistance(p);
+}
+function spilRouteAt(px, py) {
+  const F = spilFrame();
+  let best = null, bd = 7;
+  for (const rt of ROUTES.routes.filter(routeVisible)) for (const ln of rt.spLines) {
+    for (let j = 1; j < ln.pts.length; j++) {
+      const [ax, ay] = toSpil(...ln.pts[j - 1], F), [bx, by] = toSpil(...ln.pts[j], F);
+      const dx = bx - ax, dy = by - ay, L = dx * dx + dy * dy || 1;
+      const k = clamp01(((px - ax) * dx + (py - ay) * dy) / L);
+      const d = Math.hypot(px - ax - k * dx, py - ay - k * dy);
+      if (d < bd) { bd = d; best = rt; }
+    }
+  }
+  return best;
+}
+
+// ---- the "wow": how far, counted up as the map unfolds
+let distCounting = false;
+const D = ROUTES.distance;
+function drawDistance(p) {
+  const k = ease(clamp01((p - 0.3) / 0.7));
+  distCounting = p < 1;
+  document.getElementById('distBig').textContent = Math.round(D.totalKm * k).toLocaleString() + ' km (a model)';
+  document.getElementById('distSub').textContent =
+    `${(D.timesAroundEarth * k).toFixed(1)} × around the Earth, by the shortest sea paths. Farthest: ${D.farthest.name}, ${D.farthest.km.toLocaleString()} km.`;
+}
+
+const spilBtn = document.getElementById('spilBtn');
+function setSpil(on) {
+  spil.from = spil.P; spil.target = on ? 1 : 0; spil.t0 = performance.now();
+  hoverRoute = null; tip.style.display = 'none';
+  spilBtn.classList.toggle('on', on);
+  spilBtn.textContent = on ? 'back to the globe' : 'unfold to Spilhaus';
+  foldBtn.hidden = on;
+  hint.textContent = on ? 'scroll · drag · hover a route' : 'drag to turn · scroll to zoom';
+  document.querySelector('.caption').classList.toggle('spil', on);
+  document.getElementById('capTitle').textContent = on ? 'How far it travelled' : 'Where it was carried';
+  const note = document.querySelector('.note');
+  note.dataset.fuller ??= note.innerHTML;
+  note.innerHTML = on ? 'Spilhaus projection (1942)<br>code: rtlemos/spilhaus · PROJ'
+                      : note.dataset.fuller;
+  requestAnimationFrame(t => draw(t));
+}
+spilBtn.addEventListener('click', () => setSpil(spil.target === 0));
+
+/* =====================================================================
+   6g. THE SNOW GLOBE: the back of the sheet folds into Fuller's solid
+   ---------------------------------------------------------------------
+   Real paper: the routes are drawn on the BACK of the sheet, today's records
+   on the FRONT. Folding with the front outward (as in 6b) puts the records on
+   the outside of the solid and the routes inside. The paper turns to glass as
+   it closes, so you see through the records to the routes, glowing inside.
+   - The solid starts turned half way round (SNOW_Q0), because we are looking
+     at the back of the sheet.
+   - The straight lines of the sheet give way to the curved routes (the
+     shortest path over the globe, rt.segs) as the folding starts.
+   - Each route point is carried by the piece of paper it is on (its position
+     in that triangle stays the same). Overhangs past a cut are carried by
+     their own piece. As the solid closes, every point is lifted onto a sphere
+     inside it: the overhangs land on the rest of their route ("lapped up").
+   ===================================================================== */
+const SNOW_Q0 = [0, 0, 1, 0];                          // half a turn about the vertical axis
+const R_IN = 0.80;                                     // the routes' sphere, as a share of the solid's radius
+const texBack = document.createElement('canvas'), texGlass = document.createElement('canvas');
+function buildSnowTextures() {
+  for (const [c, kind] of [[texBack, 'back'], [texGlass, 'glass']]) {
+    c.width = TEXW; c.height = Math.ceil(MAP_H * TEXS);
+    const t = c.getContext('2d');
+    t.clearRect(0, 0, c.width, c.height);
+    if (kind === 'back') {                             // the back of the paper, as in drawPaper
+      t.fillStyle = '#132a20'; t.fillRect(0, 0, c.width, c.height);
+      t.globalAlpha = 0.22; t.fillStyle = '#5c6e64';
+      for (const q of LAND1) { quadPath(t, q, TEXS, 0.86); t.fill(); }
+    } else {                                           // glass: faint land and today's records, no ocean
+      t.fillStyle = 'rgba(214,198,245,0.035)'; t.fillRect(0, 0, c.width, c.height);
+      t.fillStyle = 'rgba(92,110,100,0.35)';
+      for (const q of LAND1) { quadPath(t, q, TEXS, 0.86); t.fill(); }
+      GCELLS.forEach((cell, i) => {
+        if (!gbifVisible(i)) return;
+        t.fillStyle = rampHex(GLOBE_STOPS, Math.log(cell.records) / Math.log(REC_MAX));
+        quadPath(t, cell.q, TEXS, 0.86); t.fill();
+      });
+    }
+  }
+}
+
+// which piece of paper a map point is on, and where in that piece's triangle
+function insideOutline(o, x, y) {
+  let inside = false;
+  for (let i = 0, j = o.length - 1; i < o.length; j = i++) {
+    const [xi, yi] = o[i], [xj, yj] = o[j];
+    if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+function outlineDist(o, x, y) {
+  let best = Infinity;
+  for (let i = 0; i < o.length; i++) {
+    const [ax, ay] = o[i], [bx, by] = o[(i + 1) % o.length];
+    const dx = bx - ax, dy = by - ay, L = dx * dx + dy * dy || 1;
+    const k = clamp01(((x - ax) * dx + (y - ay) * dy) / L);
+    best = Math.min(best, Math.hypot(x - ax - k * dx, y - ay - k * dy));
+  }
+  return best;
+}
+function pieceOf(x, y, tol = 0.004) {                  // -1 = in a gap between pieces
+  let best = -1, bd = tol;
+  for (let j = 0; j < FOLD.length; j++) {
+    if (insideOutline(FOLD[j].outline, x, y)) return j;
+    const d = outlineDist(FOLD[j].outline, x, y);
+    if (d < bd) { bd = d; best = j; }
+  }
+  return best;
+}
+function onPiece(j, x, y) {                            // (a, b) with  v = A + a (B - A) + b (C - A)
+  const [A, B, C] = FOLD[j].flat;
+  const ux = B[0] - A[0], uy = B[1] - A[1], vx = C[0] - A[0], vy = C[1] - A[1];
+  const det = ux * vy - vx * uy, px = x - A[0], py = y - A[1];
+  return { j, a: (px * vy - vx * py) / det, b: (ux * py - px * uy) / det };
+}
+// the routes, ready to fold
+for (const rt of ROUTES.routes) {
+  rt.fcurve = [];                                      // curved: rt.segs, overhangs included
+  for (const seg of rt.segs) {
+    if (seg.ext) {
+      const j = pieceOf(seg.p[0][0], seg.p[0][1], 0.05);
+      if (j >= 0) rt.fcurve.push({ ext: true, pts: seg.p.map(([x, y]) => onPiece(j, x, y)) });
+      continue;
+    }
+    let cur = [];
+    for (const [x, y] of seg.p) {
+      const j = pieceOf(x, y, 0.03);                     // (the pieces' outlines leave hairline gaps)
+      if (j < 0) { if (cur.length > 1) rt.fcurve.push({ ext: false, pts: cur }); cur = []; continue; }
+      cur.push(onPiece(j, x, y));
+    }
+    if (cur.length > 1) rt.fcurve.push({ ext: false, pts: cur });
+  }
+  rt.fgc = rt.fcurve.filter(l => !l.ext).flatMap(l => l.pts);        // in order along the route
+  rt.fstraight = [];                                   // the sheet's straight line, folded with the paper
+  let cur = [];
+  for (let k = 0; k <= 80; k++) {
+    const x = rt.fromXY[0] + (rt.toXY[0] - rt.fromXY[0]) * k / 80, y = rt.fromXY[1] + (rt.toXY[1] - rt.fromXY[1]) * k / 80;
+    const j = pieceOf(x, y);
+    if (j < 0) { if (cur.length > 1) rt.fstraight.push(cur); cur = []; continue; }
+    cur.push(onPiece(j, x, y));
+  }
+  if (cur.length > 1) rt.fstraight.push(cur);
+}
+// a point carried by its piece, then lifted onto the inner sphere as the solid closes
+function snowPoint(net, pt, lift) {
+  const [A, B, C] = net[pt.j];
+  const v = add3(A, add3(mul3(sub3(B, A), pt.a), mul3(sub3(C, A), pt.b)));
+  if (lift <= 0) return v;
+  const d = sub3(v, SOLID_MID), r = Math.hypot(...d) || 1;
+  const onSphere = add3(SOLID_MID, mul3(d, SOLID_R * R_IN / r));
+  return add3(v, mul3(sub3(onSphere, v), lift));
+}
+
+function drawSnow(now, net, cam) {
+  spilTick(now);
+  const sp = ease(spil.P);
+  ctx.clearRect(0, 0, innerWidth, innerHeight);
+  ctx.fillStyle = '#091710'; ctx.fillRect(0, 0, innerWidth, innerHeight);
+  const g = 1 - sp;                                    // the globe fades as Spilhaus comes in
+  const k = ease(fold.P);
+  const lift = ease(clamp01((fold.P - 0.55) / 0.45));   // (now only fades in the light inside)
+  if (g > 0) {
+    // the pieces, far first; "front" = we see the side with today's records
+    const items = FOLD.map((pc, j) => {
+      const P = net[j].map(v => toScreen3(v, cam));
+      const area = (P[1][0] - P[0][0]) * (P[2][1] - P[0][1]) - (P[2][0] - P[0][0]) * (P[1][1] - P[0][1]);
+      const fl = pc.flat, flatArea = (fl[1][0] - fl[0][0]) * (fl[2][1] - fl[0][1]) - (fl[2][0] - fl[0][0]) * (fl[1][1] - fl[0][1]);
+      return { pc, P, depth: (P[0][2] + P[1][2] + P[2][2]) / 3, front: Math.sign(area) === Math.sign(flatArea) };
+    }).sort((a, b) => a.depth - b.depth);
+    // 1. pieces we see from behind: the paper, turning to glass
+    for (const it of items) if (!it.front) {
+      texPiece(it.pc, it.P, 0, texBack, g * (1 - 0.9 * k));
+      texPiece(it.pc, it.P, 0, texGlass, g * 0.22 * k);
+    }
+    // 2. a soft light inside, like a snow globe, then the routes, glowing
+    if (lift > 0) {
+      const [mx, my] = toScreen3(SOLID_MID, cam), r = SOLID_R * R_IN * cam.s;
+      const glow = ctx.createRadialGradient(mx, my, 0, mx, my, r * 1.1);
+      glow.addColorStop(0, 'rgba(214,198,245,0.10)'); glow.addColorStop(0.7, 'rgba(214,198,245,0.04)'); glow.addColorStop(1, 'rgba(214,198,245,0)');
+      ctx.save(); ctx.globalAlpha = g * lift; ctx.fillStyle = glow;
+      ctx.beginPath(); ctx.arc(mx, my, r * 1.1, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+    }
+    if (spil.P === 0) drawSnowRoutes(net, cam, lift, g);
+    // 3. pieces facing us: glass with today's records
+    for (const it of items) if (it.front) texPiece(it.pc, it.P, 0, texGlass, g * (0.35 + 0.35 * k));
+  }
+  // to Spilhaus: the routes leave the globe
+  if (spil.P > 0) {
+    const screenOf = new Map();
+    drawSpil(1, sp, (rt, t) => {                       // each route leaves along its string
+      if (!rt.fgc.length) return [cam.cx, cam.cy];
+      const A = toScreen3(snowPoint(net, rt.fgc[0], 0), cam), B = toScreen3(snowPoint(net, rt.fgc[rt.fgc.length - 1], 0), cam);
+      return [A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t];
+    });
+  }
+  if (fold.P === 1 && fold.target === 1 && spil.P === 0 && spilBtn.hidden) spilBtn.hidden = false;
+}
+// Inside the globe, each route becomes a STRING: a straight line through the inside
+// of the solid, from where it starts to where it ends, both ends tied to their piece
+// of paper, as if the strings held the folded paper together.
+const stringScreen = new Map();                        // last drawn ends, for hovering
+function drawSnowRoutes(net, cam, lift, alpha) {
+  const at = p => toScreen3(snowPoint(net, p, 0), cam); // (on the paper itself)
+  const toString = clamp01(fold.P / 0.35);              // the paper's curves give way to strings
+  ctx.save();
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.lineCap = 'round';
+  for (const rt of ROUTES.routes) {
+    if (!routeVisible(rt) || !rt.fgc.length) continue;
+    const on = hoverRoute === rt, lit = !hoverRoute || on;
+    const [c0] = routeColors(rt);
+    const a1 = alpha * (lit ? 1 : 0.18) * (on ? 1 : 0.45);
+    ctx.setLineDash(rt.dashed ? [3, 4] : []);
+    // the curves on the paper (fading out as the folding starts)
+    if (toString < 1) for (const l of rt.fcurve) {
+      const pts = l.pts.map(at);
+      const path = new Path2D();
+      pts.forEach(([x, y], i) => i ? path.lineTo(x, y) : path.moveTo(x, y));
+      ctx.strokeStyle = c0; ctx.globalAlpha = a1 * (1 - toString) * (l.ext ? 0.5 : 1); ctx.lineWidth = 0.4; ctx.stroke(path);
+    }
+    // the string
+    const A = at(rt.fgc[0]), B = at(rt.fgc[rt.fgc.length - 1]);
+    stringScreen.set(rt, [A, B]);
+    if (toString > 0) {
+      const g = ctx.createLinearGradient(A[0], A[1], B[0], B[1]);
+      g.addColorStop(0, c0); g.addColorStop(1, '#fbf6ff');
+      ctx.strokeStyle = g;
+      ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.lineTo(B[0], B[1]);
+      ctx.globalAlpha = a1 * toString * (on ? 0.2 : 0.06); ctx.lineWidth = on ? 3 : 2.5; ctx.stroke();
+      ctx.globalAlpha = a1 * toString;                     ctx.lineWidth = on ? 0.9 : 0.45; ctx.stroke();
+    }
+    ctx.setLineDash([]);
+    if (rt.kind === 'secondary') glowDot(A[0], A[1], on ? 2 : 1.4, c0, a1);
+    glowDot(B[0], B[1], on ? 2 : 1.4, c0, a1);
+  }
+  const o = ROUTES.routes.find(r => r.kind === 'primary');
+  if (o && o.fgc.length) glowDot(...at(o.fgc[0]).slice(0, 2), 3, RAY.primary[0], alpha);
+  ctx.restore();
+  ctx.globalAlpha = 1;
+}
+function stringAt(px, py) {
+  let best = null, bd = 7;
+  for (const [rt, [A, B]] of stringScreen) {
+    if (!routeVisible(rt)) continue;
+    const dx = B[0] - A[0], dy = B[1] - A[1], L = dx * dx + dy * dy || 1;
+    const k = clamp01(((px - A[0]) * dx + (py - A[1]) * dy) / L);
+    const d = Math.hypot(px - A[0] - k * dx, py - A[1] - k * dy);
+    if (d < bd) { bd = d; best = rt; }
+  }
+  return best;
+}
+function setSnow(on) {
+  closePanel(); hoverRoute = null; tip.style.display = 'none';
+  if (on) {
+    buildSnowTextures();
+    fold.snow = true; fold.q = SNOW_Q0.slice();
+    fold.target = 1; fold.last = performance.now();
+    foldBtn.textContent = 'unfold';
+    hint.textContent = 'drag to turn · scroll to zoom';
+    flipBtn.hidden = true; gbifBtn.hidden = true;
+    document.getElementById('capTitle').textContent = 'Where it was carried';
+  } else {
+    if (spil.P > 0) setSpil(false);
+    fold.target = 0; fold.last = performance.now();
+    foldBtn.textContent = 'fold into globe';
+    spilBtn.hidden = true;
+  }
+  requestAnimationFrame(t => drawFold(t));
+}
+function snowDone() {                                  // back on the flat back of the sheet
+  flipBtn.hidden = false; gbifBtn.hidden = false;
+  hint.textContent = 'scroll · drag · click a square';
+}
+
+// the line can only be placed once the legend is on screen
+new MutationObserver(() => { joinFrom = null; refreshControls(); })
+  .observe(document.querySelector('.caption'), { attributes: true, attributeFilter: ['class'] });
+addEventListener('resize', () => { joinFrom = null; moveJoinLine(); });
+{
+  const r = ROUTES.routes;
+  document.getElementById('routeStats').textContent =
+    `${r.filter(x => x.kind === 'primary').length} primary · ${r.filter(x => x.kind === 'secondary').length} secondary`;
+}
+
+/* =====================================================================
    7. ZOOM AND DRAG
    ===================================================================== */
 canvas.addEventListener('wheel', e => {
   e.preventDefault();
-  if (fold.P > 0) {                                             // on the solid: zoom it, toward the cursor
+  if (fold.P > 0 && spil.P === 0) {                             // on the solid: zoom it, toward the cursor
     if (fold.P < 1) return;                                     // (not while it is still folding)
     const cam = foldCamera(foldNet(1));
     const z = Math.min(8, Math.max(0.5, fold.zoom * Math.exp(-e.deltaY * 0.0015)));
@@ -1020,7 +1862,7 @@ canvas.addEventListener('pointerdown', e => {
 });
 canvas.addEventListener('pointermove', e => {
   if (!dragging) return;
-  if (fold.P >= 1) {                                            // on the closed solid: drag turns it
+  if (fold.P >= 1 && spil.P === 0) {                            // on the closed solid: drag turns it
     dragTurn(e.clientX - last[0], e.clientY - last[1]);
     last = [e.clientX, e.clientY];
     return;

@@ -1,0 +1,525 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="d0b7cc29-8ce3-49ad-b1b6-675fd39412ee"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/rezu4h</alternateIdentifier>
+        <alternateIdentifier>20449</alternateIdentifier>
+        <alternateIdentifier>d0b7cc29-8ce3-49ad-b1b6-675fd39412ee</alternateIdentifier>
+        <alternateIdentifier>https://cloud.gbif.org/africa/resource?r=seychecklist</alternateIdentifier>
+        <title>Checklist and distribution of the species of Seychelles for conservationists</title>
+        <creator>
+            <individualName>
+                <surName>Seychelles Key Biodiversity Areas National Coordination Group</surName>
+            </individualName>
+            <organizationName>Seychelles Key Biodiversity Areas National Coordination Group</organizationName>
+            <address>
+                <deliveryPoint>Bel Etang</deliveryPoint>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>P.O. Box 720</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>bsenterre@gmail.com</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Bruno</givenName>
+                <surName>Senterre</surName>
+            </individualName>
+            <organizationName>Seychelles National Herbarium</organizationName>
+            <address>
+                <deliveryPoint>Bel Etang</deliveryPoint>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>P.O. Box 720</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <phone>+2482746862</phone>
+            <electronicMailAddress>bsenterre@gmail.com</electronicMailAddress>
+            <onlineUrl>https://www.researchgate.net/profile/Bruno_Senterre</onlineUrl>
+            <userId directory="https://orcid.org/"> 0000-0001-5581-3744</userId>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Seychelles National Herbarium</organizationName>
+            <address>
+                <deliveryPoint>Bel Etang</deliveryPoint>
+                <city>Victoria</city>
+                <postalCode>P.O. Box 720</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>charles6422@gmail.com</electronicMailAddress>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plant Conservation Action group</organizationName>
+            <address>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>P.O. Box 392</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <phone>+248 4241104</phone>
+            <electronicMailAddress>pca.seychelles@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.pcaseychelles.org/</onlineUrl>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Island Conservation Society</organizationName>
+            <address>
+                <city>Pointe Larue</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <country>SEYCHELLES</country>
+            </address>
+            <phone>+248 437 5354</phone>
+            <electronicMailAddress>science@ics.sc</electronicMailAddress>
+            <onlineUrl>http://www.islandconservationseychelles.com/</onlineUrl>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Seychelles Parks and Garden Authority</organizationName>
+            <address>
+                <deliveryPoint>Unit 5C – 8C, Second Floor, Orion Mall</deliveryPoint>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>P.O. Box 1240</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <phone>+248 2818800</phone>
+            <electronicMailAddress>a.cedras@gov.sc</electronicMailAddress>
+            <onlineUrl>https://www.spga.gov.sc/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Island Biodiversity and Conservation center</organizationName>
+            <address>
+                <city>Anse Royale</city>
+                <postalCode>P.O. Box 1348</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>Gerard.Rocamora@unisey.ac.sc</electronicMailAddress>
+            <onlineUrl>https://unisey.ac.sc/island-biodiversity-conservation-centre/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Ministry of Agriculture, Climate Change and Environment – Department of Conservation</organizationName>
+            <address>
+                <city>Victoria</city>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>a.dias@env.gov.sc</electronicMailAddress>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Terrestrial Restoration Action Society of Seychelles</organizationName>
+            <address>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>trass.seychelles@gmail.com</electronicMailAddress>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Seychelles Island Foundation</organizationName>
+            <address>
+                <deliveryPoint>La Ciotat building, Mont Fleuri</deliveryPoint>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>PO Box 853</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>ceo@sif.sc</electronicMailAddress>
+            <onlineUrl>https://www.sif.sc/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Marine Conservation Society Seychelles</organizationName>
+            <address>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>PO Box 384</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>mcssoffice@gmail.com</electronicMailAddress>
+            <onlineUrl>https://www.mcss.sc/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>University of Seychelles</organizationName>
+            <address>
+                <city>Anse Royale</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>sylvanna.antat@unisey.ac.sc</electronicMailAddress>
+            <onlineUrl>https://unisey.ac.sc/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Ministry of Agriculture, Climate Change and Environment - Climate Science &amp; Data Management Section</organizationName>
+            <address>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>j.prosper@env.gov.sc</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Ministry of Agriculture, Climate Change and Environment - UNDP Project Coordination Unit</organizationName>
+            <address>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>ddogley@gmail.com</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Indian Ocean Tortoise Alliance</organizationName>
+            <address>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>rich@iotaseychelles.org</electronicMailAddress>
+            <onlineUrl>https://www.iotaseychelles.org/</onlineUrl>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Seychelles Conservation and Climate Adaptation Trust (SeyCCAT)</organizationName>
+            <address>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <country>SEYCHELLES</country>
+            </address>
+            <electronicMailAddress>ceo@seyccat.org</electronicMailAddress>
+            <onlineUrl>https://seyccat.org/</onlineUrl>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2023-04-05
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset compiles most of the data from the &amp;#34;BIO&amp;#34; database for the Seychelles islands. It has three main objectives:
+1.To share a nationally agreed taxonomic index of all species recorded in the country
+2.To associate with that checklist key data on the conservation value of these species or their invasiveness in Seychelles. This includes a National Red List using IUCN threat statuses assessed at the National level.
+3.To share all data available on the distribution of these species, including occurrences with exact coordinates except for species considered sensitive (which are provided here without exact coordinates, and for which the complete data are shared separately in a private GBIF dataset shared only with chosen conservation actors in Seychelles).
+
+In the first version, and in the short term, this dataset is restricted to plants, but in future the plan is to extend it to all taxonomic groups.
+In addition, because the species listed, and their taxonomic and conservation statuses need to be reviewed and discussed with the local scientific community in Seychelles, we use this dataset publication as an opportunity to strengthen partnerships in Seychelles. The pre-published first version was presented to stakeholders and discussed. We agreed to form a Key Biodiversity Areas (KBA) National Coordination Group (NCG) (see list of contacts in the section &amp;#34;Associated Parties&amp;#34;), which is the collective author of this dataset and whose participants are involved in verifying and improving the dataset. This dataset will therefore serve as an open source repository for a formal KBA review in Seychelles. The group will eventually take part to and be complemented by a GBIF National Node which is being developed simultaneously.</para>
+<para>This dataset is accompanied by 3 R scripts available online (https://github.com/bsenterre/seychecklist):
+
+•The first shows how the BIO database manager converted the BIO data into text files ready for upload in the IPT
+•The second downloads the dataset from GBIF and compile it into an enriched format that is used for a Shiny app
+•The third creates a Shiny app that allows users to explore the data and to verify the status of Key Biodiversity Areas based on the distribution of species triggers. The app also provides users with a nationally agreed checklist of species of the Seychelles along with their conservation value or invasion status.
+These scripts provide therefore a fully transparent approach to identifying KBAs, where the data is open source and where the data analysis and synthesis are also explicit and open source.</para>
+<para>To prepare this dataset, we have reviewed the various standards available with GBIF through the main &amp;#39;cores&amp;#39; and extensions (http://rs.gbif.org/extension/gbif/1.0/). Based on that review, considering the content of our BIO database and differences between our taxonomic backbone and GBIF backbone, we have decided to prepare a dataset using the Taxon Core and the following extensions (i.e. a checklist based on occurrences):
+
+•Occurrence: for the core of the BIO database
+•Species Distribution: for biogeography aspects, of native range (endemic to what)
+•Species Profiles: for basic ecology (marine, freshwater, terrestrial), basic invasion ecology at species level (isInvasive) and basic functional biology.
+•Vernacular names (although still in development)
+•Alternative identifiers: to link to GBIF IDs and to IUCN Red List IDs</para>
+<para>Complementary data are spread over the following other datasets:
+•seysensitive: a private dataset providing the exact geographic coordinates for sensitive taxa (sharing their occurrenceID with the obscured duplicate found in the current seychecklist dataset)
+•seynotinchecklist: an occurrence dataset containing all species occurrence data from the BIO database which are not linked to a species name listed in the current seychecklist dataset (https://www.gbif.org/dataset/99ccf1cc-03e3-4bd4-8a78-50d46dee8cb7)
+•seyvegplot: dataset compiling vegetation plots, with eventID linking to the seychecklist dataset (https://www.gbif.org/dataset/4fc42f17-eaeb-4296-949d-34b8414eb1c1)
+•ecosystemology: a dataset providing an index of ecosystem types, their names and synonymies (https://www.gbif.org/dataset/f513fe98-b1c3-45ee-8e14-7f2a5b7890bf). The ID of each individual stand (ecosystem occurrence) is referred to in the seychecklist dataset using the field eventRemarks (while locationID is used to store the code for the location of the stand).</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Checklist</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Inventoryregional</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://cloud.gbif.org/africa/archive.do?r=seychecklist</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The Republic of Seychelles</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>46.1</westBoundingCoordinate>
+                    <eastBoundingCoordinate>56.3</eastBoundingCoordinate>
+                    <northBoundingCoordinate>-3.6</northBoundingCoordinate>
+                    <southBoundingCoordinate>-10.3</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1600-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2022-12-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>At the time of the first version of this dataset, we filtered only elements of Plantae, but in future the idea is to extend this dataset to a complete checklist of all species of Seychelles, for all taxonomic groups.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>This dataset ultimately aims at prioritizing conservation needs such as evaluating Key Biodiversity Areas, improving the Protected Area network, listing species that most need conservation action in Seychelles, and invasive species that require different types of actions.</para></purpose>
+        <maintenance>
+            <description>
+                <para>New data is being collected in the field weekly or monthly. Taxonomic reviews are done slowly by regularly every year, and species distribution data  or species identifications are corrected episodically, every year.</para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Bruno</givenName>
+                <surName>Senterre</surName>
+            </individualName>
+            <organizationName>Seychelles National Herbarium</organizationName>
+            <address>
+                <deliveryPoint>Bel Etang</deliveryPoint>
+                <city>Victoria</city>
+                <administrativeArea>Mahé</administrativeArea>
+                <postalCode>P.O. Box 720</postalCode>
+                <country>SEYCHELLES</country>
+            </address>
+            <phone>+2482746862</phone>
+            <electronicMailAddress>bsenterre@gmail.com</electronicMailAddress>
+            <onlineUrl>https://www.researchgate.net/profile/Bruno_Senterre</onlineUrl>
+            <userId directory="https://orcid.org/"> 0000-0001-5581-3744</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>1. Export from the BIO database to .txt files in GBIF format: 
+The data published here are part of the ‘BIO’ database (see more details in the section ‘Project data’), which is still currently in the form of a MS Access file. A series of queries compile the data in a GBIF format. The BIO database main form has a button &quot;Export data for publication on GBIF&quot;, which exports 12 queries to tables in another MS Access database file (Bio_user.accd). Five of these tables correspond to those described in the section &quot;Sampling description&quot; for this dataset, while the other tables are for the other datasets (which are all interconnected).
+Secondly, to convert these MS Access tables into txt files ready for publication on GBIF using the IPT, we used an R script and the package RODBC (see Bio_export.Rmd in https://github.com/bsenterre/seychecklist). This is because we have had issues with MS Access dialogue tool for exporting to txt file (e.g. memo and date fields). The text files are produced with the ‘.txt’ extension, fields delimited by a tabulation, text identified by &quot;&quot;, exported as UTF-8.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>2. Publishing on GBIF via IPT:
+We log in the GBIF IPT (https://cloud.gbif.org/africa), then go to manage resources and we enter the ‘seychecklist’ resource. We delete the earlier versions of data sources, and then we load the new versions exported from MS Access at the previous step. Then we map (done automatically), each source file to the corresponding Darwin Core (incl. for the extensions). If there is any change in the metadata, we make the required changes. Finally, we ‘publish’ the new version, providing a brief text that explains the changes since previous version.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>3. Rerun the R script using the GBIF datasets and producing the Shiny app
+We run the R script that create ready-to-use files for the purpose of updating the shiny app (see GBIF_export in https://github.com/bsenterre/seychecklist). Then we update the shiny app version by re-plublishing the script (see subfolder &apos;app&apos; on the github repository). This way the updated dataset is available to the users and to the Seychelles KBA NCG for further review and corrections.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>The Republic of Seychelles</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>The species and occurrence records compiled here come from literature (taxonomic papers and monographies), grey literature (unpublished reports), specimens stored at the Seychelles National Herbarium, field work with observations and/or specimens collected individually (exploration) or together within plots (surveys, inventories). It also contains data gathered in iNaturalist within a project named &quot;Seychelles Bio Gallery&quot; which allows us (curators of the project) to have access to the exact coordinates of endangered species and other records obscured by the contributors. Those coordinates are obscured again in this dataset for the species that are at risk for poaching.
+
+These data are compiled in 1 taxon core table plus 4 extension tables. Below, we explain their preparation and content (use of the GBIF fields and correspondence with the BIO database). 
+
+1. Taxon core table: conceptualization, content and definitions
+In our BIO database, we have had a checklist of the plants of Seychelles building up over the last decade. Synonymies and taxonomic information is managed in a way very similar to the one of GBIF. 
+The purpose of our checklist is really to provide a list as complete as possible of all taxa present in Seychelles. Therefore it includes names of taxa that are recognized by us as distinct entities but do not correspond to published names, e.g. “Vincetoxicum sp.A Senterre”. These names are indicated by the taxonomicStatus = ACCEPTED and the nomenclaturalStatus = NUDUM.
+In some cases, we include names that correspond to unpublished combinations, e.g. “Aphloia theiformis (Vahl) Benn. subsp. seychellensis (Clos) unpublished” or “Polyscias sechellarum Baker var. curiosae (F.Friedmann) unpublished”. 
+The list compiled here contains only names of taxon recognized at the most detailed level, some at species level and others at subspecies or variety level. But it does not include names of upper level such as genera, which are only referred to in the column genericName. Also, when a species has several infra-specific taxa recognized, e.g. within Polyscias sechellarum, we do not include the name Polyscias sechellarum (which is vague and does not really represent an elementary biodiversity entity) but rather we list all names and synonyms related to the recognized infra-specific names.
+We also exclude from this list all names that have been cited in Seychelles but are and were never actually present. For these published misidentifications, we only list the misapplied name using the taxonomic writing &quot;auct.non xx, sensu xx&quot;. Species names that are doubtful records in Seychelles but that could possibly be or have been present are kept in the list.
+In addition, we evaluated the sensitive nature of precise occurrence data for the species listed, and we proposed a sensitive status following the categories proposed in https://doi.org/10.15468/doc-5jp4-5g10). This list was reviewed and discussed with stakeholders in Seychelles, as well as other statuses proposed in this dataset.
+Finally, for the broad taxonomic classification of the listed taxa, we used the columns kingdom, phylum and class in the same meaning as the one used by GBIF. Nevertheless, when it comes to extracting information from a checklist, we find the taxonomy-oriented backbone of GBIF not so practical compared to categories such as those found in iNaturalist for example. Therefore, considering that GBIF does not have a field to accommodate custom classifications, we store our classification in the field higherClassification. Basically, our classification treats at the same level of hierarchy things like Monocotyledons, Ferns (incl. fern allies) and Marchantiophyta, rather than having Tracheophyta, Marchantiophyta, etc. (which we find too much driven by systematics and little practical for conservationists). We store 3 levels of hierarchy in higherClassification, along with a numeric code for the narrower level of the hierarchy. Therefore, the field higherClassification contains 4 columns separated by the character &quot;|&quot; and which we can extract in R under the names &quot;taxon_group_id&quot;, &quot;taxon_group&quot;, &quot;taxon_mesogroup&quot;, and &quot;taxon_macrogroup&quot;.
+
+The GBIF fields used or unused are as follows:
+-taxonID: Used to store the unique ID from the BIO database (sp_id)
+-acceptedNameUsageID: Used to store the taxonID of the name considered accepted in this dataset (syn_of_id)
+-scientificName: Used for the full scientific name including authors and taxon rank.
+-nameAccordingTo: Used to provide a text citation of the literature reference defining this particular use of the name (e.g. the authors of a misapplication).
+-higherClassification: Used to store our own classification above the family level. It contains the content of 4 columns (see introduction paragraph above).
+-kingdom: Used to store the Kingdom according to GBIF.
+-phylum: Used to store the Phylum according to GBIF.
+-class: Used to store the Class according to GBIF.
+-order: Used to store the Order according to our BIO database.
+-family: Used to store the Family according to our BIO database.
+-genus: Unused (supposed to include the authors of genus name)
+-genericName: Used to store the Genus name without the authors.
+-specificEpithet: Used to store the species epithet.
+-infraspecificEpithet: Used to store the infra-specific epithet.
+-cultivarEpithet: Unused; these have no taxonomic value and the corresponding information is rather an attribute of individual occurrences.
+-taxonRank: Used following GBIF standards.
+-vernacularName: Used temporarily for storing the preferred name, but in development with the idea to have this in an additional extension file.
+-taxonomicStatus: Used to designate the name representing a taxon (ACCEPTED), including names that represent a taxon not yet described or an unpublished combination.
+-nomenclaturalStatus: Used to describe the taxonomic validity of a name. In principle this would mostly be useful to specify some issues with names that are not accepted (some being nomenclaturally invalid). But we use it mostly to designate names that we call “morpho-species” names, e.g. “sp.A”, etc., some of which being recognized as actually taxon (which we indicate by “NUDUM”). For names (including accepted names) that correspond to unpublished combinations, we indicate “INEFFECTIVE”.
+-taxonRemarks: Used to present our notes on the reasons for following a given taxonomy.
+-informationWithheld: Used to identify species that are sensitive and require obscuring their coordinates and associated information.
+
+2. Occurrence file
+The query producing this txt file compiles all occurrence data from BIO which are referring to any of the names listed in the taxon core. Below we describe our use of the available GBIF fields.
+
+-taxonID: Used to refer to the taxonID of the taxon core.
+-dcterms:bibliographicCitation: Used to tag all records taken from Baker (1877), Robertson (1984), Friedmann (1994) or others. But it is more or less complete only for Robertson.
+-basisOfRecord: Used to distinguish only between PreservedSpecimen and HumanObservation. Records that do not correspond to specimens and that have a value in the field references should take here the value &quot;Literature&quot;. But in fact, although I found the DwC term &quot;Literature&quot; as correct, it is refused by the IPT; therefore I am using the term &quot;MaterialCitation&quot;.
+-informationWithheld: Used to populate automatically the sensitivity as recorded for the accepted taxonID referred to (either directly or via synonymy). For sensitive records, we round coordinates to 2 decimals, eventDate to year only, coordinateUncertaintyInMeters to 1000, locationRemarks to &quot;vague&quot;, and we obscure the fields that can be used to identify indirectly the exact location (catalogNumber, recordNumber, eventID, location, locationID).
+-occurrenceID: Used to store the unique ID as it is in the BIO database. This field can be used to identify an occurrence that is also part of another dataset (e.g. seyvegplot, seysensitive). For records coming from the Seychelles Bio Gallery project in iNaturalist, the ID entered here is the full path to the iNaturalist record (https://www.inaturalist.org/observations/...).
+-catalogNumber: Used to store a field code corresponding to the BIO field indiv_tag.
+-recordNumber: Used to store a specimen number in a numeric or alpha-numeric form, including &quot;s.n.&quot; for sin numero and &quot;u.n.&quot; for unknown numero (https://dwc.tdwg.org/terms/#dwc:catalogNumber).
+-recordedBy: Used for the main observer/collector, followed by associate persons, using &quot;|&quot; to separate each name, which are written as &quot;Surname, Firstname&quot; (with name particles included in the Surname, e.g. &quot;de l&apos;Isle, G.&quot;).
+-individualCount: Used to store count of individuals.
+-organismQuantity: Used to store a semi-quantitative evaluation of the abundance
+-dominance in the stand or locality.
+-organismQuantityType: Use to specify the use of an &quot;abundance-dominance coefficient&quot;.
+-sex: Unused; maybe to search in the text of the field occurrenceRemarks.
+-lifeStage: Used via a translation to GBIF terms based on our stage_pop field in BIO.
+-reproductiveCondition: Unused although potentially through our field on phenology.
+-Behavior: Unused although potentially for roosting sites in some animal groups.
+-establishmentMeans: Used via a translation to GBIF terms based on our natural_indiv field in BIO: natural = native; semi-natural = introducedAssistedColonisation; introduced = introduced. In addition to the GBIF terms (native, nativeReintroduced, introduced, introducedAssistedColonisation, vagrant, uncertain), we distinguish two subcategories of natives: nativeEndemic, nativeEndemicPaleo. These 2 additional categories are especially used in the Species Distribution extension.
+-degreeOfEstablishment: Used via a translation to GBIF terms based on our stage_pop field in BIO.
+-pathway: Unused yet, to be translated from our own terminology.
+-georeferenceVerificationStatus: Unused yet, but to be developed.
+-occurrenceStatus: Used for presence/absence. We have also added the value &quot;doubtful&quot; (especially for use in the Species Distribution extension).
+-associatedMedia: Unused but eventually later to link images (using | if more than one).
+-occurrenceRemarks: Used to store the observers notes corresponding to the observation field in BIO, i.e. not related to the habitat (see fieldNotes) but to the individual, species or population observed.
+-Organism: Unused (organismID; organismName; organismScope; associatedOrganisms; previousIdentifications; organismRemarks).
+-MaterialSample: Unused (materialSampleID). Eventually, later, to store one to many duplicates and exsicata.
+-eventID: Available indirectly (using the occurrenceID) via the dataset seyvegplot (https://www.gbif.org/dataset/4fc42f17-eaeb-4296-949d-34b8414eb1c1).
+-fieldNumber: Unused here, but available in seyvegplot dataset.
+-eventDate: Used for the observation datetime for a particular occurrence (YYYY-MM-DD HH:MM:SS)
+-samplingProtocol: Used for indicating the code describing a sampling protocol in BIO (method_tag) and also available through the link to the seyvegplot dataset (see eventID).
+-habitat: Used to describe the habitat as provided by the source (field habitat_txt in BIO).
+-fieldNotes: Used for the standardized description of the ecosystem and its state. This is still in development. It includes 4 columns separated by &quot;|&quot;: &quot;habitatFunctional&quot; (hab_fct), &quot;ecosystemFamily&quot; (hab_fa), &quot;standNaturalness&quot; (natural_hab), &quot;standDegreeOfInvasion&quot; (invasion), and the &quot;standDevelopmentStage&quot; (stage_hab) (see http://dx.doi.org/10.1016/j.ecocom.2021.100945). 
+-eventRemarks: Used to store here the foreign key linking a given species observation to a given stand observation in the &quot;ecosystemology&quot; dataset (field georef_id in BIO). This field could also be used to store information on particular projects that led to the collection of individual occurrence records (when that data will have been cleaned), squeezed in using a pipe (|)?
+-locationID: Used to store the unique code for a given location at the stand scale, corresponding to the &quot;georef&quot; field in BIO. The unique identifier called &quot;georef_id&quot; in BIO is a code that corresponds to a given time slice of a stand, i.e. as described at a given moment in time. More than one georef_id can exist for a given georef, although so far we have not done such data collection on stand monitoring. The georef_id corresponds to the core identifier of stand occurrences in the dataset &quot;ecosystemology&quot;. We include it in this dataset using the field eventRemarks (just like we did for the seyvegplot dataset).
+-locality: Used to describe the standardized locality in the BIO gazetteer (field &quot;gazet&quot; in BIO), if available.
+-verbatimLocality: Used to describe the location as given by the source (field &quot;locality&quot; in BIO).
+-islandGroup: Used to store the Island group as defined in BIO and which corresponds to TDWG4 (TDWG:SEY-OO and TDWG:ALD-OO), but in a modified version for the Seychelles to better reflect the Island groups as they are recognized in Seychelles. 
+-island: Used to store the name of the island using the name considered &quot;accepted&quot; in the BIO gazetteer table (which manages place names synonymies).
+-country: Used with the value &quot;Seychelles&quot;.
+-countryCode: Used with the value &quot;SC&quot;.
+-verbatimElevation: Used with a value of elevation in meters, except if specified otherwise.
+-locationRemarks: Used to describe the coordinates precision using a text-based semi-quantitative evaluation (toCoordinate, toLocality, vague).
+-decimalLatitude: Used to store the decimal latitude (to be exported from Access as string from within the query to avoid a MS Access bug that round the value to the second decimal).
+-decimalLongitude: Used, ibidem.
+-geodeticDatum: Unused (GBIF will assume &quot;WGS84&quot;, which is correct)
+-coordinateUncertaintyInMeters: Used (provided with smartphone data collection).
+-georeferencedBy: Unused, so far.
+-georeferencedDate: Unused, so far.
+-georeferenceProtocol: Unused, so far.
+-georeferenceRemarks: Unused, so far.
+-GeologicalContext: The whole section is unused.
+-identificationQualifier: Used to store the confidence on the current identification: &quot;cf.&quot; (det_conf code in BIO =20), &quot;aff.&quot; (det_conf=30), &quot;unidentified&quot; (det_conf=40), &quot;identified&quot; (det_cont=10 or &quot;&quot;).
+-identifiedBy: Unused yet, but to be used with the format &quot;Surname, Firstname&quot;.
+-dateIdentified: Unused yet, but to be used with the date of determinavit.
+-identificationVerificationStatus: Unused, yet, to be developed.
+-identificationRemarks: Unused yet, but to be used with the content of the BIO field co_det!comment.
+
+3. Species distribution extension
+This extension provides key metadata on species, regarding their origin status, their actual presence, in Seychelles in general, or per island group. In BIO, we do not have distribution data at the scale of island groups other than the very broad dichotomy Inner Islands vs. Outer Islands. This dichotomy has been used in many reports and taxonomic documents, although it is very little meaningful.
+ Firstly, the so-caller Inner Islands have most often been defined including Bird and Denis islands, which do not belong to the same biogeographic element as the granitic islands. Secondly, the Outer Islands are generally defined as all the remaining islands to the south of the granitic group, although those islands are mixing at least two totally different biogeographic entities: Aldabra and the rest. It is therefore more interesting to look into infra-regional floras using island groups as we define them here, in this dataset. Nevertheless, we also want to account for the data existing in the literature regarding the Inner islands vs. Outer Islands distribution of the species of the flora of Seychelles, and the species distribution extension is being used for that. More precise distribution data will have to be derived from the occurrence table.
+In addition, we integrate here nuances on origin status (establismentMeans), considering that some species are native to the Inner Islands but introduced to the Outer Islands, and reversely. In that area, more thinking will be done to evaluate how to best use the occurrence core for a bottom-up evaluation of native distribution, on the one hand, and the species distribution extension for a top-down definition areas to which a species is native, on the other.
+At this stage, in this early version of this dataset, we put in the species distribution extension the union of all country-level metadata on the species of our checklist, plus all the presence/absence and establishmentMeans for the Inner vs. Outer Islands as approximated by the TDWG4 values TDWG:ALD-OO and TDWG:SEY-OO (here stored in the field locationID). Country-level metadata can therefore be identified by the absence of value in the field locationID.
+
+-taxonID: Used to refer to the taxonID of the taxon core.
+-locationID: Used to define an area (normally within Seychelles) for which a given species is given some information on its presence and its establishment mean. At the moment, we use this field to store in this extension data that we have on those attributes at the scale of the Inner Islands vs. Outer Islands as approximated by the TDWG4 values TDWG:ALD-OO and TDWG:SEY-OO (see http://rs.gbif.org/areas/). Later we might make more use of this to detail generalized metadata on species for any particular area, e.g. BIO:islandGroup:Aldabra, BIO:island:Mahé, BIO:island:Round (Mahé).
+-countryCode: Used with the value &quot;SC&quot;
+-lifeStage: Used based on a translation of our BIO terminology into the GBIF terms.
+-occurrenceStatus: Used with the values &quot;present&quot; or &quot;doubtful&quot;.
+-establishmentMeans: Used with the GBIF terminology, with the additional term nativeEndemic and nativeEndemicPaleo.
+-degreeOfEstablishment: Used based on a translation of our BIO terminology into the GBIF terms.
+-pathway: Unused yet.
+-threatStatus: Used for the National Red List status, in Seychelles.
+-appendixCITES: Unused
+
+4. Species profiles extension
+This extension is quite straightforward and derive directly from BIO with little manipulation to make it follow the GBIF architecture. It is useful for basic intrinsic information on species such as isTerrestrial, isMarine, etc.
+
+-taxonID: Used to refer to the taxonID of the taxon core.
+-isMarine: Used, derived from the field TB and hab_fct of BIO.
+-isFreshwater: Used, derived from the field TB and hab_fct of BIO.
+-isTerrestrial: Used, derived from the field TB and hab_fct of BIO.
+-isInvasive: Used, derived from the field invasiveness of BIO.
+-lifeForm: Used, putting together the BIO fields TB3, TB3_name, TB2 and TB1, separated by &quot;|&quot;; those fields representing a typology of biological types over 3 hierarchical levels.
+-habitat: Used based on a generalized definition of broad types of ecosystems. If a species is found typically in more than one of these ecosystem groups, the different values are separated by &quot;|&quot;.
+
+5. Alternative identifiers extension
+For all names listed (accepted ones and synonyms), prior to this GBIF publication, we have searched for the GBIF taxonKey. We used the name_backbone_checklist function in the R package rgbif. We also used the functions gbif_species_name_match (inborutils) and get_gbifid (taxize). The character string used as input was the full scientific name of the taxon with its authors’ names, including taxon rank (subsp. or var.). We then reviewed the result of the name matching function and corrected where we considered the match to be wrong. For misapplied names, we preferred to materialize these misapplications by a name reflecting that (e.g. “Tylophora laevigata auct. non Decne., sensu Robertson 1989”) thus linking that name to the actual species meant (in this example it would be the taxonID of the name “Vincetoxicum sp.A Senterre”) using the column acceptedNameUsageID. Therefore, in the same logic, we do not want to link the misapplied name to the gbif id (taxonKey) of its corresponding scientificName (in this case https://www.gbif.org/species/7649526), which corresponds to a distinct species. 
+Similarly, we identified for each of the name listed in our dataset, the ID according to the IUCN Red List. We used and extract from the IUCN for all taxa from Seychelles with an evaluated status. If no evaluation is available under the scientific name that we consider to be the accepted one, then no IUCN ID is given for the accepted name, but only to the names (considered synonyms by us) evaluated in the IUCN.
+
+-taxonID: Used to refer to the taxonID of the taxon core.
+-dcterms:identifier: Used to store a given ID value (see www/gbif/gbifidnameusagekey)
+-dcterms:subject: Used to tell which database the ID is from (e.g. gbif or iucn).</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>The geographic coordinates and species identifications have been verified and reviewed in priority for plant species corresponding to species of high conservation value. But a lot of work remains to be done, and the database needs to be improved to better keep tracks of coordinates verification status and to better prioritise the records that most require reviewing.
+For most data having been collected in the field since 2008, the coordinates are correct from the source and the species identification are verified. And since early 2019, the data are being collected in the field using smartphones and a standardized survey designed with Open Foris Collect, which allows for quality control as the data are being collected (see https://www.researchgate.net/publication/353345419_BIO_KBA_3_4_Open_Foris_Collect_Survey_File_with_species_list_for_Seychelles).</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project id="BID-AF2020-094-NAC">
+                <title>Mainstreaming recent species and ecosystem distribution data into Seychelles Key Biodiversity Areas assessments</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Bruno</givenName>
+                    <surName>Senterre</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/"> 0000-0001-5581-3744</userId>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Tarah</givenName>
+                    <surName>Padayachy</surName>
+                    </individualName>
+                    <role>DISTRIBUTOR</role>
+                </personnel>
+                <abstract>
+                    <para>The BIO database started with a UNDP-funded project led by Plant Conservation Action group (PCA; SEY/SGP/OP4/Y3/RAF/2010/06; project title &quot;Building capacity in organizations and communities for conservation of species and habitats&quot;), in 2011-2013, and known as &quot;the herbarium project&quot;. That project was the very first attempt to compile digitally a checklist of the flora of Seychelles, but also all specimens stored at the Seychelles National Herbarium, all occurrences known from published documents and reports, and all photos, drawings and scans of the listed species or occurrences. That project contributed 21,068 species occurrences (including 4630 specimens), 2354 species names, 1782 vernacular names and 8093 photos (that made up the Seychelles Plant Gallery: www.seychellesplantgallery.com). These data were compiled into a MS Access 2003 database called the &quot;KBA database&quot; (KBA standing for Key Biodiversity Areas). The key actors of that first phase were (sorted alphabetically): Nicole Barreau, Katy Beaver, Lindsay Chong-Seng, Hicham El Zein, Charles Morel, Laurie Renguet, Bruno Senterre.
+In 2012-2013, the herbarium project was strengthened by another UNDP-funded project (titled &quot;Assessment of Key Biodiversity Areas for informed decision-making in future land use planning and management&quot;) led by a team of consultants and involving a large number of contributions from various NGOs and partners in Seychelles. That project involved a considerable amount of field work and provided most (87%) of the existing data on species occurrences with accurate geographic coordinates (historical data and specimen data lacking generally coordinates): http://dx.doi.org/10.13140/RG.2.2.22690.50886. The contributors of data collection were (in alphabetical order): Wilna Accouche, Lindsay Chong-Seng, Perley Constance, Hicham El Zein, Isabelle Fabre, Gilberte Gendron, Justin Gerlach, Elvina Henriette, Marc Jean-Baptiste, André Labiche, Nicole Labiche-Barreau, Victorin Laboudallon, James Mougal, Charles Morel, Roland Nolin, Nathachia Pierre, Laurie Renguet, Gérard Rocamora, Bruno Senterre, Elke Talma and Terence Vel. The database reached a total of 26,315 species occurrences. It was still a MS Access 2003 database file but the structure of tables had been largely improved to account for flora, fauna, biodiversity, invasion ecology, functional ecology and ecosystem ecology: http://dx.doi.org/10.13140/RG.2.2.19120.43529. 
+
+During the last few years, since early 2019, the database has evolved to develop more tools for data capture in the field and data exchanges, using in particular smartphones (PCA project funded by CEPF, &quot;National network on biodiversity data exchange for improved KBA management&quot;: PCA#66390): http://dx.doi.org/10.13140/RG.2.2.29559.37286. At this point, it was renamed the &quot;BIO&quot; database: &quot;Holistic Biodiversity Database on Species and Ecosystems&quot;. As a result, more data could be contributed by more partners, including some vegetation surveys. More than 20,000 additional species occurrences were contributed using these new tools, contributed by 58 different contributors. The main contributors include François Baguette, Bruno Senterre and Michael Zehnder. The main contributors to the &quot;Seychelles Bio Gallery&quot; in iNaturalist include Maria Brioche, André Dufrenne, Leeroy Estrale, Gilberte Gendron, Maria Monthy, Elke Talma, Pierre-André Adam, etc. (see https://www.inaturalist.org/projects/seychelles-bio-gallery). This iNaturalist project allows professional conservationists of Seychelles to have access safely to obscured coordinates in case of sensitive species observed by ‘citizen scientists’.
+
+Finally, the last development was supported by a GBIF grant (BID-AF2020-094-NAC: March 2021-March 2023) under the project &quot;Mainstreaming recent species and ecosystem distribution data into Seychelles Key Biodiversity Areas assessments&quot;. It allowed us to develop new solutions for improved sharing of the database by publishing it on GBIF and by developing R scripts that make it available to users in interactive webpages. It also allowed to deepen and consolidate our knowledge on the terrestrial ecosystems of the Seychelles.</para>
+                </abstract>
+                <funding>
+                    <para>-UNDP Small Grant Programme (SGP): SEY/SGP/OP4/Y3/RAF/2010/06; project title &quot;Building capacity in organizations and communities for conservation of species and habitats&quot;, in 2011-2013, by Plant Conservation Action group (PCA).
+-Government of Seychelles, UNDP-funded: consultancy titled &quot;Assessment of Key Biodiversity Areas for informed decision-making in future land use planning and management&quot;, in 2021-2013.
+-Critical Ecosystem Partnership Fund (CEPF): PCA#66390; &quot;National network on biodiversity data exchange for improved KBA management&quot;, in 2019-2020, by PCA.
+-Biodiversity Information for Development (BID-GBIF): BID-AF2020-094-NAC (see above)</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Seychelles</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>Biodiversity data collected in the field includes species occurrence observations and specimens, taxonomic knowledge generated from them, but also community inventories and more generally ecosystem observations. We attemps to address all these aspects.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:38Z</dateStamp>
+                <citation>Seychelles Key Biodiversity Areas National Coordination Group, Senterre B (2023). Checklist and distribution of the species of Seychelles for conservationists. Version 1.9. Seychelles National Herbarium. Checklist dataset https://doi.org/10.15468/rezu4h accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>https://cloud.gbif.org/africa/logo.do?r=seychecklist</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

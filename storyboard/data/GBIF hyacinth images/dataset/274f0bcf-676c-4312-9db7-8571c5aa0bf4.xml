@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="274f0bcf-676c-4312-9db7-8571c5aa0bf4"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/xvz2nj</alternateIdentifier>
+        <alternateIdentifier>https://www.gbif.se/ipt/resource?r=nrm-pollen_ref</alternateIdentifier>
+        <alternateIdentifier>274f0bcf-676c-4312-9db7-8571c5aa0bf4</alternateIdentifier>
+        <shortName>Pollen_Reference</shortName>
+        <title>Palynological Reference Collection</title>
+        <creator>
+            <individualName>
+                <givenName>Pia</givenName>
+                <surName>Östensson</surName>
+            </individualName>
+            <organizationName>Swedish Museum of Natural History</organizationName>
+            <address>
+                <city>Stockholm, Sweden</city>
+                <postalCode>114 18</postalCode>
+                <country>SWEDEN</country>
+            </address>
+            <electronicMailAddress>Pia.Ostensson@nrm.se</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0006-2432-6015</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Björn</givenName>
+                <surName>Gedda</surName>
+            </individualName>
+            <organizationName>Swedish Museum of Natural History</organizationName>
+            <address>
+                <city>Stockholm</city>
+                <postalCode>114 18</postalCode>
+                <country>SWEDEN</country>
+            </address>
+            <electronicMailAddress>Bjorn.Gedda@nrm.se</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-3953-6411</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Kevin</givenName>
+                <surName>Holston</surName>
+            </individualName>
+            <organizationName>Swedish Museum of Natural History</organizationName>
+            <address>
+                <city>Stockholm, Sweden</city>
+                <postalCode>114 18</postalCode>
+                <country>SWEDEN</country>
+            </address>
+            <userId directory="https://orcid.org/">0000-0002-0786-4069</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Manash</givenName>
+                <surName>Shah</surName>
+            </individualName>
+            <organizationName>Swedish Museum of Natural History</organizationName>
+            <address>
+                <city>Stockholm</city>
+                <postalCode>114 18</postalCode>
+                <country>SWEDEN</country>
+            </address>
+            <userId directory="https://orcid.org/">0000-0002-9607-9512</userId>
+            <role>PROGRAMMER</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-27
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>The dataset represents the reference collection for pollen and spores at the Swedish Museum of Natural History (NRM), whose physical collection was is managed with herbarium specimens on behalf of the NRM Palynological Lab. The physical collections cover liquid and dry material in envelopes, which are primarily derived from collection objects already accessioned into the NRM herbarium. The remaining material pollen/spores are from specimens not found in the NRM herbarium. Each preparation has notes, which can also consist of sketches and illustrations, o or some preparations, photographs and negatives. Historical data associated with these preparations has been recorded on index cards whereas modern information about material may include LM, SEM and TEM images.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://www.gbif.se/ipt/archive.do?r=nrm-pollen_ref</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>N/A</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unknown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Pia</givenName>
+                <surName>Östensson</surName>
+            </individualName>
+            <organizationName>Swedish Museum of Natural History</organizationName>
+            <address>
+                <city>Stockholm, Sweden</city>
+                <postalCode>114 18</postalCode>
+                <country>SWEDEN</country>
+            </address>
+            <electronicMailAddress>Pia.Ostensson@nrm.se</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0006-2432-6015</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Björn</givenName>
+                <surName>Gedda</surName>
+            </individualName>
+            <organizationName>Swedish Museum of Natural History</organizationName>
+            <address>
+                <city>Stockholm, Sweden</city>
+                <postalCode>114 18</postalCode>
+                <country>SWEDEN</country>
+            </address>
+            <electronicMailAddress>Bjorn.Gedda@nrm.se</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-3953-6411</userId>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:09:44Z</dateStamp>
+                <citation>Östensson P, Gedda B, Holston K (2026). Palynological Reference Collection. Version 1.3. Swedish Museum of Natural History. Occurrence dataset https://doi.org/10.15468/xvz2nj accessed via GBIF.org on 2026-12-02.</citation>
+                <collection>
+                    
+                    
+                    <collectionName>Palynological Specimen Collections</collectionName>
+                </collection>
+                <specimenPreservationMethod>DRIED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

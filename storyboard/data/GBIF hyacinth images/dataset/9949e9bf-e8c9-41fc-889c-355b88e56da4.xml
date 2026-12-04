@@ -1,0 +1,744 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="9949e9bf-e8c9-41fc-889c-355b88e56da4"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/7c0iq5</alternateIdentifier>
+        <alternateIdentifier>9949e9bf-e8c9-41fc-889c-355b88e56da4</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=isagen_sogamoso_hidrobiologico</alternateIdentifier>
+        <title>Hidrobiológicos del embalse Topocoro, río Sogamoso y ciénaga El Llanito, 2022-2024. Central Hidroeléctrica Sogamoso</title>
+        <creator>
+            <individualName>
+                <givenName>Ana Lucía</givenName>
+                <surName>Estrada Posada</surName>
+            </individualName>
+            <organizationName>ISAGEN S.A. E.S.P.</organizationName>
+            <positionName>Profesional Ambiental Biótica</positionName>
+            <address>
+                <deliveryPoint>Carrera 30 #10c-280</deliveryPoint>
+                <city>Medellin</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6044487227 ext 6932</phone>
+            <electronicMailAddress>aestrada@isagen.com.co</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0003-3585-3719</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Silvia</givenName>
+                <surName>Villabona-González</surName>
+            </individualName>
+            <organizationName>Universidad Católica de Oriente</organizationName>
+            <positionName>Coordinadora del monitoreo</positionName>
+            <address>
+                <deliveryPoint>Sector 3, cra. 46 No. 40B 50</deliveryPoint>
+                <city>Rionegro</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>569 9090 ext. 285 -532</phone>
+            <electronicMailAddress>silvillabo14@gmail.com</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0002-6136-4495</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Isabel Cristina</givenName>
+                <surName>Gil Guarín</surName>
+            </individualName>
+            <organizationName>Universidad Católica de Oriente</organizationName>
+            <positionName>Ing. Ambiental ficóloga</positionName>
+            <address>
+                <deliveryPoint>Sector 3, cra. 46 No. 40B 50</deliveryPoint>
+                <city>Rionegro</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>569 9090 ext. 285 -532</phone>
+            <electronicMailAddress>isabelcristinagil84@gmail.com</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0003-3445-1988</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lina Juliana</givenName>
+                <surName>Gallo-Sánchez</surName>
+            </individualName>
+            <organizationName>Universidad Católica de Oriente</organizationName>
+            <positionName>Bióloga zooplanctóloga</positionName>
+            <address>
+                <deliveryPoint>Sector 3, cra. 46 No. 40B 50</deliveryPoint>
+                <city>Rionegro</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>569 9090 ext. 285 -532</phone>
+            <electronicMailAddress>lijuga09@gmail.com</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0002-6027-5810</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Yury Catalina</givenName>
+                <surName>López Cardona</surName>
+            </individualName>
+            <organizationName>Universidad Católica de Oriente</organizationName>
+            <positionName>Bióloga zooplanctóloga</positionName>
+            <address>
+                <deliveryPoint>Sector 3, cra. 46 No. 40B 50</deliveryPoint>
+                <city>Rionegro</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>569 9090 ext. 285 -532</phone>
+            <electronicMailAddress>yurylopezbio@gmail.com</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0001-8030-7632</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Liliana Marcela</givenName>
+                <surName>Ospina Calle</surName>
+            </individualName>
+            <organizationName>Universidad Católica de Oriente</organizationName>
+            <positionName>Bióloga de campo</positionName>
+            <address>
+                <deliveryPoint>Sector 3, cra. 46 No. 40B 50</deliveryPoint>
+                <city>Rionegro</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>569 9090 ext. 285 -532</phone>
+            <electronicMailAddress>lilianamarcerlaospina@gmail.com</electronicMailAddress>
+            <userId directory="http://orcid.org/">0009-0005-8954-7532</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Carolina</givenName>
+                <surName>Bustamante-Gil</surName>
+            </individualName>
+            <organizationName>Universidad Católica de Oriente</organizationName>
+            <positionName>Compiladora de informes</positionName>
+            <address>
+                <deliveryPoint>Sector 3, cra. 46 No. 40B 50</deliveryPoint>
+                <city>Rionegro</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>569 9090 ext. 285 -532</phone>
+            <electronicMailAddress>bg.carolina@gmail.com</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0002-9470-6914</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Samuel</givenName>
+                <surName>Carvajal-Toro</surName>
+            </individualName>
+            <organizationName>ISAGEN</organizationName>
+            <positionName>Practicante Ambiental Biótico</positionName>
+            <address>
+                <deliveryPoint>Carrera 30#10c-280</deliveryPoint>
+                <city>Medellin</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6044487227</phone>
+            <electronicMailAddress>carvajal.samuel@uces.edu.co</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0003-0518-1886</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Luis Ferney</givenName>
+                <surName>Ortíz Acevedo</surName>
+            </individualName>
+            <organizationName>Universidad Católica de Oriente</organizationName>
+            <positionName>Biologo de campo</positionName>
+            <address>
+                <deliveryPoint>Sector 3, cra. 46 No. 40B 50</deliveryPoint>
+                <city>Rionegro</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>569 9090 ext. 285 -532</phone>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Mónica Tatiana</givenName>
+                <surName>López-Muñoz</surName>
+            </individualName>
+            <organizationName>Universidad Católica de Oriente</organizationName>
+            <positionName>Bióloga ficóloga</positionName>
+            <address>
+                <deliveryPoint>Sector 3, cra. 46 No. 40B 50</deliveryPoint>
+                <city>Rionegro</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>569 9090 ext. 285 -532</phone>
+            <electronicMailAddress>monicatatiana@gmail.com</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0001-5905-2612</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Carlos Alberto</givenName>
+                <surName>Pérez-Vera</surName>
+            </individualName>
+            <organizationName>Universidad Católica de Oriente</organizationName>
+            <positionName>Biólogo de macroinvertebrados</positionName>
+            <address>
+                <deliveryPoint>Sector 3, cra. 46 No. 40B 50</deliveryPoint>
+                <city>Rionegro</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>569 9090 ext. 285 -532</phone>
+            <electronicMailAddress>carpever83@gmail.com</electronicMailAddress>
+            <userId directory="http://orcid.org/">0009-0008-2377-8938</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>José Andrés</givenName>
+                <surName>Posada-García</surName>
+            </individualName>
+            <organizationName>Universidad Católica de Oriente</organizationName>
+            <positionName>Biólogo de macroinvertebrados y macrófitas</positionName>
+            <address>
+                <deliveryPoint>Sector 3, cra. 46 No. 40B 50</deliveryPoint>
+                <city>Rionegro</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>569 9090 ext. 285 -532</phone>
+            <electronicMailAddress>joseaposadagarcia@gmail.com</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0001-8965-7129</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Ana Lucía</givenName>
+                <surName>Estrada Posada</surName>
+            </individualName>
+            <organizationName>ISAGEN S.A. E.S.P.</organizationName>
+            <positionName>Profesional Ambiental Biótica</positionName>
+            <address>
+                <deliveryPoint>Carrera 30#10c-280</deliveryPoint>
+                <city>Medellín</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6044487227 ext 6932</phone>
+            <electronicMailAddress>aestrada@isagen.com.co</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0003-3585-3719</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Samuel</givenName>
+                <surName>Carvajal-Toro</surName>
+            </individualName>
+            <organizationName>ISAGEN S.A. E.S.P.</organizationName>
+            <positionName>Practicante Ambiental Biótico</positionName>
+            <address>
+                <deliveryPoint>Carrera 30#10c-280</deliveryPoint>
+                <city>Medellín</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6044487227 ext 6932</phone>
+            <electronicMailAddress>carvajal.samuel@uces.edu.co</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0003-0518-1886</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Universidad</givenName>
+                <surName>Católica de Oriente</surName>
+            </individualName>
+            <organizationName>UCO</organizationName>
+            <positionName>Laboratorio acreditado por el IDEAM</positionName>
+            <address>
+                <deliveryPoint>Sector 3, cra. 46 No. 40B 50</deliveryPoint>
+                <city>Rionegro</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>569 9090 ext. 285 -532</phone>
+            <onlineUrl>https://www.uco.edu.co/</onlineUrl>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Antonio</givenName>
+                <surName>Lozano</surName>
+            </individualName>
+            <organizationName>Local</organizationName>
+            <positionName>Auxiliar de la región</positionName>
+            <address>
+                <administrativeArea>Santander</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <role>USER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Luis</givenName>
+                <surName>Lozano</surName>
+            </individualName>
+            <organizationName>Local</organizationName>
+            <positionName>Auxiliar de la región</positionName>
+            <address>
+                <administrativeArea>Santander</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <role>USER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Mario</givenName>
+                <surName>Guarín</surName>
+            </individualName>
+            <organizationName>Local</organizationName>
+            <positionName>Auxiliar de la región</positionName>
+            <address>
+                <administrativeArea>Santander</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <role>USER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Samuel</givenName>
+                <surName>Ferreira</surName>
+            </individualName>
+            <organizationName>Local</organizationName>
+            <positionName>Auxiliar de la región</positionName>
+            <address>
+                <administrativeArea>Santander</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <role>USER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Mauricio</givenName>
+                <surName>Martínez</surName>
+            </individualName>
+            <organizationName>Local</organizationName>
+            <positionName>Auxiliar de la región</positionName>
+            <address>
+                <administrativeArea>Santander</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2025-05-22
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>Esta base de datos contiene 19.941 registros de hidrobiológicos (Fitoplancton, zooplancton, algas del perifiton, macroinvertebrados asociados a macrófitas, macrófitas, macroinvertebrados) obtenidos a partir de muestreos trimestrales realizados en el embalse Topocoro (12 sitios), el río Sogamoso (10 sitios), el río Magdalena (2 sitios), la ciénaga El Llanito y caños asociados (8 sitios).  Los muestreos se llevaron a cabo en épocas climáticas contrastantes: febrero-marzo (estiaje), abril-mayo (temporada lluviosa), agosto-septiembre (transición estiaje-lluvias) y noviembre (transición lluvias-estiaje).</para><para>La georreferenciación de los sitios de captura se llevó a cabo de acuerdo con los lugares autorizados en la licencia ambiental de la Central Hidroeléctrica Sogamoso, conforme a lo estipulado en la Resolución 476 de 2000 y sus modificaciones posteriores. La clasificación taxonómica presentada en la base de datos para cada registro fue depurada siguiendo los estándares aceptados por GBIF y AlgaeBase.</para><para>Se registraron 526 taxones en el embalse Topocoro, los ríos Sogamoso y Magdalena, la ciénaga El Llanito y los caños asociados. Abarcando un total de 31 clases, 89 órdenes y 222 familias. Los grupos con mayor aporte a los taxones identificados fueron los macroinvertebrados con 213 y fitoplancton con 150. Los muestreos fueron realizados por el Laboratorio de limnología y recursos hídricos de la Universidad Católica de Oriente (UCO), acreditado por el IDEAM.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>PERMISO_COLECTA</keyword>
+            <keywordThesaurus>SiB Colombia</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Hidroeléctrica Sogamoso</keyword>
+            <keyword>Embalse Topocoro</keyword>
+            <keyword>Ciénaga El Llanito</keyword>
+            <keyword>Río Sogamoso</keyword>
+            <keyword>Río Magdalena</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>Este conjunto de datos fue publicado con el respaldo del proyecto CESP “OpenPSD – Engage and Promote the Private Sector in Open Biodiversity Data Publication (ID CESP2019-004)”, en alianza con la Asociación Nacional de Empresarios de Colombia (ANDI) a través de su iniciativa “Biodiversidad y Desarrollo” (Datos abiertos sobre biodiversidad desde el sector empresarial). Expresamos nuestro agradecimiento por la colaboración y el incentivo brindado para la difusión de datos desde el sector empresarial.</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=isagen_sogamoso_hidrobiologico</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Los muestreos se encuentran ubicados en la cuenca del río Magdalena, distribuidos a lo largo de 8 cuerpos de agua: Embalse Topocoro, río Sogamoso, ciénaga El Llanito, quebrada El Llanito, caño San Silvestre, caño El Deseo, caño Conexión río Sogamoso-ciénaga El Llanito y río Magdalena. Estos cuerpos de agua se encuentran en el departamento de Santander, abarcando cinco municipios: Barrancabermeja, Betulia, Girón, Puerto Wilches y Zapatoca.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-73.926</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-73.178</eastBoundingCoordinate>
+                    <northBoundingCoordinate>7.253</northBoundingCoordinate>
+                    <southBoundingCoordinate>6.889</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2022-02-22
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2024-11-19
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Para fitoplancton se obtuvieron 8.423 registros, pertenecientes a 45 órdenes, 79 familias y 122 géneros. Cerca de un 6% fue identificado hasta nivel de familia, un 93% a nivel de género y menos del 1% fue identificado a nivel de especie.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bacillariophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chlorophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chrysophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Coscinodiscophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cryptophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cyanobacteriia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cyanophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Dinophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Euglenophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Goniomonadophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Klebsormidiophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Mediophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Trebouxiophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ulvophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Xanthophyceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Para zooplancton se obtuvieron 3.600 registros, pertenecientes a 7 órdenes, 25 familias y 93 géneros. Un 84 % está identificado a nivel de especie y un 16% a nivel de género.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Eurotatoria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Maxillopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Branchiopoda</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Para las algas del perifiton se obtuvieron 2.467 registros, pertenecientes a 45 órdenes, 75 familias y 100 géneros. Un 99% está identificado a nivel de género y un 1% a nivel de familia y especie.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bacillariophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chlorophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chrysophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Coscinodiscophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cryptophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cyanophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Dinophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Euglenophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Mediophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Trebouxiophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ulvophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Xantophyceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Zygnematophyceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Para macroinvertebrados se obtuvieron 4.894 registros, pertenecientes a 18 órdenes, 85 familias y 159 géneros. Un 78% fue identificado a nivel de género, un 5% a nivel de subfamilia y un 17% a nivel de familia.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Arachnida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bivalvia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Branchiopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Clitellata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Entognatha</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Malacostraca</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Para macrófitas se obtuvieron 557 registros, pertenecientes a 14 órdenes, 20 familias y 47 géneros. Un 94% fue identificado a nivel de especie y un 6% a nivel de género.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Eudicotiledoneas</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Monocotyledonae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Pteridophyta</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Ana Lucía</givenName>
+                <surName>Estrada Posada</surName>
+            </individualName>
+            <organizationName>ISAGEN S.A. E.S.P.</organizationName>
+            <positionName>Profesional Ambiental Biótica</positionName>
+            <address>
+                <deliveryPoint>Carrera 30 #10c-280</deliveryPoint>
+                <city>Medellin</city>
+                <administrativeArea>Antioquia</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>6044487227 ext 6932</phone>
+            <electronicMailAddress>aestrada@isagen.com.co</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0003-3585-3719</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Para el muestreo de fitoplancton, se utilizaron botellas Schindler, recolectando muestras a tres profundidades representativas dentro de la zona fótica en cada sitio de muestreo: la subsuperficie, el punto medio de la zona fótica, y el límite inferior de esta. Las muestras fueron integradas en un balde cubierto para evitar la exposición a la luz, posteriormente almacenadas en recipientes plásticos de 500 ml y fijadas con Lugol. Antes del conteo, cada muestra fue homogeneizada mediante agitación manual, y se extrajo una submuestra de 50 ml para sedimentación durante un mínimo de 24 horas.
+
+El conteo de fitoplancton se realizó utilizando un microscopio invertido con una magnificación total de 400X. Se analizaron 30 campos de visión seleccionados de forma aleatoria, conforme a una tabla de números aleatorios previamente preparada. Los resultados fueron expresados en individuos/ml, siguiendo la metodología descrita por Ross (1979). Al concluir el conteo, se llevó a cabo un análisis cualitativo en el que se revisó toda la cámara de sedimentación; los taxones que no fueron observados en el análisis cuantitativo recibieron un valor asignado de 1.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Para el muestreo de zooplancton en la ciénaga El Llanito y el embalse Topocoro, se utilizó una botella Schindler de 5 L de capacidad, adaptando el volumen de agua recolectado a las características de cada cuerpo de agua.
+
+En la ciénaga El Llanito, se recolectó una muestra total de 35 litros, distribuida en tres profundidades: subsuperficie (15 L), mitad de la columna de agua (10 L), y 20 cm antes del fondo (10 L). Estas muestras se combinaron para formar una única muestra compuesta por sitio, integrando las tres secciones de la columna de agua.
+En el embalse Topocoro, se recolectó una muestra de 15 litros también en tres profundidades dentro de la zona fótica: subsuperficie, parte central y límite inferior. De manera similar, las muestras se integraron para obtener una única muestra compuesta por sitio.
+
+En ambos casos, las muestras fueron filtradas cuidadosamente utilizando un tamiz certificado con un tamaño de poro de 38 µm y almacenadas en frascos Falcon de 50 ml, fijándose con solución Transeau en una proporción de 1:1 (seis partes de agua, tres de alcohol al 70% y una de formol al 10%).
+
+Para determinar la densidad de las diferentes especies zooplanctónicas, se empleó una cámara Sedgwick Rafter y un microscopio óptico. Se contaron los mililitros necesarios (en alícuotas de 1 ml) hasta alcanzar 100 individuos de cada uno de los dos taxones más abundantes. El número de organismos encontrados, junto con el volumen de la muestra y el volumen filtrado, se utilizó para estimar la densidad de cada especie por litro.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Para algas del perifiton el muestreo se realizó en 10 sustratos inmersos en el lecho de la corriente, distribuidos a lo largo de un trayecto de aproximadamente 100 metros en cada uno de los sitios de los ríos Sogamoso y Magdalena, el canal de conexión con la ciénaga El Llanito, los caños El Deseo y San Silvestre, y la quebrada El Llanito. El material adherido a los sustratos fue removido utilizando cepillos plásticos, empleando cuadrantes de 10 cm² como unidad de área, hasta obtener un área de raspado total de 100 cm² por sitio.
+
+Las muestras recolectadas fueron fijadas con una solución de Lugol al 10% y mantenidas en oscuridad hasta su análisis en laboratorio. Previo al conteo, se igualaron los volúmenes de todos los contenedores para permitir comparaciones válidas. Posteriormente, cada muestra fue homogeneizada mediante agitación manual, de la cual se extrajo una submuestra de 1,0 ml. El conteo se realizó en una cámara de Kolwitz bajo un microscopio invertido con una magnificación total de 400X, analizando 30 campos o más, siguiendo una metodología de campos al azar basada en una tabla de números aleatorios previamente preparada, hasta que el porcentaje de error fue menor al 10%.
+
+Al finalizar el conteo, se realizó un recorrido por toda la cámara, asignando un valor de abundancia de 1 a los taxones que no fueron observados durante el análisis cuantitativo. La densidad se expresó en individuos/cm², de acuerdo con la fórmula de Ross (1979).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Para el muestreo de macroinvertebrados asociados a macrófitas en la ciénaga El Llanito, se estableció un cuadrante de 1 m² en cada sitio de muestreo. Dentro de este cuadrante, se recolectaron los organismos asociados a las raíces de las plantas acuáticas utilizando una red triangular, con la cual se removieron cuidadosamente las raíces para obtener el material.
+
+El material recolectado, tanto orgánico como inorgánico, se empacó en bolsas plásticas debidamente rotuladas, a las que se les añadió alcohol al 96% para su preservación y posterior transporte al laboratorio de Limnología y Recursos Hídricos de la Universidad Católica de Oriente. En el laboratorio, los macroinvertebrados fueron separados e identificados hasta la categoría taxonómica más fina posible.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Para los muestreos de macrófitas, se estableció un transecto perpendicular a la orilla, compuesto por 10 cuadrantes de 1 m², abarcando desde la zona limnética hasta la orilla. La identificación y estimación del porcentaje de cobertura de cada especie se realizó mediante observación directa. Las plantas que no pudieron ser determinadas taxonómicamente en campo fueron recolectadas para su procesamiento y posterior identificación en el Herbario de la Universidad Católica de Oriente (HUCO).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Las muestras de macroinvertebrados se recolectaron en los sitios de los ríos Sogamoso y Magdalena, en los caños El Deseo y San Silvestre, y en la quebrada El Llanito, utilizando una red triangular en las orillas con vegetación y una red de pantalla en corrientes poco profundas con sustratos pedregosos. Además, se realizó un muestreo manual para recolectar en todos los posibles hábitats, como vegetación, restos de madera sumergida, rocas, bancos o áreas de depósito, con un esfuerzo de muestreo de 20 minutos en cada sitio. Las submuestras obtenidas se integraron conformando una muestra.
+
+Después del muestreo, se siguió el mismo procedimiento descrito para los macroinvertebrados asociados a macrófitas, en cuanto a la preservación, envío, determinación, análisis y almacenamiento de las muestras.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Los taxones fueron identificados por el Laboratorio de Limnología y Recursos Hídricos de la Universidad Católica de Oriente (UCO), acreditado por el IDEAM, utilizando claves taxonómicas específicas para cada grupo:
+
+Fitoplancton y algas perifiton: Bicudo y Bicudo (1970), Komárek y Fott (1983), Comas (1996), Ramírez (2000), Andries (2005), Menezes (2006), Taylor et al., (2010) y Guiry y Guiry (2023).
+
+Zooplancton: Koste, (1978), Sendacz y Kubo (1982), Reid (1985), Koste y Shield (1987), Shield y Koste (1992; 1993); Paggi (1995); Segers (1995); Suárez-Morales et al. (1996); El Moor-Loureiro (1997); Gaviria (2000), Elías et al. (2008), Joko (2011), Mercado Salas y Suárez Morales (2012) y Fuentes Reines et al. (2012).
+
+Macroinvertebrados: Correa (1980), McCafferty (1981), Álvarez (1982), Arango (1983), Bedoya (1984), Machado (1989), Domínguez y Peters (1992), Spangler y Santiago (1992), Wiggins (1996), Aristizábal-García (2017), Posada-García y Roldán-Pérez (2003), Manzo (2005), Domínguez y Fernández (2009).
+
+Macrófitas: Hoehne (1979), Gopal (1987), Cook (1990), Kahn et al. (1993), Velásquez (1994), Rodulio (1999), Crow (2002) y Posada-García y López-Muñoz (2011).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Posteriormente, se digitalizó cada registro en una base de datos en Excel. Finalmente, la validación de los nombres científicos se realizó utilizando la base de datos AlgaeBase (Guiry y Guiry, 2023) y la herramienta Data Validator del GBIF, asegurando su conformidad con los estándares taxonómicos aceptados.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Los 32 puntos de muestreo se encuentran ubicados en la cuenca del río Magdalena; la mayoría de estos sitios se ubican en la subcuenca del río Sogamoso; distribuidos a lo largo de 8 cuerpos de agua: Embalse Topocoro, río Sogamoso, ciénaga El Llanito, quebrada El Llanito, caño San Silvestre, caño El Deseo, caño Conexión río Sogamoso-ciénaga El Llanito y río Magdalena. Los sitios de muestreo se encuentran en el departamento de Santander, abarcando cinco municipios: Barrancabermeja, Betulia, Girón, Puerto Wilches y Zapatoca; ubicados en el área de influencia de la central Hidroeléctrica Sogamoso.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Los muestreos se realizaron en épocas climáticas contrastantes: febrero-marzo (estiaje), abril-mayo (temporada lluviosa), agosto-septiembre (transición estiaje-lluvias) y noviembre (transición lluvias-estiaje), en los años 2022 y 2023.
+
+Para el muestreo de fitoplancton y zooplancton, se empleó una metodología de recolección utilizando una botella Schindler, seguida de la fijación de los organismos para su posterior identificación ex situ. Las muestras fueron recolectadas a tres profundidades específicas: subsuperficie, estrato medio y límite inferior de la zona fótica.
+
+Para las algas del perifiton, se empleó una metodología de muestreo basada en la colecta mediante raspado, seguida de la fijación de los organismos para su posterior identificación ex situ. Los raspados se realizaron en 10 sustratos diferentes con el objetivo de asegurar una representación taxonómica más completa.
+
+Para los macroinvertebrados asociados a macrófitas, se utilizó un método de captura mediante red triangular, realizando las capturas exclusivamente en las raíces de las macrófitas. Posteriormente, las muestras fueron fijadas para su determinación taxonómica en laboratorio.
+
+Para las macrófitas, se implementó la metodología de observación directa, utilizando cuadrantes como delimitación. Las plantas no identificadas in situ fueron recolectadas manualmente para su posterior identificación en herbario.
+Para los macroinvertebrados asociados a macrófitas, se utilizó un método de captura mediante red triangular, realizando las capturas exclusivamente en las raíces de las macrófitas. Posteriormente, las muestras fueron fijadas para su determinación taxonómica en laboratorio.
+
+Para los macroinvertebrados, se utilizó una metodología de captura mediante una red triangular en las orillas con vegetación y una red de pantalla en corrientes poco profundas con sustratos pedregosos. Adicionalmente, se realizó un muestreo manual en todos los posibles hábitats, incluyendo vegetación, restos de madera sumergida, rocas, bancos y áreas de depósito. Posteriormente, las muestras fueron fijadas para su determinación taxonómica ex situ.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:21Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/7c0iq5">Estrada Posada A L, Villabona-González S, Gil Guarín I C, Gallo-Sánchez L J, López Cardona Y C, Ospina Calle L M, Bustamante-Gil C, Carvajal-Toro S, Ortíz Acevedo L F, López-Muñoz M T, Pérez-Vera C A, Posada-García J A (2025). Hidrobiológicos del embalse Topocoro, río Sogamoso y ciénaga El Llanito, 2022-2024. Central Hidroeléctrica Sogamoso. Version 2.1. Isagen S.A. E.S.P.. Occurrence dataset https://doi.org/10.15472/7c0iq5 accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>ÁLVAREZ L.F. 1982. Estudio del orden Hemiptera (Heteroptera) en el Departamento de Antioquia en diferentes pisos altitudinales. Trabajo de grado para optar al título de bióloga, Departamento de Biología, Universidad de Antioquia. 174 p.</citation>
+                <citation identifier="www.msu.edu/course/bot/423/AlgalMaster.html">ANDRIES C. 2005. Algal Master List.</citation>
+                <citation>ARANGO M.C. 1983. Estudio de los odonatos inmaduros del Departamento de Antioquia. Trabajo de grado para optar al título de bióloga, Departamento de Biología, Universidad de Antioquia. 170 p.</citation>
+                <citation>ARISTIZÁBAL-GARCÍA H. 2017. Hemípteros acuáticos y semiacuáticos del Neotrópico. Academia Colombiana de Ciencias Exactas, Físicas y Naturales. Bogotá. Colección Jorge Álvarez Lleras, No. 33. 984 p.</citation>
+                <citation>BEDOYA I. 1984. Estudio de los dípteros acuáticos (Diptera) en diferentes pisos altitudinales en el Departamento de Antioquia. Trabajo de grado para optar al título de bióloga, Departamento de Biología, Universidad de Antioquia. 174 p.</citation>
+                <citation>BICUDO C. y MENEZES M. 2006. Gêneros de Algas de Águas Continentais do Brasil: chave para identificação e descrições. São Carlos. 502 p.</citation>
+                <citation>COOK C.D.K. 1990. Aquatic Plants Book. The Hague, The Netherlands, SPB Academic Publishing. 228 p.</citation>
+                <citation>CORREA M. 1980. Taxonomía y Ecología del Orden Trichoptera en el Departamento de Antioquia en diferentes pisos altitudinales. Trabajo de grado para optar al título de bióloga, Departamento de Biología, Universidad de Antioquia. 153 p.</citation>
+                <citation>CROW G. E. 2002. Plantas acuáticas del Parque Nacional Palo Verde y el Valle del río Tempisque Costa Rica. INBio. 300 p.</citation>
+                <citation>DOMÍNGUEZ E. y FERNÁNDEZ H. 2009. Macroinvertebrados bentónicos sudamericanos: Sistemática y biología. Tucumán, Fundación Miguel Lillo. 654 p.</citation>
+                <citation>DOMÍNGUEZ E. y PETERS W. 1992. Claves para ninfas y adultos de las familias y géneros de Ephemeroptera (Insecta) sudamericanos. Biología Acuática No, 16. Inst. Limnol. Dr. Raúl A. Ringuelet.</citation>
+                <citation>EL MOOR-LOUREIRO L.M. 1997. Manual de identificação de cladóceros límnicos do Brasil. Editora Universa - UCB. Brasilia, Brasil.</citation>
+                <citation>FUENTES-REINES, J. M., ZOPPI DE ROA, E., MORÓN, E., GÁMEZ, D., y LÓPEZ, C. (2012). Contribution to the knowledge of the cladocera fauna (Crustacea: Branchiopoda) in the Ciénaga Grande de Santa Marta, Colombia.Boletín de Investigaciones Marinas y Costeras-INVEMAR, 41(1), 121-164.</citation>
+                <citation>GOPAL B. 1987. Water Hyacinth. Elsevier Science Publishers, Amsterdam. 471 p</citation>
+                <citation identifier="http://www.algaebase.org.">GUIRY M.D. y GUIRY G.M. 2023. AlgaeBase. World-wide electronic publication, National University of Ireland, Galway.</citation>
+                <citation>HOEHNE F.C. 1979. Plantas Aquáticas. Instituto de Botánica. Secretaria da agricultura. Sâo Pablo. Brasil. 168 p.</citation>
+                <citation>KAHN F., LEÓN B. y YOUNG K. 1993. Las plantas vasculares en las aguas continentales del Perú. Ed. IFEA. Lima, Perú.</citation>
+                <citation>KOMÁREK J. y FOTT, B. 1983. Chlorophyceae-Chlorococcales. Das phytoplankton des Süsswassers, systematik u biologie. Thienemman, A. (Ed.). Die Binnenngewässer E. Schweizerbart&apos;sche Verlagbuchhandlung, Stuttgart. 1044 p.</citation>
+                <citation>KOSTE W. 1978. Rotatoria. Die radertiere mitteleuropas. Überordnung Monogononta. Gebruder Borntrager. Berlin, Alemania.</citation>
+                <citation>KOSTE W. y SHIELD R.J. 1987. Rotifera from Australian Inland Waters. II Epiphanidae and Brachionidae (Rotifera: Monogononta). Invertebrate Taxonomy, 1 (7): 949-1021.</citation>
+                <citation>MACHADO T. 1989. Distribución ecológica e identificación de los coleópteros acuáticos en diferentes pisos altitudinales del Departamento de Antioquia. Sin publicar, 274 p.</citation>
+                <citation>MANZO V. 2005. Key to the South America genera of Elmidae (Insecta: Coleoptera) with distributional data. Studies on Neotropical Fauna and Environment. 40 (3): 201–208.</citation>
+                <citation>McCAFFERTY W.P. 1981. Aquatic Entomology. Science Books International, Boston, Massachusetts, 448 p.</citation>
+                <citation>MERCADO-SALAS, N. F., &amp; SUAREZ-MORALES, E. (2011). Morphology, diversity, and distribution of the Cyclopoida (Copepoda) from arid areas of central-north. Mexico. II. Eucyclopinae and biogeographic analysis. Hidrobiológica, 22(2), 99-124.</citation>
+                <citation>PAGGI J.C. 1995. Crustacea Cladocera. En: LOPRETTO, E., TELL, G. (Eds.) Ecosistemas de aguas continentales: metodología para su estudio. La Plata, Argentina: Ediciones Sur: 909-951.</citation>
+                <citation>POSADA-GARCÍA J.A. y LÓPEZ-MUÑOZ M.T. 2011. Plantas Acuáticas del Altiplano del Oriente Antioqueño. Grupo de Limnología y Recursos Hídricos. Universidad Católica de Oriente. 121 p.</citation>
+                <citation>POSADA-GARCÍA J.A. y ROLDÁN-PÉREZ G. 2003. Clave ilustrada y diversidad de las larvas de Trichoptera en el Nor-occidente de Colombia. Caldasia 25 (1): 169-192.</citation>
+                <citation>RAMÍREZ J.J. 2000. Fitoplancton de agua dulce: aspectos ecológicos, taxonómicos y sanitarios. Editorial Universidad de Antioquia, Medellín. 207 p.</citation>
+                <citation>REID J.W. 1985. Chave de identificação e lista de referências bibliográficas para as espécies continentais sulamericanas de vida livre da ordem Cyclopoida (Crustacea, Copepoda). Bolm Zoologia (Univ. São Paulo), 9: 17-143.</citation>
+                <citation>RODULIO C. 1999. Aquatic and wetland plants of Puerto Rico I. Pteridophyta. Anales del Jardín Botánico de Madrid: 57 (2): 333-339.</citation>
+                <citation>ROSS J. 1979. Prácticas de Ecología. Barcelona: Ediciones Omega, SA.</citation>
+                <citation>SEGERS H. 1995. The Rotifera: Lecanidae (Monogonota). En: NOGRADY, T. Guides to the identification of the microinvertebrates of the continental waters of the world. Segunda edición. SPB Academic publishing bv. Belgica, Holanda.</citation>
+                <citation>SENDACZ S. y KUBO E. 1982. Copepoda (Calanoida e Cyclopoida) de reservatórios do Estado de São Paulo. Boletim do Instituto de Pesca (Sao Paulo), 9: 51-89.</citation>
+                <citation>SPANGLER P.J. y SANTIAGO S. 1992. The Aquatic Beetle Subfamily Larainae (Coleoptera: Elmidae) in Mexico, Central America, and the West Indies. Smithsonian Contributions to Zoology. 528 p.</citation>
+                <citation>TAYLOR J.C., ARCHIBALD C.G.M. y HARDING W.R. 2010. An illustrated guide to some common diatoms species from South Africa.</citation>
+                <citation>VELÁSQUEZ J. 1994. Plantas Acuáticas Vasculares de Venezuela. Universidad Central de Venezuela. Caracas. 992 p.</citation>
+                <citation>WIGGINS G.B. 1996. Larvae of the North American Caddisfly Genera (Trichoptera). University of Toronto Press. 457 p.</citation>
+                </bibliography>
+                <resourceLogoUrl>https://ipt.biodiversidad.co/sib/logo.do?r=isagen_sogamoso_hidrobiologico</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

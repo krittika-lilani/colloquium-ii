@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="8b8c78fb-53d7-434c-b800-61f38b30d0c9"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/d2smhd</alternateIdentifier>
+        <alternateIdentifier>8b8c78fb-53d7-434c-b800-61f38b30d0c9</alternateIdentifier>
+        <alternateIdentifier>https://bnhmipt.berkeley.edu/resource?r=biocode</alternateIdentifier>
+        <alternateIdentifier>33204c15-8004-43d4-81f0-92ce25864554</alternateIdentifier>
+        <title>Moorea Biocode Project</title>
+        <creator>
+            <individualName>
+                <givenName>Chris</givenName>
+                <surName>Meyer</surName>
+            </individualName>
+            <organizationName>Smithsonian Institution National Museum of Natural History</organizationName>
+            <positionName>Programmer</positionName>
+            <address>
+                <deliveryPoint>1096 Valley Life Sciences Building</deliveryPoint>
+            </address>
+            <electronicMailAddress>jdeck@berkeley.edu</electronicMailAddress>
+            <electronicMailAddress>meyerc@si.edu</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Neil</givenName>
+                <surName>Davies</surName>
+            </individualName>
+            <organizationName>Gump South Pacific Research Station</organizationName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>George</givenName>
+                <surName>Roderick</surName>
+            </individualName>
+            <organizationName>University of California, Berkeley</organizationName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Serge</givenName>
+                <surName>PLANES</surName>
+            </individualName>
+            <organizationName>Centre National de la Recherche Scientifique</organizationName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jean-Yves</givenName>
+                <surName>Meyer</surName>
+            </individualName>
+            <organizationName>State Secretariat for Education, Research and Innovation</organizationName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Claude</givenName>
+                <surName>PAYRI</surName>
+            </individualName>
+            <organizationName>University of French Polynesia</organizationName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gustav</givenName>
+                <surName>Paulay</surName>
+            </individualName>
+            <organizationName>University of Florida</organizationName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Richard</givenName>
+                <surName>Pyle</surName>
+            </individualName>
+            <organizationName>Bernice P. Bishop Museum</organizationName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sylvain</givenName>
+                <surName>Charlat</surName>
+            </individualName>
+            <organizationName>Université de Lyon</organizationName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Craig</givenName>
+                <surName>Moritz</surName>
+            </individualName>
+            <organizationName>University of California, Berkeley</organizationName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Matteo</givenName>
+                <surName>Garbelotto</surName>
+            </individualName>
+            <organizationName>University of California, Berkeley</organizationName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Olivier</givenName>
+                <surName>Gargominy</surName>
+            </individualName>
+            <organizationName>National Museum of Natural History</organizationName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Brent</givenName>
+                <surName>Mishler</surName>
+            </individualName>
+            <organizationName>University of California, Berkeley</organizationName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Chris</givenName>
+                <surName>Meyer</surName>
+            </individualName>
+            <organizationName>Smithsonian Institution National Museum of Natural History</organizationName>
+            <positionName>Collections Manager</positionName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>meyerc@si.edu</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>John</givenName>
+                <surName>Deck</surName>
+            </individualName>
+            <organizationName>Berkeley Natural History Museums</organizationName>
+            <role>PROGRAMMER</role>
+        </associatedParty>
+        <pubDate>
+                2026-08-07
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>The Moorea Biocode project has the ambitious goal of DNA barcoding an entire ecosystem: the island of Moorea, located in French Polynesia. This ecosystem has over 5,000 identified species and the project itself has collected and sequenced over 30,000 specimens. As part of the collecting effort in the Moorea Biocode project, we have developed informatics tools to track data from the collecting event, specimen identification, photograph, laboratory, and ultimately to host institution and sequence repositories.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>Please see http://vertnet.org/resources/norms.html for additional usage information.</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://biocode.berkeley.edu</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://bnhmipt.berkeley.edu/archive.do?r=biocode</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Moorea, French Polynesia</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-152.512</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-148.052</eastBoundingCoordinate>
+                    <northBoundingCoordinate>-15.665</northBoundingCoordinate>
+                    <southBoundingCoordinate>-18.792</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <acknowledgements>Funding from the Gordon and Betty Moore Foundation</acknowledgements>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>weekly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Chris</givenName>
+                <surName>Meyer</surName>
+            </individualName>
+            <organizationName>Smithsonian Institution National Museum of Natural History</organizationName>
+            <electronicMailAddress>meyerc@si.edu</electronicMailAddress>
+        </contact>
+
+            <project >
+                <title>Moorea Biocode Project</title>
+                <personnel>
+                    <individualName>
+                    <givenName>John</givenName>
+                    <surName>Deck</surName>
+                    </individualName>
+            <userId directory="http://orcid.org/">0000-0002-5905-1617</userId>
+                    <role>ADMINISTRATIVE_POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:32Z</dateStamp>
+                <citation>Meyer C, Davies N, Roderick G, PLANES S, Meyer J, PAYRI C, Paulay G, Pyle R, Charlat S, Moritz C, Garbelotto M, Gargominy O, Mishler B (2026). Moorea Biocode Project. Version 62.458. Berkeley Natural History Museums. Occurrence dataset https://doi.org/10.15468/d2smhd accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

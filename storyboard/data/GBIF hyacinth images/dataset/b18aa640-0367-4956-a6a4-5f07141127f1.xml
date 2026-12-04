@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="b18aa640-0367-4956-a6a4-5f07141127f1"  system="http://gbif.org" scope="system"
+xml:lang="pt">
+    <dataset>
+        <alternateIdentifier>10.15468/ebf7xz</alternateIdentifier>
+        <alternateIdentifier>https://ipt1.cria.org.br/ipt/resource?r=hvasf</alternateIdentifier>
+        <alternateIdentifier>b18aa640-0367-4956-a6a4-5f07141127f1</alternateIdentifier>
+        <alternateIdentifier>http://ipt1.cria.org.br/ipt/resource?r=hvasf</alternateIdentifier>
+        <title>HVASF - Herbário Vale do São Francisco</title>
+        <creator>
+            <individualName>
+                <givenName>José</givenName>
+                <surName>Alves de Siqueira Filho</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Vale do São Francisco (UNIVASF)</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Campus Ciências Agrárias, BR 407, km 12, lote 543; Distrito de Irrigação Senador Nilo Coelho, Zona Rural</deliveryPoint>
+                <city>Petrolina</city>
+                <administrativeArea>Pernambuco</administrativeArea>
+                <postalCode>56300-990</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>jose.siqueira@univasf.edu.br</electronicMailAddress>
+            <onlineUrl>http://www.crad.univasf.edu.br</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>José</givenName>
+                <surName>Alves de Siqueira Filho</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Vale do São Francisco (UNIVASF)</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Campus Ciências Agrárias, BR 407, km 12, lote 543; Distrito de Irrigação Senador Nilo Coelho, Zona Rural</deliveryPoint>
+                <city>Petrolina</city>
+                <administrativeArea>Pernambuco</administrativeArea>
+                <postalCode>56300-990</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>jose.siqueira@univasf.edu.br</electronicMailAddress>
+            <onlineUrl>http://www.crad.univasf.edu.br</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>speciesLink Network</surName>
+            </individualName>
+            <organizationName>Centro de Referência em Informação Ambiental, CRIA</organizationName>
+            <positionName>Network</positionName>
+            <address>
+                <deliveryPoint>Rua João Carlos do Amaral, 500, casa 01</deliveryPoint>
+                <city>Campinas</city>
+                <administrativeArea>São Paulo</administrativeArea>
+                <postalCode>13070-111</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>helpdesk@cria.org.br</electronicMailAddress>
+            <onlineUrl>https://specieslink.net</onlineUrl>
+            <role>CUSTODIAN_STEWARD</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-23
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            <para>O herbário HVASF possui uma coleção voltada para a flora do Vale do São Francisco, no entanto no seu acervo estão depositadas espécies importantes de todos os ecossitemas encontrados no Nordeste do Brasil. O HVASF foi recentemente implantado e já está indexado ao Indexherbariorum. Apresenta como objetivo tornar-se uma coleção de referência para o estudo da flora da Caatinga.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://specieslink.net/col/200/</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt1.cria.org.br/ipt/archive.do?r=hvasf</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Predominantemente Brasil</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-74</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-30</eastBoundingCoordinate>
+                    <northBoundingCoordinate>5.27</northBoundingCoordinate>
+                    <southBoundingCoordinate>-33.75</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>monthly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>José</givenName>
+                <surName>Alves de Siqueira Filho</surName>
+            </individualName>
+            <organizationName>Universidade Federal do Vale do São Francisco (UNIVASF)</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Campus Ciências Agrárias, BR 407, km 12, lote 543; Distrito de Irrigação Senador Nilo Coelho, Zona Rural</deliveryPoint>
+                <city>Petrolina</city>
+                <administrativeArea>Pernambuco</administrativeArea>
+                <postalCode>56300-990</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>jose.siqueira@univasf.edu.br</electronicMailAddress>
+            <onlineUrl>http://www.crad.univasf.edu.br</onlineUrl>
+        </contact>
+
+            <project >
+                <title>INCT - Herbário Virtual da Flora e dos Fungos</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Leonor</givenName>
+                    <surName>Costa Maia</surName>
+                    </individualName>
+                    <role>DISTRIBUTOR</role>
+                </personnel>
+                <abstract>
+                    <para>O Instituto Nacional de Ciência e Tecnologia, INCT - Herbário Virtual da Flora e dos Fungos, financiado pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico, CNPq, visa prover à sociedade, ao poder público e à comunidade científica infraestrutura de dados de acesso público e aberto integrando informações de acervos dos herbários do país e repatriando dados sobre coletas realizadas em solo brasileiro depositadas no exterior</para>
+                </abstract>
+                <funding>
+                    <para>Conselho Nacional de Desenvolvimento Científico e Tecnológico, CNPq</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Ocorrência de espécies de plantas e fungos no Brasil</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:22:04Z</dateStamp>
+                <citation identifier="  https://specieslink.net/col/200/">Alves de Siqueira Filho J (2026). HVASF - Herbário Vale do São Francisco. Version 1.138. Universidade Federal do Vale do São Francisco. Occurrence dataset https://doi.org/10.15468/ebf7xz accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>http://ipt1.cria.org.br/ipt/logo.do?r=hvasf</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

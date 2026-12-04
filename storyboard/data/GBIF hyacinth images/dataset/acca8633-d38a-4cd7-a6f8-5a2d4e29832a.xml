@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="acca8633-d38a-4cd7-a6f8-5a2d4e29832a"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/p4cwmb</alternateIdentifier>
+        <alternateIdentifier>http://ipt.gbifbenin.org/resource?r=med_species_01</alternateIdentifier>
+        <alternateIdentifier>acca8633-d38a-4cd7-a6f8-5a2d4e29832a</alternateIdentifier>
+        <alternateIdentifier>http://ipt-benin.gbif.fr/resource?r=med_species_01</alternateIdentifier>
+        <title>Census of medicinal plants of Benin.</title>
+        <creator>
+            <individualName>
+                <givenName>Armand</givenName>
+                <surName>Kingbo</surName>
+            </individualName>
+            <organizationName>University of Abomey-Calavi. Faculty of Agricultural Sciences</organizationName>
+            <positionName>Research assistant</positionName>
+            <address>
+                <deliveryPoint>BP 393 Cotonou</deliveryPoint>
+                <city>Calavi</city>
+                <postalCode>229</postalCode>
+                <country>BENIN</country>
+            </address>
+            <electronicMailAddress>armandkingbo@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Paterne</givenName>
+                <surName>Kiki</surName>
+            </individualName>
+            <organizationName>University of Abomey-Calavi. Faculty of Agricultural Sciences</organizationName>
+            <positionName>Research assistant</positionName>
+            <address>
+                <deliveryPoint>BP 393 Cotonou</deliveryPoint>
+                <city>Calavi</city>
+                <postalCode>229</postalCode>
+                <country>BENIN</country>
+            </address>
+            <electronicMailAddress>kikipaternep@gmail.com</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Jean</givenName>
+                <surName>Ganglo</surName>
+            </individualName>
+            <organizationName>University of Abomey-Calavi. Faculty of Agricultural Sciences</organizationName>
+            <positionName>Professor</positionName>
+            <address>
+                <city>Calavi</city>
+                <postalCode>229</postalCode>
+                <country>BENIN</country>
+            </address>
+            <phone>0022966363770</phone>
+            <electronicMailAddress>ganglocj@gmail.com</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2019-06-26
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            Data on medicinal plants of Benin.
+        </abstract>
+        <keywordSet>
+            <keyword>Alibori</keyword>
+            <keyword>Atacora</keyword>
+            <keyword>Niaouli</keyword>
+            <keyword>Forêt classée</keyword>
+            <keyword>Occurrence</keyword>
+            <keyword>Lama</keyword>
+            <keyword>Goungoun</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">http://ipt.gbifbenin.org/archive.do?r=med_species_01</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Medicinal data accross Benin</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>1.45</westBoundingCoordinate>
+                    <eastBoundingCoordinate>2.74</eastBoundingCoordinate>
+                    <northBoundingCoordinate>11.5</northBoundingCoordinate>
+                    <southBoundingCoordinate>6.37</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1977-07-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                1987-07-30
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>continually</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Armand</givenName>
+                <surName>Kingbo</surName>
+            </individualName>
+            <organizationName>University of Abomey-Calavi. Faculty of Agricultural Sciences</organizationName>
+            <positionName>Research assistant</positionName>
+            <address>
+                <deliveryPoint>BP 393 Cotonou</deliveryPoint>
+                <city>Calavi</city>
+                <postalCode>229</postalCode>
+                <country>BENIN</country>
+            </address>
+            <electronicMailAddress>armandkingbo@gmail.com</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Paterne</givenName>
+                <surName>Kiki</surName>
+            </individualName>
+            <organizationName>University of Abomey-Calavi. Faculty of Agricultural Sciences</organizationName>
+            <positionName>Research assistant</positionName>
+            <address>
+                <deliveryPoint>BP 393 Cotonou</deliveryPoint>
+                <city>Calavi</city>
+                <postalCode>229</postalCode>
+                <country>BENIN</country>
+            </address>
+            <electronicMailAddress>kikipaternep@gmail.com</electronicMailAddress>
+        </contact>
+
+            <project id="BID-AF2015-0065-NAC">
+                <title>Capacity building and biodiversity data mobilization to address health and food security priorities in Benin</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Jean Cossi</givenName>
+                    <surName>GANGLO</surName>
+                    </individualName>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <abstract>
+                    <para>This project mobilizes data about medicinal plants and multipurpose agroforestry plant species in Benin, strengthening the national network’s capacity and promoting the use of these data in biodiversity conservation.
+To achieve this, priority medicinal plants known to treat malaria and important agroforestry species in use in the country are being identified, and workshops on data mobilization and data use are organized. Over 59,000 data records will be published through GBIF.org and the GBIF Benin portal. Relevant data held in collections in France, Netherlands and Belgium are also being gathered and will be published.
+The project maps the distribution of targeted species and will suggest conservation strategies to policy makers during workshops on the conservation and sustainable use of these species.</para>
+                </abstract>
+                <funding>
+                    <para>The funding of this project is generously provided by European Union in the framework of Biodiversity Information for Development program managed by GBIF Secretariat</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>The data digitized and published in the framework of this project are gathered throughout the whole country on the targeted species</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>The design is detailed according to the objectives of the project
+1) Establish and strengthen national biodiversity information facilities; to achieve this, we will identify priority medicinal plants renowned in healing malaria and priority multipurpose agroforestry plant species used by Beninese. We will organize workshops to capacitate partners to enable them mobilize and use data. We will also digitize, and publish Benin data deposited in France, Netherlands, and Belgium.
+
+2)  Increase available biodiversity data, within and beyond the grant period by providing technical and financial assistance to partner institutions to help them digitize their data. Data mobilized and checklists will be published through GBIF and GBIF Benin portals.
+
+3) Apply biodiversity data in response to national priorities by achieving distribution maps and ecological niche models of the targeted species; we will suggest strategies to conserve and use species and make conclusions on how relevant protected areas are today and in the future with respect to biodiversity conservation and make adequate suggestions to increase their efficiency in protecting biodiversity. Finally, communications and outreach will be elaborated and broadcasted via diverse media to demonstrate to policy and decision makers the value chain: data → knowledge → applications.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:08Z</dateStamp>
+                <citation>Kingbo A, Kiki P, Ganglo J (2019). Census of medicinal plants of Benin.. Version 1.7. GBIF Benin. Occurrence dataset https://doi.org/10.15468/p4cwmb accessed via GBIF.org on 2026-12-02.</citation>
+                <bibliography>
+                <citation>De SOUZA S.,1988. Flore du Bénin: Noms des plantes dans les langues Nationales. Tome 3. Université Nationale du Bénin. 224p.						
+Akoègninou A., Van der Burg W.J., Van der Maesen L.J.G., Flore Analytique du Bénin. Herbier National du Bénin. 1034 pages						
+De SOUZA S.,2005. Guide pratique de Phytothérapie. Bénin. 84p.</citation>
+                </bibliography>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

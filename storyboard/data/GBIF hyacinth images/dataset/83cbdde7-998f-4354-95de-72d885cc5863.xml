@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="83cbdde7-998f-4354-95de-72d885cc5863"  system="http://gbif.org" scope="system"
+xml:lang="zh">
+    <dataset>
+        <alternateIdentifier>10.15468/ynvqag</alternateIdentifier>
+        <alternateIdentifier>https://ipt.taibif.tw/resource?r=investigation-current-status-of-river-in-taiwan</alternateIdentifier>
+        <alternateIdentifier>83cbdde7-998f-4354-95de-72d885cc5863</alternateIdentifier>
+        <title>Investigation Current Status of River in Taiwan between 2002 to 2022</title>
+        <creator>
+            <individualName>
+                <givenName>Shu-Ju</givenName>
+                <surName>Wang</surName>
+            </individualName>
+            <organizationName>Water Resources Planinng Institute,Water Resources Agency,Ministry of Economic Affairs</organizationName>
+            <positionName>associate Engineer</positionName>
+            <address>
+                <country>TAIWAN</country>
+            </address>
+            <electronicMailAddress>shuju@wrap.gov.tw</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Shu-Ju</givenName>
+                <surName>Wang</surName>
+            </individualName>
+            <organizationName>Water Resources Planinng Institute,Water Resources Agency,Ministry of Economic Affairs</organizationName>
+            <positionName>associate Engineer</positionName>
+            <address>
+                <country>TAIWAN</country>
+            </address>
+            <electronicMailAddress>shuju@wrap.gov.tw</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Chih-Hsiung</givenName>
+                <surName>He</surName>
+            </individualName>
+            <organizationName>Water Resources Planinng Institute,Water Resources Agency,Ministry of Economic Affairs</organizationName>
+            <positionName>Assistant Engineer</positionName>
+            <electronicMailAddress>ego@wrap.gov.tw</electronicMailAddress>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <surName>Water Resources Agency (MOEA)</surName>
+            </individualName>
+            <organizationName>The River Management Office(1st to 10th)</organizationName>
+            <positionName>River Planning Section</positionName>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2024-10-25
+        </pubDate>
+        <language>CHINESE</language>
+        <abstract>
+            <para>The Water Resources Agency (WRA), MOEA has continually conducted investigations of the current status of rivers between 2002 to 2022 and has completed the investigation of 26 rivers. Include water area survey(fish, shrimps, crabs, aquatic insects, Annelid, algae, aquatic plants) and land area survey near the river(terrestrial plants, birds, amphibians, reptiles, mammals), analyze the river ecology and environmental quality.
+
+本河川情勢調查資料集是經濟部水利署自2002至2022年期間之河川生物調查資料&amp;#xff0c;包含水域&amp;#xff08;魚、蝦蟹、水生昆蟲、螺貝類、藻類水生植物&amp;#xff09;及臨近河川之陸域&amp;#xff08;陸域植物、鳥、兩棲類、爬蟲類、哺乳類&amp;#xff09;之生物調查資料。</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Current Status of River</keyword>
+            <keyword>aquatic insects</keyword>
+            <keyword>蝦蟹</keyword>
+            <keyword>reptiles</keyword>
+            <keyword>algae</keyword>
+            <keyword>crabs</keyword>
+            <keyword>哺乳類</keyword>
+            <keyword>出現紀錄</keyword>
+            <keyword>藻類</keyword>
+            <keyword>水生植物</keyword>
+            <keyword>bird</keyword>
+            <keyword>魚</keyword>
+            <keyword>aquatic plants</keyword>
+            <keyword>Occurrence</keyword>
+            <keyword>陸域植物</keyword>
+            <keyword>terrestrial plants</keyword>
+            <keyword>amphibians</keyword>
+            <keyword>水生昆蟲</keyword>
+            <keyword>Annelid</keyword>
+            <keyword>鳥</keyword>
+            <keyword>爬蟲類</keyword>
+            <keyword>兩棲類</keyword>
+            <keyword>Survey</keyword>
+            <keyword>mammals</keyword>
+            <keyword>fish</keyword>
+            <keyword>shrimps</keyword>
+            <keyword>investigation</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.taibif.tw/archive.do?r=investigation-current-status-of-river-in-taiwan</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Taiwan 台灣（包含24條中央管河川及2條跨縣市河川）。</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>120.07</westBoundingCoordinate>
+                    <eastBoundingCoordinate>121.83</eastBoundingCoordinate>
+                    <northBoundingCoordinate>25.24</northBoundingCoordinate>
+                    <southBoundingCoordinate>22.068</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2002-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2022-12-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Fish, Shrimps, crabs, aquatic insects, Annelid, algae, aquatic plants, terrestrial plants, bird, Amphibians, reptiles, mammals</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankValue>Animalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>continually</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Shu-Ju</givenName>
+                <surName>Wang</surName>
+            </individualName>
+            <organizationName>Water Resources Planinng Institute,Water Resources Agency,Ministry of Economic Affairs</organizationName>
+            <positionName>associate Engineer</positionName>
+            <address>
+                <country>TAIWAN</country>
+            </address>
+            <electronicMailAddress>shuju@wrap.gov.tw</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>●電氣法：努力量單元為距離，以50公尺距離為一個單元，每個樣站調查2個單元(或以上)。調查區域需包含可涉水水域且中低流速的環境型態。
+●蝦籠法：努力量單元為籠具數量，每個籠具為一個單元，每個樣站調查3個單元，調查需隔夜，且需以餌料進行誘集。餌料可用自製或市面上可買到的香餌或生鮮等。調查區域合適用於可涉水水域且中低流速的區域，但需要固定。深水區或流速較快區域可用引繩與固定物方式進行。
+●定面積採集法(蘇伯氏水網)：採集次數，固定面積(50公分見方網格)每網次採集為一個單元，每個樣站不重複點位採集3網次。可涉水水域且中低流速的區域。
+●手拋網：每網次為一個單元，每個樣站不重複點位採集3網次。
+●穿越線法：須鄰近範圍內各類型重要的鳥類棲地，穿越線長度為1,000公尺，樣點間距為200公尺，總計設置6個相距200公尺的樣點。
+●圓圈法：每個樣區設置6–10個調查樣點， 每年於鳥類繁殖季期間（三到六月）進行兩次晨間調查。</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Taiwan台灣（包含24條中央管河川及2條跨縣市河川）。</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Electric fishing, shrimp pots, hand-throwing nets, Surber net sampler, crossing lines, the circle method
+電氣採捕, 蝦籠, 手拋網, 蘇伯氏水網, 穿越線, 圓圈法</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:21:41Z</dateStamp>
+                <citation>Wang S (2024). Investigation Current Status of River in Taiwan between 2002 to 2022. Version 1.8. Water Resources Agency,Ministry of Economic Affairs. Occurrence dataset https://doi.org/10.15468/ynvqag accessed via GBIF.org on 2026-12-02.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

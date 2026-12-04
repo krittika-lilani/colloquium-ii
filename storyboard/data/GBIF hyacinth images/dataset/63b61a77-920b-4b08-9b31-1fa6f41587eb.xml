@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="63b61a77-920b-4b08-9b31-1fa6f41587eb"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/qsaagd</alternateIdentifier>
+        <alternateIdentifier>https://ipt.jbrj.gov.br/reflora/resource?r=huenf</alternateIdentifier>
+        <alternateIdentifier>63b61a77-920b-4b08-9b31-1fa6f41587eb</alternateIdentifier>
+        <alternateIdentifier>http://ipt.jbrj.gov.br/reflora/resource?r=huenf</alternateIdentifier>
+        <title>HUENF herbarium - Universidade Estadual do Norte Fluminense - Herbário Virtual REFLORA</title>
+        <creator>
+            <individualName>
+                <givenName>Marcelo</givenName>
+                <surName>Nascimento</surName>
+            </individualName>
+            <organizationName>Universidade Estadual do Norte Fluminense Darcy Ribeiro</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>Av. Alberto Lamego, 2000 , UENF - Centro de Biociências e Biotecnologia (CBB) - SALA 108, P2 - Parque Califórnia</deliveryPoint>
+                <city>Campos dos Goytacazes</city>
+                <administrativeArea>RJ</administrativeArea>
+                <postalCode>28013-602</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>(22)2739-7271</phone>
+            <electronicMailAddress>mtn@uenf.br</electronicMailAddress>
+            <userId directory="http://scholar.google.com/citations?user=">e66QuU8AAAAJ</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Maura</givenName>
+                <surName>da Cunha</surName>
+            </individualName>
+            <organizationName>Universidade Estadual do Norte Fluminense Darcy Ribeiro</organizationName>
+            <positionName>Sub-curadora</positionName>
+            <electronicMailAddress>maura@uenf.br</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Tamara</givenName>
+                <surName>Vieira</surName>
+            </individualName>
+            <organizationName>Universidade do Estado do Rio de Janeiro - UERJ</organizationName>
+            <positionName>Bolsista de Apoio Técnico (TCT5-FAPERJ)</positionName>
+            <address>
+                <deliveryPoint>Av. Alberto Lamego, 2000 , UENF - Centro de Biociências e Biotecnologia (CBB) - SALA 108, P2 - Parque Califórnia</deliveryPoint>
+                <city>Campos dos Goytacazes</city>
+                <administrativeArea>RJ</administrativeArea>
+                <postalCode>28013-602</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>(22)2739-7271</phone>
+            <electronicMailAddress>herbario@uenf.br</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>João</givenName>
+                <surName>Lanna</surName>
+            </individualName>
+            <electronicMailAddress>joaomlanna@gmail.com</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-01
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            <para>The Herbarium of the Bioscience and Biotechnology Center of the Northern Fluminense State University Darcy Ribeiro (HUENF) has established itself as a regional reference in botanical research and extension. The HUENF is mainly from the north / northwest Fluminense region of Rio de Janeiro State, Brazil. Most of the collection is the result of research carried out at the Universidade Estadual Norte Fluminense Darcy Ribeiro (UENF) and other research and higher education institutions in the State.
+</para><para>
+#--------------------
+</para><para>
+O Herbário do Centro de Biociências e Biotecnologia da Universidade Estadual do Norte Fluminense Darcy Ribeiro (HUENF) consolidou-se como uma referência regional em pesquisa e extensão botânica. A coleção do HUENF é proveniente principalmente das regiões norte e noroeste do estado do Rio de Janeiro, Brasil. A maior parte da coleção resulta de pesquisas realizadas na Universidade Estadual do Norte Fluminense Darcy Ribeiro (UENF) e em outras instituições de pesquisa e ensino superior do estado.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://www.uenf.br/Uenf/Pages/CBB/Herbario/</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.jbrj.gov.br/reflora/archive.do?r=huenf</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Mainly from the north/northwest region of Rio de Janeiro State, Brazil.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-42.385</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-40.935</eastBoundingCoordinate>
+                    <northBoundingCoordinate>-20.756</northBoundingCoordinate>
+                    <southBoundingCoordinate>-22.675</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>monthly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Marcelo</givenName>
+                <surName>Nascimento</surName>
+            </individualName>
+            <organizationName>Universidade Estadual do Norte Fluminense Darcy Ribeiro</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>Av. Alberto Lamego, 2000 , UENF - Centro de Biociências e Biotecnologia (CBB) - SALA 108, P2 - Parque Califórnia</deliveryPoint>
+                <city>Campos dos Goytacazes</city>
+                <administrativeArea>RJ</administrativeArea>
+                <postalCode>28013-602</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>(22)2739-7271</phone>
+            <electronicMailAddress>mtn@uenf.br</electronicMailAddress>
+            <userId directory="http://scholar.google.com/citations?user=">e66QuU8AAAAJ</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Rafaela</givenName>
+                <surName>Forzza</surName>
+            </individualName>
+            <organizationName>Jardim Botânico do Rio de Janeiro</organizationName>
+            <positionName>Reflora coordinator</positionName>
+            <address>
+                <deliveryPoint>Rua Pacheco Leão 915</deliveryPoint>
+                <city>Rio de Janeiro</city>
+                <administrativeArea>RJ</administrativeArea>
+                <postalCode>22460-030</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>+552132042082</phone>
+            <electronicMailAddress>reflora@jbrj.gov.br</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-12-02T04:22:04Z</dateStamp>
+                <citation>Nascimento M, da Cunha M, Vieira T (2026). HUENF herbarium - Universidade Estadual do Norte Fluminense - Herbário Virtual REFLORA. Version 1.166. Instituto de Pesquisas Jardim Botanico do Rio de Janeiro. Occurrence dataset https://doi.org/10.15468/qsaagd accessed via GBIF.org on 2026-12-02.</citation>
+                <resourceLogoUrl>http://ipt.jbrj.gov.br/reflora/logo.do?r=huenf</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>
