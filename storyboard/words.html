@@ -75,7 +75,7 @@
   .sw { width: 11px; height: 11px; flex: none; box-sizing: border-box; }
 
   /* The story, bottom centre */
-  .story { position: fixed; left: 50%; bottom: 76px; transform: translateX(-50%); width: min(620px, 90vw);
+  .story { position: fixed; left: 50%; bottom: 68px; transform: translateX(-50%); width: min(620px, 90vw);
            text-align: center; font-size: 11px; line-height: 1.7; color: var(--ink-dim); pointer-events: none;
            transition: opacity .5s ease; text-shadow: 0 0 10px #091710; }       /* muted, like history's hints */
   .story em { font-style: normal; color: var(--ink); }
@@ -304,8 +304,7 @@ const FEATURE = [
 ];
 const featureText = f => {
   const st = byId(f.id);
-  return `<em>${HEADS[f.head].label}</em> · “${st.quote.replace(/[,.\s]+$/, '')}”<br>` +
-         `<span class="who">${st.speaker.toLowerCase()} · ${st.place}${st.year ? ' · ' + st.year : ''}</span>`;
+  return `<em>${HEADS[f.head].label}</em> · “${st.quote.replace(/[,.\s]+$/, '')}”`;   // (just the quote: no speaker · place · year line)
 };
 const STEPS = [
   { text: `How is the water hyacinth described?`, spot: 0, ghost: 0 },
@@ -377,11 +376,19 @@ prevBtn.addEventListener('click', () => { if (step > 0) goStep(step - 1); });
 // keys: → or space = next, ← = back (embedded, the flower page passes them on)
 function wordsKey(key) {
   if (EMBED && !active) return;                         // embedded and not open: ignore
+  if (key === 'Tab') { if (!closing) document.querySelector('.back').click(); return; }   // Tab: back to the flower
   if (step < 0) return;                                 // still opening
   if ((key === 'ArrowRight' || key === ' ') && step < STEPS.length - 1) goStep(step + 1);
   if (key === 'ArrowLeft' && step > 0) goStep(step - 1);
 }
 addEventListener('keydown', e => {
+  if (e.key === 'Tab') e.preventDefault();                     // (Tab never moves between buttons: it is "back to the flower")
+  // closed (hidden inside the flower page): the flower page's keys h / d / i are passed on to it
+  if (EMBED && (!active || closing)) {
+    if (!e.metaKey && !e.ctrlKey && !e.altKey && 'hdiHDI'.includes(e.key) && e.key.length === 1) parent.postMessage({ type: 'flower-key', key: e.key }, '*');
+    return;
+  }
+  if (e.key === 'Tab') { if (!e.repeat) wordsKey('Tab'); return; }
   if (e.key === ' ' || e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
     e.preventDefault();
     if (document.activeElement && document.activeElement !== document.body) document.activeElement.blur();

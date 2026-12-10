@@ -203,6 +203,7 @@
   .panel .tabs button:hover { color: var(--ink); }
   .panel .tabs button.active { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
   .panel .tabs .maparrow { font-size: 14px; }
+  .panel .tabs .slash { color: var(--ink-dim); font-size: 11px; margin: 0 -4px; }
   .panel svg.map { width: 100%; height: auto; display: block; }
   .panel svg.map rect { cursor: pointer; }
   .panel .scale { display: flex; align-items: center; gap: 8px; margin: 12px 0 6px; color: var(--ink-dim); font-size: 10px; }
@@ -242,9 +243,9 @@
 <canvas id="plant"></canvas>
 <div class="plant-legend">
   <!-- each row opens its page when clicked (data-open = the kind of square; see section 12) -->
-  <div data-open="history"><i style="background:#e0876a"></i>history? · <span id="nHist"></span> records</div>
-  <div data-open="cell"><i style="background:#e4b8c9"></i>data? · <span id="nCells"></span> map cells</div>
-  <div data-open="quote"><i style="background:#ff4fa3"></i>invasive? · <span id="nQuotes"></span> quotes</div>
+  <div data-open="history"><i style="background:#e0876a"></i>history?</div>
+  <div data-open="cell"><i style="background:#e4b8c9"></i>data?</div>
+  <div data-open="quote"><i style="background:#ff4fa3"></i>invasive?</div>
 </div>
 
 <!-- THE HISTORY MAP, as a hidden layer over the flower (history.html in embedded mode).
@@ -306,18 +307,18 @@
 <!-- PANEL: the opened petal. JavaScript fills in the map. -->
 <aside class="panel" id="panel">
   <button class="close" id="closeBtn" aria-label="close" title="close">×</button>
-  <div class="kicker">petal · questioning the data</div>
   <h2 id="panelTitle"></h2>
   <p class="sub" id="panelSub"></p>
   <div class="tabs">
     <button id="mapPrev" class="maparrow" aria-label="previous map">←</button>
-    <button id="tab1">01 · richness</button>
-    <button id="tab2">02 · residual</button>
+    <button id="tab1">richness</button>
+    <span class="slash">/</span>
+    <button id="tab2">residual</button>
     <button id="mapNext" class="maparrow" aria-label="next map">→</button>
   </div>
   <svg class="map" id="map"></svg>
   <div class="scale"><span id="scaleLo"></span><div class="bar" id="scaleBar"></div><span id="scaleHi"></span></div>
-  <div class="readout" id="readout">Hover a cell.</div>
+  <div class="readout" id="readout"></div>
   <p class="note">Source: ILORA v1.0 (GBIF occurrence records), 1° × 1° cells.</p>
 </aside>
 
@@ -2021,13 +2022,16 @@ function endIntro() {
 introEl.addEventListener('click', endIntro);
 addEventListener('keydown', e => {
   // the history map is open: its stem takes the arrows and the space bar
-  if (typeof historyOpen !== 'undefined' && historyOpen && ['ArrowRight', 'ArrowLeft', ' '].includes(e.key)) {
+  // Tab never moves the keyboard between buttons here (it could get stuck in a hidden page):
+  // it only means "back to the flower" while the history or words page is open
+  if (e.key === 'Tab') { e.preventDefault(); if (e.repeat) return; }
+  if (typeof historyOpen !== 'undefined' && historyOpen && ['ArrowRight', 'ArrowLeft', ' ', 'Tab'].includes(e.key)) {   // (Tab: back to the flower)
     e.preventDefault();
     historyFrame.contentWindow.postMessage({ type: 'history-key', key: e.key }, '*');
     return;
   }
   // the words page is open: its story takes the arrows and the space bar
-  if (typeof wordsOpen !== 'undefined' && wordsOpen && ['ArrowRight', 'ArrowLeft', ' '].includes(e.key)) {
+  if (typeof wordsOpen !== 'undefined' && wordsOpen && ['ArrowRight', 'ArrowLeft', ' ', 'Tab'].includes(e.key)) {
     e.preventDefault();
     wordsFrame.contentWindow.postMessage({ type: 'words-key', key: e.key }, '*');
     return;
@@ -2191,7 +2195,7 @@ const LON0 = 67, LON1 = 98, LAT0 = 6, LAT1 = 38, PX = 14; // PX = size of one ce
 
 const MAPS = {
   1: { title: '01 — Recorded invasive species richness',
-       sub: 'Distinct invasive species recorded per 1° × 1° cell.',
+       sub: 'Recorded per 1° × 1° cell.',
        color: map1Color, stops: MAP1_STOPS, lo: '1', hi: String(MAX_SPECIES) + ' species' },
   2: { title: '02 — Richness relative to observation count',
        sub: 'Difference between recorded richness and model expectation.',
@@ -2225,11 +2229,41 @@ function drawMap() {
               fill="rgb(${r},${g},${b})" stroke="${sel ? '#ffffff' : 'none'}" stroke-width="${sel ? 2 : 0}"
               style="opacity:${waiting ? 0 : 1}"/>`;
   }).join('');
-  readout.innerHTML = selectedCell ? describe(selectedCell) : 'Hover a cell.';
+  readout.innerHTML = selectedCell ? describe(selectedCell) : autoCell >= 0 ? describe(CELLS[autoCell]) : '';
+  if (autoCell >= 0) outlineCell(autoCell, true);         // (the map was redrawn: light the cell again)
+}
+
+// ---- A random cell lights up every second (white outline + its numbers below the map) --------
+// Instead of "Hover a cell". It runs while the panel is open (after the squares have landed),
+// on both maps, and waits while you move the mouse over the map.
+let autoCell = -1, autoCellTimer = null, lastMapHover = 0;
+function outlineCell(i, on) {
+  const r = mapEl.querySelector(`rect[data-i="${i}"]`);
+  if (!r) return;
+  const keep = CELLS[i] === selectedCell;                 // (a cell you clicked keeps its outline)
+  r.setAttribute('stroke', on || keep ? '#ffffff' : 'none');
+  r.setAttribute('stroke-width', on || keep ? 2 : 0);
+}
+function stepAutoCell() {
+  if (!panelEl.classList.contains('open')) { stopAutoCells(); return; }
+  if (cellFly || performance.now() - lastMapHover < 2000) return;   // still flying in, or you're hovering
+  let i;
+  do { i = Math.floor(Math.random() * CELLS.length); } while (i === autoCell && CELLS.length > 1);
+  if (autoCell >= 0) outlineCell(autoCell, false);
+  autoCell = i;
+  outlineCell(i, true);
+  readout.innerHTML = describe(CELLS[i]);
+}
+function startAutoCells() { stopAutoCells(); autoCellTimer = setInterval(stepAutoCell, 1000); }
+function stopAutoCells() {
+  clearInterval(autoCellTimer); autoCellTimer = null;
+  if (autoCell >= 0) outlineCell(autoCell, false);
+  autoCell = -1;
 }
 
 // Hovering a square on the map shows its numbers
 mapEl.addEventListener('pointermove', e => {
+  lastMapHover = performance.now();                       // (the random lighting waits)
   const i = e.target.getAttribute && e.target.getAttribute('data-i');
   if (i !== null && i !== undefined) readout.innerHTML = describe(CELLS[+i]);
 });
@@ -2241,7 +2275,7 @@ mapEl.addEventListener('click', e => {
   drawMap();
 });
 mapEl.addEventListener('pointerleave', () => {
-  readout.innerHTML = selectedCell ? describe(selectedCell) : 'Hover a cell.';
+  readout.innerHTML = selectedCell ? describe(selectedCell) : autoCell >= 0 ? describe(CELLS[autoCell]) : '';
 });
 
 function openPanel() {
@@ -2251,6 +2285,7 @@ function openPanel() {
   tip.style.display = 'none';
   document.body.classList.add('panel-open');
   panelEl.classList.add('open');
+  startAutoCells();                                       // a random cell lights up every second
 }
 
 
@@ -2320,6 +2355,7 @@ function flyCellsIn() {
 
 // Closing hides whichever panel is open
 function closePanel() {
+  stopAutoCells();
   document.body.classList.remove('panel-open');
   panelEl.classList.remove('open');
   flyId++; cellFly = null; cellsOut = false;      // (stop any flight; the squares are back on the plant)
@@ -2372,6 +2408,7 @@ window.addEventListener('message', e => {
   if (e.data && e.data.type === 'words-closed') {        // the statements are back in the petal
     wordsOpen = false;
     if (document.activeElement === wordsFrame) wordsFrame.blur();   // keys come back to this page
+    window.focus();
     window.history.replaceState(null, '', location.pathname);   // back on the flower: a refresh starts from the beginning
     wordsFrame.style.opacity = 0;
     wordsFrame.style.pointerEvents = 'none';
@@ -2380,6 +2417,7 @@ window.addEventListener('message', e => {
     historyOpen = false;
     window.history.replaceState(null, '', location.pathname);   // back on the flower: a refresh starts from the beginning
     if (document.activeElement === historyFrame) historyFrame.blur();   // keys come back to this page
+    window.focus();
     historyFrame.style.opacity = 0;
     historyFrame.style.pointerEvents = 'none';
   }
@@ -2949,10 +2987,6 @@ function plantOpen(it) {
   }
 }
 // ---- The legend (bottom left) as buttons ---------------------------------------------
-// (its counts come from the data, so they stay right when the sheets change)
-document.getElementById('nHist').textContent = PL_ITEMS.filter(it => it.kind === 'history').length;
-document.getElementById('nCells').textContent = PL_ITEMS.filter(it => it.kind === 'cell').length;
-document.getElementById('nQuotes').textContent = PL_ITEMS.filter(it => it.kind === 'quote').length;
 // history? → the history map · data? → the India maps panel · invasive? → the words network
 document.querySelectorAll('.plant-legend [data-open]').forEach(row => row.addEventListener('click', () => {
   if (historyOpen || wordsOpen || document.body.classList.contains('panel-open')) return;   // a page is already open
@@ -2960,6 +2994,22 @@ document.querySelectorAll('.plant-legend [data-open]').forEach(row => row.addEve
   if (kind === 'cell') { stopAutoTips(); openPanel(); flyCellsIn(); return; }   // the maps (the squares fly in), no cell picked yet
   plantOpen(PL_ITEMS.find(it => it.kind === kind));              // its squares fly out, as from a click on one
 }));
+// Keys: h = history, d = data (the India maps), i = invasive. They "click" the legend row,
+// so they work exactly like it: only once the flower is ready, and not while a page is open.
+const KEY_ROWS = { h: 'history', d: 'cell', i: 'quote' };
+function flowerKey(key) {
+  const kind = KEY_ROWS[key.toLowerCase()];
+  if (!kind) return;
+  if (!document.body.classList.contains('plant-ready')) return; // still in the opening
+  document.querySelector(`.plant-legend [data-open="${kind}"]`).click();
+}
+addEventListener('keydown', e => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;              // (leave Cmd+D, Ctrl+H etc. alone)
+  flowerKey(e.key);
+});
+// After you clicked inside the history or words page, the keyboard can stay in that (now hidden)
+// page; it passes h / d / i back here (see "flower-key" in history.html and words.html)
+window.addEventListener('message', e => { if (e.data && e.data.type === 'flower-key') flowerKey(e.data.key); });
 
 plantCanvas.addEventListener('wheel', e => {
   e.preventDefault();

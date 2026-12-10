@@ -204,7 +204,7 @@
   .gbifbox .scale { display: flex; align-items: center; gap: 8px; }
   .gbifbox input[type=range] { width: 230px; accent-color: #a98fe0; }
   .gbifbox .yearrow { display: flex; align-items: center; gap: 10px; }
-  .gbifbox .year { font-size: 16px; color: var(--ink); letter-spacing: .04em; min-width: 52px; }
+  .gbifbox .year { font-size: 11px; color: var(--ink-dim); letter-spacing: .04em; }   /* 1950 … 2026, at the two ends */
   .gbifbox button { padding: 4px 10px; }
   #gbifBtn.on { border-color: #a98fe0; color: #fbf6ff; }
 
@@ -246,9 +246,9 @@
     <div class="distbox" id="distBox"><div class="big" id="distBig"></div><div class="sub" id="distSub"></div></div>
   </div>
   <div class="legend gbifbox" id="gbifBox">
-    <div class="yearrow"><span class="year" id="gbifYear">1950</span>
-      <input type="range" id="gbifSlider" min="1837" max="2026" value="1950" aria-label="year">
-      <button id="playBtn">play</button></div>
+    <div class="yearrow"><span class="year">1950</span>
+      <input type="range" id="gbifSlider" min="1950" max="2026" value="1950" aria-label="year">
+      <span class="year">2026</span></div>   <!-- the slider moves by itself (section 7d) -->
     <div class="stats" id="gbifCount"></div>
     <div class="row head">records per square</div>
     <div class="scale"><span>1</span><div class="bar"></div><span id="gbifMax"></span></div>
@@ -314,7 +314,12 @@ const RECORDS = window.HISTORY_RECORDS;   // arrival records (one per source sta
 const REGIONS = window.HISTORY_REGIONS;   // one square per region
 const MAP_W = 5.5;                        // Fuller's map is 5.5 triangle edges wide...
 const MAP_H = 3 * Math.sqrt(3) / 2;       // ...and 3 triangle-heights tall (≈ 2.6)
-const MARGIN = 90;                        // empty space around the map, in screen pixels
+const MARGIN = 90;                        // empty space around the map, in screen pixels (the globe's size uses it)
+// The map's place: between the legend (left) and the right edge of the screen, with the SAME gap
+// on both sides; and clear of the stem at the bottom (it is centred top to bottom).
+const LEGEND_EDGE = () => innerWidth > 900 ? 370 : 20;   // where the legend ends (on small screens: no legend column)
+const SIDE_GAP = 24;                       // the gap left and right of the map, in screen pixels
+const V_MARGIN = 110;                      // room above and below the map (the stem sits at the bottom)
 const MAX_ZOOM = 8;
 
 const COLOR = {
@@ -386,10 +391,11 @@ function fitToWindow() {
   canvas.width = innerWidth * dpr;
   canvas.height = innerHeight * dpr;
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  // leave room for the legend on the left (on wide screens), then centre the map in what is left
-  const LEFT = innerWidth > 900 ? 370 : MARGIN;
-  scale = Math.min((innerWidth - LEFT - MARGIN) / MAP_W, (innerHeight - 2 * MARGIN) / MAP_H);
-  offX = LEFT + (innerWidth - LEFT - MARGIN - MAP_W * scale) / 2;
+  // as big as fits between the legend and the right edge (an equal gap on each side),
+  // and between the top and the stem; centred in that space
+  const LEFT = LEGEND_EDGE();
+  scale = Math.min((innerWidth - LEFT - 2 * SIDE_GAP) / MAP_W, (innerHeight - 2 * V_MARGIN) / MAP_H);
+  offX = LEFT + (innerWidth - LEFT - MAP_W * scale) / 2;     // the same gap left and right
   offY = (innerHeight - MAP_H * scale) / 2;
   buildPetalSlots();
 }
@@ -637,7 +643,7 @@ canvas.addEventListener('mousemove', e => {
   if (cell) {
     canvas.classList.add('over-region');
     tip.innerHTML = `<b>${cell.records.toLocaleString()} record${cell.records > 1 ? 's' : ''}</b> · ${cellName(cell)}<br>` +
-                    `<span class="dim">first ${cell.first ?? '?'} · last ${cell.last ?? '?'} · click for more</span>`;
+                    `<span class="dim">first ${cell.first ?? '?'} · last ${cell.last ?? '?'}</span>`;   // (no "click for more")
     tip.style.display = 'block';
     tip.style.left = Math.min(e.clientX + 14, innerWidth - 340) + 'px';
     tip.style.top = (e.clientY + 14) + 'px';
@@ -649,7 +655,7 @@ canvas.addEventListener('mousemove', e => {
   canvas.classList.toggle('over-region', !!g);
   if (g) {
     tip.innerHTML = `<b>${g.name}</b><br>brought by: ${g.broughtText}<br>` +
-                    `<span class="dim">${g.records.length} record${g.records.length > 1 ? 's' : ''} · click to open</span>`;
+                    `<span class="dim">${g.records.length} record${g.records.length > 1 ? 's' : ''}</span>`;   // (no "click to open")
     tip.style.display = 'block';
     tip.style.left = Math.min(e.clientX + 14, innerWidth - 340) + 'px';
     tip.style.top = (e.clientY + 14) + 'px';
@@ -931,8 +937,9 @@ function texPiece(pc, P, shade, img = tex, alpha = 1) {
   ctx.restore();
 }
 
-// The globe turns slowly by itself, like the flower: about its vertical (seen from above:
-// clockwise, so the front moves right → left). It waits while you drag it, and starts
+// The globe turns slowly by itself, like the flower: about its vertical. It reads as
+// ANTICLOCKWISE seen from above: the bright records you see are mostly on the FAR side,
+// through the glass, and they move left → right (the near glass moves the other way). It waits while you drag it, and starts
 // again 2 seconds after you let go. Not while it is folding, unfolding or going to Spilhaus.
 const GLOBE_SPIN_SECONDS = 60;                     // one full turn takes this long
 let lastGlobeDrag = 0;
@@ -940,7 +947,7 @@ function drawFold(now) {
   const dt = Math.min(50, Math.max(0, now - (fold.last || now))); fold.last = now;
   if (fold.snow && fold.P === 1 && fold.target === 1 && spil.P === 0 && spil.target === 0 &&
       !dragging && now - lastGlobeDrag > 2000)
-    fold.q = qNorm(qMul(qAxis([0, 1, 0], -dt / 1000 * Math.PI * 2 / GLOBE_SPIN_SECONDS), fold.q));   // (minus: clockwise)
+    fold.q = qNorm(qMul(qAxis([0, 1, 0], -dt / 1000 * Math.PI * 2 / GLOBE_SPIN_SECONDS), fold.q));   // (minus: see the note above)
   const dir = Math.sign(fold.target - fold.P);
   const Q0 = fold.snow ? SNOW_Q0 : [1, 0, 0, 0];
   const turned = 1 - Math.abs(fold.q[0] * Q0[0] + dot3(fold.q.slice(1), Q0.slice(1))) > 1e-5 ||
@@ -1080,9 +1087,9 @@ function drawLandPixels(alpha) {
 }
 
 const gbifBtn = document.getElementById('gbifBtn'), gbifBox = document.getElementById('gbifBox');
-const slider = document.getElementById('gbifSlider'), yearEl = document.getElementById('gbifYear');
+const slider = document.getElementById('gbifSlider');
 function setYear(y) {
-  gbif.year = y; slider.value = y; yearEl.textContent = y;
+  gbif.year = y; slider.value = y;
   const n = GCELLS.filter((c, i) => gbifVisible(i)).length;
   document.getElementById('gbifCount').textContent = `${n.toLocaleString()} squares by ${y}`;
   requestDraw();
@@ -1105,15 +1112,7 @@ gbifBtn.addEventListener('click', () => {
   setYear(gbif.year);
 });
 slider.addEventListener('input', () => setYear(+slider.value));
-document.getElementById('playBtn').addEventListener('click', () => {
-  if (gbif.playing) { clearInterval(gbif.playing); gbif.playing = null; document.getElementById('playBtn').textContent = 'play'; return; }
-  if (gbif.year >= 2026) setYear(1950);
-  document.getElementById('playBtn').textContent = 'pause';
-  gbif.playing = setInterval(() => {
-    if (gbif.year >= 2026) { clearInterval(gbif.playing); gbif.playing = null; document.getElementById('playBtn').textContent = 'play'; return; }
-    setYear(gbif.year + 1);
-  }, 90);
-});
+// (the play button is gone: the records grow by themselves when you arrive, section 7d)
 
 /* =====================================================================
    6d. THE FLIP: the back of the map shows the routes
@@ -1498,9 +1497,10 @@ function spilTick(now) {
 }
 // map units (-1.1..1.1, y down) → screen, in the space left of the legend
 function spilFrame() {
-  const LEFT = innerWidth > 900 ? 370 : MARGIN;
-  const s = Math.min(innerWidth - LEFT - MARGIN, innerHeight - 2 * MARGIN) / (2 * SPL.half);
-  return { s: s * view.z, cx: LEFT + (innerWidth - LEFT - MARGIN) / 2 + view.panX, cy: innerHeight / 2 + view.panY };
+  // the same space as the Dymaxion map, and the SAME centre (so the stem is centred under it too)
+  const LEFT = LEGEND_EDGE();
+  const s = Math.min(innerWidth - LEFT - 2 * SIDE_GAP, innerHeight - 2 * V_MARGIN) / (2 * SPL.half);
+  return { s: s * view.z, cx: offX + MAP_W * scale / 2 + view.panX, cy: innerHeight / 2 + view.panY };
 }
 const toSpil = (u, v, F = spilFrame()) => [F.cx + u * F.s, F.cy + v * F.s];
 
@@ -2076,6 +2076,7 @@ function stemGo(k) {
   k = Math.max(0, Math.min(STEPS.length - 1, k));
   if (k === stemTarget && k === stemState() && stemSettled()) { resetView(); return; }   // the bud you're on: reset the view
   stopAutoRoutes();                                            // leaving the routes layer (if on it)
+  stopGrow();                                                  // leaving today's records while they grow: finish at 2026
   if (!stemBusy && stemSettled() && Math.abs(k - stemState()) > 1) { stemCut(k); return; }   // far: a quick fade
   stemTarget = k;
   drawStem();
@@ -2091,13 +2092,14 @@ function stemCut(k) {
     cutEl.style.opacity = 0;                                   // ...and fade back in
     stemBusy = false;
     if (k === 2) startAutoRoutes();
+    if (k === 1) growRecords();
   }, 380);
 }
 function stemRun() {
   stemBusy = true;
   if (!stemSettled()) { setTimeout(stemRun, 80); return; }      // still moving: wait
   const cur = stemState();
-  if (cur === stemTarget) { stemBusy = false; if (cur === 2) startAutoRoutes(); return; }   // arrived
+  if (cur === stemTarget) { stemBusy = false; if (cur === 2) startAutoRoutes(); if (cur === 1) growRecords(); return; }   // arrived
   resetView();
   if (stemTarget > cur) {                                        // forward, one layer
     [() => gbifBtn.click(), () => setFlip(true), () => setSnow(true), () => setSpil(true)][cur]();
@@ -2115,6 +2117,7 @@ function stemJumpNow(k) {
   if (gbif.on) gbifBtn.click();
   resetView();
   if (k >= 1) gbifBtn.click();                                         // today's records
+  if (k >= 2) setYear(GROW_TO);                                        // (passing through: all of them, to 2026)
   if (k >= 2) { setFlip(true); flip.P = 1; flip.from = 1; rays.t0 = 0; }   // routes (the back of the sheet)
   if (k >= 3) { setSnow(true); fold.P = 1; }                           // the globe
   if (k >= 4) { setSpil(true); spil.P = 1; spil.from = 1; }            // Spilhaus
@@ -2131,6 +2134,25 @@ drawStem();
 // The stem sits under the middle of the map (the map is shifted right of the legend; see fitToWindow)
 function placeStem() { stemEl.style.left = (offX + MAP_W * scale / 2) + 'px'; }
 addEventListener('resize', () => requestAnimationFrame(placeStem));   // (after the map has refitted)
+
+// ---- 7d. Today's records grow by themselves -----------------------------------------------
+// Arriving on "today's records", the year runs from 1950 (where the slider starts) to 2026 in
+// 3.2 seconds, so you see the records spread. Leaving early jumps it to 2026.
+const GROW_FROM = 1950, GROW_TO = 2026, GROW_MS = 3200;
+let growId = 0, growing = false;
+function growRecords() {
+  const id = ++growId, t0 = performance.now();
+  growing = true;
+  setYear(GROW_FROM);
+  (function step(now) {
+    if (id !== growId) return;
+    const k = Math.min(1, (now - t0) / GROW_MS);
+    const y = Math.round(GROW_FROM + (GROW_TO - GROW_FROM) * k);
+    if (y !== gbif.year) setYear(y);
+    if (k < 1) requestAnimationFrame(step); else growing = false;
+  })(t0);
+}
+function stopGrow() { if (growing) { growId++; growing = false; setYear(GROW_TO); } }
 
 // ---- 7c. On the routes layer, the routes take turns by themselves ------------------------
 // As if you hovered them one after another: one route lights up (the others dim), its hover
@@ -2201,10 +2223,18 @@ function stopAutoRoutes() {
 // ---- Keys: → or space = next, ← = back
 function stemKey(key) {
   if (EMBED && (folding || animStart === Infinity)) return;      // embedded and not open: ignore
+  if (key === 'Tab') { document.querySelector('.back').click(); return; }   // Tab: back to the flower
   if (key === 'ArrowRight' || key === ' ') stemGo(stemTarget + 1);
   if (key === 'ArrowLeft') stemGo(stemTarget - 1);
 }
 addEventListener('keydown', e => {
+  if (e.key === 'Tab') e.preventDefault();                     // (Tab never moves between buttons: it is "back to the flower")
+  // closed (hidden inside the flower page): the flower page's keys h / d / i are passed on to it
+  if (EMBED && (folding || animStart === Infinity)) {
+    if (!e.metaKey && !e.ctrlKey && !e.altKey && 'hdiHDI'.includes(e.key) && e.key.length === 1) parent.postMessage({ type: 'flower-key', key: e.key }, '*');
+    return;
+  }
+  if (e.key === 'Tab') { if (!e.repeat) stemKey('Tab'); return; }
   if (e.key === ' ' || e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
     e.preventDefault();                                          // (the year slider / play button don't take them)
     if (document.activeElement && document.activeElement !== document.body) document.activeElement.blur();
