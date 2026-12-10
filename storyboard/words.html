@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!--
-  words.html — "Who defines it?"
+  words.html — "A question of belonging" (was "Who defines it?")
   ==============================
   The text petal of the storyboard, opened. Every square is ONE STATEMENT
   about water hyacinth (one row of the sheet "Who Defines Water Hyacinth"),
@@ -42,7 +42,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Who defines it</title>
+<title>A question of belonging</title>
 <link href="fonts/fonts.css" rel="stylesheet">   <!-- the fonts, saved locally: works offline -->
 
 <style>
@@ -65,8 +65,11 @@
              background: rgba(9, 23, 16, .72); padding: 10px 12px; border-radius: 6px; }
   .caption h1 { font-size: 13px; font-weight: 500; letter-spacing: .08em; margin: 0 0 8px; }
   .caption p  { font-size: 11px; line-height: 1.6; color: var(--ink-dim); margin: 0; }
+  .caption .subtitle { margin: -2px 0 16px; }      /* under the title */
   .legend { margin-top: 14px; display: flex; flex-direction: column; gap: 6px; font-size: 11px; color: var(--ink-dim); }
-  .legend .row { display: flex; align-items: center; gap: 10px; }
+  .legend .row { display: flex; align-items: center; gap: 10px; transition: opacity .4s ease; }
+  .legend.focus .row[data-sp] { opacity: .25; }          /* the story is on someone: the others grey out */
+  .legend.focus .row.lit { opacity: 1; color: var(--ink); }
   .legend .head { margin-top: 8px; color: var(--ink); letter-spacing: .06em; }
   .legend .n { margin-left: auto; opacity: .7; }
   .sw { width: 11px; height: 11px; flex: none; box-sizing: border-box; }
@@ -76,14 +79,25 @@
            text-align: center; font-size: 11px; line-height: 1.7; color: var(--ink-dim); pointer-events: none;
            transition: opacity .5s ease; text-shadow: 0 0 10px #091710; }       /* muted, like history's hints */
   .story em { font-style: normal; color: var(--ink); }
-  .controls { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%);
+  .story .who { font-size: 10px; letter-spacing: .04em; }
+  .photo { position: fixed; margin: 0; width: 170px; opacity: 0; pointer-events: none; transition: opacity .6s ease; z-index: 3; }
+  .photo.on { opacity: 1; }
+  .photo img { width: 100%; display: block; border-radius: 3px; }
+  .photo figcaption { font-size: 9px; line-height: 1.5; color: var(--ink-dim); margin-top: 6px; }
+  .controls { position: fixed; left: 50%; bottom: 24px; height: 40px; transform: translateX(-50%);   /* same height and level as the flower button */
               display: flex; align-items: center; gap: 12px; font-size: 11px; color: var(--ink-dim); }
   button, .back { font-family: inherit; font-size: 11px; letter-spacing: .08em; color: var(--ink); text-decoration: none;
                   background: rgba(9, 23, 16, .6); border: 1px solid var(--line); border-radius: 999px;
                   padding: 8px 14px; cursor: pointer; white-space: nowrap; }
   button:disabled { opacity: .25; cursor: default; }
+  .arrow { background: none; border: 0; border-radius: 0; padding: 4px 8px; font-size: 15px; color: var(--ink-dim); }   /* plain arrows */
+  .arrow:hover { color: var(--ink); }
   button:hover, .back:hover { border-color: rgba(236, 230, 246, .45); }
-  .back { position: fixed; left: 32px; bottom: 28px; }
+  .back { position: fixed; left: 32px; bottom: 24px; display: block;
+          background: none; border: 0; border-radius: 0; padding: 0;      /* just the flower: no box, no arrow */
+          opacity: .8; transition: opacity .2s ease; }
+  .back:hover { opacity: 1; border: 0; }
+  .back img { height: 40px; display: block; }   /* the pixel plant */
 
   /* Hover label */
   .tip { position: fixed; pointer-events: none; display: none; max-width: 340px; font-size: 11px; line-height: 1.55;
@@ -110,15 +124,17 @@
 <canvas id="c"></canvas>
 
 <div class="caption">
-  <h1>Who defines it?</h1>
+  <h1>A question of belonging</h1>
+  <p class="subtitle">invader, terror, material, livelihood</p>
   <div class="legend" id="legend"></div>
 </div>
 
 <div class="story" id="story"></div>
+<!-- the picture that comes up with a featured statement (section 4) -->
+<figure class="photo" id="photo"><img id="photoImg" alt=""><figcaption id="photoCap"></figcaption></figure>
 <div class="controls">
-  <button id="prevBtn" aria-label="previous">←</button>
-  <span id="stepNo"></span>
-  <button id="nextBtn" aria-label="next">→</button>
+  <button id="prevBtn" class="arrow" aria-label="previous">←</button>
+  <button id="nextBtn" class="arrow" aria-label="next">→</button>
 </div>
 
 <div class="tip" id="tip"></div>
@@ -128,7 +144,8 @@
   <div id="panelBody"></div>
 </aside>
 
-<a class="back" href="index.html">← back to the flower</a>
+<!-- back to the flower: a tiny pixel water hyacinth (made by data/make_back_icon.py) -->
+<a class="back" href="index.html" title="back to the flower" aria-label="back to the flower"><img src="images/back_plant.svg" alt=""></a>
 
 <script src="data/statements.js"></script>
 <script>
@@ -179,13 +196,13 @@ const S = DATA.statements;                                   // the statements, 
 const SPEAKERS = SPEAKER_ORDER.filter(sp => S.some(s => s.speaker === sp))
   .concat([...new Set(S.map(s => s.speaker))].filter(sp => !SPEAKER_ORDER.includes(sp)));
 const TERMS = DATA.terms.map(t => t.term);                   // the words that appear in some quote
-const GHOSTS = DATA.actors;                                  // named in a quote, never speaking
+const GHOSTS = [];   // (was DATA.actors: "the government, named, never speaks". Taken out of the story)
 
 // The legend: who said it (with how many statements each), then the ghost row
 document.getElementById('legend').innerHTML =
   '<div class="head">who said it</div>' +
   SPEAKERS.map(sp =>
-    `<div class="row"><span class="sw" style="background:${SPEAKER_COLORS[sp] || '#999'}"></span>${sp.toLowerCase()}` +
+    `<div class="row" data-sp="${sp}"><span class="sw" style="background:${SPEAKER_COLORS[sp] || '#999'}"></span>${sp.toLowerCase()}` +
     `</div>`).join('') +
   GHOSTS.map(g => `<div class="row"><span class="sw" style="border:1px dashed var(--ink-dim)"></span>${g.toLowerCase()} (named, never speaks)</div>`).join('');
 
@@ -218,6 +235,9 @@ function layout() {
   const left = innerWidth > 900 ? 340 : 20;
   area = { x: left + 20, y: 50, w: innerWidth - left - 60, h: innerHeight - 50 - 130 };
   base = { x: area.x + area.w / 2, y: area.y + area.h };
+  // the story text and the arrows sit under the middle of the bouquet (not the window)
+  document.getElementById('story').style.left = base.x + 'px';
+  document.querySelector('.controls').style.left = base.x + 'px';
   const reach = Math.min(area.h * 0.74, area.w * 0.42);           // how far the heads are from the base
   heads = HEADS.map((h, c) => {
     const items = S.map((s, i) => ({ s, i })).filter(o => columnOf(o.s.framing) === c)
@@ -270,36 +290,105 @@ const fisherN = S.filter(s => s.speaker === 'Fisher').length;
 const ghostStmt = GHOSTS.length ? S.find(s => s.names.includes(GHOSTS[0])) : null;
 const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 
+// One statement to talk about in each head. Its quote, speaker and place come from the
+// data (statements.js), so they are exactly as in the sheet. img: a picture that comes up
+// beside it (put the file in images/invasive/; if it is missing, no picture shows).
+const byId = id => S.find(s => s.id === id);
+const FEATURE = [
+  { head: 0, id: 7, img: 'images/invasive/lake_victoria.jpg',                // harmful: IUCN, Lake Victoria
+    credit: 'Winam Gulf, Lake Victoria, 17 May 2014 · NASA Earth Observatory' },
+  { head: 1, id: 41, img: 'images/invasive/hyapak.jpg',
+    credit: 'Lake Naivasha, Kenya · still from a UN Environment Programme video, 2025' },
+  { head: 2, id: 33, img: 'images/invasive/women_factory.jpg',
+    credit: 'Women at a water hyacinth factory · ROPE International, via Mongabay' },
+];
+const featureText = f => {
+  const st = byId(f.id);
+  return `<em>${HEADS[f.head].label}</em> · “${st.quote.replace(/[,.\s]+$/, '')}”<br>` +
+         `<span class="who">${st.speaker.toLowerCase()} · ${st.place}${st.year ? ' · ' + st.year : ''}</span>`;
+};
 const STEPS = [
-  { text: `${S.length} statements about water hyacinth. Colour: <em>who said it</em>. ` +
-          `Light: how it describes the plant, <em>harmful</em>, <em>both</em> or <em>beneficial</em>.`,
-    spot: 0, ghost: 0 },
+  { text: `How is the water hyacinth described?`, spot: 0, ghost: 0 },
+  ...FEATURE.filter(f => byId(f.id)).map(f => ({ text: featureText(f), spot: 0, ghost: 0, head: f.head, feature: f })),
   { text: `<em>“Invasive”</em> appears in ${plural(uses.length, 'statement')}: ` +
-          usesBy.map(([sp, n]) => `${n} by ${sp.toLowerCase()}s`).join(', ') +
+          usesBy.map(([sp, n]) => `${n} by ${sp.toLowerCase().replace(/y$/, 'ie')}s`).join(', ') +   // body → bodies
           (aboutFishers ? `, ${aboutFishers} of them about fishermen` : '') + `. ` +
           `The ${fisherN} fishers’ own statements never use it.`,
     spot: 1, ghost: 0 },
-  { text: ghostStmt ? `The government <em>never speaks</em> here: a stem with nothing at the end. ` +
-          `It is named once, by a fisher: a biogas plant that “has never been operational”.` : '',
-    spot: 0, ghost: 1 },
-  { text: `hover a flower for its quote · click it for the source`, spot: 0, ghost: 0 },
 ].filter(st => st.text);
 
 let step = -1, stepAt = 0;
-const vis = { glow: 0, spot: 0, ghost: 0 };              // what is shown right now (eases to the targets)
-const storyEl = document.getElementById('story'), stepNo = document.getElementById('stepNo');
+const vis = { glow: 0, spot: 0, ghost: 0, h0: 0, h1: 0, h2: 0, hf: 0, feat: 0 };   // what is shown right now (eases to the targets)
+const storyEl = document.getElementById('story');
 const nextBtn = document.getElementById('nextBtn');
 
+const photoEl = document.getElementById('photo'), photoImg = document.getElementById('photoImg'), photoCap = document.getElementById('photoCap');
+function showPhoto(f) {                                 // the picture beside the head in focus (or none)
+  photoEl.classList.remove('on');
+  if (!f || !f.img) return;
+  setTimeout(() => {
+    photoImg.onload = () => {
+      // Just above its head (above the label), centred on it. On a short screen there may not be
+      // room: then the picture gets smaller to fit; if even that is too small, it goes top right.
+      const h = heads[f.head];
+      const room = h.y - h.r - 26 - 10;                 // the space between the top of the screen and the label
+      let w = 170;
+      photoEl.style.width = w + 'px';
+      requestAnimationFrame(() => {                     // (once the caption has its height)
+        if (photoEl.offsetHeight > room) { w = Math.max(110, Math.floor(w * room / photoEl.offsetHeight)); photoEl.style.width = w + 'px'; }
+        requestAnimationFrame(() => {
+          if (photoEl.offsetHeight <= room) {           // above the head
+            photoEl.style.left = Math.max(10, Math.min(h.x - w / 2, innerWidth - w - 10)) + 'px';
+            photoEl.style.top = (h.y - h.r - 26 - photoEl.offsetHeight) + 'px';
+          } else {                                      // no room above it: top right of the screen, clear of the heads
+            w = 150; photoEl.style.width = w + 'px';
+            photoEl.style.left = (innerWidth - w - 16) + 'px';
+            photoEl.style.top = '12px';
+          }
+          photoEl.classList.add('on');
+        });
+      });
+    };
+    photoImg.onerror = () => {};                        // (no file yet: no picture)
+    photoCap.textContent = f.credit || '';
+    photoImg.src = f.img;
+  }, 300);
+}
+// Who the step is about: the featured statement's speaker, or (the "invasive" step) those who
+// use the word, and the fishers who never do. The legend greys out everyone else.
+function litSpeakers(st) {
+  if (st.feature) return [byId(st.feature.id).speaker];
+  if (st.spot) return [...usesBy.map(([sp]) => sp), 'Fisher'];
+  return [];
+}
 function goStep(k) {
   step = k; stepAt = performance.now();
+  const lit = litSpeakers(STEPS[k]), legendEl = document.getElementById('legend');
+  legendEl.classList.toggle('focus', lit.length > 0);
+  legendEl.querySelectorAll('.row[data-sp]').forEach(r => r.classList.toggle('lit', lit.includes(r.dataset.sp)));
   storyEl.style.opacity = 0;
   setTimeout(() => { storyEl.innerHTML = STEPS[step].text; storyEl.style.opacity = 1; }, 250);
-  stepNo.textContent = `${step + 1} / ${STEPS.length}`;
+  showPhoto(STEPS[step].feature);
   prevBtn.disabled = step === 0; nextBtn.disabled = step === STEPS.length - 1;
 }
 const prevBtn = document.getElementById('prevBtn');
 nextBtn.addEventListener('click', () => { if (step < STEPS.length - 1) goStep(step + 1); });
 prevBtn.addEventListener('click', () => { if (step > 0) goStep(step - 1); });
+// keys: → or space = next, ← = back (embedded, the flower page passes them on)
+function wordsKey(key) {
+  if (EMBED && !active) return;                         // embedded and not open: ignore
+  if (step < 0) return;                                 // still opening
+  if ((key === 'ArrowRight' || key === ' ') && step < STEPS.length - 1) goStep(step + 1);
+  if (key === 'ArrowLeft' && step > 0) goStep(step - 1);
+}
+addEventListener('keydown', e => {
+  if (e.key === ' ' || e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+    e.preventDefault();
+    if (document.activeElement && document.activeElement !== document.body) document.activeElement.blur();
+    wordsKey(e.key);
+  }
+});
+window.addEventListener('message', e => { if (e.data && e.data.type === 'words-key') wordsKey(e.data.key); });
 
 
 /* =====================================================================
@@ -378,7 +467,12 @@ function draw(now) {
 
   const grown = S.map((_, i) => stemOf(i, now));
   if (!closing && grown.every(g => g >= 1) && step < 0) goStep(0);
-  const target = step >= 0 ? { glow: 1, ...STEPS[step] } : { glow: opened, spot: 0, ghost: 0 };
+  const st = step >= 0 ? STEPS[step] : null;
+  const target = st ? { glow: 1, spot: st.spot, ghost: st.ghost } : { glow: opened, spot: 0, ghost: 0 };
+  // focus on one head (the others dim), and its featured statement
+  const fh = st && st.head !== undefined ? st.head : -1;
+  [0, 1, 2].forEach(c => { target['h' + c] = c === fh ? 1 : 0; });
+  target.hf = fh >= 0 ? 1 : 0; target.feat = fh >= 0 ? 1 : 0;
   for (const k in vis) vis[k] += ((closing ? 0 : target[k]) - vis[k]) * 0.06;
 
   // a) background (embedded: fades in under the flying squares)
@@ -399,8 +493,9 @@ function draw(now) {
   ctx.globalCompositeOperation = 'lighter';
   for (const h of heads) {
     const g = ctx.createRadialGradient(h.x, h.y, 0, h.x, h.y, h.r * 1.35);
-    g.addColorStop(0, hexA(h.color, 0.30 * vis.glow));
-    g.addColorStop(0.6, hexA(h.color, 0.12 * vis.glow));
+    const hd = 1 - 0.75 * Math.max(0, vis.hf - vis['h' + h.c]);   // a head out of focus dims
+    g.addColorStop(0, hexA(h.color, 0.30 * vis.glow * hd));
+    g.addColorStop(0.6, hexA(h.color, 0.12 * vis.glow * hd));
     g.addColorStop(1, hexA(h.color, 0));
     ctx.fillStyle = g;
     ctx.beginPath(); ctx.arc(h.x, h.y, h.r * 1.35, 0, Math.PI * 2); ctx.fill();
@@ -430,12 +525,14 @@ function draw(now) {
 
   // e) the stems: from the base up to each square, once it has landed
   const keep = n => n.s.terms.includes('invasive') || n.s.speaker === 'Fisher';
-  const dimOf = n => vis.spot > 0.01 && !keep(n) ? 1 - 0.75 * vis.spot : 1;
+  const focusDim = n => 1 - 0.8 * Math.max(0, vis.hf - vis['h' + n.c]);   // not the head in focus: fades back
+  const dimOf = n => (vis.spot > 0.01 && !keep(n) ? 1 - 0.75 * vis.spot : 1) * focusDim(n);
   stmtNode.forEach((n, i) => {
     const k = grown[i]; if (k <= 0) return;
     const on = hover === n;
-    ctx.strokeStyle = hexA(SPEAKER_COLORS[n.s.speaker] || '#999999', (on ? 1 : 0.7) * dimOf(n));
-    ctx.lineWidth = on ? 2 : 1.3;
+    const inv = n.s.terms.includes('invasive') ? vis.spot : 0;   // the "invasive" step: these stems light up
+    ctx.strokeStyle = hexA(SPEAKER_COLORS[n.s.speaker] || '#999999', Math.min(1, (on ? 1 : 0.7) * dimOf(n) + 0.3 * inv));
+    ctx.lineWidth = on ? 2 : 1.3 + 1.2 * inv;
     ctx.beginPath();
     const steps = 48;
     for (let j = 0; j <= steps * k; j++) { const [x, y] = stemPoint(n, n.h.x, n.h.y + CORE, j / steps); j ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }
@@ -492,6 +589,17 @@ function draw(now) {
       pixelFlower(x, y, size, hover === n ? '#ffffff' : HEADS[n.c].color, col, a);
     }
   });
+
+  // g2) the featured statement of the head in focus: bigger, with a white ring
+  if (vis.feat > 0.01 && st && st.feature) {
+    const n = stmtNode[S.indexOf(byId(st.feature.id))];
+    if (n) {
+      const z = SQ * (1 + 0.7 * vis.feat);
+      pixelFlower(n.x, n.y, z, HEADS[n.c].color, SPEAKER_COLORS[n.s.speaker] || '#999999', 1);
+      ctx.strokeStyle = hexA('#ffffff', vis.feat); ctx.lineWidth = 1.5;
+      ctx.strokeRect(n.x - z / 2 - 4, n.y - z / 2 - 4, z + 8, z + 8); ctx.lineWidth = 1;
+    }
+  }
 
   // h) the "invasive" step: the word beside the statements that use it
   // (a white ring round each square that uses the word, and one label per head)

@@ -79,7 +79,9 @@
   body.plant-mode .plant-legend { display: block; }
   body.plant-ready .plant-legend { opacity: 1; }
   .plant-legend i { display: inline-block; width: 9px; height: 9px; margin-right: 8px; vertical-align: -1px; }
-  .plant-legend .how { margin-top: 6px; }
+  /* the legend rows are buttons: clicking one opens its page */
+  body.plant-ready .plant-legend [data-open] { pointer-events: auto; cursor: pointer; transition: color .2s ease; }
+  .plant-legend [data-open]:hover { color: var(--ink); }
   /* "click to begin": the dark background clears to show the flower, the brief fades,
      and each photo shrinks into a point (the point then flies, drawn on the canvas) */
   #intro.flying { background: transparent; pointer-events: none; transition: background-color 1.6s ease 0.4s, opacity 1.4s ease; }
@@ -166,7 +168,16 @@
   .tip { position: fixed; pointer-events: none; z-index: 5; display: none;
          font-family: 'IBM Plex Mono', monospace; font-size: 11px; line-height: 1.5; color: var(--ink);
          background: rgba(9, 23, 16, .85); border: 1px solid var(--line); border-radius: 6px;
-         padding: 8px 10px; white-space: nowrap; backdrop-filter: blur(6px); }
+         padding: 8px 10px; backdrop-filter: blur(6px);
+         max-width: 380px; white-space: normal; }   /* long lines wrap (about 54 characters a line) */
+  /* On the plant, one corner of the hover box touches its data square: that corner is
+     square (not rounded), and the box grows out of it, as if it opens from the square */
+  .tip.corner-tl { border-top-left-radius: 0;     transform-origin: top left; }
+  .tip.corner-tr { border-top-right-radius: 0;    transform-origin: top right; }
+  .tip.corner-bl { border-bottom-left-radius: 0;  transform-origin: bottom left; }
+  .tip.corner-br { border-bottom-right-radius: 0; transform-origin: bottom right; }
+  .tip.grow { animation: tipGrow .3s ease-out; }
+  @keyframes tipGrow { from { transform: scale(0.2); opacity: 0; } to { transform: none; opacity: 1; } }
 
   /* PANEL: slides in from the right when a petal is clicked */
   .panel { position: fixed; top: 0; right: 0; height: 100vh; width: min(560px, 94vw); box-sizing: border-box;
@@ -175,16 +186,23 @@
            font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--ink);
            transform: translateX(105%); transition: transform .5s ease; }
   .panel.open { transform: translateX(0); }   /* only the panel with class "open" slides in */
+  #map rect { transition: opacity .25s ease; }   /* each cell appears as its square lands */
   .panel .legend-list { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 12px; }
   .panel .legend-list li { display: flex; align-items: center; gap: 12px; font-size: 13px; }
   .panel .legend-list .sw { width: 16px; height: 16px; border-radius: 2px; flex: none; }
-  .panel img.slices { width: 100%; height: auto; display: block; margin-top: 18px; border-radius: 2px; }
   .panel .kicker { font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-dim); }
   .panel h2 { font-weight: 400; font-size: 17px; margin: 8px 0 4px; }
   .panel .sub { color: var(--ink-dim); margin: 0 0 18px; line-height: 1.5; }
-  .panel .close { position: absolute; top: 22px; right: 24px; padding: 6px 11px; }
-  .panel .tabs { display: flex; gap: 6px; margin-bottom: 14px; }
-  .panel .tabs button.active { background: var(--ink); color: #07120c; }
+  .panel .close { position: absolute; top: 16px; right: 20px; padding: 4px 8px;
+                  background: none; border: 0; border-radius: 0; font-size: 22px; line-height: 1;   /* just the × */
+                  color: var(--ink-dim); cursor: pointer; }
+  .panel .close:hover { color: var(--ink); }
+  .panel .tabs { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .panel .tabs button { background: none; border: 0; border-radius: 0; padding: 2px 2px; cursor: pointer;   /* plain words, no pills */
+                        font-family: inherit; font-size: 11px; letter-spacing: .06em; color: var(--ink-dim); }
+  .panel .tabs button:hover { color: var(--ink); }
+  .panel .tabs button.active { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+  .panel .tabs .maparrow { font-size: 14px; }
   .panel svg.map { width: 100%; height: auto; display: block; }
   .panel svg.map rect { cursor: pointer; }
   .panel .scale { display: flex; align-items: center; gap: 8px; margin: 12px 0 6px; color: var(--ink-dim); font-size: 10px; }
@@ -223,10 +241,10 @@
 <!-- THE PLANT (section 12): the 3D water hyacinth through a grid of squares -->
 <canvas id="plant"></canvas>
 <div class="plant-legend">
-  <div><i style="background:#e0876a"></i>history? · 46 records</div>
-  <div><i style="background:#de9f52"></i>data? · 320 map cells</div>
-  <div><i style="background:#ffe14d"></i>invasive? · 21 quotes</div>
-  <div class="how">drag · turn &nbsp;·&nbsp; scroll · zoom &nbsp;·&nbsp; hover · read &nbsp;·&nbsp; click · open its story &nbsp;·&nbsp; double-click · whole plant</div>
+  <!-- each row opens its page when clicked (data-open = the kind of square; see section 12) -->
+  <div data-open="history"><i style="background:#e0876a"></i>history? · <span id="nHist"></span> records</div>
+  <div data-open="cell"><i style="background:#e4b8c9"></i>data? · <span id="nCells"></span> map cells</div>
+  <div data-open="quote"><i style="background:#ff4fa3"></i>invasive? · <span id="nQuotes"></span> quotes</div>
 </div>
 
 <!-- THE HISTORY MAP, as a hidden layer over the flower (history.html in embedded mode).
@@ -287,13 +305,15 @@
 
 <!-- PANEL: the opened petal. JavaScript fills in the map. -->
 <aside class="panel" id="panel">
-  <button class="close" id="closeBtn">close ×</button>
+  <button class="close" id="closeBtn" aria-label="close" title="close">×</button>
   <div class="kicker">petal · questioning the data</div>
   <h2 id="panelTitle"></h2>
   <p class="sub" id="panelSub"></p>
   <div class="tabs">
+    <button id="mapPrev" class="maparrow" aria-label="previous map">←</button>
     <button id="tab1">01 · richness</button>
     <button id="tab2">02 · residual</button>
+    <button id="mapNext" class="maparrow" aria-label="next map">→</button>
   </div>
   <svg class="map" id="map"></svg>
   <div class="scale"><span id="scaleLo"></span><div class="bar" id="scaleBar"></div><span id="scaleHi"></span></div>
@@ -302,16 +322,6 @@
 </aside>
 
 
-<!-- PANEL 3: the system petal (placeholder) -->
-<aside class="panel" id="panelSystem">
-  <button class="close" id="closeBtnSystem">close ×</button>
-  <div class="kicker">petal · the system, in slices</div>
-  <h2>Tomography of a system</h2>
-  <p class="sub">Placeholder: many variations of one Odum-style systems diagram,
-     read like the slices of a CT scan.</p>
-  <img class="slices" src="images/tomography_placeholder_vertical.png" alt="Placeholder: grid of CT scan slices">
-  <p class="note">Placeholder image: CT scans of trabecular bone. Source to be added.</p>
-</aside>
 
 <!-- THE DATA: loads window.MAP2_DATA (made by data/make_map2_cells.py) -->
 <script src="data/map2_cells.js"></script>
@@ -329,8 +339,6 @@
 <script src="data/flower_one.js"></script>
 <!-- THE WHOLE PLANT as points (made by data/make_flower3d.py): the storyboard's flower now (section 12) -->
 <script src="data/flower3d.js"></script>
-<!-- THE SYSTEM PETAL'S PATTERN: loads window.TOMO (made by data/make_tomography_tones.py) -->
-<script src="data/tomography_tones.js"></script>
 
 <!-- BUTTONS -->
 <div class="controls">
@@ -1119,11 +1127,9 @@ const stmtDots = STATEMENTS.map((s, i) => {                // stmtDots[i] = the 
 let wordsOpen = false;                                     // while open, the statements live in the network
 
 /* ---------------------------------------------------------------------
-   6d. THE SYSTEM PETAL (placeholder)
-   The bottom petal, touching the stem, will hold variations of the Odum
-   systems diagram. For now it is painted with the placeholder tomography
-   image itself: the image is shrunk to the petal's size (see
-   data/make_tomography_tones.py) and each grey value is tinted pink.
+   6d. THE BOTTOM PETAL (old flower only)
+   Only used by the old 2D flower (shown if the 3D plant fails to load).
+   Its placeholder pattern was removed, so it is painted one flat tone.
    --------------------------------------------------------------------- */
 const SYSTEM_PETAL = TEPALS.find(t => t.role === 'system');   // bottom petal
 // Dark → light tones. The darkest is a soft grey, not black, so the petal stays light.
@@ -2014,6 +2020,18 @@ function endIntro() {
 }
 introEl.addEventListener('click', endIntro);
 addEventListener('keydown', e => {
+  // the history map is open: its stem takes the arrows and the space bar
+  if (typeof historyOpen !== 'undefined' && historyOpen && ['ArrowRight', 'ArrowLeft', ' '].includes(e.key)) {
+    e.preventDefault();
+    historyFrame.contentWindow.postMessage({ type: 'history-key', key: e.key }, '*');
+    return;
+  }
+  // the words page is open: its story takes the arrows and the space bar
+  if (typeof wordsOpen !== 'undefined' && wordsOpen && ['ArrowRight', 'ArrowLeft', ' '].includes(e.key)) {
+    e.preventDefault();
+    wordsFrame.contentWindow.postMessage({ type: 'words-key', key: e.key }, '*');
+    return;
+  }
   if (e.key === 'ArrowRight' || e.key === ' ') endIntro();
 });
 
@@ -2120,11 +2138,6 @@ canvas.addEventListener('pointermove', e => {
     tip.style.display = 'block';
     tip.style.left = (e.clientX + 14) + 'px';
     tip.style.top = (e.clientY + 14) + 'px';
-  } else if (hoverPetal === 'system') {
-    tip.innerHTML = 'placeholder · systems diagram, in slices';
-    tip.style.display = 'block';
-    tip.style.left = (e.clientX + 14) + 'px';
-    tip.style.top = (e.clientY + 14) + 'px';
   } else if (hoverDot) {
     if (hoverDot.stmt) {
       const s = hoverDot.stmt;
@@ -2159,7 +2172,6 @@ function handleClick(e) {
   const petal = petalAt(w.x, w.y);
   if (petal === 'data') openPanel();
   if (petal === 'text') openWords();
-  if (petal === 'system') openSystemPanel();
   if (petal === 'history') openHistory();
 }
 
@@ -2208,8 +2220,10 @@ function drawMap() {
     const [r, g, b] = m.color(c);
     const x = (c.lon - LON0) * PX, y = (LAT1 - c.lat - 1) * PX;
     const sel = c === selectedCell;
+    const waiting = cellFly && cellFly.has(i);            // its square is still flying in from the flower
     return `<rect data-i="${i}" x="${x + 0.5}" y="${y + 0.5}" width="${PX - 1}" height="${PX - 1}" rx="1"
-              fill="rgb(${r},${g},${b})" stroke="${sel ? '#ffffff' : 'none'}" stroke-width="${sel ? 2 : 0}"/>`;
+              fill="rgb(${r},${g},${b})" stroke="${sel ? '#ffffff' : 'none'}" stroke-width="${sel ? 2 : 0}"
+              style="opacity:${waiting ? 0 : 1}"/>`;
   }).join('');
   readout.innerHTML = selectedCell ? describe(selectedCell) : 'Hover a cell.';
 }
@@ -2232,30 +2246,97 @@ mapEl.addEventListener('pointerleave', () => {
 
 function openPanel() {
   selectedCell = null;   // nothing is highlighted until you click a cell on the map
-  currentMap = 2;
+  currentMap = 1;        // opens on Map 01 (richness): it comes first in the story, then Map 02 (residual)
   drawMap();
   tip.style.display = 'none';
   document.body.classList.add('panel-open');
   panelEl.classList.add('open');
 }
 
-// The system petal's panel: heading, one line, and the placeholder image
-const systemPanelEl = document.getElementById('panelSystem');
-function openSystemPanel() {
-  tip.style.display = 'none';
-  document.body.classList.add('panel-open');
-  systemPanelEl.classList.add('open');
+
+// ---- The data squares fly from the flower into the India map ------------------------------
+// When the maps panel opens, each map cell's square leaves its spot on the plant and flies
+// (on a gentle curve, one a little after another) into its own cell on the map, changing
+// from its colour on the plant to the map's colour. Each cell appears on the map as its
+// square lands. While the panel is open, those squares are gone from the plant.
+const FLY_MS = 1100, FLY_SPREAD_MS = 700;        // each flight; how spread out the departures are
+const flyCanvas = document.createElement('canvas');
+flyCanvas.style.cssText = 'position:fixed; inset:0; width:100vw; height:100vh; pointer-events:none; z-index:6;';
+document.body.appendChild(flyCanvas);
+const fctx = flyCanvas.getContext('2d');
+let cellFly = null;                               // the cells (by number) whose square is still flying
+let cellsOut = false;                             // the squares are out on the map (not on the plant)
+let flyId = 0;
+function flyCellsIn() {
+  if (!PLANT_MODE) return;
+  const id = ++flyId;
+  const items = PL_ITEMS.filter(it => it.kind === 'cell');
+  const starts = items.map(it => plantScreen(it));            // where each square sits on the plant now
+  cellFly = new Set(items.map(it => CELLS.indexOf(it.c)));
+  cellsOut = true;
+  drawMap();                                                  // (the map, still empty)
+  setTimeout(() => {                                          // once the panel has slid in (0.5 s)
+    if (id !== flyId) return;
+    const flights = items.map((it, k) => {
+      const i = CELLS.indexOf(it.c);
+      const b = mapEl.querySelector(`rect[data-i="${i}"]`).getBoundingClientRect();
+      return { i, x0: starts[k][0], y0: starts[k][1], x1: b.left + b.width / 2, y1: b.top + b.height / 2,
+               s1: b.width, c0: it.rgb, delay: Math.random() * FLY_SPREAD_MS };
+    });
+    const dpr = window.devicePixelRatio || 1;
+    flyCanvas.width = innerWidth * dpr; flyCanvas.height = innerHeight * dpr;
+    const t0 = performance.now();
+    (function frame(now) {
+      if (id !== flyId) { fctx.clearRect(0, 0, flyCanvas.width, flyCanvas.height); return; }
+      fctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      fctx.clearRect(0, 0, innerWidth, innerHeight);
+      let busy = false;
+      for (const f of flights) {
+        const t = Math.min(1, Math.max(0, (now - t0 - f.delay) / FLY_MS));
+        if (t >= 1) {
+          if (!f.done) {                                      // landed: its cell appears on the map
+            f.done = true; cellFly.delete(f.i);
+            const r = mapEl.querySelector(`rect[data-i="${f.i}"]`); if (r) r.style.opacity = 1;
+          }
+          continue;
+        }
+        busy = true;
+        const e = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;   // ease in and out
+        // a gentle curve: through a point above the middle of the straight line
+        const mx = (f.x0 + f.x1) / 2, my = Math.min(f.y0, f.y1) - 80;
+        const x = (1 - e) * (1 - e) * f.x0 + 2 * (1 - e) * e * mx + e * e * f.x1;
+        const y = (1 - e) * (1 - e) * f.y0 + 2 * (1 - e) * e * my + e * e * f.y1;
+        const size = PL_CELL + (f.s1 - PL_CELL) * e;
+        const c1 = MAPS[currentMap].color(CELLS[f.i]);        // its colour on the map
+        const c = f.c0.map((v, j) => Math.round(v + (c1[j] - v) * e));
+        fctx.fillStyle = `rgb(${c})`;
+        fctx.fillRect(x - size / 2, y - size / 2, size, size);
+      }
+      if (busy) requestAnimationFrame(frame);
+      else { fctx.clearRect(0, 0, innerWidth, innerHeight); cellFly = null; }
+    })(t0);
+  }, 520);
 }
 
 // Closing hides whichever panel is open
 function closePanel() {
   document.body.classList.remove('panel-open');
-  [panelEl, systemPanelEl].forEach(el => el.classList.remove('open'));
+  panelEl.classList.remove('open');
+  flyId++; cellFly = null; cellsOut = false;      // (stop any flight; the squares are back on the plant)
+  fctx.clearRect(0, 0, flyCanvas.width, flyCanvas.height);
 }
-document.getElementById('closeBtnSystem').addEventListener('click', closePanel);
 
 document.getElementById('tab1').addEventListener('click', () => { currentMap = 1; drawMap(); });
 document.getElementById('tab2').addEventListener('click', () => { currentMap = 2; drawMap(); });
+// the arrows (and the ← → keys while the panel is open) switch between the two maps
+const otherMap = () => { currentMap = currentMap === 1 ? 2 : 1; drawMap(); };
+document.getElementById('mapPrev').addEventListener('click', otherMap);
+document.getElementById('mapNext').addEventListener('click', otherMap);
+addEventListener('keydown', e => {
+  if (!panelEl.classList.contains('open')) return;
+  if (e.key === 'ArrowRight' && currentMap === 1) { currentMap = 2; drawMap(); }
+  if (e.key === 'ArrowLeft' && currentMap === 2) { currentMap = 1; drawMap(); }
+});
 document.getElementById('closeBtn').addEventListener('click', closePanel);
 addEventListener('keydown', e => { if (e.key === 'Escape') closePanel(); });
 
@@ -2290,11 +2371,15 @@ function openWords() {
 window.addEventListener('message', e => {
   if (e.data && e.data.type === 'words-closed') {        // the statements are back in the petal
     wordsOpen = false;
+    if (document.activeElement === wordsFrame) wordsFrame.blur();   // keys come back to this page
+    window.history.replaceState(null, '', location.pathname);   // back on the flower: a refresh starts from the beginning
     wordsFrame.style.opacity = 0;
     wordsFrame.style.pointerEvents = 'none';
   }
   if (e.data && e.data.type === 'history-closed') {      // the squares are back in the petal
     historyOpen = false;
+    window.history.replaceState(null, '', location.pathname);   // back on the flower: a refresh starts from the beginning
+    if (document.activeElement === historyFrame) historyFrame.blur();   // keys come back to this page
     historyFrame.style.opacity = 0;
     historyFrame.style.pointerEvents = 'none';
   }
@@ -2424,11 +2509,13 @@ function plantProject(p) {                     // → [screen x, screen y, depth
 
 // ---- Drawing the grid ---------------------------------------------------------------
 const PL_CELL = 10;                            // grid square size, in screen pixels
-let turnedByHand = false;                      // data only sinks into dots once you turn the plant yourself
+let turnedByHand = false;                      // data sinks into dots once you turn the plant yourself...
+let plantSettled = false;                      // ...or once the opening is over (the plant turns by itself)
 let plantShown = [];                           // data squares on screen this frame (for hovering)
 let plantStart = 0;                            // when the plant began to appear (fades in)
-// A data square is a little bigger than the plant's squares, and bigger still when zoomed in
-const dataScale = z => Math.min(2.4, Math.max(1.1, 1 + (z - 1) * 0.5));
+// A data square is the same size as the plant's squares (only its dark edge sets it apart).
+// (z, the zoom, is no longer used: the size used to grow when zoomed in)
+const dataScale = z => 1;
 function drawPlant(now) {
   plantCamera();
   const C = PL_CELL * pdpr, gw = Math.ceil(pW / C), gh = Math.ceil(pH / C);
@@ -2478,19 +2565,20 @@ function drawPlant(now) {
     else { const s = C * 0.35; pctx.fillRect(x + (C - s) / 2, y + (C - s) / 2, s, s); }       // the edge dissolves
   }
 
-  // The data: bigger than the plant's squares (more so when zoomed in), with a dark edge,
+  // The data: the same size as the plant's squares, with a dark edge,
   // so it never gets lost in the plant
   const S = C * dataScale(cam.zoom);
   plantShown = [];
   for (const it of PL_ITEMS) {
     if (it.landed === false) continue;                         // its photo is still flying in
-    if ((it.kind === 'history' && historyOpen) || (it.kind === 'quote' && wordsOpen)) continue;   // out on its page
+    if ((it.kind === 'history' && historyOpen) || (it.kind === 'quote' && wordsOpen) || (it.kind === 'cell' && cellsOut)) continue;   // out on its page
     const [x, y, z] = plantProject(it.p);
     const gx = Math.floor(x / C), gy = Math.floor(y / C);
     if (gx < -2 || gy < -2 || gx >= gw + 2 || gy >= gh + 2) continue;
     const cx = gx * C + C / 2, cy = gy * C + C / 2;
     const q = Math.min(gh - 1, Math.max(0, gy)) * gw + Math.min(gw - 1, Math.max(0, gx));
-    const hidden = turnedByHand && z < front[q] - plSpan * 0.04;
+    // behind the plant's front surface? then it is only a small dot, so the 3D shape and its gaps show
+    const hidden = (turnedByHand || plantSettled) && z < front[q] - plSpan * 0.04;
     const pop = it.landedAt ? Math.max(0, 1 - (now - it.landedAt) / 500) : 0;   // a small pop as it lands
     pctx.fillStyle = `rgb(${it.rgb})`;
     if (hidden) {
@@ -2504,12 +2592,14 @@ function drawPlant(now) {
     pctx.fillRect(cx - s / 2 - pdpr, cy - s / 2 - pdpr, s + 2 * pdpr, s + 2 * pdpr);
     pctx.fillStyle = `rgb(${it.rgb})`;
     pctx.fillRect(cx - s / 2, cy - s / 2, s, s);
-    if (plantHover === it) { pctx.strokeStyle = '#ffffff'; pctx.lineWidth = 1.5 * pdpr; pctx.strokeRect(cx - s / 2 - 2 * pdpr, cy - s / 2 - 2 * pdpr, s + 4 * pdpr, s + 4 * pdpr); }
+    if (plantHover === it || autoTip === it) { pctx.strokeStyle = '#ffffff'; pctx.lineWidth = 1.5 * pdpr; pctx.strokeRect(cx - s / 2 - 2 * pdpr, cy - s / 2 - 2 * pdpr, s + 4 * pdpr, s + 4 * pdpr); }
     plantShown.push([cx / pdpr, cy / pdpr, it]);
   }
 }
 function plantFrame(now) {
   if (camAnim) camAnim(now);
+  spinStep(now);                                   // the slow turn (section: The slow turn)
+  if (autoTip) placeAutoTip();                     // a self-opening hover box follows its square
   drawPlant(now);
   requestAnimationFrame(plantFrame);
 }
@@ -2543,18 +2633,51 @@ function bestStartView() {
   return { yaw: cam.yaw, focus: c, zoom };
 }
 const START = PLANT_MODE ? bestStartView() : null;
-const HOME = { focus: plMid.slice(), zoom: 1.25 };   // the whole plant, filling most of the screen
+// The view the opening pulls back to: the whole 3D plant, turned so all 4 leaves show
+// (yaw 0 = leaves spread left and right; checked by rendering 8 angles).
+// Zoom 1.15: close enough that the gaps between the flowers show, and the whole plant still fits.
+const HOME = { focus: plMid.slice(), zoom: 1.15, yaw: 0, pitch: 0.12 };
+// Centre the plant top-to-bottom on the screen: move the focus by how far its middle is off
+if (PLANT_MODE) {
+  const keep = { yaw: cam.yaw, pitch: cam.pitch, zoom: cam.zoom, focus: cam.focus };
+  Object.assign(cam, { yaw: HOME.yaw, pitch: HOME.pitch, zoom: HOME.zoom, focus: HOME.focus });
+  plantCamera();
+  let top = Infinity, bottom = -Infinity;
+  plPts.forEach(d => { const y = plantProject(d.p)[1]; top = Math.min(top, y); bottom = Math.max(bottom, y); });
+  HOME.focus[1] -= ((top + bottom) / 2 - pH / 2) / pScale;
+  Object.assign(cam, keep);
+  plantCamera();
+}
+
+// ---- The slow turn ----------------------------------------------------------------
+// Once the plant is in view it turns by itself, slowly, so you can talk over it.
+// It stops when you drag the plant yourself; double-click (or 0) brings it back and it turns again.
+// It pauses while a page (history, words) or the maps panel is open, so the squares
+// fly back to the right spots on the plant.
+const SPIN_SECONDS = 60;                       // one full turn takes this many seconds
+let spinOn = false, spinLast = 0;
+function spinStep(now) {
+  const dt = spinLast ? Math.min(0.1, (now - spinLast) / 1000) : 0;   // seconds since the last frame
+  spinLast = now;
+  const paused = !spinOn || camAnim || pdrag || historyOpen || wordsOpen ||
+                 document.body.classList.contains('panel-open');
+  if (!paused) cam.yaw += dt * Math.PI * 2 / SPIN_SECONDS;
+}
 if (PLANT_MODE) Object.assign(cam, { focus: START.focus.slice(), zoom: START.zoom });
 
 let camAnim = null;                            // a camera move in progress (a function of time)
 const easeIO = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
-function pullBack(dur = 5500) {
-  const t0 = performance.now(), from = { focus: cam.focus.slice(), zoom: cam.zoom };
+function pullBack(dur = 5500, onDone) {      // onDone: run when the move is finished
+  const t0 = performance.now(), from = { focus: cam.focus.slice(), zoom: cam.zoom, yaw: cam.yaw, pitch: cam.pitch };
+  // the shortest way round to the home angle (never more than half a turn)
+  const turn = ((HOME.yaw - from.yaw) % (Math.PI * 2) + Math.PI * 3) % (Math.PI * 2) - Math.PI;
   camAnim = now => {
     const k = Math.min(1, (now - t0) / dur), e = easeIO(k);
     cam.zoom = from.zoom * Math.pow(HOME.zoom / from.zoom, e);      // zoom changes evenly (not too fast at the end)
     cam.focus = from.focus.map((v, i) => v + (HOME.focus[i] - v) * e);
-    if (k >= 1) camAnim = null;
+    cam.yaw = from.yaw + turn * e;                                  // turns to show all 4 leaves
+    cam.pitch = from.pitch + (HOME.pitch - from.pitch) * e;
+    if (k >= 1) { camAnim = null; spinOn = true; if (onDone) onDone(); }   // in view: start the slow turn
   };
 }
 
@@ -2607,45 +2730,183 @@ function plantIntro() {
   // When all have landed: the overlay goes, the camera pulls back to the whole plant
   setTimeout(() => {
     introEl.classList.add('gone');
-    pullBack();
+    pullBack(5500, () => { plantSettled = true; startAutoTips(); });   // in view: back data sinks, hover boxes pop up
     document.body.classList.add('plant-ready');
   }, last + 600);
 }
 
+// ---- Hover boxes open by themselves -------------------------------------------------------
+// Like the photos popping up around the brief: while the plant turns, one data square at a
+// time shows its hover box, so you can talk without moving the mouse.
+// - Starts right after the opening and keeps going until you open a page (history, the
+//   maps, or the words). Coming back does not start it again; a refresh does.
+// - While you hover a square or drag the plant yourself, it waits.
+// - The kinds take turns (history → data → invasive, in a random order), so the India map
+//   cells, which are many more, don't win just by being more.
+// - Only squares on the front of the plant are picked.
+const AUTO_TIP_OPEN_MS = 2000;                 // each box stays open this long (as the brief's photos)
+const AUTO_TIP_GAP_MS = 500;                   // pause between two boxes
+let autoTipDone = false;                       // has it already run?
+let autoTip = null;                            // the square whose box is open right now
+let autoTipTimer = null;
+let lastPointerMove = 0;                       // when the mouse last moved over the plant
+function startAutoTips() {
+  if (autoTipDone) return;
+  autoTipDone = true;
+  const kinds = ['history', 'cell', 'quote'].sort(() => Math.random() - 0.5);
+  let turn = 0;
+  function next() {
+    const busy = historyOpen || wordsOpen || document.body.classList.contains('panel-open');
+    if (busy) { stopAutoTips(); return; }                          // a page is open: stop for good
+    // you're hovering (moved the mouse in the last 2 s) or dragging: wait
+    if ((plantHover && performance.now() - lastPointerMove < 2000) || pdrag) { autoTipTimer = setTimeout(next, AUTO_TIP_GAP_MS); return; }
+    plantHover = null;                                             // a still mouse no longer counts as hovering
+    const kind = kinds[turn++ % kinds.length];
+    plantCamera();
+    const choices = PL_ITEMS.filter(it => {
+      if (it.kind !== kind || it.landed === false) return false;
+      const [x, y, z] = plantProject(it.p);
+      return z > 0 && x > pW * 0.1 && x < pW * 0.9 && y > pH * 0.1 && y < pH * 0.9;   // in front, on screen
+    });
+    autoTip = choices.length ? choices[Math.floor(Math.random() * choices.length)] : null;
+    if (autoTip) {
+      tip.innerHTML = plantDescribe(autoTip);
+      tip.style.display = 'block';
+      const [sx, sy] = squareCentre(autoTip);
+      autoTipSides = chooseTipSides(sx, sy);
+      placeAutoTip();
+      growTip();
+    }
+    autoTipTimer = setTimeout(() => {
+      if (autoTip) { autoTip = null; if (!plantHover) tip.style.display = 'none'; }
+      autoTipTimer = setTimeout(next, AUTO_TIP_GAP_MS);
+    }, AUTO_TIP_OPEN_MS);
+  }
+  next();
+}
+function stopAutoTips() {
+  clearTimeout(autoTipTimer);
+  if (autoTip) tip.style.display = 'none';
+  autoTip = null;
+}
+let autoTipSides = null;                       // which side the open box sits on (chosen when it opens)
+function placeAutoTip() {                      // the box follows its square as the plant turns
+  const [x, y] = squareCentre(autoTip);
+  placeTip(x, y, autoTipSides);
+}
+// The centre of a data square as it is DRAWN: snapped to the middle of its grid square
+// (the drawing snaps every square to the grid, see drawPlant)
+function squareCentre(it) {
+  const [x, y] = plantScreen(it);
+  return [(Math.floor(x / PL_CELL) + 0.5) * PL_CELL, (Math.floor(y / PL_CELL) + 0.5) * PL_CELL];
+}
+// Which side of a square the box opens on: right of it on the left half of the screen, left of
+// it on the right half; below it, unless there is no room at the bottom. Chosen ONCE when the
+// box opens, so it stays put as the plant turns (it does not jump from side to side).
+function chooseTipSides(x, y) {
+  return { right: x < innerWidth / 2, below: y + 7 + tip.offsetHeight < innerHeight - 8 };
+}
+// Puts the hover box with one corner touching the square at (x, y)
+const TIP_GAP = 7;                             // half a data square + its white outline, in pixels
+function placeTip(x, y, sides) {
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = (sides.right ? x + TIP_GAP : x - TIP_GAP - w) + 'px';
+  tip.style.top = (sides.below ? y + TIP_GAP : y - TIP_GAP - h) + 'px';
+  const corner = 'corner-' + (sides.below ? 't' : 'b') + (sides.right ? 'l' : 'r');   // the corner at the square
+  if (!tip.classList.contains(corner)) {
+    tip.classList.remove('corner-tl', 'corner-tr', 'corner-bl', 'corner-br');
+    tip.classList.add(corner);
+  }
+}
+function growTip() {                           // replay the "opening from the square" animation
+  tip.classList.remove('grow');
+  void tip.offsetWidth;                        // (makes the browser notice, so the animation starts again)
+  tip.classList.add('grow');
+}
+
 // ---- Mouse: drag to turn, scroll to zoom, hover to read ----------------------------------
 let plantHover = null, pdrag = null;
+// The history hover shows the place's name AT THE TIME, without the city or site.
+// Taken from each record's own "place" text; where that only names a city or a modern
+// country, from its "powerFull" field (e.g. 'British (Ceylon)' → Ceylon) or its region.
+// Places not listed here show their full "place" text.
+const PLACE_THEN = {
+  "Indian subcontinent (garden of Marian Hastings)": "Indian subcontinent",
+  "Egypt (Lower Nile)": "Egypt",
+  "North America (unspecified)": "North America",
+  "Amazon basin / Peru -> 'Palm Villa', New Orleans": "Peru → USA",
+  "New Orleans, Louisiana, USA": "USA",
+  "World's Industrial and Cotton Centennial Exposition, New Orleans (now Audubon Park)": "USA",
+  "New Orleans Exposition (Japanese exhibit)": "USA",
+  "Mrs W.F. Fuller's fish pond on the St Johns River, near Palatka, Florida": "USA",
+  "Florida, USA": "USA",
+  "Royal Botanic Garden, Calcutta -> gardens in Dhaka": "Bengal",
+  "Calcutta Botanic Garden -> gardens in Dhaka": "Bengal",
+  "Queensland and New South Wales, Australia": "Queensland and New South Wales",
+  "Queensland / New South Wales, Australia": "Queensland and New South Wales",
+  "Narayanganj, Dhaka district (East Bengal)": "East Bengal",
+  "Narayanganj, Dhaka (East Bengal)": "East Bengal",
+  "Assam -> Bengal delta (Brahmaputra river)": "Assam → Bengal",
+  "Assam -> Bengal delta (Brahmaputra)": "Assam → Bengal",
+  "Botanical Gardens, Colombo, Sri Lanka": "Ceylon",
+  "Cape Flats (Cape Colony) and Natal, South Africa": "Cape Colony and Natal",
+  "South Africa (KwaZulu-Natal)": "Natal",
+  "Natal, South Africa": "Natal",
+  "Myanmar (Burma)": "Burma",
+  "Bengal / Kolkata": "Bengal",
+  "Eastern Bengal delta (and Eastern Australia)": "Eastern Bengal and eastern Australia",
+  "Rwanda and Burundi": "Ruanda-Urundi",
+  "Lake Chivero and Manyame River, Zimbabwe": "Southern Rhodesia",
+  "Congo River basin (DR Congo)": "Belgian Congo",
+  "Ntombo and Kouilou rivers, Republic of the Congo": "French Equatorial Africa",
+  "Congo River, Democratic Republic of the Congo": "Belgian Congo",
+  "Lake Kyoga, Uganda": "Uganda",
+  "Lake Naivasha, Kenya": "Kenya",
+  "Lake Victoria, Tanzanian shore": "Tanzania",
+  "Kenya and Tanzania (Lake Victoria region)": "Lake Victoria region",
+};
 function plantDescribe(it) {
-  if (it.kind === 'cell') return `<b>data?</b> · map cell ${it.c.lat}°, ${it.c.lon}°<br>${it.c.species} invasive species recorded, ${it.c.expected} expected<br>residual ${it.c.residual > 0 ? '+' : ''}${it.c.residual}`;
-  if (it.kind === 'history') return `<b>history?</b> · ${it.r.year} · ${it.r.place}<br>${it.r.what}<br><span style="opacity:.6">${it.r.source}</span>`;
+  if (it.kind === 'cell') return `<b>data?</b> · map cell ${it.c.lat}°, ${it.c.lon}°<br>${it.c.species} invasive species recorded`;
+  // history: the date, the place's name at the time, and the citation
+  // (the date without its note in brackets: "1884-85 (story published 1944-45)" → "1884-85")
+  if (it.kind === 'history') return `<b>history?</b> · ${it.r.year.replace(/\s*\(.*\)\s*/g, '')} · ${PLACE_THEN[it.r.place] || it.r.place}<br><span style="opacity:.6">${it.r.source}</span>`;
   const q = it.s.quote.length > 160 ? it.s.quote.slice(0, 160) + '…' : it.s.quote;
   return `<b>invasive?</b> · ${it.s.speaker}${it.s.year ? ' · ' + it.s.year : ''}<br>“${q}”`;
 }
 plantCanvas.addEventListener('pointerdown', e => {
+  if (panelEl.classList.contains('open')) { closePanel(); skipUp = true; return; }   // a click on the blurred flower closes the maps panel
   camAnim = null;                                    // grabbing the plant stops any camera move
+  if (autoTip) { autoTip = null; tip.style.display = 'none'; }   // ...and closes a self-opened hover box
   pdrag = { x: e.clientX, y: e.clientY, yaw: cam.yaw, pitch: cam.pitch };
   plantCanvas.setPointerCapture(e.pointerId);
   plantCanvas.classList.add('dragging');
 });
 plantCanvas.addEventListener('pointermove', e => {
+  lastPointerMove = performance.now();
   if (pdrag) {
     cam.yaw = pdrag.yaw + (e.clientX - pdrag.x) * 0.008;
     cam.pitch = Math.max(-1.4, Math.min(1.4, pdrag.pitch + (e.clientY - pdrag.y) * 0.008));
-    if (Math.abs(e.clientX - pdrag.x) + Math.abs(e.clientY - pdrag.y) > 4) turnedByHand = true;
+    if (Math.abs(e.clientX - pdrag.x) + Math.abs(e.clientY - pdrag.y) > 4) { turnedByHand = true; spinOn = false; }
     tip.style.display = 'none';
     return;
   }
   let best = null, bd = 9;
   // the square drawn last (on top) wins if two share a spot
-  for (const [x, y, it] of plantShown) { const d = Math.hypot(x - e.clientX, y - e.clientY); if (d <= bd) { bd = d; best = it; } }
+  let bx = 0, by = 0;                                 // where that square is
+  for (const [x, y, it] of plantShown) { const d = Math.hypot(x - e.clientX, y - e.clientY); if (d <= bd) { bd = d; best = it; bx = x; by = y; } }
+  const isNew = best && best !== plantHover;
   plantHover = best;
   if (best) {
+    autoTip = null;                                  // you hover yourself: your box replaces the self-opened one
     tip.innerHTML = plantDescribe(best);
     tip.style.display = 'block';
-    tip.style.left = Math.min(e.clientX + 14, innerWidth - 320) + 'px';
-    tip.style.top = (e.clientY + 14) + 'px';
-  } else tip.style.display = 'none';
+    placeTip(bx, by, chooseTipSides(bx, by));        // opens from the square itself
+    if (isNew) growTip();
+  } else if (!autoTip) tip.style.display = 'none';   // (a self-opened box stays open)
 });
+let skipUp = false;                                  // (that click only closes: it doesn't also open a square)
 plantCanvas.addEventListener('pointerup', e => {
+  if (skipUp) { skipUp = false; return; }
   const moved = pdrag && Math.abs(e.clientX - pdrag.x) + Math.abs(e.clientY - pdrag.y) > 4;
   pdrag = null;
   plantCanvas.classList.remove('dragging');
@@ -2663,27 +2924,43 @@ function plantScreen(it) {                                // where a data square
   return [x / pdpr, y / pdpr];
 }
 function plantOpen(it) {
+  stopAutoTips();
   tip.style.display = 'none';
   const size = PL_CELL * dataScale(cam.zoom);
   if (it.kind === 'cell') {
     openPanel();
     selectedCell = it.c;                                    // show the clicked cell on the map
-    drawMap();
+    flyCellsIn();                                           // the squares fly from the plant into the map
     readout.innerHTML = describe(it.c);
   } else if (it.kind === 'history') {
     const slots = HIST_RECORDS.map(r => plantScreen(PL_ITEMS.find(p => p.r === r)));
     historyFrame.contentWindow.postMessage({ type: 'history-open', slots, empties: [], size }, '*');
     historyOpen = true;
+    window.history.replaceState(null, '', '#history');        // a refresh comes back to this page (see the end)
     historyFrame.style.opacity = 1;
     historyFrame.style.pointerEvents = 'auto';
   } else {
     const slots = STATEMENTS.map(s => plantScreen(PL_ITEMS.find(p => p.s === s)));
     wordsFrame.contentWindow.postMessage({ type: 'words-open', slots, empties: [], size }, '*');
     wordsOpen = true;
+    window.history.replaceState(null, '', '#words');          // a refresh comes back to this page (see the end)
     wordsFrame.style.opacity = 1;
     wordsFrame.style.pointerEvents = 'auto';
   }
 }
+// ---- The legend (bottom left) as buttons ---------------------------------------------
+// (its counts come from the data, so they stay right when the sheets change)
+document.getElementById('nHist').textContent = PL_ITEMS.filter(it => it.kind === 'history').length;
+document.getElementById('nCells').textContent = PL_ITEMS.filter(it => it.kind === 'cell').length;
+document.getElementById('nQuotes').textContent = PL_ITEMS.filter(it => it.kind === 'quote').length;
+// history? → the history map · data? → the India maps panel · invasive? → the words network
+document.querySelectorAll('.plant-legend [data-open]').forEach(row => row.addEventListener('click', () => {
+  if (historyOpen || wordsOpen || document.body.classList.contains('panel-open')) return;   // a page is already open
+  const kind = row.dataset.open;
+  if (kind === 'cell') { stopAutoTips(); openPanel(); flyCellsIn(); return; }   // the maps (the squares fly in), no cell picked yet
+  plantOpen(PL_ITEMS.find(it => it.kind === kind));              // its squares fly out, as from a click on one
+}));
+
 plantCanvas.addEventListener('wheel', e => {
   e.preventDefault();
   camAnim = null;
@@ -2693,6 +2970,25 @@ plantCanvas.addEventListener('wheel', e => {
 // double-click or 0: back to the whole plant
 plantCanvas.addEventListener('dblclick', () => pullBack(1200));
 addEventListener('keydown', e => { if (PLANT_MODE && e.key === '0') pullBack(1200); });
+
+// ---- Refresh: back to the start of the page you were on -----------------------------------
+// While the history map (or the words network) is open, the address ends in #history (#words).
+// A refresh then skips the opening (photos, brief, flight) and opens that page again, at its
+// beginning. On the flower itself, a refresh starts the whole story from the beginning.
+const RETURN_TO = location.hash.slice(1);                  // 'history', 'words' or ''
+if (PLANT_MODE && (RETURN_TO === 'history' || RETURN_TO === 'words')) {
+  finished = true; briefShown = true;                      // no photos, no brief
+  introEl.classList.add('flying', 'gone');
+  document.body.classList.add('plant-ready');
+  Object.assign(cam, { yaw: HOME.yaw, pitch: HOME.pitch, zoom: HOME.zoom, focus: HOME.focus.slice() });   // the plant already in view
+  plantStart = performance.now() - 2000;
+  plantSettled = true; spinOn = true; autoTipDone = true;   // (no self-opening hover boxes)
+  const frame = RETURN_TO === 'history' ? historyFrame : wordsFrame;
+  const kind = RETURN_TO === 'history' ? 'history' : 'quote';
+  const open = () => setTimeout(() => plantOpen(PL_ITEMS.find(it => it.kind === kind)), 400);
+  if (frame.contentDocument && frame.contentDocument.readyState === 'complete') open();
+  else frame.addEventListener('load', open, { once: true });
+}
 </script>
 </body>
 </html>

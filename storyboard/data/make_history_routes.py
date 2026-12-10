@@ -184,6 +184,14 @@ for g in regions:
                    "broughtBy": g["broughtText"], "brought": g["brought"], "sources": uniq(r["source"] for r in recs),
                    "segs": on_fuller(pts), "ll": [[round(a, 2), round(b, 2)] for a, b in pts[::4]]})
 
+def group_of(b):
+    """Colour group from the "brought by" column: British / French / Belgian / American,
+    "other" when the source names someone else ("Siamese royal family - ..."), else None."""
+    head = b.split(" -")[0]
+    if head in ("British", "French", "Belgian", "American"): return head
+    if " - " in b: return "other"
+    return None
+
 # SECONDARY: each different route once (rows stating the same route are merged)
 by_route = {}
 for i, r in enumerate(rows, start=1):
@@ -205,9 +213,9 @@ for (flo, fla, tlo, tla), rs in by_route.items():
                    "years": uniq(r["year (as stated)"] for _, r in rs),
                    "broughtBy": "; ".join(uniq(r["brought by (as stated in source)"] for _, r in rs)),
                    # colour group, as for the region squares: the first word of "brought by",
-                   # only when the source names someone ("British - ...", "American - ...")
-                   "brought": next((b.split(" -")[0] for b in (r["brought by (as stated in source)"] for _, r in rs)
-                                    if b.split(" -")[0] in ("British", "French", "Belgian", "American")), "unknown"),
+                   # only when the source names someone ("British - ...", "American - ...").
+                   # Someone else named ("Siamese royal family - ...", "Chinese - ...") → "other".
+                   "brought": next((g for g in (group_of(r["brought by (as stated in source)"]) for _, r in rs) if g), "unknown"),
                    "sources": uniq(r["source"] for _, r in rs),
                    "segs": on_fuller(pts), "ll": [[round(a, 2), round(b, 2)] for a, b in pts[::4]]})
 
@@ -215,8 +223,8 @@ for (flo, fla, tlo, tla), rs in by_route.items():
 # The model voyage of each route (see sea_routes.py): the shortest way by sea in the
 # year of the route (Suez from 1869, Panama from 1914), plus short inland legs.
 # Primary routes all cross an ocean. A secondary route goes by sea only if its two
-# ends are on different landmasses (Australia -> Bengal); otherwise it stays a
-# direct line (by land or river: Calcutta -> Dhaka).
+# ends are on different landmasses (Australia -> Bengal) and both are named precisely;
+# otherwise it stays a direct line (by land or river: Calcutta -> Dhaka).
 import sea_routes, spilhaus_proj as SP
 
 def densify(pts, step_km=60):
@@ -268,7 +276,9 @@ def spilhaus_lines(pts):
 
 for rt in routes:
     (lo1, la1), (lo2, la2) = rt["a"], rt["b"]
-    by_sea = rt["kind"] == "primary" or not sea_routes.same_land(la1, lo1, la2, lo2)
+    # A secondary route whose ends are only vaguely named ("USA", "Java") gets no model voyage:
+    # we don't know the port it left from, so it stays a direct line (dashed on the map).
+    by_sea = rt["kind"] == "primary" or (not sea_routes.same_land(la1, lo1, la2, lo2) and not rt.get("approx"))
     if by_sea:
         sr = sea_routes.sea_route(la1, lo1, la2, lo2, rt["year"])
         legs = ([("inland", sr["inStart"])] if sr["inStart"] else []) + [("sea", sr["sea"])] + \

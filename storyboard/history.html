@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!--
-  history.html — "Where it was carried"
+  history.html — "The flower’s journey through time"
   ======================================
   The historical layer of the storyboard. Opens from the top petal on index.html.
 
@@ -53,7 +53,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Where it was carried</title>
+<title>The flower’s journey through time</title>
 <link href="fonts/fonts.css" rel="stylesheet">   <!-- the fonts, saved locally: works offline -->
 
 <style>
@@ -121,7 +121,29 @@
               background: rgba(9, 23, 16, .6); border: 1px solid var(--line); border-radius: 999px;
               padding: 8px 14px; cursor: pointer; white-space: nowrap; }
   button:hover, .back:hover { border-color: rgba(236, 230, 246, .45); }
-  .back { position: fixed; left: 32px; bottom: 28px; }
+  .back { position: fixed; left: 32px; bottom: 24px; display: block;
+          background: none; border: 0; border-radius: 0; padding: 0;      /* just the flower: no box, no arrow */
+          opacity: .8; transition: opacity .2s ease; }
+  .back:hover { opacity: 1; border: 0; }
+  .back img { height: 40px; display: block; }   /* the pixel plant */
+  #hint { display: none; }
+  #routeStats { display: none; }                   /* "13 primary · 16 secondary": not shown */
+  .controls { display: none !important; }          /* replaced by the stem */
+  #cut { position: fixed; inset: 0; background: var(--bg); opacity: 0; pointer-events: none; z-index: 2;
+         transition: opacity .35s ease; }
+  /* THE STEM (section 7b) */
+  .stem { position: fixed; left: 50%; bottom: 10px; transform: translateX(-50%); z-index: 3; }   /* left: set by placeStem() */
+  .stem svg { display: block; overflow: visible; }
+  .stem .stem-line, .stem .stalk { fill: none; stroke: #78b45f; stroke-linecap: round; stroke-linejoin: round; }
+  .stem .stem-line { stroke-width: 1.3; opacity: .9; }
+  .stem .stalk { stroke-width: 1; }
+  .stem .hit { fill: transparent; }
+  .stem .bud { cursor: pointer; outline: none; }
+  .stem .closed { fill: rgba(201, 178, 238, .22); stroke: #c9b2ee; stroke-width: 1; transition: fill .4s ease; }
+  .stem .label { font-family: inherit; font-size: 10px; letter-spacing: .04em; fill: var(--ink-dim); transition: fill .3s ease; }
+  .stem .bud:hover .label { fill: var(--ink); }
+  .stem .bud.on .closed { fill: #c9b2ee; }          /* the layer you are on: the bud filled in */
+  .stem .bud.on .label { fill: var(--ink); }   /* the 'scroll · drag · click a square' line is not shown */
 
   /* Timeline (in the legend) */
   .timeline { margin-top: 6px; }
@@ -163,6 +185,10 @@
   .groups .opt .dot { border: 1.5px solid #fbf6ff; }
   .groups .opt.off .dot { background: #091710 !important; border-color: var(--gc); }
   .groups .opt.off { opacity: .55; }
+  .groups .opt { transition: opacity .4s ease; }
+  .groups.auto .opt { opacity: .35; }                 /* the routes play by themselves (section 7c): */
+  .groups.auto .opt.lit { opacity: 1; }               /* the group of the lit route stands out */
+  .groups.auto .opt.lit .dot { box-shadow: 0 0 0 3px rgba(251, 246, 255, .25); }
   .raynote { font-size: 10px; line-height: 1.5; margin-top: 6px; }
   /* Spilhaus: how far it travelled */
   .distbox { display: none; margin-top: 18px; pointer-events: none; }
@@ -192,19 +218,18 @@
 <canvas id="map"></canvas>
 
 <div class="caption">
-  <h1 id="capTitle">Where it was carried</h1>
+  <h1 id="capTitle">The flower’s journey through time</h1>
   <p id="capText">Water hyacinth, from its native range to the places it arrived.</p>
   <div class="legend hist" id="legend">
-    <div class="row head">native range (the sources disagree)</div>
+    <div class="row head">native range · contested</div>
     <div class="row"><span class="swatch" style="background:#dccdf3"></span>core: Amazonia and the north</div>
     <div class="row"><span class="swatch" style="background:#dccdf3; opacity:.42"></span>Kew's wider range</div>
-    <div class="row head">brought by (as named in a source)</div>
+    <div class="row head">brought by</div>
     <!-- the colour rows are filled in by the script (section 1) -->
   </div>
   <div class="legend hist">
     <div class="row head">when the records are dated</div>
     <div class="timeline"><canvas id="timeline" width="580" height="92"></canvas></div>
-    <div class="stats" id="stats"></div>
   </div>
   <div class="legend routebox" id="routeBox">
     <div class="ctl" id="ctl">
@@ -245,6 +270,12 @@
   <div id="panelBody"></div>
 </aside>
 
+<!-- THE STEM: the five map layers as buds on a plant stem (drawn by section 7b) -->
+<nav class="stem" id="stem" aria-label="map layers"></nav>
+<!-- a quick fade, for jumping straight to a layer more than one step away (section 7b) -->
+<div id="cut"></div>
+
+<!-- the old buttons: hidden, but the code still uses them (the stem "presses" them) -->
 <div class="controls">
   <span id="hint">scroll · drag · click a square</span>
   <button id="resetBtn">reset view</button>
@@ -254,7 +285,8 @@
   <button id="foldBtn" hidden>fold into solid</button>
 </div>
 
-<a class="back" href="index.html">← back to the flower</a>
+<!-- back to the flower: the arrow and a tiny pixel water hyacinth (made by data/make_back_icon.py) -->
+<a class="back" href="index.html" title="back to the flower" aria-label="back to the flower"><img src="images/back_plant.svg" alt=""></a>
 
 <div class="note">
   Dymaxion map, R. Buckminster Fuller (1954)<br>
@@ -294,8 +326,9 @@ const COLOR = {
 const BROUGHT = {
   British:  { color: '#e0876a', label: 'British' },                     // terracotta
   French:   { color: '#8fa7d6', label: 'French' },                      // dusty blue
-  Belgian:  { color: '#9cc49a', label: 'Belgian (possible)' },          // sage
+  Belgian:  { color: '#9cc49a', label: 'possibly Belgian' },            // sage (only a possibility in the sources)
   American: { color: '#e3c169', label: 'American private individuals' },// ochre
+  other:    { color: '#e58fc0', label: 'others named in a source' },    // rose: e.g. the Siamese royal family, 'the Chinese' (routes only)
   unknown:  { color: '#b9b2c2', label: 'not named in any source yet' }  // grey, dashed
 };
 
@@ -308,7 +341,7 @@ for (const [key, b] of Object.entries(BROUGHT)) {
     ? `border:1.5px dashed ${b.color}`
     : `background:${b.color}55; border:1.5px solid ${b.color}`;
   legend.insertAdjacentHTML('beforeend',
-    `<div class="row"><span class="swatch" style="${sw}"></span>${b.label} (${n} region${n > 1 ? 's' : ''})</div>`);
+    `<div class="row"><span class="swatch" style="${sw}"></span>${b.label}</div>`);   // (no region count)
 }
 
 
@@ -464,7 +497,7 @@ function draw(now = performance.now()) {
     ctx.fillStyle = '#091710';
     ctx.fillRect(0, 0, innerWidth, innerHeight);
     ctx.globalAlpha = 1;
-    for (const el of document.querySelectorAll('.caption, .controls, .back, .note'))
+    for (const el of document.querySelectorAll('.caption, .controls, .back, .note, .stem'))
       el.style.opacity = opened;
   }
 
@@ -700,8 +733,6 @@ function drawTimeline() {
   }
   tctx.globalAlpha = 1;
 }
-document.getElementById('stats').textContent =
-  `${DATED.length} dated arrival records, ${Y0}s–${Y1}. Built from ${window.HISTORY_STATS.records} records in ${window.HISTORY_STATS.sources} sources.`;
 drawTimeline();
 
 
@@ -900,8 +931,16 @@ function texPiece(pc, P, shade, img = tex, alpha = 1) {
   ctx.restore();
 }
 
+// The globe turns slowly by itself, like the flower: about its vertical (seen from above:
+// clockwise, so the front moves right → left). It waits while you drag it, and starts
+// again 2 seconds after you let go. Not while it is folding, unfolding or going to Spilhaus.
+const GLOBE_SPIN_SECONDS = 60;                     // one full turn takes this long
+let lastGlobeDrag = 0;
 function drawFold(now) {
   const dt = Math.min(50, Math.max(0, now - (fold.last || now))); fold.last = now;
+  if (fold.snow && fold.P === 1 && fold.target === 1 && spil.P === 0 && spil.target === 0 &&
+      !dragging && now - lastGlobeDrag > 2000)
+    fold.q = qNorm(qMul(qAxis([0, 1, 0], -dt / 1000 * Math.PI * 2 / GLOBE_SPIN_SECONDS), fold.q));   // (minus: clockwise)
   const dir = Math.sign(fold.target - fold.P);
   const Q0 = fold.snow ? SNOW_Q0 : [1, 0, 0, 0];
   const turned = 1 - Math.abs(fold.q[0] * Q0[0] + dot3(fold.q.slice(1), Q0.slice(1))) > 1e-5 ||
@@ -1053,7 +1092,7 @@ gbifBtn.addEventListener('click', () => {
   gbifBtn.classList.toggle('on', gbif.on);
   gbifBox.classList.toggle('on', gbif.on);
   document.querySelector('.caption').classList.toggle('today', gbif.on);    // swap the legend
-  document.getElementById('capTitle').textContent = gbif.on ? 'Where it is recorded today' : 'Where it was carried';
+  document.getElementById('capTitle').textContent = gbif.on ? 'Where it is recorded today' : 'The flower’s journey through time';
   document.getElementById('capText').textContent = gbif.on
     ? 'Each square is 1° of land where someone has recorded water hyacinth, shown from the year of its first record.'
     : 'Water hyacinth, from its native range to the places it arrived.';
@@ -1177,14 +1216,16 @@ function drawBack(alpha, withRoutes = true) {
     const [ax, ay] = toScreen(...rt.fromXY), [bx, by] = toScreen(...rt.toXY);
     const grad = ctx.createLinearGradient(ax, ay, bx, by);
     grad.addColorStop(0, c0); grad.addColorStop(1, c1);
-    const base = alpha * (lit ? 1 : 0.18);
+    const base = alpha * litAlpha(rt);
     ctx.setLineDash(rt.dashed ? [3, 4] : []);
     // the shortest path over the globe, as Fuller's map draws it: broken at the cuts,
     // with the overhangs hanging past the edge (the map is incomplete: the routes
     // don't fit on it). Thin and see-through; a hovered route lights up.
     const total = rt.segs.reduce((a, sg) => a + sg.p.length, 0);
     let left = Math.round(total * grow);
-    const a1 = base * (on ? 1 : 0.45);
+    // routes whose carrier a source names (British, French...) stand out; "not named" ones stay quiet
+    const named = ui.colour === 'brought' && rt.brought !== 'unknown';
+    const a1 = base * (on ? 1 : named ? 1 : 0.45);
     for (const seg of rt.segs) {
       if (left <= 1) break;
       const m = Math.min(seg.p.length, left);
@@ -1199,7 +1240,7 @@ function drawBack(alpha, withRoutes = true) {
       }
       ctx.strokeStyle = style;
       ctx.globalAlpha = a1 * (on ? 0.18 : 0.05); ctx.lineWidth = on ? 2.5 : 2;   ctx.stroke(path);
-      ctx.globalAlpha = a1;                       ctx.lineWidth = on ? 0.8 : 0.4; ctx.stroke(path);
+      ctx.globalAlpha = a1;                       ctx.lineWidth = on ? 1.4 : named ? 1.2 : 0.5; ctx.stroke(path);
       left -= seg.p.length;
     }
     // the start and end points (smaller than Amazonia's); the end shows once the line arrives
@@ -1217,6 +1258,18 @@ function drawBack(alpha, withRoutes = true) {
 }
 // Which route line is under the mouse? Only when the sheet is fully turned over.
 let hoverRoute = null;
+// Smooth hover: each route eases toward its brightness (1 when it is lit or nothing is,
+// 0.18 when another route is lit) over a few frames, instead of jumping
+const routeGlow = new Map();
+function litAlpha(rt) {
+  const target = (!hoverRoute || hoverRoute === rt) ? 1 : 0.18;
+  let v = routeGlow.has(rt) ? routeGlow.get(rt) : target;
+  v += (target - v) * 0.1;                                      // a tenth of the way each frame
+  if (Math.abs(target - v) < 0.01) v = target;
+  routeGlow.set(rt, v);
+  if (v !== target && fold.P === 0) requestDraw();             // keep drawing until it arrives (the globe redraws by itself)
+  return v;
+}
 function routeAt(px, py) {
   if (spil.P === 1) return spilRouteAt(px, py);
   if (fold.snow && fold.P === 1 && spil.P === 0) return stringAt(px, py);
@@ -1267,7 +1320,7 @@ function setFlip(on) {
   foldBtn.hidden = !gbif.on;                                     // front: fold into solid · back: fold into globe
   foldBtn.textContent = on ? 'fold into globe' : 'fold into solid';
   document.querySelector('.caption').classList.toggle('flipped', on);
-  document.getElementById('capTitle').textContent = on ? 'Where it was carried' : 'Where it is recorded today';
+  document.getElementById('capTitle').textContent = on ? 'The flower’s journey through time' : 'Where it is recorded today';
   document.getElementById('capText').hidden = on;
   document.getElementById('capText').textContent = on
     ? ''
@@ -1358,7 +1411,12 @@ const routeVisible = rt => routesOn && !ui.hidden.has(groupOf(rt));
 function routeColors(rt) {
   if (ui.colour === 'kind') return RAY[rt.kind];
   const c = (BROUGHT[rt.brought] || BROUGHT.unknown).color;
-  return [c, '#fbf6ff'];                                         // its colour, warming to white where it arrives
+  return [c, mixWhite(c, 0.3)];                                  // its colour, only a little lighter where it arrives
+}
+// A colour mixed with white: k = 0 keeps the colour, k = 1 is white
+function mixWhite(hex, k) {
+  const n = parseInt(hex.slice(1), 16), ch = [n >> 16, (n >> 8) & 255, n & 255];
+  return '#' + ch.map(v => Math.round(v + (255 - v) * k).toString(16).padStart(2, '0')).join('');
 }
 
 // ---- the controls
@@ -1370,7 +1428,7 @@ function buildGroups() {
   groupsEl.innerHTML = Object.entries(table).filter(([k]) => used.has(k)).map(([k, g]) => {
     const n = ROUTES.routes.filter(r => groupOf(r) === k).length;
     return `<span class="opt${ui.hidden.has(k) ? ' off' : ''}" data-g="${k}" style="--gc:${g.color}">` +
-           `<span class="dot" style="background:${g.color}"></span>${g.label} (${n})</span>`;
+           `<span class="dot" style="background:${g.color}"></span>${g.label}</span>`;   // (no count)
   }).join('');
 }
 function refreshControls() {
@@ -1502,7 +1560,7 @@ function drawSpil(alpha, p, fromAt = null) {
     if (!routeVisible(rt) || !rt.spSamples || !rt.spSamples.length) continue;
     const on = hoverRoute === rt, lit = !hoverRoute || on;
     const [c0, c1] = routeColors(rt);
-    const base = alpha * (lit ? 1 : 0.18);
+    const base = alpha * litAlpha(rt);
     ctx.strokeStyle = c0;
     ctx.setLineDash(rt.dashed ? [3, 4] : []);
     if (p < 1) {
@@ -1577,7 +1635,7 @@ function setSpil(on) {
   foldBtn.hidden = on;
   hint.textContent = on ? 'scroll · drag · hover a route' : 'drag to turn · scroll to zoom';
   document.querySelector('.caption').classList.toggle('spil', on);
-  document.getElementById('capTitle').textContent = on ? 'How far it travelled' : 'Where it was carried';
+  document.getElementById('capTitle').textContent = on ? 'How far it travelled' : 'The flower’s journey through time';
   const note = document.querySelector('.note');
   note.dataset.fuller ??= note.innerHTML;
   note.innerHTML = on ? 'Spilhaus projection (1942)<br>code: rtlemos/spilhaus · PROJ'
@@ -1757,7 +1815,7 @@ function drawSnowRoutes(net, cam, lift, alpha) {
     if (!routeVisible(rt) || !rt.fgc.length) continue;
     const on = hoverRoute === rt, lit = !hoverRoute || on;
     const [c0] = routeColors(rt);
-    const a1 = alpha * (lit ? 1 : 0.18) * (on ? 1 : 0.45);
+    const a1 = alpha * litAlpha(rt) * (on ? 1 : 0.45);
     ctx.setLineDash(rt.dashed ? [3, 4] : []);
     // the curves on the paper (fading out as the folding starts)
     if (toString < 1) for (const l of rt.fcurve) {
@@ -1806,7 +1864,7 @@ function setSnow(on) {
     foldBtn.textContent = 'unfold';
     hint.textContent = 'drag to turn · scroll to zoom';
     flipBtn.hidden = true; gbifBtn.hidden = true;
-    document.getElementById('capTitle').textContent = 'Where it was carried';
+    document.getElementById('capTitle').textContent = 'The flower’s journey through time';
   } else {
     if (spil.P > 0) setSpil(false);
     fold.target = 0; fold.last = performance.now();
@@ -1863,6 +1921,7 @@ canvas.addEventListener('pointerdown', e => {
 canvas.addEventListener('pointermove', e => {
   if (!dragging) return;
   if (fold.P >= 1 && spil.P === 0) {                            // on the closed solid: drag turns it
+    lastGlobeDrag = performance.now();                           // (its slow turn waits, section 6g)
     dragTurn(e.clientX - last[0], e.clientY - last[1]);
     last = [e.clientX, e.clientY];
     return;
@@ -1886,6 +1945,7 @@ document.getElementById('resetBtn').addEventListener('click', () => {
 document.querySelector('.back').addEventListener('click', e => {
   e.preventDefault();
   if (EMBED) {
+    stemResetNow();                                  // back to the first layer (Dymaxion), without animating
     closePanel();
     fold.P = 0; fold.target = 0;                     // leave the globe, if open
     foldBtn.textContent = 'fold into solid';
@@ -1919,6 +1979,240 @@ document.querySelector('.back').addEventListener('click', e => {
 /* =====================================================================
    8. START
    ===================================================================== */
+
+/* =====================================================================
+   7b. THE STEM: the five layers of the map, as buds on a plant stem
+   ---------------------------------------------------------------------
+   It replaces the buttons. The stem grows from the left; each bud is a layer:
+     1 Dymaxion → 2 today's records → 3 routes → 4 globe → 5 Spilhaus
+   All buds look the same; the bud of the layer you are on is filled in and its
+   label is bright. Buds alternate above and below the stem; each label sits on
+   the OTHER side of the stem from its bud.
+   Go: → or space = next layer, ← = back: each plays its animation (the sheet
+   flips, folds into the globe, unfolds to Spilhaus). Clicking a bud more than
+   one layer away cuts straight to it with a quick fade (the animations can't
+   skip a layer: the globe folds from the back of the sheet, Spilhaus unfolds
+   from the globe). Clicking the bud you are on resets the view (zoom and drag).
+   ===================================================================== */
+const STEPS = ["Dymaxion", "today's records", "routes", "globe", "Spilhaus"];
+const STEM_W = 440, STEM_H = 92, STEM_Y = 46;    // the drawing's size, and the stem's height in it
+const BUD_X = [62, 141, 220, 299, 378];           // where along the stem each bud grows
+// The stem: short straight pieces with small uneven bends (a stem, not a smooth curve).
+// It goes up and down: a long wave plus a shorter one, plus a fixed list of little kinks
+// (fixed, so it looks the same every time).
+const KINKS = [0, 1.4, -0.8, 1.9, -1.2, 0.6, -1.7, 1.1, -0.4, 1.6, -1.3, 0.9, -0.6, 1.8, -1.5, 0.3, 1.2, -1.0,
+               0.7, -1.8, 1.0, -0.5, 1.5, -1.1, 0.4, -0.9, 1.3, -1.6, 0.8, -0.3, 1.7, -1.4, 0.5, -0.7, 1.0, -1.2];
+const stemPts = [];
+// Like a real stem, it bends at every bud: up to the buds that point up, down to the ones
+// that point down. Between two buds it runs smoothly (a cosine ease), with the kinks on top.
+const BEND = [[4, 5], [BUD_X[0], -9], [BUD_X[1], 9], [BUD_X[2], -9], [BUD_X[3], 9], [BUD_X[4], -9], [432, -2]];   // [x, how far up(-) or down(+)]
+function bendAt(x) {
+  for (let i = 1; i < BEND.length; i++) {
+    const [x0, y0] = BEND[i - 1], [x1, y1] = BEND[i];
+    if (x <= x1) { const t = (x - x0) / (x1 - x0); return y0 + (y1 - y0) * (1 - Math.cos(Math.PI * t)) / 2; }
+  }
+  return BEND[BEND.length - 1][1];
+}
+for (let i = 0, x = 4; x <= 432; i++, x += 11) stemPts.push([x, STEM_Y + bendAt(x) + 0.7 * KINKS[i % KINKS.length]]);
+function stemYAt(x) {                              // the stem's height at x (between its two nearest points)
+  for (let i = 1; i < stemPts.length; i++) {
+    const [x0, y0] = stemPts[i - 1], [x1, y1] = stemPts[i];
+    if (x <= x1) return y0 + (y1 - y0) * (x - x0) / (x1 - x0);
+  }
+  return stemPts[stemPts.length - 1][1];
+}
+// a small helper to make SVG elements
+const SVGNS = 'http://www.w3.org/2000/svg';
+function svgEl(tag, attrs, parent) {
+  const e = document.createElementNS(SVGNS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  parent.appendChild(e);
+  return e;
+}
+const stemEl = document.getElementById('stem');
+const stemSvg = svgEl('svg', { viewBox: `0 0 ${STEM_W} ${STEM_H}`, width: STEM_W, height: STEM_H }, stemEl);
+svgEl('polyline', { points: stemPts.map(p => p.map(v => v.toFixed(1)).join(',')).join(' '), class: 'stem-line' }, stemSvg);
+const budEls = STEPS.map((name, i) => {
+  const up = i % 2 === 0;                          // up, down, up, down, up
+  const s = up ? -1 : 1;                           // -1 = above the stem, +1 = below
+  const x = BUD_X[i], y = stemYAt(x);
+  const g = svgEl('g', { class: 'bud', role: 'button', tabindex: 0, 'aria-label': name }, stemSvg);
+  svgEl('rect', { x: x - 38, y: 0, width: 76, height: STEM_H, class: 'hit' }, g);    // a bigger area to click
+  // the stalk leans forward, like a bud on a real stem
+  const tx = x + 6, ty = y + s * 11;
+  svgEl('line', { x1: x, y1: y, x2: tx, y2: ty, class: 'stalk' }, g);
+  const ang = Math.atan2(ty - y, tx - x);          // the stalk's direction
+  const deg = ang * 180 / Math.PI;
+  // the bud: a narrow drop at the end of the stalk (all five look the same)
+  const cx = tx + Math.cos(ang) * 4.5, cy = ty + Math.sin(ang) * 4.5;
+  svgEl('ellipse', { cx, cy, rx: 5.2, ry: 2.6, transform: `rotate(${deg} ${cx} ${cy})`, class: 'closed' }, g);
+  // the label, on the other side of the stem
+  const label = svgEl('text', { x, y: up ? y + 22 : y - 18, 'text-anchor': 'middle', class: 'label' }, g);   // clear of the bending stem
+  label.textContent = name;
+  g.addEventListener('click', () => stemGo(i));
+  g.addEventListener('keydown', e => { if (e.key === 'Enter') stemGo(i); });
+  return g;
+});
+
+// ---- Which layer is the map on, and is it still moving?
+function stemState() {                             // 0 Dymaxion · 1 today · 2 routes · 3 globe · 4 Spilhaus
+  if (spil.target) return 4;
+  if (fold.snow && fold.target) return 3;
+  if (flip.target) return 2;
+  if (gbif.on) return 1;
+  return 0;
+}
+const stemSettled = () => flip.P === flip.target && fold.P === fold.target && spil.P === spil.target;
+function resetView() {                             // (what the "reset view" button did)
+  view.z = 1; view.panX = 0; view.panY = 0;
+  if (!fold.target) { fold.zoom = 1; fold.panX = 0; fold.panY = 0; }
+  requestDraw();
+}
+function drawStem() { budEls.forEach((g, i) => g.classList.toggle('on', i === stemTarget)); }
+
+// ---- Going to a layer: one step at a time, waiting for each animation to end
+let stemTarget = 0, stemBusy = false;
+function stemGo(k) {
+  k = Math.max(0, Math.min(STEPS.length - 1, k));
+  if (k === stemTarget && k === stemState() && stemSettled()) { resetView(); return; }   // the bud you're on: reset the view
+  stopAutoRoutes();                                            // leaving the routes layer (if on it)
+  if (!stemBusy && stemSettled() && Math.abs(k - stemState()) > 1) { stemCut(k); return; }   // far: a quick fade
+  stemTarget = k;
+  drawStem();
+  if (!stemBusy) stemRun();
+}
+const cutEl = document.getElementById('cut');
+function stemCut(k) {
+  stemTarget = k; stemBusy = true;
+  drawStem();
+  cutEl.style.opacity = 1;                                     // fade to the background...
+  setTimeout(() => {
+    stemJumpNow(k);                                            // ...switch layers while hidden...
+    cutEl.style.opacity = 0;                                   // ...and fade back in
+    stemBusy = false;
+    if (k === 2) startAutoRoutes();
+  }, 380);
+}
+function stemRun() {
+  stemBusy = true;
+  if (!stemSettled()) { setTimeout(stemRun, 80); return; }      // still moving: wait
+  const cur = stemState();
+  if (cur === stemTarget) { stemBusy = false; if (cur === 2) startAutoRoutes(); return; }   // arrived
+  resetView();
+  if (stemTarget > cur) {                                        // forward, one layer
+    [() => gbifBtn.click(), () => setFlip(true), () => setSnow(true), () => setSpil(true)][cur]();
+  } else {                                                       // back, one layer
+    [null, () => gbifBtn.click(), () => setFlip(false), () => setSnow(false), () => setSpil(false)][cur]();
+  }
+  setTimeout(stemRun, 150);
+}
+// Straight to layer k, without animating: back to the first layer at once, then each
+// step up to k, already finished (used by the quick fade, and when going back to the flower)
+function stemJumpNow(k) {
+  if (spil.target || spil.P) { setSpil(false); spil.P = 0; spil.from = 0; }
+  if (fold.target || fold.P) { fold.target = 0; fold.P = 0; fold.snow = false; snowDone(); }
+  if (flip.target || flip.P) { setFlip(false); flip.P = 0; flip.from = 0; }
+  if (gbif.on) gbifBtn.click();
+  resetView();
+  if (k >= 1) gbifBtn.click();                                         // today's records
+  if (k >= 2) { setFlip(true); flip.P = 1; flip.from = 1; rays.t0 = 0; }   // routes (the back of the sheet)
+  if (k >= 3) { setSnow(true); fold.P = 1; }                           // the globe
+  if (k >= 4) { setSpil(true); spil.P = 1; spil.from = 1; }            // Spilhaus
+  requestDraw();
+}
+function stemResetNow() {
+  stopAutoRoutes();
+  stemJumpNow(0);
+  stemTarget = 0; stemBusy = false;
+  drawStem();
+}
+drawStem();
+
+// The stem sits under the middle of the map (the map is shifted right of the legend; see fitToWindow)
+function placeStem() { stemEl.style.left = (offX + MAP_W * scale / 2) + 'px'; }
+addEventListener('resize', () => requestAnimationFrame(placeStem));   // (after the map has refitted)
+
+// ---- 7c. On the routes layer, the routes take turns by themselves ------------------------
+// As if you hovered them one after another: one route lights up (the others dim), its hover
+// box opens at its end, and in the legend its group lights up. Colour group by colour group
+// (British, French, ... not named), oldest first. It starts a moment after you arrive on the
+// routes layer, loops while you stay, waits while you move the mouse over the map, and
+// stops when you leave the layer.
+const AUTO_ROUTE_MS = 2600;                      // each route stays lit this long
+let autoRouteTimer = null, autoRouteI = 0, lastMapMove = 0;
+canvas.addEventListener('mousemove', () => {
+  lastMapMove = performance.now();
+  tip.style.transition = ''; tip.style.opacity = 1;              // your own hover: the box shows at once
+});
+// These play first (the ones people know), in this order, as [from, to] in history_routes.js;
+// then all the others, colour group by colour group, oldest first.
+const AUTO_FIRST = [
+  ['the Amazon mouth', 'China'],
+  ['USA', 'Japan'],
+  ['the Amazon mouth', 'Gulf Coast and Florida, USA'],
+  ['Europe', 'Palatka, St Johns River'],
+];
+function autoRouteOrder() {
+  const visible = ROUTES.routes.filter(routeVisible);
+  const first = AUTO_FIRST.map(([f, t]) => visible.find(r => r.from === f && r.to === t)).filter(Boolean);
+  const groups = Object.keys(ui.colour === 'brought' ? BROUGHT : KIND);
+  const rest = groups.flatMap(g => visible.filter(r => groupOf(r) === g && !first.includes(r))
+                                          .sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999)));
+  return [...first, ...rest];
+}
+function startAutoRoutes() {
+  stopAutoRoutes();
+  autoRouteI = 0;
+  autoRouteTimer = setTimeout(autoRouteStep, 500);              // half a second after landing on routes
+}
+function autoRouteStep() {
+  if (stemState() !== 2 || !stemSettled()) { stopAutoRoutes(); return; }   // left the routes layer
+  if (performance.now() - lastMapMove < 2000) { autoRouteTimer = setTimeout(autoRouteStep, 400); return; }   // you're hovering: wait
+  const list = autoRouteOrder();
+  if (!list.length) { autoRouteTimer = setTimeout(autoRouteStep, 1000); return; }
+  const rt = list[autoRouteI++ % list.length];
+  const showing = tip.style.display === 'block';
+  tip.style.transition = 'opacity .35s ease';
+  if (showing) tip.style.opacity = 0;                            // the last box fades out first...
+  autoRouteTimer = setTimeout(() => {
+    hoverRoute = rt; requestDraw();                              // ...then the route lights up (smoothly, see litAlpha)
+    tip.innerHTML = routeTip(rt);
+    tip.style.opacity = 0; tip.style.display = 'block';
+    const [mx, y] = toScreen(...rt.toXY);                        // its hover box, at its end...
+    const fcx = toScreen(MAP_W / 2, MAP_H / 2)[0], x = 2 * fcx - mx;   // ...mirrored: the routes are on the BACK of the sheet
+    tip.style.left = Math.min(x + 14, innerWidth - 340) + 'px'; tip.style.top = (y + 14) + 'px';
+    void tip.offsetWidth;                                        // (makes the browser draw it at 0 first, so it can fade)
+    tip.style.opacity = 1;                                       // ...and fades in
+    // the legend: the group lights up only when a source NAMES who brought it (British, American...);
+    // for "not named" routes no group is lit
+    groupsEl.classList.add('auto');
+    groupsEl.querySelectorAll('.opt').forEach(o => o.classList.toggle('lit', rt.brought !== 'unknown' && o.dataset.g === groupOf(rt)));
+    autoRouteTimer = setTimeout(autoRouteStep, AUTO_ROUTE_MS);
+  }, showing ? 350 : 0);
+}
+function stopAutoRoutes() {
+  if (autoRouteTimer) { hoverRoute = null; tip.style.display = 'none'; requestDraw(); }
+  tip.style.transition = ''; tip.style.opacity = 1;            // your own hover: the box shows at once
+  clearTimeout(autoRouteTimer); autoRouteTimer = null;
+  groupsEl.classList.remove('auto');
+  groupsEl.querySelectorAll('.opt.lit').forEach(o => o.classList.remove('lit'));
+}
+
+// ---- Keys: → or space = next, ← = back
+function stemKey(key) {
+  if (EMBED && (folding || animStart === Infinity)) return;      // embedded and not open: ignore
+  if (key === 'ArrowRight' || key === ' ') stemGo(stemTarget + 1);
+  if (key === 'ArrowLeft') stemGo(stemTarget - 1);
+}
+addEventListener('keydown', e => {
+  if (e.key === ' ' || e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+    e.preventDefault();                                          // (the year slider / play button don't take them)
+    if (document.activeElement && document.activeElement !== document.body) document.activeElement.blur();
+    stemKey(e.key);
+  }
+});
+// embedded: the flower page passes the keys on while this map is open
+window.addEventListener('message', e => { if (e.data && e.data.type === 'history-key') stemKey(e.data.key); });
 window.addEventListener('resize', () => { fitToWindow(); requestDraw(); });
 
 // Embedded: the flower page says "open", with where each square sits right now
@@ -1934,6 +2228,7 @@ window.addEventListener('message', e => {
   requestDraw();
 });
 fitToWindow();
+placeStem();                     // the stem under the map, now that the map has its place
 requestDraw();
 </script>
 </body>

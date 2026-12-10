@@ -330,7 +330,7 @@ window.HISTORY_RECORDS = [
 "what": "introduction",
 "who": "not stated",
 "why": "'as ornamental plant and cattle feed' (deliberate)",
-"said": "'Imported to Japan around 1880-1900. Established by 1972.' Introduced 'as ornamental plant and cattle feed'.",
+"said": "'Origin USA'. 'Imported to Japan around 1880-1900. Established by 1972.' Introduced 'as ornamental plant and cattle feed'.",
 "source": "NIES Japan (web)",
 "sourceFull": "National Institute for Environmental Studies, Japan (web): Invasive Species of Japan - Eichhornia crassipes",
 "pages": "web page",
@@ -1731,4 +1731,4 @@ window.HISTORY_SOURCES = {
 "Wikipedia": "Wikipedia article 'Water hyacinth in Lake Victoria', citing UN News and Marine Pollution Bulletin.",
 "ThinkLandscape": "Global Landscapes Forum news article, citing Gueerena et al. 2015."
 };
-window.HISTORY_STATS = {"records": 92, "sources": 20};
+window.HISTORY_STATS = {"records": 99, "sources": 24};
