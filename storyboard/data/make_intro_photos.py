@@ -187,6 +187,8 @@ for s in sheets:
 pick_photos = [p for p in pick_photos if p["id"] not in EXCLUDE]
 spares = pick_photos[N_PHOTOS:N_PHOTOS + N_SPARE]
 pick_photos = pick_photos[:N_PHOTOS]
+for p in pick_photos + spares:
+    p["flower"] = True                # flower close-ups (index.html pops these open beside the brief)
 pick_sheets = [p for p in pick_sheets if p["id"] not in EXCLUDE]
 
 # Non-flowering photos: the hand-picked people photos, then random mats/grass/ponds

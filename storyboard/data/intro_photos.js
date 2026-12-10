@@ -8,7 +8,8 @@ window.INTRO_PHOTOS = [
 "by": "Nonbinary-Naturalist",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2576417017",
@@ -17,7 +18,8 @@ window.INTRO_PHOTOS = [
 "by": "floresdecoahuilasma",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6422311322",
@@ -35,7 +37,8 @@ window.INTRO_PHOTOS = [
 "by": "Any Arres",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "464665782",
@@ -71,7 +74,8 @@ window.INTRO_PHOTOS = [
 "by": "fredtavares",
 "year": "2016",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3925175859",
@@ -80,7 +84,8 @@ window.INTRO_PHOTOS = [
 "by": "Donizete Carvalho",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3466269487",
@@ -89,7 +94,8 @@ window.INTRO_PHOTOS = [
 "by": "lava_chen",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4165680593",
@@ -98,7 +104,8 @@ window.INTRO_PHOTOS = [
 "by": "Patricia María Maya Soto",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6320216826",
@@ -116,7 +123,8 @@ window.INTRO_PHOTOS = [
 "by": "Luis Vigosa",
 "year": "2014",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3399306326",
@@ -125,7 +133,8 @@ window.INTRO_PHOTOS = [
 "by": "彭啟賢",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3466219079",
@@ -134,7 +143,8 @@ window.INTRO_PHOTOS = [
 "by": "paola_alex",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2626212217",
@@ -143,7 +153,8 @@ window.INTRO_PHOTOS = [
 "by": "Opuntia Cadereytensis",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2350308863",
@@ -170,7 +181,8 @@ window.INTRO_PHOTOS = [
 "by": "Langzi",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2592273352",
@@ -188,7 +200,8 @@ window.INTRO_PHOTOS = [
 "by": "Ganjar Cahyadi",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3772532571",
@@ -197,7 +210,8 @@ window.INTRO_PHOTOS = [
 "by": "Maricruz Torralba Zopiyactle",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3398636016",
@@ -206,7 +220,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5903790944",
@@ -215,7 +230,8 @@ window.INTRO_PHOTOS = [
 "by": "hollyyoung",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3772803325",
@@ -224,7 +240,8 @@ window.INTRO_PHOTOS = [
 "by": "Ricardo da Silva Ribeiro",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3881389803",
@@ -233,7 +250,8 @@ window.INTRO_PHOTOS = [
 "by": "Álvaro San José Elizundia",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3337499718",
@@ -242,7 +260,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1914357201",
@@ -251,7 +270,8 @@ window.INTRO_PHOTOS = [
 "by": "Giovanni Leon",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5166785668",
@@ -260,7 +280,8 @@ window.INTRO_PHOTOS = [
 "by": "ONG OeBenin",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4952976362",
@@ -269,7 +290,8 @@ window.INTRO_PHOTOS = [
 "by": "Adarsh T",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3860681827",
@@ -278,7 +300,8 @@ window.INTRO_PHOTOS = [
 "by": "Carlos Zavala Navarrete",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4597415353",
@@ -287,7 +310,8 @@ window.INTRO_PHOTOS = [
 "by": "Dubravka Skalamera",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4102734308",
@@ -296,7 +320,8 @@ window.INTRO_PHOTOS = [
 "by": "Emiliano Hernández Mejía",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2445132445",
@@ -305,7 +330,8 @@ window.INTRO_PHOTOS = [
 "by": "Miguel Ángel Salinas Cruz",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6273783748",
@@ -314,7 +340,8 @@ window.INTRO_PHOTOS = [
 "by": "there_be_dragons",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2294511066",
@@ -323,7 +350,8 @@ window.INTRO_PHOTOS = [
 "by": "Lynn Pyle",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1914324787",
@@ -332,7 +360,8 @@ window.INTRO_PHOTOS = [
 "by": "Cesar Lezama",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2609082405",
@@ -341,7 +370,8 @@ window.INTRO_PHOTOS = [
 "by": "Erick Noe Tapia Banda",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4980673742",
@@ -350,7 +380,8 @@ window.INTRO_PHOTOS = [
 "by": "Christine Margaret Lynch",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "464849634",
@@ -368,7 +399,8 @@ window.INTRO_PHOTOS = [
 "by": "Mauricio Velazquez",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2592305513",
@@ -386,7 +418,8 @@ window.INTRO_PHOTOS = [
 "by": "kikeda",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2823152315",
@@ -395,7 +428,8 @@ window.INTRO_PHOTOS = [
 "by": "darlildo",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1930079266",
@@ -440,7 +474,8 @@ window.INTRO_PHOTOS = [
 "by": "Sinaloa Silvestre",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2236850512",
@@ -449,7 +484,8 @@ window.INTRO_PHOTOS = [
 "by": "JaguarGozandoSelva",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2813952620",
@@ -458,7 +494,8 @@ window.INTRO_PHOTOS = [
 "by": "Diego Manzano Méndez",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6130765481",
@@ -467,7 +504,8 @@ window.INTRO_PHOTOS = [
 "by": "Lorena Zapata",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2873926684",
@@ -476,7 +514,8 @@ window.INTRO_PHOTOS = [
 "by": "Sanjana Kajawe",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "464699409",
@@ -494,7 +533,8 @@ window.INTRO_PHOTOS = [
 "by": "christiang06",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3858478866",
@@ -503,7 +543,8 @@ window.INTRO_PHOTOS = [
 "by": "Marcie.Praetorius",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3113653588",
@@ -512,7 +553,8 @@ window.INTRO_PHOTOS = [
 "by": "Francisco Herrera",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5063165952",
@@ -521,7 +563,8 @@ window.INTRO_PHOTOS = [
 "by": "Raúl E. Castillo Cupul",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3307339086",
@@ -530,7 +573,8 @@ window.INTRO_PHOTOS = [
 "by": "Nelson Wisnik",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4177482328",
@@ -539,7 +583,8 @@ window.INTRO_PHOTOS = [
 "by": "Eduardo Fernández Reza",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2992743504",
@@ -548,7 +593,8 @@ window.INTRO_PHOTOS = [
 "by": "bmwooten",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4923617214",
@@ -557,7 +603,8 @@ window.INTRO_PHOTOS = [
 "by": "Văn Thế Phạm",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4438864597",
@@ -566,7 +613,8 @@ window.INTRO_PHOTOS = [
 "by": "z_kia_r",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4506272841",
@@ -575,7 +623,8 @@ window.INTRO_PHOTOS = [
 "by": "Nil Rodrigues",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2814228728",
@@ -584,7 +633,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1928915313",
@@ -620,7 +670,8 @@ window.INTRO_PHOTOS = [
 "by": "amantedarmanin",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4535692561",
@@ -629,7 +680,8 @@ window.INTRO_PHOTOS = [
 "by": "Frank Thomas Sautter",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5154705488",
@@ -638,7 +690,8 @@ window.INTRO_PHOTOS = [
 "by": "Sinaloa Silvestre",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2609323799",
@@ -647,7 +700,8 @@ window.INTRO_PHOTOS = [
 "by": "chobuck",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5292392742",
@@ -656,7 +710,8 @@ window.INTRO_PHOTOS = [
 "by": "kelly_swing",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6334213797",
@@ -665,7 +720,8 @@ window.INTRO_PHOTOS = [
 "by": "rtmhasvai",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5134387870",
@@ -683,7 +739,8 @@ window.INTRO_PHOTOS = [
 "by": "Cristina Girão Vieira",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2999206878",
@@ -692,7 +749,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1586135347",
@@ -701,7 +759,8 @@ window.INTRO_PHOTOS = [
 "by": "adel-fridus",
 "year": "2015",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3407930753",
@@ -710,7 +769,8 @@ window.INTRO_PHOTOS = [
 "by": "vpatrick",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3307395477",
@@ -719,7 +779,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3307332653",
@@ -728,7 +789,8 @@ window.INTRO_PHOTOS = [
 "by": "Bruce Neville",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3399297793",
@@ -737,7 +799,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3014060634",
@@ -746,7 +809,8 @@ window.INTRO_PHOTOS = [
 "by": "Enrique Díaz",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3912185602",
@@ -755,7 +819,8 @@ window.INTRO_PHOTOS = [
 "by": "kumi_drumjam",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3330652186",
@@ -764,7 +829,8 @@ window.INTRO_PHOTOS = [
 "by": "Nelson Wisnik",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4867565047",
@@ -782,7 +848,8 @@ window.INTRO_PHOTOS = [
 "by": "gavingoodwan",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3873192020",
@@ -800,7 +867,8 @@ window.INTRO_PHOTOS = [
 "by": "Noé Abraham Muñoz Padilla",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4438966469",
@@ -809,7 +877,8 @@ window.INTRO_PHOTOS = [
 "by": "hipolito0901",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4908850799",
@@ -818,7 +887,8 @@ window.INTRO_PHOTOS = [
 "by": "z_kia_r",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5063489510",
@@ -827,7 +897,8 @@ window.INTRO_PHOTOS = [
 "by": "Stéphane Mars",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1319803762",
@@ -863,7 +934,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4863645489",
@@ -872,7 +944,8 @@ window.INTRO_PHOTOS = [
 "by": "Rhayna Primão",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4162304727",
@@ -881,7 +954,8 @@ window.INTRO_PHOTOS = [
 "by": "\"Orquidario y Jardín Botánico \"\"Comitán\"\"\"",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1929416884",
@@ -908,7 +982,8 @@ window.INTRO_PHOTOS = [
 "by": "Kara Matthews",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4596800944",
@@ -917,7 +992,8 @@ window.INTRO_PHOTOS = [
 "by": "Pablo Cauã da Silva Toledo",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4424233767",
@@ -926,7 +1002,8 @@ window.INTRO_PHOTOS = [
 "by": "Cristina Girão Vieira",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1929014802",
@@ -944,7 +1021,8 @@ window.INTRO_PHOTOS = [
 "by": "Diego Manzano Méndez",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4512117781",
@@ -953,7 +1031,8 @@ window.INTRO_PHOTOS = [
 "by": "Akhil MA",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3384892318",
@@ -971,7 +1050,8 @@ window.INTRO_PHOTOS = [
 "by": "Christopher Bivins",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5231488694",
@@ -989,7 +1069,8 @@ window.INTRO_PHOTOS = [
 "by": "Pamela Tapia Díaz",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5167897302",
@@ -1016,7 +1097,8 @@ window.INTRO_PHOTOS = [
 "by": "Juan Lopez",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4852844616",
@@ -1034,7 +1116,8 @@ window.INTRO_PHOTOS = [
 "by": "zaira_mejia1",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3337577504",
@@ -1043,7 +1126,8 @@ window.INTRO_PHOTOS = [
 "by": "katiuska19",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2826401546",
@@ -1052,7 +1136,8 @@ window.INTRO_PHOTOS = [
 "by": "Eduardo Chacón Madrigal",
 "year": "2012",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4091472572",
@@ -1061,7 +1146,8 @@ window.INTRO_PHOTOS = [
 "by": "felixmoralesramos",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2860110073",
@@ -1070,7 +1156,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "465160208",
@@ -1097,7 +1184,8 @@ window.INTRO_PHOTOS = [
 "by": "Peggy Romfh",
 "year": "2012",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2445126691",
@@ -1106,7 +1194,8 @@ window.INTRO_PHOTOS = [
 "by": "Celeste Blanco",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2868138474",
@@ -1115,7 +1204,8 @@ window.INTRO_PHOTOS = [
 "by": "Melina Suárez",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "465129314",
@@ -1133,7 +1223,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4987798165",
@@ -1142,7 +1233,8 @@ window.INTRO_PHOTOS = [
 "by": "Dubravka Skalamera",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "464901194",
@@ -1160,7 +1252,8 @@ window.INTRO_PHOTOS = [
 "by": "ronthill",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3044688969",
@@ -1169,7 +1262,8 @@ window.INTRO_PHOTOS = [
 "by": "Douglas Tenório",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5889473672",
@@ -1196,7 +1290,8 @@ window.INTRO_PHOTOS = [
 "by": "persefone_b",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3117759477",
@@ -1205,7 +1300,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2592232689",
@@ -1241,7 +1337,8 @@ window.INTRO_PHOTOS = [
 "by": "Lucas C. Marinho",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2265835982",
@@ -1250,7 +1347,8 @@ window.INTRO_PHOTOS = [
 "by": "Alfonso Gutiérrez Aldana",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3760071273",
@@ -1259,7 +1357,8 @@ window.INTRO_PHOTOS = [
 "by": "hoyf",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5890083186",
@@ -1277,7 +1376,8 @@ window.INTRO_PHOTOS = [
 "by": "camilxr05",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1928397604",
@@ -1295,7 +1395,8 @@ window.INTRO_PHOTOS = [
 "by": "adrijon",
 "year": "2010",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3912055950",
@@ -1304,7 +1405,8 @@ window.INTRO_PHOTOS = [
 "by": "liztamayo",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3355439775",
@@ -1313,7 +1415,8 @@ window.INTRO_PHOTOS = [
 "by": "Merav Vonshak",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5904082638",
@@ -1340,7 +1443,8 @@ window.INTRO_PHOTOS = [
 "by": "Luis G Restrepo",
 "year": "2015",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6353391396",
@@ -1349,7 +1453,8 @@ window.INTRO_PHOTOS = [
 "by": "Shobie",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4054938499",
@@ -1358,7 +1463,8 @@ window.INTRO_PHOTOS = [
 "by": "aleneg",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1305159886",
@@ -1367,7 +1473,8 @@ window.INTRO_PHOTOS = [
 "by": "Opuntia Cadereytensis",
 "year": "2016",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6869329247",
@@ -1385,7 +1492,8 @@ window.INTRO_PHOTOS = [
 "by": "Wouter Koch",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2294444227",
@@ -1394,7 +1502,8 @@ window.INTRO_PHOTOS = [
 "by": "garrettlee",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4413383929",
@@ -1403,7 +1512,8 @@ window.INTRO_PHOTOS = [
 "by": "Mila Turov",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3915302876",
@@ -1412,7 +1522,8 @@ window.INTRO_PHOTOS = [
 "by": "Geovane Siqueira",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1883533081",
@@ -1421,7 +1532,8 @@ window.INTRO_PHOTOS = [
 "by": "Andrea Correa",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6480191312",
@@ -1430,7 +1542,8 @@ window.INTRO_PHOTOS = [
 "by": "Anastasiia Samokhvalova",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2813938767",
@@ -1439,7 +1552,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3772596094",
@@ -1448,7 +1562,8 @@ window.INTRO_PHOTOS = [
 "by": "Noemi",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2992872567",
@@ -1457,7 +1572,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2626546654",
@@ -1466,7 +1582,8 @@ window.INTRO_PHOTOS = [
 "by": "Ananda Virgiana Prima Dewi",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2235495712",
@@ -1475,7 +1592,8 @@ window.INTRO_PHOTOS = [
 "by": "Rodrigo Arrazola",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5133970587",
@@ -1484,7 +1602,8 @@ window.INTRO_PHOTOS = [
 "by": "wyldkynd",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4442502511",
@@ -1493,7 +1612,8 @@ window.INTRO_PHOTOS = [
 "by": "Edgar Miranda",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5889975907",
@@ -1511,7 +1631,8 @@ window.INTRO_PHOTOS = [
 "by": "SALVADOR PENICHE",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5153613594",
@@ -1520,7 +1641,8 @@ window.INTRO_PHOTOS = [
 "by": "Kownish Das",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4177295077",
@@ -1529,7 +1651,8 @@ window.INTRO_PHOTOS = [
 "by": "Javier Esparza",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2868305264",
@@ -1538,7 +1661,8 @@ window.INTRO_PHOTOS = [
 "by": "joycelin",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3124678617",
@@ -1547,7 +1671,8 @@ window.INTRO_PHOTOS = [
 "by": "Fabio Thaines, Engº Florestal",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4153362007",
@@ -1556,7 +1681,8 @@ window.INTRO_PHOTOS = [
 "by": "Daniel Correia",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4935675852",
@@ -1565,7 +1691,8 @@ window.INTRO_PHOTOS = [
 "by": "Rodrigo Paiva Lázaro",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5935354680",
@@ -1574,7 +1701,8 @@ window.INTRO_PHOTOS = [
 "by": "Karen Skelton",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4987678011",
@@ -1583,7 +1711,8 @@ window.INTRO_PHOTOS = [
 "by": "Pablo Fraire",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5217207934",
@@ -1592,7 +1721,8 @@ window.INTRO_PHOTOS = [
 "by": "tamaroka",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1929005195",
@@ -1610,7 +1740,8 @@ window.INTRO_PHOTOS = [
 "by": "sghereford",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5897172500",
@@ -1619,7 +1750,8 @@ window.INTRO_PHOTOS = [
 "by": "posseidon_caribe",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5838194407",
@@ -1664,7 +1796,8 @@ window.INTRO_PHOTOS = [
 "by": "Karely Lagunes",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "465127019",
@@ -1682,7 +1815,8 @@ window.INTRO_PHOTOS = [
 "by": "Ingrid Dávila",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4952773055",
@@ -1691,7 +1825,8 @@ window.INTRO_PHOTOS = [
 "by": "Natalia Peláez Bedoya",
 "year": "2007",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1929770605",
@@ -1709,7 +1844,8 @@ window.INTRO_PHOTOS = [
 "by": "emmafallon01",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3468949862",
@@ -1718,7 +1854,8 @@ window.INTRO_PHOTOS = [
 "by": "joseluisblazquez",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2028478655",
@@ -1727,7 +1864,8 @@ window.INTRO_PHOTOS = [
 "by": "Ivani Martínez",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3355089897",
@@ -1736,7 +1874,8 @@ window.INTRO_PHOTOS = [
 "by": "migueltorrespadilla",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6273702991",
@@ -1745,7 +1884,8 @@ window.INTRO_PHOTOS = [
 "by": "Jean Costa",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4852256425",
@@ -1754,7 +1894,8 @@ window.INTRO_PHOTOS = [
 "by": "Pablo Cauã da Silva Toledo",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4978505062",
@@ -1763,7 +1904,8 @@ window.INTRO_PHOTOS = [
 "by": "Jugal Patel",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2550077736",
@@ -1772,7 +1914,8 @@ window.INTRO_PHOTOS = [
 "by": "Klaus Bohn",
 "year": "2009",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3018117258",
@@ -1781,7 +1924,8 @@ window.INTRO_PHOTOS = [
 "by": "Gil ramirez",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2429596264",
@@ -1790,7 +1934,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3888707165",
@@ -1799,7 +1944,8 @@ window.INTRO_PHOTOS = [
 "by": "Diego Manzano Méndez",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1318693142",
@@ -1826,7 +1972,8 @@ window.INTRO_PHOTOS = [
 "by": "Chris Lloyd",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5867788717",
@@ -1835,7 +1982,8 @@ window.INTRO_PHOTOS = [
 "by": "Andreas De Beer",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4430993069",
@@ -1844,7 +1992,8 @@ window.INTRO_PHOTOS = [
 "by": "Fátima Isabel Parra Rodríguez",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3902352024",
@@ -1853,7 +2002,8 @@ window.INTRO_PHOTOS = [
 "by": "vinicius_s_domingues",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1703149195",
@@ -1862,7 +2012,8 @@ window.INTRO_PHOTOS = [
 "by": "Merav Vonshak",
 "year": "2006",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5760017214",
@@ -1871,7 +2022,8 @@ window.INTRO_PHOTOS = [
 "by": "lichenmarie",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4006602688",
@@ -1880,7 +2032,8 @@ window.INTRO_PHOTOS = [
 "by": "Luis Guillermo",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6579780767",
@@ -1889,7 +2042,8 @@ window.INTRO_PHOTOS = [
 "by": "cfield525",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4946235440",
@@ -1898,7 +2052,8 @@ window.INTRO_PHOTOS = [
 "by": "abcdefgewing",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3090712188",
@@ -1907,7 +2062,8 @@ window.INTRO_PHOTOS = [
 "by": "Max Brujula",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4953081594",
@@ -1916,7 +2072,8 @@ window.INTRO_PHOTOS = [
 "by": "Luis de Ossorno",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4421220008",
@@ -1925,7 +2082,8 @@ window.INTRO_PHOTOS = [
 "by": "Bart Wursten",
 "year": "2010",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1929706607",
@@ -1943,7 +2101,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2513732795",
@@ -1970,7 +2129,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2513732578",
@@ -1988,7 +2148,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3384082832",
@@ -1997,7 +2158,8 @@ window.INTRO_PHOTOS = [
 "by": "innovativegary",
 "year": "2016",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6195247849",
@@ -2006,7 +2168,8 @@ window.INTRO_PHOTOS = [
 "by": "confetti_shrimp",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3384033469",
@@ -2015,7 +2178,8 @@ window.INTRO_PHOTOS = [
 "by": "katiuska19",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6321019614",
@@ -2024,7 +2188,8 @@ window.INTRO_PHOTOS = [
 "by": "عراقي إيكو",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3031843362",
@@ -2033,7 +2198,8 @@ window.INTRO_PHOTOS = [
 "by": "Edson Guilherme",
 "year": "2015",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5920140619",
@@ -2051,7 +2217,8 @@ window.INTRO_PHOTOS = [
 "by": "Christian Grenier",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3456767899",
@@ -2060,7 +2227,8 @@ window.INTRO_PHOTOS = [
 "by": "Nelson Wisnik",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2592295388",
@@ -2078,7 +2246,8 @@ window.INTRO_PHOTOS = [
 "by": "John Eppler",
 "year": "2012",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3090755997",
@@ -2087,7 +2256,8 @@ window.INTRO_PHOTOS = [
 "by": "Kevin",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5139961772",
@@ -2114,7 +2284,8 @@ window.INTRO_PHOTOS = [
 "by": "gillbsydney",
 "year": "2017",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "464665781",
@@ -2132,7 +2303,8 @@ window.INTRO_PHOTOS = [
 "by": "Md Mominur Islam",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5897179460",
@@ -2141,7 +2313,8 @@ window.INTRO_PHOTOS = [
 "by": "Patricia",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6469742960",
@@ -2150,7 +2323,8 @@ window.INTRO_PHOTOS = [
 "by": "NOEDITS",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3873348939",
@@ -2159,7 +2333,8 @@ window.INTRO_PHOTOS = [
 "by": "beautyobserver",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4980748508",
@@ -2168,7 +2343,8 @@ window.INTRO_PHOTOS = [
 "by": "Wang Tianshan",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4973804920",
@@ -2177,7 +2353,8 @@ window.INTRO_PHOTOS = [
 "by": "Thomas Tam",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4926361678",
@@ -2186,7 +2363,8 @@ window.INTRO_PHOTOS = [
 "by": "Niurka Arelis Calle Vega",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6185326932",
@@ -2195,7 +2373,8 @@ window.INTRO_PHOTOS = [
 "by": "Valeria Vieira",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4011495258",
@@ -2204,7 +2383,8 @@ window.INTRO_PHOTOS = [
 "by": "Jean-Serge",
 "year": "2005",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6179509837",
@@ -2222,7 +2402,8 @@ window.INTRO_PHOTOS = [
 "by": "Luis Trinchan",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2423193677",
@@ -2240,7 +2421,8 @@ window.INTRO_PHOTOS = [
 "by": "Tomás Molina Ehrman",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5167351523",
@@ -2258,7 +2440,8 @@ window.INTRO_PHOTOS = [
 "by": "Fernando",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1668830721",
@@ -2267,7 +2450,8 @@ window.INTRO_PHOTOS = [
 "by": "Giss D’Ama Dor",
 "year": "2017",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2859997466",
@@ -2276,7 +2460,8 @@ window.INTRO_PHOTOS = [
 "by": "Nelson Wisnik",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3302056205",
@@ -2294,7 +2479,8 @@ window.INTRO_PHOTOS = [
 "by": "Danely Balboa Lopez",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1929196328",
@@ -2312,7 +2498,8 @@ window.INTRO_PHOTOS = [
 "by": "David L. Hoover",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4413921238",
@@ -2321,7 +2508,8 @@ window.INTRO_PHOTOS = [
 "by": "Fitz Clarke",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5889412329",
@@ -2330,7 +2518,8 @@ window.INTRO_PHOTOS = [
 "by": "Jean Costa",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2611165144",
@@ -2339,7 +2528,8 @@ window.INTRO_PHOTOS = [
 "by": "Pauline Singleton",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3858743928",
@@ -2348,7 +2538,8 @@ window.INTRO_PHOTOS = [
 "by": "Whaldener Endo",
 "year": "2009",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3113557490",
@@ -2357,7 +2548,8 @@ window.INTRO_PHOTOS = [
 "by": "sandra_luz",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2592214788",
@@ -2375,7 +2567,8 @@ window.INTRO_PHOTOS = [
 "by": "Krishna Verma",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4424133612",
@@ -2384,7 +2577,8 @@ window.INTRO_PHOTOS = [
 "by": "Татьяна Химера",
 "year": "2006",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3061779857",
@@ -2393,7 +2587,8 @@ window.INTRO_PHOTOS = [
 "by": "brendavive",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4926275099",
@@ -2402,7 +2597,8 @@ window.INTRO_PHOTOS = [
 "by": "krolipikan",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4076183716",
@@ -2411,7 +2607,8 @@ window.INTRO_PHOTOS = [
 "by": "Mauricio Rodrigo Schmitt",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3124572129",
@@ -2420,7 +2617,8 @@ window.INTRO_PHOTOS = [
 "by": "Enot Poluskuns",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4091643081",
@@ -2429,7 +2627,8 @@ window.INTRO_PHOTOS = [
 "by": "Pablo Cauã da Silva Toledo",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2634565204",
@@ -2438,7 +2637,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5909369164",
@@ -2456,7 +2656,8 @@ window.INTRO_PHOTOS = [
 "by": "sparkypetunia",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2563646480",
@@ -2465,7 +2666,8 @@ window.INTRO_PHOTOS = [
 "by": "Rubinia Hernandez Montesinos",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1677346809",
@@ -2474,7 +2676,8 @@ window.INTRO_PHOTOS = [
 "by": "Diego Manzano Méndez",
 "year": "2017",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1930511916",
@@ -2492,7 +2695,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "464980980",
@@ -2510,7 +2714,8 @@ window.INTRO_PHOTOS = [
 "by": "Normando Santiago",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2625860062",
@@ -2528,7 +2733,8 @@ window.INTRO_PHOTOS = [
 "by": "Dallas Levey",
 "year": "2017",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3321299547",
@@ -2537,7 +2743,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4868121731",
@@ -2546,7 +2753,8 @@ window.INTRO_PHOTOS = [
 "by": "Jim Moore (Maryland)",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2236852042",
@@ -2555,7 +2763,8 @@ window.INTRO_PHOTOS = [
 "by": "Madeleine FzTc",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6131320022",
@@ -2573,7 +2782,8 @@ window.INTRO_PHOTOS = [
 "by": "tanxiangmu_sandalwood",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5187734129",
@@ -2582,7 +2792,8 @@ window.INTRO_PHOTOS = [
 "by": "YALDA",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1930556338",
@@ -2600,7 +2811,8 @@ window.INTRO_PHOTOS = [
 "by": "rcky",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3988653067",
@@ -2609,7 +2821,8 @@ window.INTRO_PHOTOS = [
 "by": "wanderingeden",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1572381927",
@@ -2618,7 +2831,8 @@ window.INTRO_PHOTOS = [
 "by": "Ramiro Salazar",
 "year": "2017",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2592213872",
@@ -2636,7 +2850,8 @@ window.INTRO_PHOTOS = [
 "by": "gpowless",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3705491215",
@@ -2645,7 +2860,8 @@ window.INTRO_PHOTOS = [
 "by": "Efraín Octavio Aguilar Pérez",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3415540660",
@@ -2654,7 +2870,8 @@ window.INTRO_PHOTOS = [
 "by": "delafuente",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1291680409",
@@ -2663,7 +2880,8 @@ window.INTRO_PHOTOS = [
 "by": "niz",
 "year": "2012",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4500809651",
@@ -2672,7 +2890,8 @@ window.INTRO_PHOTOS = [
 "by": "Edgar Miranda",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6499460557",
@@ -2690,7 +2909,8 @@ window.INTRO_PHOTOS = [
 "by": "lava_chen",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4954461002",
@@ -2699,7 +2919,8 @@ window.INTRO_PHOTOS = [
 "by": "jinzlung",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3124584732",
@@ -2708,7 +2929,8 @@ window.INTRO_PHOTOS = [
 "by": "Azucena",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5892692489",
@@ -2726,7 +2948,8 @@ window.INTRO_PHOTOS = [
 "by": "cstobie",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5920221492",
@@ -2753,7 +2976,8 @@ window.INTRO_PHOTOS = [
 "by": "cd1970",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6499316205",
@@ -2762,7 +2986,8 @@ window.INTRO_PHOTOS = [
 "by": "caos t. s.",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6413448080",
@@ -2771,7 +2996,8 @@ window.INTRO_PHOTOS = [
 "by": "Silvana Diedrich",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3759422803",
@@ -2780,7 +3006,8 @@ window.INTRO_PHOTOS = [
 "by": "irving_wild",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3328066435",
@@ -2789,7 +3016,8 @@ window.INTRO_PHOTOS = [
 "by": "Valeria Huerta",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6452485011",
@@ -2807,7 +3035,8 @@ window.INTRO_PHOTOS = [
 "by": "gerrysg",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2265866299",
@@ -2816,7 +3045,8 @@ window.INTRO_PHOTOS = [
 "by": "David Gustavo R Bonastre",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4438793749",
@@ -2843,7 +3073,8 @@ window.INTRO_PHOTOS = [
 "by": "Karla García",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5935702443",
@@ -2852,7 +3083,8 @@ window.INTRO_PHOTOS = [
 "by": "Jean Costa",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1453391519",
@@ -2861,7 +3093,8 @@ window.INTRO_PHOTOS = [
 "by": "Eduardo Urias",
 "year": "2015",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4420930766",
@@ -2870,7 +3103,8 @@ window.INTRO_PHOTOS = [
 "by": "diegora290",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3124560759",
@@ -2879,7 +3113,8 @@ window.INTRO_PHOTOS = [
 "by": "Nelson Wisnik",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3988661231",
@@ -2888,7 +3123,8 @@ window.INTRO_PHOTOS = [
 "by": "Kathy Richardson",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6869141449",
@@ -2906,7 +3142,8 @@ window.INTRO_PHOTOS = [
 "by": "Luis Humberto Vicente-Rivera",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4424267914",
@@ -2915,7 +3152,8 @@ window.INTRO_PHOTOS = [
 "by": "Diego Manzano Méndez",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3355354458",
@@ -2924,7 +3162,8 @@ window.INTRO_PHOTOS = [
 "by": "chiuluan",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1019585132",
@@ -2942,7 +3181,8 @@ window.INTRO_PHOTOS = [
 "by": "Victor HOYEAU",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6919152684",
@@ -2951,7 +3191,8 @@ window.INTRO_PHOTOS = [
 "by": "James K. Wetterer",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2625863911",
@@ -2969,7 +3210,8 @@ window.INTRO_PHOTOS = [
 "by": "miguel_macedo",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4465740069",
@@ -2978,7 +3220,8 @@ window.INTRO_PHOTOS = [
 "by": "richard crook",
 "year": "2015",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4852154216",
@@ -2987,7 +3230,8 @@ window.INTRO_PHOTOS = [
 "by": "grinnin",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "464904568",
@@ -3005,7 +3249,8 @@ window.INTRO_PHOTOS = [
 "by": "Sarah Wang",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1928069766",
@@ -3023,7 +3268,8 @@ window.INTRO_PHOTOS = [
 "by": "Danang Haryo Jati",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1931156898",
@@ -3041,7 +3287,8 @@ window.INTRO_PHOTOS = [
 "by": "Carlos Venegas-Elizondo",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4846806820",
@@ -3050,7 +3297,8 @@ window.INTRO_PHOTOS = [
 "by": "Pablo Cauã da Silva Toledo",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4413882549",
@@ -3059,7 +3307,8 @@ window.INTRO_PHOTOS = [
 "by": "Nonbinary-Naturalist",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3338146806",
@@ -3086,7 +3335,8 @@ window.INTRO_PHOTOS = [
 "by": "Karen Skelton",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5141077176",
@@ -3095,7 +3345,8 @@ window.INTRO_PHOTOS = [
 "by": "Татьяна Химера",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2243019225",
@@ -3104,7 +3355,8 @@ window.INTRO_PHOTOS = [
 "by": "entiminae",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5176334693",
@@ -3131,7 +3383,8 @@ window.INTRO_PHOTOS = [
 "by": "Pablo Cauã da Silva Toledo",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1930629924",
@@ -3149,7 +3402,8 @@ window.INTRO_PHOTOS = [
 "by": "Erinne G.",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4134012934",
@@ -3158,7 +3412,8 @@ window.INTRO_PHOTOS = [
 "by": "Ethian Licona",
 "year": "2009",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5154304471",
@@ -3167,7 +3422,8 @@ window.INTRO_PHOTOS = [
 "by": "agr_3_aldoa",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4994200759",
@@ -3176,7 +3432,8 @@ window.INTRO_PHOTOS = [
 "by": "Nico Yak",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3925199600",
@@ -3185,7 +3442,8 @@ window.INTRO_PHOTOS = [
 "by": "chu95",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3915606793",
@@ -3194,7 +3452,8 @@ window.INTRO_PHOTOS = [
 "by": "Isaac Krone",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3986020178",
@@ -3203,7 +3462,8 @@ window.INTRO_PHOTOS = [
 "by": "monitores comunitarios",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4535989608",
@@ -3221,7 +3481,8 @@ window.INTRO_PHOTOS = [
 "by": "Sarahí Díaz-Mota",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1291160811",
@@ -3230,7 +3491,8 @@ window.INTRO_PHOTOS = [
 "by": "ekdelval",
 "year": "2011",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2592213626",
@@ -3248,7 +3510,8 @@ window.INTRO_PHOTOS = [
 "by": "Diego Manzano Méndez",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3355332932",
@@ -3257,7 +3520,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "464904569",
@@ -3275,7 +3539,8 @@ window.INTRO_PHOTOS = [
 "by": "José Moreira",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4872227561",
@@ -3293,7 +3558,8 @@ window.INTRO_PHOTOS = [
 "by": "Ramesh Shenai",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5935326700",
@@ -3311,7 +3577,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6422300311",
@@ -3329,7 +3596,8 @@ window.INTRO_PHOTOS = [
 "by": "leuli",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3888755556",
@@ -3338,7 +3606,8 @@ window.INTRO_PHOTOS = [
 "by": "Geysla Freitas",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3032036377",
@@ -3347,7 +3616,8 @@ window.INTRO_PHOTOS = [
 "by": "adela06",
 "year": "2017",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2813874986",
@@ -3356,7 +3626,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3117829597",
@@ -3365,7 +3636,8 @@ window.INTRO_PHOTOS = [
 "by": "Athira M",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6870703369",
@@ -3383,7 +3655,8 @@ window.INTRO_PHOTOS = [
 "by": "pointrond",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5007186973",
@@ -3392,7 +3665,8 @@ window.INTRO_PHOTOS = [
 "by": "Manequinho Correia",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2596424145",
@@ -3401,7 +3675,8 @@ window.INTRO_PHOTOS = [
 "by": "pbulman",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3698076495",
@@ -3410,7 +3685,8 @@ window.INTRO_PHOTOS = [
 "by": "Alexander Mejia",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2592215715",
@@ -3437,7 +3713,8 @@ window.INTRO_PHOTOS = [
 "by": "Isidro A. Valdez",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4091742205",
@@ -3446,7 +3723,8 @@ window.INTRO_PHOTOS = [
 "by": "Morten Ross",
 "year": "2014",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1946332137",
@@ -3455,7 +3733,8 @@ window.INTRO_PHOTOS = [
 "by": "Duarte Frade",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2963773931",
@@ -3464,7 +3743,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4126889144",
@@ -3473,7 +3753,8 @@ window.INTRO_PHOTOS = [
 "by": "alpacageorge",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2992660107",
@@ -3482,7 +3763,8 @@ window.INTRO_PHOTOS = [
 "by": "tjeerd",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3302031495",
@@ -3491,7 +3773,8 @@ window.INTRO_PHOTOS = [
 "by": "NINA WENÓLI",
 "year": "2017",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4424198521",
@@ -3500,7 +3783,8 @@ window.INTRO_PHOTOS = [
 "by": "Татьяна Химера",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3384965637",
@@ -3509,7 +3793,8 @@ window.INTRO_PHOTOS = [
 "by": "Daniel Pineda Vera",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2465098645",
@@ -3518,7 +3803,8 @@ window.INTRO_PHOTOS = [
 "by": "Joanne Muis Redwood",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2988418981",
@@ -3527,7 +3813,8 @@ window.INTRO_PHOTOS = [
 "by": "H.T.Cheng",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4900877340",
@@ -3536,7 +3823,8 @@ window.INTRO_PHOTOS = [
 "by": "payper",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3747406415",
@@ -3545,7 +3833,8 @@ window.INTRO_PHOTOS = [
 "by": "Célio Moura Neto",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "1453365724",
@@ -3554,7 +3843,8 @@ window.INTRO_PHOTOS = [
 "by": "Luis E. Morales",
 "year": "2017",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2366018951",
@@ -3563,7 +3853,8 @@ window.INTRO_PHOTOS = [
 "by": "mamiferosbioblitz",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4062794040",
@@ -3572,7 +3863,8 @@ window.INTRO_PHOTOS = [
 "by": "rkluzco",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2992866554",
@@ -3581,7 +3873,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4424640355",
@@ -3590,7 +3883,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3785024661",
@@ -3599,7 +3893,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6130468964",
@@ -3608,7 +3903,8 @@ window.INTRO_PHOTOS = [
 "by": "Paulo C. O. Cunha",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3398635171",
@@ -3617,7 +3913,8 @@ window.INTRO_PHOTOS = [
 "by": "Gabriel Ortiz",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6498746315",
@@ -3626,7 +3923,8 @@ window.INTRO_PHOTOS = [
 "by": "Luis G Restrepo",
 "year": "2010",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2898456057",
@@ -3635,7 +3933,8 @@ window.INTRO_PHOTOS = [
 "by": "mfeaver",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5140052651",
@@ -3644,7 +3943,8 @@ window.INTRO_PHOTOS = [
 "by": "Sameer Sayed",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4102903931",
@@ -3653,7 +3953,8 @@ window.INTRO_PHOTOS = [
 "by": "Victor Manuel Gaxiola Castro",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6519794982",
@@ -3662,7 +3963,8 @@ window.INTRO_PHOTOS = [
 "by": "kikeda",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4525012481",
@@ -3671,7 +3973,8 @@ window.INTRO_PHOTOS = [
 "by": "Arturo Velasco",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2992680010",
@@ -3680,7 +3983,8 @@ window.INTRO_PHOTOS = [
 "by": "Gil ramirez",
 "year": "2020",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3398671056",
@@ -3689,7 +3993,8 @@ window.INTRO_PHOTOS = [
 "by": "vic-ologo",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4987549866",
@@ -3698,7 +4003,8 @@ window.INTRO_PHOTOS = [
 "by": "Federico Muñoz",
 "year": "2018",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4121029826",
@@ -3707,7 +4013,8 @@ window.INTRO_PHOTOS = [
 "by": "\"Jeanene Jewett aka \"\"JJ\"\"\"",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3321098814",
@@ -3716,7 +4023,8 @@ window.INTRO_PHOTOS = [
 "by": "Nelson Wisnik",
 "year": "2021",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3860306115",
@@ -3725,7 +4033,8 @@ window.INTRO_PHOTOS = [
 "by": "Rachael Alayne",
 "year": "2022",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6871451144",
@@ -3734,7 +4043,8 @@ window.INTRO_PHOTOS = [
 "by": "Justin Millikan",
 "year": "2026",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6431145832",
@@ -3743,7 +4053,8 @@ window.INTRO_PHOTOS = [
 "by": "Emmanuel Licea",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "2273316680",
@@ -3752,7 +4063,8 @@ window.INTRO_PHOTOS = [
 "by": "Juan Carlos Fonseca Mata",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5153629291",
@@ -3761,7 +4073,8 @@ window.INTRO_PHOTOS = [
 "by": "Cecilia Fer Díaz",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "5077062505",
@@ -3770,7 +4083,8 @@ window.INTRO_PHOTOS = [
 "by": "Enzo Suarez",
 "year": "2025",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "6234428112",
@@ -3779,7 +4093,8 @@ window.INTRO_PHOTOS = [
 "by": "Diego Gallotti",
 "year": "2019",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "3466233730",
@@ -3788,7 +4103,8 @@ window.INTRO_PHOTOS = [
 "by": "Miguel A. Casado",
 "year": "1988",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4952601853",
@@ -3797,7 +4113,8 @@ window.INTRO_PHOTOS = [
 "by": "David L. Hoover",
 "year": "2024",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 },
 {
 "id": "4430526755",
@@ -3806,6 +4123,7 @@ window.INTRO_PHOTOS = [
 "by": "ixtepan",
 "year": "2023",
 "country": "all",
-"kind": "photo"
+"kind": "photo",
+"flower": true
 }
 ];   // the spares come last

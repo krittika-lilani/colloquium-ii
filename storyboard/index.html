@@ -35,8 +35,7 @@
 <title>Water Hyacinth · Storyboard</title>
 
 <!-- Loads the monospace font used for the legend and buttons -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;1,300;1,400&family=Roboto+Mono:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
+<link href="fonts/fonts.css" rel="stylesheet">   <!-- the fonts, saved locally: works offline -->
 
 <style>
   /* ---------------------------------------------------------------
@@ -90,10 +89,10 @@
   #introPhotos img { position: absolute; object-fit: cover; opacity: 0; transform: scale(0.92);
                      transition: opacity 1.2s ease, transform 0.8s ease, filter 1.2s ease; }
   #introPhotos img.in { transform: scale(1); }   /* opacity is set by the script */
-  /* Once the grid has settled: run the cursor over a tile and it pops up, in full colour */
-  #introPhotos.settled img { transition: opacity 1.2s ease, transform 0.35s ease, filter 0.35s ease; }
-  #introPhotos.settled img:hover { z-index: 6; transform: scale(4); opacity: 1 !important; filter: none !important;
-                                   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6); }
+  /* While the brief is on: one tile at a time pops open by itself, in full colour (no hovering needed) */
+  #introPhotos.settled img { transition: opacity 0.6s ease, transform 0.6s ease, filter 0.6s ease; }
+  #introPhotos.settled img.pop { z-index: 6; transform: scale(4); opacity: 1 !important; filter: none !important;
+                                 box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6); }
 
   /* The brief, over the faded grid: all italic, centred, about 60 characters a line.
      First line in IBM Plex Mono, the rest in Roboto Mono; the first line and the
@@ -111,7 +110,7 @@
               font-weight: 300; font-style: italic; font-size: clamp(22px, 3.2vw, 42px); letter-spacing: 0.12em;
               background: var(--title-gradient); -webkit-background-clip: text; background-clip: text; color: transparent;
               filter: drop-shadow(0 0 14px var(--bg)) drop-shadow(0 0 4px var(--bg));
-              transition: opacity 1.5s ease; opacity: 0; animation: titleIn 1s ease 0.1s forwards; }
+              transition: opacity 4s ease; opacity: 0; animation: titleIn 1s ease 0.1s forwards; }
   #intro .next { position: absolute; z-index: 2; bottom: 28px; left: 50%; transform: translateX(-50%);
                  font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em;
                  color: var(--ink-dim); opacity: 0; animation: titleIn 1s ease 2.8s forwards; }
@@ -1800,17 +1799,82 @@ function placeTile(img, cell) {
   const fx = x / innerWidth, fy = y / innerHeight;
   img.style.transformOrigin = `${fx < 0.2 ? 'left' : fx > 0.8 ? 'right' : 'center'} ${fy < 0.2 ? 'top' : fy > 0.8 ? 'bottom' : 'center'}`;
 }
-// The grid is full: dim everything, then bring in the brief, one paragraph after another
+// The grid is full: dim everything into a faint background, and wait for a click
 function finishGrid() {
   if (finished) return;
   finished = true;
   setTimeout(() => {
+    shownImgs.forEach(img => { img.style.transition = 'opacity 4s ease, filter 4s ease'; });   // as slow as the title
     updateFades(true);
-    introPhotosEl.classList.add('settled');
-    const brief = document.getElementById('brief');
-    brief.style.display = 'block';
-    [...brief.children].forEach((el, k) => setTimeout(() => el.classList.add('in'), 300 + k * 450));
+    setTimeout(() => {
+      shownImgs.forEach(img => { img.style.transition = ''; });
+      introPhotosEl.classList.add('settled');
+    }, 4200);
   }, 500);
+}
+// The first click brings in the brief, one paragraph after another (the next click starts the flower)
+let briefShown = false;
+function showBrief() {
+  briefShown = true;
+  clearTimeout(photoTimer);
+  finishGrid();                                   // (if the grid was still filling, it stops and dims now)
+  introTitle.style.opacity = 0;
+  const brief = document.getElementById('brief');
+  brief.style.display = 'block';
+  [...brief.children].forEach((el, k) => setTimeout(() => el.classList.add('in'), 300 + k * 450));
+  setTimeout(popNext, 1800);                      // then the pictures start opening, around the text
+}
+
+// THE POP-UPS: while the brief is read, one picture at a time opens (4x) for 2 seconds, then closes.
+// Only tiles whose opened picture stays on screen and clear of the brief are used.
+// The mix, reshuffled each round: herbarium sheets, flower close-ups and a couple of drawings.
+const POP_MIX = { sheet: 8, flower: 9, drawing: 2 };
+const POP_OPEN_MS = 2000, POP_GAP_MS = 500;
+let popQueue = [], popTimer = null, lastPop = null;
+function popRect(img) {                           // where the picture will be once opened
+  const x = parseFloat(img.style.left), y = parseFloat(img.style.top), s = parseFloat(img.style.width), S = s * 4;
+  const [ox, oy] = img.style.transformOrigin.split(' ');
+  const x0 = ox === 'left' ? x : ox === 'right' ? x + s - S : x + s / 2 - S / 2;
+  const y0 = oy === 'top' ? y : oy === 'bottom' ? y + s - S : y + s / 2 - S / 2;
+  return { l: x0, t: y0, r: x0 + S, b: y0 + S };
+}
+function clearOfBrief(img) {
+  const B = document.getElementById('brief').getBoundingClientRect(), m = 24, R = popRect(img);
+  const onScreen = R.l >= 4 && R.t >= 4 && R.r <= innerWidth - 4 && R.b <= innerHeight - 4;
+  const overlaps = R.l < B.right + m && R.r > B.left - m && R.t < B.bottom + m && R.b > B.top - m;
+  return onScreen && !overlaps;
+}
+function fillPopQueue() {
+  const pick = [];
+  for (const [kind, n] of Object.entries(POP_MIX)) {
+    const ok = shownImgs.filter(img => img.dataset.kind === kind && clearOfBrief(img));
+    for (let i = 0; i < n && ok.length; i++) pick.push(ok.splice(Math.floor(Math.random() * ok.length), 1)[0]);
+  }
+  // shuffled, but leaning: herbarium sheets toward the start, drawings toward the end
+  const lean = { sheet: 0.55, flower: 1, drawing: 1 }, start = { sheet: 0, flower: 0, drawing: 0.35 };
+  pick.forEach(img => { img.popKey = start[img.dataset.kind] + Math.random() * lean[img.dataset.kind]; });
+  pick.sort((a, b) => a.popKey - b.popKey);
+  // split by side of the screen, then take 1 or 2 from one side, 1 or 2 from the other, and so on
+  const sideOf = img => (popRect(img).l + popRect(img).r) / 2 < innerWidth / 2 ? 0 : 1;
+  const sides = [pick.filter(img => sideOf(img) === 0), pick.filter(img => sideOf(img) === 1)];
+  let side = Math.random() < 0.5 ? 0 : 1;
+  if (lastPop && sideOf(lastPop) === side) side = 1 - side;          // don't repeat the last side across rounds
+  popQueue = [];
+  while (sides[0].length || sides[1].length) {
+    if (!sides[side].length) side = 1 - side;
+    const run = 1 + Math.floor(Math.random() * 2);                   // 1 or 2 in a row
+    for (let k = 0; k < run && sides[side].length; k++) popQueue.push(sides[side].shift());
+    side = 1 - side;
+  }
+}
+function popNext() {
+  if (introEl.classList.contains('flying') || introEl.classList.contains('gone')) return;
+  if (!popQueue.length) fillPopQueue();
+  const img = popQueue.shift();
+  if (!img) return;
+  lastPop = img;
+  img.classList.add('pop');
+  popTimer = setTimeout(() => { img.classList.remove('pop'); popTimer = setTimeout(popNext, POP_GAP_MS + 600); }, POP_OPEN_MS);
 }
 // One request at a time, slowly at first, then faster. A tile is only placed once its image
 // has loaded, in the next free cell: an image that fails is simply skipped (spares fill in).
@@ -1824,6 +1888,7 @@ function showNextPhoto() {
   if (THUMBS && Object.keys(THUMBS).length && !THUMBS[p.url]) { showNextPhoto(); return; }
   const img = new Image();
   img.alt = `${p.kind === 'sheet' ? 'herbarium sheet' : p.kind === 'drawing' ? 'botanical drawing' : 'photograph'} of water hyacinth`;
+  img.dataset.kind = p.kind === 'photo' ? (p.flower ? 'flower' : 'other') : p.kind;   // for the pop-ups beside the brief
   img.onload = () => {
     if (introEl.classList.contains('gone') || photosShown >= N_TILES) return;
     const cell = cellOrder[photosShown++];
@@ -1832,7 +1897,7 @@ function showNextPhoto() {
     introPhotosEl.appendChild(img);
     shownImgs.push(img);
     requestAnimationFrame(() => { img.classList.add('in'); updateFades(false); });
-    introTitle.style.opacity = Math.max(0, 1 - photosShown / 80);   // the title fades as the grid fills
+    introTitle.style.opacity = Math.max(0, 1 - photosShown / N_TILES);   // the title fades slowly, over the whole grid
     if (photosShown >= N_TILES) finishGrid();
   };
   img.src = (window.INTRO_THUMBS || {})[p.url] || p.url;   // the small local copy if there is one
@@ -1938,6 +2003,8 @@ function drawFlights(now) {
 
 function endIntro() {
   if (introEl.classList.contains('flying') || introEl.classList.contains('gone')) return;
+  if (!briefShown) { showBrief(); return; }       // first click: the brief; second click: the flower
+  clearTimeout(popTimer); if (lastPop) lastPop.classList.remove('pop');   // stop the pop-ups
   if (PLANT_MODE) { plantIntro(); return; }       // photos fly into the plant's data squares (section 12)
   clearTimeout(photoTimer);
   introEl.classList.add('flying');                // the brief fades, the photos light up again
