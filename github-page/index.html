@@ -1,0 +1,575 @@
+<!doctype html>
+<!--
+  =====================================================================
+  FLORA NON GRATA · GITHUB PAGE (Review 3: Propose, item 3)
+  =====================================================================
+  This folder sits NEXT TO storyboard/ and never changes it.
+  It borrows the storyboard's fonts, photos and drawings by pointing to
+  ../storyboard/ (".." means "go up one folder"), so nothing is copied.
+
+  WHAT THIS PAGE DOES (so far)
+    1. The opening, from storyboard/index.html: the photos fill a grid
+       (without its top and bottom rows, so the buttons have room) and dim
+       into a faint background. The title stays.
+    2. The buttons fade in at the top together with the title.
+    3. Each button opens one page over the faded grid (no pop-ups, no plant):
+       "brief" (the storyboard's brief), "computation and design" (two ripples:
+       the three modes of each, strongest to faintest) and "system diagram"
+       (the workflow diagram from Review 1), "precedents" (the Review 1 slide) and
+       "storyboard & proof of concept" (screenshots of the storyboard, with a link to it).
+       Once a page is open, the title doesn't come back (refresh for it).
+
+  Tip: anything between /* */ or after // is a COMMENT (notes for humans).
+  =====================================================================
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>flora non grata</title>
+
+<!-- The storyboard's two fonts (IBM Plex Mono, Roboto Mono), saved in storyboard/fonts -->
+<link href="../storyboard/fonts/fonts.css" rel="stylesheet">
+
+<style>
+  /* COLOURS: the same as the storyboard */
+  :root {
+    --bg: #091710;                         /* dark forest green */
+    --ink: #ece6f6;                        /* soft white-lavender */
+    --ink-dim: rgba(236, 230, 246, 0.55);  /* faded text */
+    color-scheme: dark;
+    /* the title's gradient: lavender → pink → peach → olive (same as the storyboard) */
+    --title-gradient: linear-gradient(90deg, #d59cfa, #e0a3f8 20%, #f2aced 40%, #faacc7 60%, #e8a691 75%, #bba779 88%, #99a575);
+  }
+  html, body { margin: 0; height: 100%; background: var(--bg); overflow: hidden; color: var(--ink); }
+
+  /* ---------------------------------------------------------------
+     THE OPENING (copied from the storyboard): title + photo grid
+     --------------------------------------------------------------- */
+  #intro { position: fixed; inset: 0; background: var(--bg);
+           display: flex; align-items: center; justify-content: center; }
+  #introPhotos { position: absolute; inset: 0; overflow: hidden; }
+  #introPhotos img { position: absolute; object-fit: cover; opacity: 0; transform: scale(0.92);
+                     transition: opacity 1.2s ease, transform 0.8s ease, filter 1.2s ease; }
+  #introPhotos img.in { transform: scale(1); }   /* opacity is set by the script */
+
+  #intro h1 { position: absolute; z-index: 2; margin: 0; font-family: 'IBM Plex Mono', monospace;
+              font-weight: 300; font-style: italic; font-size: clamp(22px, 3.2vw, 42px); letter-spacing: 0.12em;
+              background: var(--title-gradient); -webkit-background-clip: text; background-clip: text; color: transparent;
+              filter: drop-shadow(0 0 14px var(--bg)) drop-shadow(0 0 4px var(--bg));
+              transition: opacity 4s ease; opacity: 0; animation: titleIn 1s ease 0.1s forwards; }
+  @keyframes titleIn { to { opacity: 1; } }
+
+  /* ---------------------------------------------------------------
+     THE BUTTONS (top): plain words, no boxes. They fade in once the
+     title, at the same time. The open one is full white and underlined.
+     --------------------------------------------------------------- */
+  #nav { position: fixed; top: 28px; left: 0; right: 0; z-index: 10;
+         display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 28px;
+         opacity: 0; animation: titleIn 1s ease 0.1s forwards; }   /* fades in with the title */
+  #nav button { background: none; border: 0; padding: 4px 0; cursor: pointer;
+                font: 300 11px 'IBM Plex Mono', monospace; letter-spacing: 0.08em;
+                color: var(--ink-dim); transition: color .2s ease; }
+  #nav button:hover { color: var(--ink); }
+  #nav button.on { color: var(--ink); text-decoration: underline; text-underline-offset: 5px; }
+
+  /* ---------------------------------------------------------------
+     THE BRIEF (copied from the storyboard): italic, centred, ~60
+     characters a line. First line in IBM Plex Mono; the first line and
+     the closing paragraph in green. Here it simply fades in, all at once.
+     Every page that opens from a button uses this same look (class "page").
+     --------------------------------------------------------------- */
+  .page { position: absolute; z-index: 3; width: min(58ch, 86vw); text-align: center;
+           font-family: 'Roboto Mono', ui-monospace, monospace; font-style: italic; font-weight: 300;
+           font-size: 12px; line-height: 1.55; color: var(--ink);
+           text-shadow: 0 0 16px var(--bg), 0 0 6px var(--bg);
+           opacity: 0; visibility: hidden; transition: opacity 0.6s ease, visibility 0s linear 0.6s; }
+  .page.in { opacity: 1; visibility: visible; transition: opacity 0.6s ease; }
+  .page p { margin: 0 0 1.3em; }
+  .page .green { color: #198F51; }
+  .page .plex { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
+  /* the three modes: a small label (primary / secondary / tertiary) above each one */
+  /* COMPUTATION AND DESIGN (the ripples) and SYSTEM DIAGRAM: wider than the text pages */
+  #methods { width: min(1000px, 94vw); }
+  #system  { width: min(1400px, 96vw); }
+  #methods svg, #system svg { display: block; width: 100%; height: auto; max-height: calc(100vh - 110px); overflow: visible; }
+  /* PRECEDENTS: a box shaped like the slide (1920 × 930), as big as the screen allows.
+     "container-type" lets the text size follow the box's width (cqw = 1% of the box's width),
+     so the words stay the same size relative to the pictures, like on the slide. */
+  #precedents { width: min(96vw, calc((100vh - 100px) * 1920 / 930)); text-shadow: none; }
+  #precedents .prec { position: relative; aspect-ratio: 1920 / 930; container-type: inline-size; text-align: left;
+                      transform: translateX(2.53%); }   /* centres the content: on the slide it runs from x 67 to 1756,
+                                                           so it sits 48 of 1920 units left of centre (48 / 1920 = 2.53%) */
+  #precedents .prec > * { position: absolute; margin: 0; }
+  #precedents img { display: block; height: auto; }
+  #precedents p { font: italic 300 1.04cqw/1.5 'Roboto Mono', monospace; color: var(--ink); }
+  #precedents .red { color: #e5603f; }
+  #precedents .scale { width: 1px; background: #e5603f; }
+  #precedents .scale::after { content: ''; position: absolute; bottom: 0; left: -0.25cqw; width: 0.5cqw; height: 0.5cqw;
+                              border-right: 1px solid #e5603f; border-bottom: 1px solid #e5603f; transform: rotate(45deg); }
+  #precedents .scaleword { font: 300 0.65cqw 'Roboto Mono', monospace; color: var(--ink-dim);
+                           transform: translate(-50%, -50%) rotate(-90deg); }
+  /* STORYBOARD: one row per part of the story (label on the left, turned on its side, like the
+     Review 2 board), five columns wide, so the whole board fits on one screen */
+  #storyboard { width: min(1440px, 96vw); text-shadow: none; font-style: normal; }
+  #storyboard .sb { display: flex; flex-direction: column; gap: 22px; }
+  #storyboard .sbrow { display: grid; grid-template-columns: 26px repeat(5, minmax(0, 1fr)); gap: 16px; align-items: end; }
+  #storyboard .sblabel { writing-mode: vertical-rl; transform: rotate(180deg); justify-self: center;
+                         grid-row: 1; font: italic 300 12px 'Roboto Mono', monospace; color: var(--ink); }
+  #storyboard figure { margin: 0; text-align: left; cursor: zoom-in; }
+  #storyboard figcaption { font: italic 300 12px/1.3 'Roboto Mono', monospace; color: var(--ink-dim); margin-bottom: 6px; }
+  #storyboard figcaption.bright { color: var(--ink); }   /* "Proof of concept = data": as bright as the row labels */
+  #storyboard figure img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;
+                           box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5); transition: transform .2s ease; }
+  #storyboard figure:hover img { transform: scale(1.03); }
+  #storyboard .sblink { display: inline-block; margin-top: 26px; font: 300 12px 'IBM Plex Mono', monospace;
+                        letter-spacing: 0.08em; color: #198F51; text-decoration: underline; text-underline-offset: 5px; }
+  #storyboard .sblink:hover { color: var(--ink); }
+  /* THE ZOOM ARROWS (from the Review 2 board), under the pictures: a thin green line with two arrowheads.
+     Each arrowhead is a small square with two borders, turned 45° (right-pointing) or -135° (left-pointing). */
+  #storyboard .zarrow { grid-row: 2; position: relative; height: 11px; margin-top: -4px; }
+  #storyboard .zarrow::before { content: ''; position: absolute; left: 0; right: 0; top: 5px; height: 1px; background: #198F51; }
+  #storyboard .zarrow i { position: absolute; top: 1px; width: 8px; height: 8px; border: solid #198F51; border-width: 1px 1px 0 0; }
+  #storyboard .zarrow.out i:first-child { left: 1px;  transform: rotate(-135deg); }   /* ← at the left end  */
+  #storyboard .zarrow.out i:last-child  { right: 1px; transform: rotate(45deg); }     /* → at the right end */
+  #storyboard .zarrow.in  i:first-child { left: 15%;  transform: rotate(45deg); }     /* → near the left    */
+  #storyboard .zarrow.in  i:last-child  { right: 15%; transform: rotate(-135deg); }   /* ← near the right   */
+  /* the large view: dark cover, the picture as big as fits, its caption under it */
+  #shotView { position: fixed; inset: 0; z-index: 60; background: rgba(9, 23, 16, 0.94); cursor: zoom-out;
+              display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+              opacity: 0; pointer-events: none; transition: opacity .3s ease; }
+  #shotView.in { opacity: 1; pointer-events: auto; }
+  #shotView img { max-width: 92vw; max-height: 84vh; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6); }
+  #shotView p { margin: 0; font: italic 300 13px 'Roboto Mono', monospace; color: var(--ink); }
+  /* parts that fade in one after another (the script adds "in") */
+  .fade { opacity: 0; transition: opacity 0.8s ease; }
+  .fade.in { opacity: 1; }
+</style>
+</head>
+
+<body>
+
+<!-- THE BUTTONS: one for each part of the page (more get added here as we build) -->
+<nav id="nav">
+  <button data-show="brief">brief</button>
+  <button data-show="methods">computation and design</button>
+  <button data-show="system">system diagram</button>
+  <button data-show="precedents">precedents</button>
+  <button data-show="storyboard">storyboard &amp; proof of concept</button>
+</nav>
+
+<!-- THE OPENING: title + photo grid (copied from the storyboard) -->
+<div id="intro">
+  <div id="introPhotos"></div>
+  <h1>flora non grata</h1>
+  <!-- THE BRIEF: the same text as the storyboard (from the Review 2 deck) -->
+  <div id="brief" class="page">
+    <p><span class="green plex">1 flower, multiple stories.</span><br>What if a flower could be unfolded?</p>
+    <p>A flower is never just a flower. It carries the traces of places it has traveled, landscapes it has
+       inhabited, and the names it has been given. A single organism holds a multitude of histories, some
+       documented, others forgotten, displaced, or never recorded.</p>
+    <p>The Water Hyacinth becomes a lens through which these stories can be unfolded. A botanical curiosity
+       becomes an ornamental treasure, an introduced species becomes an invader, a living organism becomes a
+       data point. Each transformation reveals as much about the world that describes it as the plant itself.<br>
+       But every act of recording is also an act of selection.</p>
+    <p class="green">This project treats the flower as both an object to be investigated and an instrument of
+       investigation.<br>If every petal holds a different story, who decides which one becomes the story of the flower?</p>
+  </div>
+  <!-- COMPUTATION AND DESIGN: the 3 modes of computation and the 3 modes of design (from the class's
+       Forms of Practice sheet) as two ripples. Drawn by section 3 of the script. -->
+  <div id="methods" class="page">
+    <svg id="ripplesSvg" viewBox="220 190 1000 540"></svg>
+  </div>
+  <!-- STORYBOARD & PROOF OF CONCEPT: screenshots of the storyboard (../storyboard/, the Dec 10 version), in the
+       order of the presentation, with the captions and the zoom arrows of the Review 2 storyboard board
+       (→ ← = zoom in, ← → = zoom out). Two pictures come from the
+       Review 2 PDF: "Time jump" (page 3) and "Pixel = data (is)" (page 4).
+       Clicking a picture shows it large (section 5 of the script). -->
+  <div id="storyboard" class="page">
+    <div class="sb">
+      <div class="sbrow">
+        <span class="sblabel">Intrigue</span>
+        <figure><figcaption>Entering – 1 flower</figcaption><img src="images/storyboard/01_entering.jpg" alt="Entering – 1 flower" loading="lazy"></figure>
+        <figure><figcaption class="bright">Proof of concept = data</figcaption><img src="images/storyboard/02_proof_of_concept.jpg" alt="Proof of concept = data" loading="lazy"></figure>
+        <div class="zarrow in" style="grid-column: 2 / 4"><i></i><i></i></div>
+      </div>
+      <div class="sbrow">
+        <span class="sblabel">History</span>
+        <figure><figcaption>Zoom out</figcaption><img src="images/storyboard/03_zoom_out.jpg" alt="Zoom out" loading="lazy"></figure>
+        <figure><figcaption>Time jump</figcaption><img src="images/storyboard/04_time_jump.jpg" alt="Time jump" loading="lazy"></figure>
+        <figure><figcaption>Today’s records</figcaption><img src="images/storyboard/05_recorded_today.jpg" alt="Today’s records" loading="lazy"></figure>
+        <figure><figcaption>Fold – the globe</figcaption><img src="images/storyboard/06_globe.jpg" alt="Fold – the globe" loading="lazy"></figure>
+        <figure><figcaption>How far it travelled</figcaption><img src="images/storyboard/07_spilhaus.jpg" alt="How far it travelled" loading="lazy"></figure>
+        <div class="zarrow out" style="grid-column: 2 / 3"><i></i><i></i></div>
+        <div class="zarrow out" style="grid-column: 5 / 6"><i></i><i></i></div>
+      </div>
+      <div class="sbrow">
+        <span class="sblabel">Critique</span>
+        <figure><figcaption>Zoom back in</figcaption><img src="images/storyboard/08_zoom_back_in.jpg" alt="Zoom back in" loading="lazy"></figure>
+        <figure><figcaption>Pixel = data (is)</figcaption><img src="images/storyboard/09_data_is.jpg" alt="Pixel = data (is)" loading="lazy"></figure>
+        <figure><figcaption>Pixel = data (holds)</figcaption><img src="images/storyboard/10_data_holds.jpg" alt="Pixel = data (holds)" loading="lazy"></figure>
+        <div class="zarrow in" style="grid-column: 2 / 3"><i></i><i></i></div>
+      </div>
+    </div>
+    <a class="sblink" href="../storyboard/" target="_blank">explore the storyboard yourself →</a>
+  </div>
+  <!-- PRECEDENTS: the precedents slide from Review 1 (Explore), page 7, rebuilt with the same layout,
+       words and pictures (pictures taken from the PDF, saved in github-page/images/precedents).
+       Everything is placed in % of a box shaped like the slide, so it scales with the screen. -->
+  <div id="precedents" class="page">
+    <div class="prec">
+      <!-- 1. Herbicide in Gaza: three plants from the investigation, overlapping like on the slide -->
+      <img src="images/precedents/gaza_leaf_1.jpg" alt="leaf from the Herbicide in Gaza investigation" style="left:3.49%;top:2.37%;width:12.14%">
+      <img src="images/precedents/gaza_leaf_2.jpg" alt="leaf from the Herbicide in Gaza investigation" style="left:18.49%;top:5.70%;width:12.08%">
+      <img src="images/precedents/gaza_pea.jpg" alt="pea plant from the Herbicide in Gaza investigation" style="left:10.83%;top:29.89%;width:12.14%">
+      <p style="left:24.01%;top:43.12%;width:10.42%">Plants act as a<br>sensor, they<br>become a<br>witness of a<br>violent<br>environment.</p>
+      <p style="left:3.49%;top:67.85%;width:27.08%">Herbicide in Gaza –<br>Forensic Architecture + Shourideh Molavi</p>
+
+      <!-- 2. The Nebelivka Hypothesis: four maps from the site to the planet, with the "Scale" arrow -->
+      <p style="left:38.75%;top:19.57%;width:21.88%">The Nebelivka Hypothesis –<br>David Wengrow + FA</p>
+      <div class="scale" style="left:37.45%;top:28.71%;height:68.60%"></div>
+      <span class="scaleword" style="left:36.72%;top:62.37%">Scale</span>
+      <img src="images/precedents/nebelivka_1_trace.jpg" alt="Nebelivka (material trace)" style="left:38.75%;top:28.28%;width:22.76%">
+      <img src="images/precedents/nebelivka_2_site.jpg" alt="surrounding ecological conditions (site)" style="left:38.75%;top:42.37%;width:22.76%">
+      <img src="images/precedents/nebelivka_3_landscape.jpg" alt="the larger region (landscape)" style="left:38.75%;top:56.56%;width:22.76%">
+      <img src="images/precedents/nebelivka_4_planetary.jpg" alt="continental soil geography (planetary)" style="left:38.75%;top:70.75%;width:22.76%">
+      <p style="left:62.71%;top:60.86%;width:17.71%">Speculative argument from<br>archaeological evidence.<br>Assumption that cities have<br>always required centralized<br>power and environmental<br>extraction,<br>but Nebelivka provides<br><span class="red">material evidence</span> that<br>other relationships between<br>urban, social organization,<br>and ecologies have existed.</p>
+
+      <!-- 3. Two Sides of the Same Coin -->
+      <p style="left:68.54%;top:1.29%;width:20.83%">Jumps backward in time</p>
+      <img src="images/precedents/two_sides_coin.jpg" alt="Two Sides of the Same Coin" style="left:68.54%;top:5.91%;width:16.46%">
+      <p style="left:68.54%;top:41.51%;width:29.17%">Two Sides of the Same Coin –<br>Laura Kurgan, Adam Vosburgh, Dan Miller</p>
+    </div>
+  </div>
+  <!-- SYSTEM DIAGRAM: the workflow / systems diagram from Review 1 (Explore), page 9.
+       Drawn by section 4 of the script. -->
+  <div id="system" class="page">
+    <svg id="systemSvg" viewBox="60 165 1800 800"></svg>
+  </div>
+</div>
+
+<!-- THE LARGE VIEW of a storyboard picture (section 5): hidden until a picture is clicked -->
+<div id="shotView"><img alt=""><p></p></div>
+
+<!-- The storyboard's list of opening images, and the small local copies of them -->
+<script src="../storyboard/data/intro_photos.js"></script>
+<script src="../storyboard/data/intro_thumbs.js"></script>
+
+<script>
+/* =====================================================================
+   0. WHERE THE STORYBOARD'S FILES ARE
+   The image paths in the storyboard's lists start at storyboard/, so
+   from this folder they need "../storyboard/" in front. Web addresses
+   (starting with http) are left as they are.
+   ===================================================================== */
+const SB = '../storyboard/';
+const fromSB = url => /^https?:/.test(url) ? url : SB + url;
+
+/* =====================================================================
+   1. THE OPENING (copied from storyboard/index.html, section 0)
+   Photos fill a grid one tile at a time, slowly then faster; the newest
+   tile is bright, older ones calmer; the title fades as the grid fills;
+   then everything dims into a faint background.
+   ===================================================================== */
+const introPhotosEl = document.getElementById('introPhotos');
+const introTitle = document.querySelector('#intro h1');
+
+// The photos, plus the four botanical drawings slipped in at these places in the queue
+const DRAWINGS = [
+  { at: 4,  url: 'images/intro/drawing_plate_287.png',               kind: 'drawing' },
+  { at: 16, url: 'images/intro/drawing_watercolour_vernaculars.png', kind: 'drawing' },
+  { at: 32, url: 'images/intro/drawing_eichhornia_spanish.png',      kind: 'drawing' },
+  { at: 52, url: 'images/intro/drawing_ando.png',                    kind: 'drawing' },
+];
+const PHOTOS = (window.INTRO_PHOTOS || []).slice();
+DRAWINGS.forEach(d => PHOTOS.splice(Math.min(d.at, PHOTOS.length), 0, d));
+
+// THE GRID: sized as in the storyboard (one tile per image), but here the squares are only
+// decoration, so the TOP and BOTTOM rows are left empty: the buttons get room at the top.
+const N_TILES = window.INTRO_TILES || PHOTOS.length;
+let tiles = [], tileSize = 0;
+function layoutGrid() {
+  const W = innerWidth, H = innerHeight, margin = 16, gap = 3;
+  const cols = Math.ceil(Math.sqrt(N_TILES * W / H));
+  const rows = Math.ceil(N_TILES / cols);
+  tileSize = Math.floor(Math.min((W - 2 * margin) / cols, (H - 2 * margin) / rows));
+  const x0 = (W - cols * tileSize) / 2, y0 = (H - rows * tileSize) / 2;
+  tiles = [];
+  for (let r = 1; r < rows - 1; r++) {            // r = 0 (top row) and r = rows - 1 (bottom row) are skipped
+    for (let c = 0; c < cols; c++) {
+      tiles.push([x0 + c * tileSize + gap / 2, y0 + r * tileSize + gap / 2, tileSize - gap]);
+    }
+  }
+}
+layoutGrid();
+// The order the cells fill in: shuffled (the same shuffle as the storyboard)
+const cellOrder = [...Array(tiles.length).keys()];
+let seedR = 3;
+const rnd = () => (seedR = (seedR * 16807) % 2147483647) / 2147483647;
+for (let i = cellOrder.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [cellOrder[i], cellOrder[j]] = [cellOrder[j], cellOrder[i]]; }
+
+let photoIndex = 0, photosShown = 0, photoTimer = null, finished = false;
+const shownImgs = [];
+
+const SETTLED = 0.6, BACKGROUND = 0.12;
+function updateFades(allDone) {
+  shownImgs.forEach((img, i) => {
+    const age = shownImgs.length - 1 - i;
+    img.style.opacity = allDone ? BACKGROUND : SETTLED + (1 - SETTLED) * Math.pow(0.85, age);
+    img.style.filter = allDone ? 'saturate(0.5) brightness(0.7)' : 'none';
+  });
+}
+function placeTile(img, cell) {
+  if (!tiles[cell]) { img.style.display = 'none'; return; }   // (after a resize, a cell can fall outside the grid)
+  img.style.display = '';
+  const [x, y, s] = tiles[cell];
+  Object.assign(img.style, { left: x + 'px', top: y + 'px', width: s + 'px', height: s + 'px' });
+}
+// The grid is full (or the brief was opened early): dim everything into a faint background
+function finishGrid() {
+  if (finished) return;
+  finished = true;
+  clearTimeout(photoTimer);
+  setTimeout(() => {
+    shownImgs.forEach(img => { img.style.transition = 'opacity 4s ease, filter 4s ease'; });
+    updateFades(true);
+  }, 500);
+}
+// One image at a time; a tile is placed only once its image has loaded (a failed one is skipped)
+function showNextPhoto() {
+  if (finished) return;
+  if (photoIndex >= PHOTOS.length) { setTimeout(finishGrid, 1500); return; }
+  const p = PHOTOS[photoIndex++];
+  const THUMBS = window.INTRO_THUMBS;
+  if (THUMBS && Object.keys(THUMBS).length && !THUMBS[p.url]) { showNextPhoto(); return; }
+  const img = new Image();
+  img.alt = `${p.kind === 'sheet' ? 'herbarium sheet' : p.kind === 'drawing' ? 'botanical drawing' : 'photograph'} of water hyacinth`;
+  img.onload = () => {
+    if (finished || photosShown >= cellOrder.length) return;
+    const cell = cellOrder[photosShown++];
+    img.dataset.cell = cell;
+    placeTile(img, cell);
+    introPhotosEl.appendChild(img);
+    shownImgs.push(img);
+    requestAnimationFrame(() => { img.classList.add('in'); updateFades(false); });
+    if (photosShown >= cellOrder.length) finishGrid();
+  };
+  img.src = fromSB((THUMBS || {})[p.url] || p.url);
+  photoTimer = setTimeout(showNextPhoto, Math.max(6, 70 * Math.pow(0.93, photoIndex)));
+}
+addEventListener('resize', () => { layoutGrid(); shownImgs.forEach(img => placeTile(img, +img.dataset.cell)); });
+
+// (The title and the buttons fade in by themselves, with CSS. The title stays until a page opens.)
+setTimeout(showNextPhoto, 900);
+
+/* =====================================================================
+   2. THE BUTTONS
+   Each button's data-show names the page it opens (the page's id).
+   Opening a page: the grid stops filling and dims, the title fades out
+   (for good: refresh to see it again), any other open page fades out,
+   and this one fades in. Clicking the open button again does nothing.
+   ===================================================================== */
+let openPage = null;                  // the id of the page that is open (null = just the title)
+function showPage(id) {
+  if (id === openPage) return;
+  openPage = id;
+  finishGrid();
+  introTitle.style.animation = 'none';           // (stop the fade-in animation, so the fade-out below can run)
+  introTitle.style.transition = 'opacity 0.6s ease';
+  introTitle.style.opacity = 0;
+  document.querySelectorAll('.page').forEach(el => el.classList.toggle('in', el.id === id));
+  document.querySelectorAll('#nav button').forEach(b => b.classList.toggle('on', b.dataset.show === id));
+  if (id === 'methods') growRipples();           // section 3
+  if (id === 'system') buildUpSystem();          // section 4
+}
+document.querySelectorAll('#nav button').forEach(btn => {
+  btn.addEventListener('click', () => showPage(btn.dataset.show));
+});
+
+/* =====================================================================
+   3. COMPUTATION AND DESIGN: TWO RIPPLES
+   One ripple for computation (lavender), one for design (pink), with the
+   three modes from the class's Forms of Practice sheet as its rings:
+     the inner ring = primary (boldest), then secondary, then tertiary (faintest).
+   Flora non grata sits where the two ripples overlap (the green dot).
+   When the page opens, the rings spread out one rank at a time, then stay still.
+   ===================================================================== */
+const NS = 'http://www.w3.org/2000/svg';
+// a small helper: make an SVG element with these attributes, inside this parent
+function svgEl(tag, attrs, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+const RIP_SIDES = [
+  { kind: 'computation', colour: '#c3a6f7', cx: 610, dir: -1,      // dir: -1 = words on the left
+    modes: [['primary', 'mapping / analysing / GIS'], ['secondary', 'data visualization'], ['tertiary', 'archiving']] },
+  { kind: 'design',      colour: '#f4a6cb', cx: 830, dir: 1,       // dir: 1 = words on the right
+    modes: [['primary', 'critique'], ['secondary', 'experiential / poetic'], ['tertiary', 'speculative']] },
+];
+const RY = 450;                       // the ripples' centre height
+const RR = [70, 140, 215];            // ring size for primary, secondary, tertiary
+const RW = [3, 1.6, 0.9];             // line weight: bold → thin
+const RA = [0.95, 0.6, 0.35];         // strength: strong → faint
+const DIM = 'rgba(236, 230, 246, 0.55)', GREEN = '#198F51';
+const ripSvg = document.getElementById('ripplesSvg');
+const rings = [], ripFades = [];
+RIP_SIDES.forEach((side, sIdx) => {
+  const { cx, dir, colour } = side;
+  // the centre: a dot and the word (computation / design)
+  const head = svgEl('g', { class: 'fade' }, ripSvg);
+  svgEl('circle', { cx, cy: RY, r: 3, fill: colour }, head);
+  svgEl('text', { x: cx, y: RY - 12, 'text-anchor': 'middle', fill: colour,
+                  style: "font:300 11px 'IBM Plex Mono',monospace;letter-spacing:.08em" }, head).textContent = side.kind;
+  ripFades.push({ el: head, at: 0 });
+  side.modes.forEach(([rank, name], i) => {
+    // the ring
+    rings.push({ el: svgEl('circle', { cx, cy: RY, r: 0, fill: 'none', stroke: colour, 'stroke-width': RW[i], opacity: 0 }, ripSvg),
+                 R: RR[i], A: RA[i], start: 200 + i * 700 });
+    // its words, with a thin line from the ring to them
+    const ang = (-35 - i * 12) * Math.PI / 180;
+    const px = cx + dir * RR[i] * Math.cos(ang), py = RY + RR[i] * Math.sin(ang);   // where the line touches the ring
+    const tx = cx + dir * (RR[i] + 60), ty = py - 18;                                  // where the words go
+    const anchor = dir > 0 ? 'start' : 'end';
+    const g = svgEl('g', { class: 'fade' }, ripSvg);
+    svgEl('line', { x1: px, y1: py, x2: tx - dir * 4, y2: ty + 4, stroke: colour, 'stroke-opacity': 0.4 }, g);
+    svgEl('text', { x: tx, y: ty - 6, 'text-anchor': anchor, fill: DIM,
+                    style: "font:300 10px 'IBM Plex Mono',monospace;letter-spacing:.08em" }, g).textContent = rank;
+    svgEl('text', { x: tx, y: ty + 12, 'text-anchor': anchor, fill: colour,
+                    style: "font:italic 300 14px 'Roboto Mono',monospace" }, g).textContent = name;
+    ripFades.push({ el: g, at: 200 + i * 700 + 900 });
+  });
+});
+// flora non grata: a green dot where the ripples overlap, and its name below
+const proj = svgEl('g', { class: 'fade' }, ripSvg);
+svgEl('circle', { cx: 720, cy: RY, r: 4, fill: GREEN }, proj);
+svgEl('line', { x1: 720, y1: RY + 8, x2: 720, y2: RY + 232, stroke: GREEN, 'stroke-opacity': 0.6, 'stroke-dasharray': '3 4' }, proj);
+svgEl('text', { x: 720, y: RY + 252, 'text-anchor': 'middle', fill: GREEN,
+                style: "font:italic 300 14px 'Roboto Mono',monospace" }, proj).textContent = 'flora non grata';
+ripFades.push({ el: proj, at: 2900 });
+
+// THE MOVEMENT: every frame, each ring grows toward its size (fast, then slowing down).
+// Once all the rings have grown (after about 3.5 s), the movement stops.
+let ripT0 = 0, ripTimers = [];
+function ripFrame(now) {
+  if (openPage !== 'methods') return;            // stop when another page is open
+  if (now - ripT0 > 3500) return;                // everything has grown: stop
+  const t = now - ripT0;
+  rings.forEach(r => {
+    const p = Math.min(1, Math.max(0, (t - r.start) / 1100));
+    r.el.setAttribute('r', r.R * (1 - Math.pow(1 - p, 3)));
+    r.el.setAttribute('opacity', r.A * Math.min(1, p * 3));
+  });
+  requestAnimationFrame(ripFrame);
+}
+function finishRings() { rings.forEach(r => { r.el.setAttribute('r', r.R); r.el.setAttribute('opacity', r.A); }); }
+function growRipples() {
+  ripTimers.forEach(clearTimeout); ripTimers = [];
+  ripFades.forEach(f => f.el.classList.remove('in'));
+  ripFades.forEach(f => ripTimers.push(setTimeout(() => f.el.classList.add('in'), f.at)));
+  ripT0 = performance.now();
+  requestAnimationFrame(ripFrame);
+  ripTimers.push(setTimeout(() => { if (openPage === 'methods') finishRings(); }, 3600));
+}
+
+/* =====================================================================
+   4. SYSTEM DIAGRAM
+   The workflow / systems diagram from Review 1 (Explore, page 9), redrawn
+   for this page: same words, same layout, same colour for each group
+   (green = scale, blue = methods, purple = tech stack, yellow = outputs,
+   orange = audience). The positions are taken from the original drawing.
+   It is drawn in six groups (0 inputs, 1 traces, 2 methods, 3 tech stack,
+   4 outputs, 5 audience), but they all fade in together when the page opens.
+   ===================================================================== */
+const sysSvg = document.getElementById('systemSvg');
+const INK = '#ece6f6';
+const FONT = "font:400 15px 'IBM Plex Mono',monospace";
+const NOTE = "font:300 14px 'IBM Plex Mono',monospace";       // the words in (brackets)
+const COL = { scale: '#b3ee98', methods: '#a3b6fa', tech: '#d496cc', outputs: '#ecce5e', audience: '#f0973a' };
+// arrowheads (an open "v", like the original)
+const defs = svgEl('defs', {}, sysSvg);
+const mk = svgEl('marker', { id: 'arrow', viewBox: '0 0 10 10', refX: 9, refY: 5, markerWidth: 9, markerHeight: 9, orient: 'auto-start-reverse' }, defs);
+svgEl('path', { d: 'M1,1 L9,5 L1,9', fill: 'none', stroke: INK, 'stroke-width': 1.4 }, mk);
+const steps = [0, 1, 2, 3, 4, 5].map(() => svgEl('g', { class: 'fade' }, sysSvg));   // one group per step
+
+// helpers: text over several lines (centred, or from the left), boxes, bubbles, lines
+function words(step, x, y, lines, opts = {}) {
+  const t = svgEl('text', { x, y, 'text-anchor': opts.anchor || 'middle', fill: opts.fill || INK, style: opts.style || FONT }, steps[step]);
+  lines.forEach((ln, k) => { const sp = svgEl('tspan', { x, dy: k ? 22 : 0 }, t); sp.textContent = ln; });
+  return t;
+}
+function box(step, x0, y0, x1, y1, col, lines) {
+  svgEl('rect', { x: x0, y: y0, width: x1 - x0, height: y1 - y0, fill: col, 'fill-opacity': 0.16, stroke: col, 'stroke-width': 1.4 }, steps[step]);
+  if (lines) words(step, (x0 + x1) / 2, (y0 + y1) / 2 - (lines.length - 1) * 11 + 5, lines);
+}
+function bubble(step, cx, cy, col, lines) {
+  svgEl('ellipse', { cx, cy, rx: 67, ry: 43, fill: col, 'fill-opacity': 0.16, stroke: col, 'stroke-width': 1.4 }, steps[step]);
+  words(step, cx, cy - (lines.length - 1) * 11 + 5, lines);
+}
+function arrow(step, pts, dashed) {
+  svgEl('polyline', { points: pts.map(p => p.join(',')).join(' '), fill: 'none', stroke: INK, 'stroke-opacity': dashed ? 0.7 : 0.85,
+                      'stroke-width': 1.3, 'stroke-dasharray': dashed ? '5 5' : 'none', 'marker-end': 'url(#arrow)' }, steps[step]);
+}
+const note = (step, x, y, txt, anchor) => words(step, x, y, [txt], { anchor: anchor || 'start', fill: DIM, style: NOTE });
+
+// 0 · INPUTS: the scales, and the flower
+words(0, 432, 212, ['+inputs'], { fill: GREEN });              // centred over FLOWER (x 432)
+box(0, 300, 235, 572, 333, COL.scale, ['neighbourhood, city,', 'region, planetary,', 'body, microscopic']);
+svgEl('rect', { x: 334, y: 471, width: 196, height: 66, fill: '#000', stroke: INK, 'stroke-width': 1.2 }, steps[0]);
+words(0, 432, 509, ['FLOWER']);
+// 1 · TRACES: the scale above, and the four kinds of trace around the flower
+arrow(1, [[431, 470], [431, 345]], true);  note(1, 440, 414, '(Scale)');
+arrow(1, [[333, 470], [262, 432]], true);  note(1, 300, 449, '(traces)');
+words(1, 248, 425, ['Chemical'], { anchor: 'end' });
+arrow(1, [[530, 470], [597, 423]], true);  words(1, 606, 420, ['Environment'], { anchor: 'start' });
+arrow(1, [[333, 540], [262, 585]], true);  words(1, 248, 587, ['Biological/', 'Ecological'], { anchor: 'end' });
+arrow(1, [[531, 538], [597, 580]], true);  words(1, 606, 598, ['Spatial'], { anchor: 'start' });
+// 2 · METHODS
+arrow(2, [[431, 538], [431, 690]]);        note(2, 438, 627, '(methods)');
+[[224, 737, ['layering']], [361, 737, ['scanning']], [499, 736, ['speculative', 'design']], [636, 735, ['imaging']],
+ [291, 817, ['origami']], [430, 816, ['photography']], [568, 815, ['measuring/', 'extracting']],
+ [361, 896, ['historical', 'literature']], [498, 896, ['remote', 'sensing']]]
+  .forEach(([x, y, l]) => bubble(2, x, y, COL.methods, l));
+// 3 · TECH STACK
+arrow(3, [[681, 793], [1007, 793]]);       note(3, 845, 780, '(computational tools)', 'middle');
+note(3, 1030, 688, '(tech stack)');
+box(3, 1030, 703, 1460, 878, COL.tech);
+words(3, 1048, 762, ['GIS, Mapping, Analysis, Machine Learning,', 'Pattern recognition, Python, NDVI, LiDAR,',
+                     'Georeferencing, True Colour Image', 'Analysis'], { anchor: 'start' });
+// 4 · OUTPUTS
+arrow(4, [[1472, 793], [1573, 793], [1573, 592]]);   note(4, 1580, 699, '(representation)');
+words(4, 1576, 212, ['+outputs'], { fill: GREEN });            // centred over Map (x 1576), same height as +inputs
+[[1437, 365, ['installation/', 'exhibition']], [1576, 365, ['Map']], [1715, 365, ['narrative', 'atlas']],
+ [1504, 447, ['data', 'visualisation']], [1644, 445, ['index/', 'catalogue']],
+ [1436, 527, ['website']], [1575, 527, ['origami']], [1714, 527, ['speculative', 'scenario']]]
+  .forEach(([x, y, l]) => bubble(4, x, y, COL.outputs, l));
+// 5 · AUDIENCE
+arrow(5, [[1350, 354], [1250, 301]]);      note(5, 1300, 310, '(audience)');
+box(5, 966, 189, 1238, 289, COL.audience, ['general public,', 'community groups,', 'scholars,', 'environmentalists']);
+
+// Each time the page opens, the whole diagram fades in at once
+function buildUpSystem() {
+  steps.forEach(g => g.classList.remove('in'));
+  void sysSvg.getBoundingClientRect();           // (let the browser apply "hidden" first, so the fade runs)
+  steps.forEach(g => g.classList.add('in'));
+}
+
+/* =====================================================================
+   5. STORYBOARD: THE LARGE VIEW
+   Clicking a picture shows it large with its caption; clicking anywhere
+   (or pressing Escape) closes it.
+   ===================================================================== */
+const shotView = document.getElementById('shotView');
+document.querySelectorAll('#storyboard figure').forEach(fig => {
+  fig.addEventListener('click', () => {
+    shotView.querySelector('img').src = fig.querySelector('img').src;
+    shotView.querySelector('p').textContent = fig.querySelector('figcaption').textContent;
+    shotView.classList.add('in');
+  });
+});
+shotView.addEventListener('click', () => shotView.classList.remove('in'));
+addEventListener('keydown', e => { if (e.key === 'Escape') shotView.classList.remove('in'); });
+</script>
+</body>
+</html>
