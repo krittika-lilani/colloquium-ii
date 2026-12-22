@@ -116,6 +116,13 @@
   #intro .next { position: absolute; z-index: 2; bottom: 28px; left: 50%; transform: translateX(-50%);
                  font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em;
                  color: var(--ink-dim); opacity: 0; animation: titleIn 1s ease 2.8s forwards; }
+  /* the guide at the bottom: the pixel plant and an arrow. Clicking it does what a click anywhere
+     does (title → brief → flower); it fades in after the title, and goes when the flower appears. */
+  #intro .next { display: flex; align-items: center; gap: 10px; font-size: 14px; letter-spacing: 0;
+                 transition: color .2s ease; }
+  #intro .next img { height: 34px; display: block; opacity: .85; transition: opacity .2s ease; }
+  #intro .next:hover { color: var(--ink); }
+  #intro .next:hover img { opacity: 1; }
   @keyframes titleIn { to { opacity: 1; } }
 
   /* The canvas is the "drawing board" the flower is drawn on. It fills the screen. */
@@ -236,6 +243,8 @@
     <p class="green">This project treats the flower as both an object to be investigated and an instrument of
        investigation.<br>If every petal holds a different story, who decides which one becomes the story of the flower?</p>
   </div>
+  <!-- the guide: the pixel plant and an arrow (a click on it reaches the opening's own click: see section 0) -->
+  <div class="next" aria-label="continue"><img src="images/back_plant.svg" alt=""><span>→</span></div>
 </div>
 <!-- The visible drawing board. JavaScript draws everything onto this. -->
 <canvas id="c"></canvas>
