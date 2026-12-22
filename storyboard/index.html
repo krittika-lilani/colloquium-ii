@@ -2286,6 +2286,7 @@ function openPanel() {
   document.body.classList.add('panel-open');
   panelEl.classList.add('open');
   startAutoCells();                                       // a random cell lights up every second
+  pushPage('#data');                                      // Chrome's back closes the panel (see CHROME'S BACK BUTTON)
 }
 
 
@@ -2360,6 +2361,7 @@ function closePanel() {
   panelEl.classList.remove('open');
   flyId++; cellFly = null; cellsOut = false;      // (stop any flight; the squares are back on the plant)
   fctx.clearRect(0, 0, flyCanvas.width, flyCanvas.height);
+  leavePage('#data');                             // (take the panel's step away again)
 }
 
 document.getElementById('tab1').addEventListener('click', () => { currentMap = 1; drawMap(); });
@@ -2374,6 +2376,20 @@ addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft' && currentMap === 2) { currentMap = 1; drawMap(); }
 });
 document.getElementById('closeBtn').addEventListener('click', closePanel);
+// A click anywhere outside the panel (the blurred flower, the legend, the empty space) closes it.
+// It is caught before anything else hears it ("true" = the capture phase), so that click ONLY closes:
+// it doesn't also start a drag, open a square or press a legend row.
+let swallowClick = false;
+document.addEventListener('pointerdown', e => {
+  if (!panelEl.classList.contains('open') || panelEl.contains(e.target)) return;
+  closePanel();
+  if (e.target === plantCanvas) skipUp = true;    // (the flower's own "click" happens on pointerup: skip it)
+  swallowClick = true;
+  e.stopPropagation(); e.preventDefault();
+}, true);
+document.addEventListener('click', e => {
+  if (swallowClick) { swallowClick = false; e.stopPropagation(); e.preventDefault(); }
+}, true);
 addEventListener('keydown', e => { if (e.key === 'Escape') closePanel(); });
 
 // Smoothly glide back to the home view over 0.9 s
@@ -2404,18 +2420,49 @@ function openWords() {
   wordsFrame.style.opacity = 1;
   wordsFrame.style.pointerEvents = 'auto';
 }
+// ---- CHROME'S BACK BUTTON ---------------------------------------------------------------
+// Each "place" in the story ADDS a step to the browser's history:
+//   #flower  = the flower (added when the opening ends)
+//   #history / #words / #data = a page (or the India maps panel) open on top of the flower
+// So Chrome's back button walks back through the story instead of leaving the site:
+//   page open → back → the page closes, you are on the flower
+//   flower    → back → the story starts again (title, photos, brief); click on as usual
+// Closing a page with the flower icon, Tab, × or a click outside takes its step away again
+// (history.back()), so the steps never pile up.
+let backFromButton = false;        // true while WE are taking the step away (so the listener below ignores it)
+function pushPage(hash) {
+  // after a refresh the address already ends in #history: put a plain flower step under it first,
+  // so that back still lands on the flower
+  if (location.hash === hash) window.history.replaceState(null, '', location.pathname);
+  window.history.pushState(null, '', hash);
+}
+function leavePage(hash) {
+  // only if that page's step is still the current one (closed by Chrome's back: nothing to take away)
+  if (location.hash === hash) { backFromButton = true; window.history.back(); }
+}
+window.addEventListener('popstate', () => {
+  if (backFromButton) { backFromButton = false; return; }
+  // Chrome's back moved away from an open page: close it exactly like the flower icon (or ×) does
+  if (historyOpen && location.hash !== '#history') { historyFrame.contentWindow.postMessage({ type: 'history-key', key: 'Tab' }, '*'); return; }
+  if (wordsOpen && location.hash !== '#words') { wordsFrame.contentWindow.postMessage({ type: 'words-key', key: 'Tab' }, '*'); return; }
+  if (panelEl.classList.contains('open') && location.hash !== '#data') { closePanel(); return; }
+  // Chrome's back from the flower itself: start the story again (the page reloads without a #,
+  // which always begins with the title)
+  if (location.hash === '' && document.body.classList.contains('plant-ready')) location.reload();
+});
+
 window.addEventListener('message', e => {
   if (e.data && e.data.type === 'words-closed') {        // the statements are back in the petal
     wordsOpen = false;
     if (document.activeElement === wordsFrame) wordsFrame.blur();   // keys come back to this page
     window.focus();
-    window.history.replaceState(null, '', location.pathname);   // back on the flower: a refresh starts from the beginning
+    leavePage('#words');                                        // back on the flower (#flower): a refresh starts from the beginning
     wordsFrame.style.opacity = 0;
     wordsFrame.style.pointerEvents = 'none';
   }
   if (e.data && e.data.type === 'history-closed') {      // the squares are back in the petal
     historyOpen = false;
-    window.history.replaceState(null, '', location.pathname);   // back on the flower: a refresh starts from the beginning
+    leavePage('#history');                                      // back on the flower (#flower): a refresh starts from the beginning
     if (document.activeElement === historyFrame) historyFrame.blur();   // keys come back to this page
     window.focus();
     historyFrame.style.opacity = 0;
@@ -2770,6 +2817,7 @@ function plantIntro() {
     introEl.classList.add('gone');
     pullBack(5500, () => { plantSettled = true; startAutoTips(); });   // in view: back data sinks, hover boxes pop up
     document.body.classList.add('plant-ready');
+    pushPage('#flower');                            // Chrome's back from here starts the story again
   }, last + 600);
 }
 
@@ -2974,14 +3022,14 @@ function plantOpen(it) {
     const slots = HIST_RECORDS.map(r => plantScreen(PL_ITEMS.find(p => p.r === r)));
     historyFrame.contentWindow.postMessage({ type: 'history-open', slots, empties: [], size }, '*');
     historyOpen = true;
-    window.history.replaceState(null, '', '#history');        // a refresh comes back to this page (see the end)
+    pushPage('#history');                                     // a refresh comes back to this page (see the end); Chrome's back closes it
     historyFrame.style.opacity = 1;
     historyFrame.style.pointerEvents = 'auto';
   } else {
     const slots = STATEMENTS.map(s => plantScreen(PL_ITEMS.find(p => p.s === s)));
     wordsFrame.contentWindow.postMessage({ type: 'words-open', slots, empties: [], size }, '*');
     wordsOpen = true;
-    window.history.replaceState(null, '', '#words');          // a refresh comes back to this page (see the end)
+    pushPage('#words');                                       // a refresh comes back to this page (see the end); Chrome's back closes it
     wordsFrame.style.opacity = 1;
     wordsFrame.style.pointerEvents = 'auto';
   }
@@ -3027,6 +3075,8 @@ addEventListener('keydown', e => { if (PLANT_MODE && e.key === '0') pullBack(120
 // beginning. On the flower itself, a refresh starts the whole story from the beginning.
 const RETURN_TO = location.hash.slice(1);                  // 'history', 'words' or ''
 if (PLANT_MODE && (RETURN_TO === 'history' || RETURN_TO === 'words')) {
+  window.history.replaceState(null, '', location.pathname); // the steps: (start) → #flower → the page,
+  window.history.pushState(null, '', '#flower');            // so back closes the page, and back again starts the story
   finished = true; briefShown = true;                      // no photos, no brief
   introEl.classList.add('flying', 'gone');
   document.body.classList.add('plant-ready');
@@ -3038,6 +3088,8 @@ if (PLANT_MODE && (RETURN_TO === 'history' || RETURN_TO === 'words')) {
   const open = () => setTimeout(() => plantOpen(PL_ITEMS.find(it => it.kind === kind)), 400);
   if (frame.contentDocument && frame.contentDocument.readyState === 'complete') open();
   else frame.addEventListener('load', open, { once: true });
+} else if (location.hash) {
+  window.history.replaceState(null, '', location.pathname); // (#flower or #data: the story starts from the beginning)
 }
 </script>
 </body>
