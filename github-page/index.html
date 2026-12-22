@@ -16,7 +16,8 @@
        "brief" (the storyboard's brief), "computation and design" (two ripples:
        the three modes of each, strongest to faintest) and "system diagram"
        (the workflow diagram from Review 1), "precedents" (the Review 1 slide) and
-       "storyboard & proof of concept" (screenshots of the storyboard, with a link to it).
+       "storyboard & proof of concept" (screenshots of the storyboard, with a link to it) and
+       "data" (the GBIF download and the two datasets made by hand).
        Once a page is open, the title doesn't come back (refresh for it).
 
   Tip: anything between /* */ or after // is a COMMENT (notes for humans).
@@ -93,22 +94,42 @@
   #methods { width: min(1000px, 94vw); }
   #system  { width: min(1400px, 96vw); }
   #methods svg, #system svg { display: block; width: 100%; height: auto; max-height: calc(100vh - 110px); overflow: visible; }
-  /* PRECEDENTS: a box shaped like the slide (1920 × 930), as big as the screen allows.
-     "container-type" lets the text size follow the box's width (cqw = 1% of the box's width),
-     so the words stay the same size relative to the pictures, like on the slide. */
-  #precedents { width: min(96vw, calc((100vh - 100px) * 1920 / 930)); text-shadow: none; }
-  #precedents .prec { position: relative; aspect-ratio: 1920 / 930; container-type: inline-size; text-align: left;
+  /* PRECEDENTS: the layout of the Review 1 slide (a box shaped like it, 1920 × 930, with everything placed
+     in % of it), but smaller and in the style of the rest of the site:
+       - at most 1060px wide (and short enough to fit under the buttons)
+       - the site's text: Roboto Mono italic 12px; project titles bright, everything else dull
+       - green for emphasis and for the Scale arrow (like the brief and the storyboard's zoom arrows)
+       - the soft shadow of the storyboard pictures */
+  #precedents { width: min(1060px, 92vw, calc((100vh - 130px) * 1920 / 930)); text-shadow: none; }
+  #precedents .prec { position: relative; aspect-ratio: 1920 / 930; text-align: left;
                       transform: translateX(2.53%); }   /* centres the content: on the slide it runs from x 67 to 1756,
                                                            so it sits 48 of 1920 units left of centre (48 / 1920 = 2.53%) */
   #precedents .prec > * { position: absolute; margin: 0; }
-  #precedents img { display: block; height: auto; }
-  #precedents p { font: italic 300 1.04cqw/1.5 'Roboto Mono', monospace; color: var(--ink); }
-  #precedents .red { color: #e5603f; }
-  #precedents .scale { width: 1px; background: #e5603f; }
-  #precedents .scale::after { content: ''; position: absolute; bottom: 0; left: -0.25cqw; width: 0.5cqw; height: 0.5cqw;
-                              border-right: 1px solid #e5603f; border-bottom: 1px solid #e5603f; transform: rotate(45deg); }
-  #precedents .scaleword { font: 300 0.65cqw 'Roboto Mono', monospace; color: var(--ink-dim);
+  #precedents img { display: block; height: auto; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5); }
+  #precedents p { font: italic 300 12px/1.55 'Roboto Mono', monospace; color: var(--ink-dim); white-space: nowrap; }
+  #precedents .t { color: var(--ink); }                 /* the project titles */
+  #precedents .hl { color: #198F51; }                   /* "material evidence" */
+  #precedents .scale { width: 1px; background: #198F51; }
+  #precedents .scale::after { content: ''; position: absolute; bottom: 0; left: -3px; width: 7px; height: 7px;
+                              border-right: 1px solid #198F51; border-bottom: 1px solid #198F51; transform: rotate(45deg); }
+  #precedents .scaleword { font: 300 10px 'IBM Plex Mono', monospace; letter-spacing: 0.08em; color: var(--ink-dim);
                            transform: translate(-50%, -50%) rotate(-90deg); }
+  /* DATA: four columns, one per dataset (two found, two made); scrolls inside itself if the screen is short */
+  #data { width: min(1240px, 94vw); max-height: calc(100vh - 110px); overflow-y: auto; margin-top: 30px;
+          text-align: left; text-shadow: none; font-style: normal; }
+  #data .dsets { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px; }
+  #data .kind { font: 300 10px 'IBM Plex Mono', monospace; letter-spacing: 0.08em; color: #198F51; }
+  #data h3 { margin: 4px 0 6px; font: italic 300 15px 'Roboto Mono', monospace; color: var(--ink); }
+  #data p { margin: 0 0 10px; font: italic 300 12px/1.55 'Roboto Mono', monospace; color: var(--ink-dim); }
+  #data p.stats { font: 300 11px 'IBM Plex Mono', monospace; color: var(--ink); }
+  #data .nb { white-space: nowrap; }   /* keeps a year range on one line */
+  #data p.note { color: var(--ink); }
+  #data ul.rows { list-style: none; margin: 4px 0 12px; padding: 8px 10px; background: rgba(0, 0, 0, 0.35);
+                  border-left: 1px solid #198F51; }
+  #data ul.rows li { font: 300 10.5px/1.5 'IBM Plex Mono', monospace; color: var(--ink-dim); padding: 3px 0; }
+  #data p.used, #data p.cite { font-size: 11px; }
+  #data a { color: #198F51; text-underline-offset: 4px; }
+  #data a:hover { color: var(--ink); }
   /* STORYBOARD: one row per part of the story (label on the left, turned on its side, like the
      Review 2 board), five columns wide, so the whole board fits on one screen */
   #storyboard { width: min(1440px, 96vw); text-shadow: none; font-style: normal; }
@@ -122,9 +143,15 @@
   #storyboard figure img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;
                            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5); transition: transform .2s ease; }
   #storyboard figure:hover img { transform: scale(1.03); }
-  #storyboard .sblink { display: inline-block; margin-top: 26px; font: 300 12px 'IBM Plex Mono', monospace;
-                        letter-spacing: 0.08em; color: #198F51; text-decoration: underline; text-underline-offset: 5px; }
+  /* the link to the storyboard: centred under the board; the pixel plant, then the words (only the words underlined) */
+  #storyboard .sblinkrow { text-align: center; margin-top: 22px; }
+  #storyboard .sblink { display: inline-flex; align-items: center; gap: 12px; font: 300 12px 'IBM Plex Mono', monospace;
+                        letter-spacing: 0.08em; color: #198F51; text-decoration: none; }
+  #storyboard .sblink span { text-decoration: underline; text-underline-offset: 5px; }
   #storyboard .sblink:hover { color: var(--ink); }
+  /* the pixel plant before the words: the same one as the storyboard's "back to the flower" button */
+  #storyboard .sblink img { height: 36px; opacity: .9; transition: opacity .2s ease; }
+  #storyboard .sblink:hover img { opacity: 1; }
   /* THE ZOOM ARROWS (from the Review 2 board), under the pictures: a thin green line with two arrowheads.
      Each arrowhead is a small square with two borders, turned 45° (right-pointing) or -135° (left-pointing). */
   #storyboard .zarrow { grid-row: 2; position: relative; height: 11px; margin-top: -4px; }
@@ -152,10 +179,11 @@
 <!-- THE BUTTONS: one for each part of the page (more get added here as we build) -->
 <nav id="nav">
   <button data-show="brief">brief</button>
-  <button data-show="methods">computation and design</button>
+  <button data-show="methods">computation &amp; design</button>
   <button data-show="system">system diagram</button>
   <button data-show="precedents">precedents</button>
   <button data-show="storyboard">storyboard &amp; proof of concept</button>
+  <button data-show="data">data &amp; research</button>
 </nav>
 
 <!-- THE OPENING: title + photo grid (copied from the storyboard) -->
@@ -179,6 +207,68 @@
        Forms of Practice sheet) as two ripples. Drawn by section 3 of the script. -->
   <div id="methods" class="page">
     <svg id="ripplesSvg" viewBox="220 190 1000 540"></svg>
+  </div>
+  <!-- DATA: the datasets behind the storyboard. Two found (GBIF, ILORA), two made by hand (historical records,
+       statements). All numbers and rows are taken from the files in storyboard/data (counted on 22 Dec 2026).
+       "see the full sheet" for the historical records links to the public copy in github-page/data. -->
+  <div id="data" class="page">
+    <div class="dsets">
+      <section>
+        <span class="kind">found</span>
+        <h3>GBIF occurrence records</h3>
+        <p class="stats">49,179 downloaded | 45,247 mapped | 161 countries | <span class="nb">1833–2026</span></p>
+        <p>Collected from iNaturalist, herbaria, museums and national biodiversity surveys, through 766 datasets.</p>
+        <ul class="rows">
+          <li>1837, Suriname, preserved specimen</li>
+          <li>1867, Uruguay, preserved specimen, MNHN</li>
+          <li>2026, India, human observation, iNaturalist</li>
+        </ul>
+        <p class="cite">GBIF.org (4 November 2026) GBIF Occurrence Download
+           <a href="https://doi.org/10.15468/dl.2dqgdv" target="_blank">doi.org/10.15468/dl.2dqgdv</a> (CC BY-NC 4.0).</p>
+      </section>
+      <section>
+        <span class="kind">found</span>
+        <h3>ILORA, Indian Alien Flora Information</h3>
+        <p class="stats">1,747 species | 220 invasive | 40,724 records | India</p>
+        <p>A database of alien plants in India, compiled from national and global sources; its occurrence records come from GBIF.</p>
+        <ul class="rows">
+          <li>Eichhornia crassipes, invasive</li>
+          <li>Lantana camara, invasive</li>
+          <li>Parthenium hysterophorus, invasive</li>
+        </ul>
+        <p class="cite">Pant, V., Patwardhan, C., Patil, K., Bhowmick, A. R., Mukherjee, A. &amp; Banerjee, A. K. (2021)
+           ILORA: A database of alien vascular flora of India. Ecological Solutions and Evidence.
+           <a href="https://doi.org/10.1002/2688-8319.12105" target="_blank">doi.org/10.1002/2688-8319.12105</a></p>
+      </section>
+      <section>
+        <span class="kind">made | read from texts</span>
+        <h3>Historical records</h3>
+        <p class="stats">92 records | 20 sources | 71 places | 1780–2023</p>
+        <p>Built by hand from reading scholarly articles, conference papers, theses, government reports and news.</p>
+        <ul class="rows">
+          <li>1823, Brazil, native range / first scientific description, Kew, Plants of the World Online</li>
+          <li>1926, Assam, India, law: Water-Hyacinth Act, Iqbal 2009, p. 46</li>
+          <li>1988, Lake Naivasha, Kenya, observation, FAO</li>
+        </ul>
+        <p class="cite"><a href="https://github.com/krittika-lilani/colloquium-ii/blob/main/github-page/data/historical_records.csv" target="_blank">see the full sheet ↗</a></p>
+      </section>
+      <section>
+        <span class="kind">made | collected from articles</span>
+        <h3>Statements</h3>
+        <p class="stats">54 statements | 33 sources | 27 places | 2002–2025</p>
+        <p>“Who said what about the water hyacinth.” Collected from news articles, YouTube videos, interviews,
+           peer-reviewed papers etc.</p>
+        <ul class="rows">
+          <li>“In Lake Victoria in Eastern Africa, it can grow to such densities that ships are unable to leave docks.”</li>
+          <li>“Once considered a nuisance, water hyacinth is now a tool of empowerment”</li>
+          <li>“Our solution at HyaPak is to use one problem, water hyacinth, to solve another problem, plastic waste pollution”</li>
+        </ul>
+        <!-- the papers among the statements were found through Web of Science searches; the two exports are in storyboard/data -->
+        <p class="cite">Papers found through Web of Science (Clarivate) searches for biogas (9 papers) and
+           phytoremediation (6 papers). <a href="https://github.com/krittika-lilani/colloquium-ii/tree/main/storyboard/data/web%20of%20science%20data" target="_blank">see the exports ↗</a></p>
+        <p class="cite"><a href="https://github.com/krittika-lilani/colloquium-ii/blob/main/storyboard/data/text_statements.csv" target="_blank">see the full sheet ↗</a></p>
+      </section>
+    </div>
   </div>
   <!-- STORYBOARD & PROOF OF CONCEPT: screenshots of the storyboard (../storyboard/, the Dec 10 version), in the
        order of the presentation, with the captions and the zoom arrows of the Review 2 storyboard board
@@ -211,7 +301,7 @@
         <div class="zarrow in" style="grid-column: 2 / 3"><i></i><i></i></div>
       </div>
     </div>
-    <a class="sblink" href="../storyboard/" target="_blank">explore the storyboard yourself →</a>
+    <div class="sblinkrow"><a class="sblink" href="../storyboard/" target="_blank"><img src="../storyboard/images/back_plant.svg" alt=""><span>explore the storyboard yourself →</span></a></div>
   </div>
   <!-- PRECEDENTS: the precedents slide from Review 1 (Explore), page 7, rebuilt with the same layout,
        words and pictures (pictures taken from the PDF, saved in github-page/images/precedents).
@@ -223,22 +313,22 @@
       <img src="images/precedents/gaza_leaf_2.jpg" alt="leaf from the Herbicide in Gaza investigation" style="left:18.49%;top:5.70%;width:12.08%">
       <img src="images/precedents/gaza_pea.jpg" alt="pea plant from the Herbicide in Gaza investigation" style="left:10.83%;top:29.89%;width:12.14%">
       <p style="left:24.01%;top:43.12%;width:10.42%">Plants act as a<br>sensor, they<br>become a<br>witness of a<br>violent<br>environment.</p>
-      <p style="left:3.49%;top:67.85%;width:27.08%">Herbicide in Gaza –<br>Forensic Architecture + Shourideh Molavi</p>
+      <p style="left:3.49%;top:67.85%;width:27.08%"><span class="t">Herbicide in Gaza –</span><br>Forensic Architecture + Shourideh Molavi</p>
 
       <!-- 2. The Nebelivka Hypothesis: four maps from the site to the planet, with the "Scale" arrow -->
-      <p style="left:38.75%;top:19.57%;width:21.88%">The Nebelivka Hypothesis –<br>David Wengrow + FA</p>
+      <p style="left:38.75%;top:19.57%;width:21.88%"><span class="t">The Nebelivka Hypothesis –</span><br>David Wengrow + FA</p>
       <div class="scale" style="left:37.45%;top:28.71%;height:68.60%"></div>
       <span class="scaleword" style="left:36.72%;top:62.37%">Scale</span>
       <img src="images/precedents/nebelivka_1_trace.jpg" alt="Nebelivka (material trace)" style="left:38.75%;top:28.28%;width:22.76%">
       <img src="images/precedents/nebelivka_2_site.jpg" alt="surrounding ecological conditions (site)" style="left:38.75%;top:42.37%;width:22.76%">
       <img src="images/precedents/nebelivka_3_landscape.jpg" alt="the larger region (landscape)" style="left:38.75%;top:56.56%;width:22.76%">
       <img src="images/precedents/nebelivka_4_planetary.jpg" alt="continental soil geography (planetary)" style="left:38.75%;top:70.75%;width:22.76%">
-      <p style="left:62.71%;top:60.86%;width:17.71%">Speculative argument from<br>archaeological evidence.<br>Assumption that cities have<br>always required centralized<br>power and environmental<br>extraction,<br>but Nebelivka provides<br><span class="red">material evidence</span> that<br>other relationships between<br>urban, social organization,<br>and ecologies have existed.</p>
+      <p style="left:62.71%;top:60.86%;width:17.71%">Speculative argument from<br>archaeological evidence.<br>Assumption that cities have<br>always required centralized<br>power and environmental<br>extraction,<br>but Nebelivka provides<br><span class="hl">material evidence</span> that<br>other relationships between<br>urban, social organization,<br>and ecologies have existed.</p>
 
       <!-- 3. Two Sides of the Same Coin -->
       <p style="left:68.54%;top:1.29%;width:20.83%">Jumps backward in time</p>
       <img src="images/precedents/two_sides_coin.jpg" alt="Two Sides of the Same Coin" style="left:68.54%;top:5.91%;width:16.46%">
-      <p style="left:68.54%;top:41.51%;width:29.17%">Two Sides of the Same Coin –<br>Laura Kurgan, Adam Vosburgh, Dan Miller</p>
+      <p style="left:68.54%;top:41.51%;width:29.17%"><span class="t">Two Sides of the Same Coin –</span><br>Laura Kurgan, Adam Vosburgh, Dan Miller</p>
     </div>
   </div>
   <!-- SYSTEM DIAGRAM: the workflow / systems diagram from Review 1 (Explore), page 9.
