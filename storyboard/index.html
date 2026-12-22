@@ -116,13 +116,16 @@
   #intro .next { position: absolute; z-index: 2; bottom: 28px; left: 50%; transform: translateX(-50%);
                  font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em;
                  color: var(--ink-dim); opacity: 0; animation: titleIn 1s ease 2.8s forwards; }
-  /* the guide at the bottom: the pixel plant and an arrow. Clicking it does what a click anywhere
+  /* the guide (bottom right): the pixel plant and an arrow. Clicking it does what a click anywhere
      does (title → brief → flower); it fades in after the title, and goes when the flower appears. */
-  #intro .next { display: flex; align-items: center; gap: 10px; font-size: 14px; letter-spacing: 0;
-                 transition: color .2s ease; }
-  #intro .next img { height: 34px; display: block; opacity: .85; transition: opacity .2s ease; }
-  #intro .next:hover { color: var(--ink); }
-  #intro .next:hover img { opacity: 1; }
+  /* bottom RIGHT (not centred), and lit up a little so it stands out from the photos:
+     a soft lavender glow around the plant, a dark halo behind it and the arrow */
+  #intro .next { display: flex; align-items: center; gap: 10px; font-size: 16px; letter-spacing: 0;
+                 left: auto; right: 32px; bottom: 24px; transform: none;
+                 color: var(--ink); text-shadow: 0 0 8px var(--bg), 0 0 3px var(--bg); transition: transform .2s ease; }
+  #intro .next img { height: 42px; display: block;
+                     filter: drop-shadow(0 0 6px rgba(201, 178, 238, 0.7)) drop-shadow(0 0 10px var(--bg)); }
+  #intro .next:hover { transform: translateX(3px); }
   @keyframes titleIn { to { opacity: 1; } }
 
   /* The canvas is the "drawing board" the flower is drawn on. It fills the screen. */
